@@ -10,7 +10,7 @@ from collections import Counter, defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import committees, companies, config, lobbying
+from . import committees, companies, config, lobbying, roster
 from .sources.lda import START, LobbyingStore
 from .store import Store
 
@@ -54,22 +54,47 @@ def _build_lobbying(data_dir: Path, folder: Path, shards: dict, today: date) -> 
     return set(found)
 
 
+def _build_members(data_dir: Path, folder: Path, records: list[dict], today: date) -> list[dict]:
+    """Add each person's status, and a page for current members without filings.
+
+    Returns the records with both. Repository files keep only what was filed.
+    """
+    source = data_dir / "roster.json"
+    if not source.exists():
+        return records
+    people = json.loads(source.read_text(encoding="utf-8"))
+    status = roster.statuses(people, today)
+    have = {record["member"]["id"] for record in records}
+    records = records + [
+        {"member": {k: v for k, v in m.items() if k != "termEnd"}, "filings": []}
+        for m in people["members"] if m["id"] not in have]
+    records = [{**r, "member": {**r["member"], **status.get(r["member"]["id"], {"status": None, "leftOn": None})}}
+               for r in records]
+    for record in records:
+        _write(folder / f"{record['member']['id']}.json", record)
+    _write(folder / "index.json", {"updated": people["updated"], "members": [
+        {**r["member"], "filingCount": len(r["filings"]),
+         "latestFilingDate": r["filings"][0]["filingDate"] if r["filings"] else None} for r in records]})
+    return records
+
+
 def _build_committees(data_dir: Path, output: Path, records: list[dict]) -> None:
     source = data_dir / "committees.json"
     if not source.exists():
         return
-    everything = json.loads(source.read_text(encoding="utf-8"))["committees"]
+    saved = json.loads(source.read_text(encoding="utf-8"))
+    everything, updated = saved["committees"], saved.get("updated")
     by_id = {record["member"]["id"]: record for record in records}
     folder = output / "data" / "committees"
-    _write(folder / "index.json", {"committees": [
+    _write(folder / "index.json", {"updated": updated, "committees": [
         {"id": c["id"], "name": c["name"], "chamber": c["chamber"], "members": len(c["members"])}
         for c in everything]})
     for committee in everything:
-        _write(folder / f"{committee['id']}.json", committees.with_trades(committee, by_id))
+        _write(folder / f"{committee['id']}.json", {"updated": updated, **committees.with_trades(committee, by_id)})
     for member_id, seats in committees.by_member(everything).items():
         if member_id in by_id:
             _write(output / "data" / "members" / f"{member_id}.json",
-                   {**by_id[member_id], "committees": seats})
+                   {**by_id[member_id], "committees": seats, "committeesUpdated": updated})
 
 
 def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date | None = None) -> dict:
@@ -80,7 +105,8 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     shutil.copytree(data_dir / "members", output / "data" / "members")
     shutil.copy2(data_dir / "latest.json", output / "data")
     records = Store(data_dir).member_records()
-    _build_committees(data_dir, output, records)
+    everyone = _build_members(data_dir, output / "data" / "members", records, today)
+    _build_committees(data_dir, output, everyone)
     index, shards = companies.build(records)
     lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", shards, today)
     _write(output / "data" / "companies" / "index.json", {"companies": index})

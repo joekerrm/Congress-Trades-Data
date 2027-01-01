@@ -6,7 +6,7 @@ committee when a past trade was made, and the site says so.
 from collections import defaultdict
 
 from .companies import company_key, short_name
-from .sources.common import SourceError
+from .sources.common import SourceError, last_modified
 
 BASE_URL = "https://unitedstates.github.io/congress-legislators"
 TOP_COMPANIES = 25
@@ -17,9 +17,9 @@ def download(session, timeout: int) -> dict:
     def get(name):
         response = session.get(f"{BASE_URL}/{name}.json", timeout=timeout)
         response.raise_for_status()
-        return response.json()
+        return response.json(), last_modified(response)
 
-    seats = get("committee-membership-current")
+    seats, updated = get("committee-membership-current")
 
     def members(committee_id):
         # Source order: majority by rank, then minority by rank.
@@ -37,10 +37,10 @@ def download(session, timeout: int) -> dict:
             {"name": s["name"], "members": members(c["thomas_id"] + s["thomas_id"])}
             for s in c.get("subcommittees", [])
         ],
-    } for c in get("committees-current")]
+    } for c in get("committees-current")[0]]
     if not any(c["members"] for c in committees):
         raise SourceError("the committee data lists no members")
-    return {"committees": sorted(committees, key=lambda c: c["id"])}
+    return {"updated": updated, "committees": sorted(committees, key=lambda c: c["id"])}
 
 
 def by_member(committees: list[dict]) -> dict[str, list[dict]]:

@@ -58,7 +58,8 @@ def years_to_check(today: date) -> list[int]:
 def fetch_index(session, year: int, today: date, timeout: int) -> bytes | None:
     """Return the index XML, or None if a new year's index is not out yet."""
     response = session.get(index_url(year), timeout=timeout)
-    if response.status_code == 404 and year == today.year and today.month == 1:
+    # The Clerk answers 404 or 403 for a file that does not exist.
+    if response.status_code in (403, 404) and year == today.year and today.month == 1:
         log.warning("House %s index is not published yet; skipping", year)
         return None
     response.raise_for_status()

@@ -64,6 +64,13 @@ function seat(m) {
   return [m.party, ...place].filter(Boolean).join(", ");
 }
 
+// Status comes from pipeline/roster.py.
+function statusText(m) {
+  if (m.status === "former") return `Former member${m.leftOn ? `, left ${showDate(m.leftOn)}` : ""}`;
+  return m.status === "unconfirmed" ? "Status not confirmed" : "";
+}
+const updatedText = (iso) => iso ? ` The public list we use was last updated ${showDate(iso)}.` : "";
+
 // Must give the same key as company_key() in pipeline/companies.py.
 const companyUrl = (ticker) => `company.html?id=${encodeURIComponent(ticker.replace(/[^A-Z0-9]+/g, "."))}`;
 
@@ -189,7 +196,7 @@ async function recentPage() {
 }
 
 async function membersPage() {
-  const { members } = await load("members/index.json");
+  const { members, updated } = await load("members/index.json");
   const surname = (m) => m.name.replace(/,? (Jr\.?|Sr\.?|I{2,3}|IV)$/, "").split(" ").pop();
   members.sort((a, b) => surname(a).localeCompare(surname(b)) || a.name.localeCompare(b.name));
   const form = document.getElementById("filters");
@@ -198,16 +205,32 @@ async function membersPage() {
       .sort((a, b) => (STATES[a] || a).localeCompare(STATES[b] || b));
     form.elements[key].append(...values.map((v) => el("option", { value: v }, STATES[v] || v)));
   }
+  // Stable sorting keeps last-name order within a seat. Senators come first.
+  const bySeat = (a, b) => (STATES[a.state] || "~").localeCompare(STATES[b.state] || "~")
+    || (b.chamber === "senate") - (a.chamber === "senate") || (a.district || 0) - (b.district || 0)
+    || (a.status === "former") - (b.status === "former");
+  const unconfirmed = members.filter((m) => m.status === "unconfirmed").length;
+  if (unconfirmed) {
+    form.before(el("p", { class: "notice" }, `The status of ${plural(unconfirmed, "member")} is not confirmed, because the public list of members has not caught up with a recent change.`));
+  }
   const draw = () => {
-    const words = plain(form.elements.q.value).split(/\s+/);
-    const { chamber, state, party } = form.elements;
-    const found = members.filter((m) => words.every((w) => plain(m.name).includes(w))
+    const text = plain(form.elements.q.value);
+    const words = text.split(/\s+/);
+    const district = /^([a-z]{2})[ -]?0*(\d{1,2})$/.exec(text);
+    const matches = (m) => district
+      ? m.chamber === "house" && m.state?.toLowerCase() === district[1] && m.district === Number(district[2])
+      : words.every((w) => plain(m.name).includes(w));
+    const { chamber, state, party, status, order } = form.elements;
+    const found = members.filter((m) => matches(m)
+      && (!status.value || (m.bioguideId && (m.status === "former") === (status.value === "former")))
       && (!chamber.value || m.chamber === chamber.value) && (!state.value || m.state === state.value) && (!party.value || m.party === party.value));
-    document.getElementById("count").textContent = plural(found.length, "member");
+    if (order.value === "seat") found.sort(bySeat);
+    document.getElementById("count").textContent = `${plural(found.length, "member")}.${updatedText(updated)}`;
     app.replaceChildren(el("ul", { class: "members" }, ...found.map((m) => el("li", {},
       el("a", { href: memberUrl(m) }, m.name),
       el("small", {}, m.bioguideId ? seat(m) : `${seat(m)}. Not matched to a member`),
-      el("small", {}, `${plural(m.filingCount, "filing")}, latest ${showDate(m.latestFilingDate)}`)))));
+      statusText(m) ? el("small", {}, statusText(m)) : null,
+      el("small", {}, m.filingCount ? `${plural(m.filingCount, "filing")}, latest ${showDate(m.latestFilingDate)}` : "No filings yet")))));
   };
   form.addEventListener("input", draw);
   form.addEventListener("submit", (event) => event.preventDefault());
@@ -217,7 +240,7 @@ async function membersPage() {
 async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
-  const { member, filings, committees } = await load(`members/${id}.json`);
+  const { member, filings, committees, committeesUpdated } = await load(`members/${id}.json`);
   document.title = `${member.name} | KnowInfluence`;
   const trades = filings.filter((f) => !f.supersededBy)
     .flatMap((filing) => (filing.transactions || []).map((trade) => ({ trade, filing, member })));
@@ -225,16 +248,20 @@ async function memberPage() {
 
   app.replaceChildren(
     el("h1", {}, member.name), el("p", { class: "intro" }, seat(member)),
+    member.status === "former" ? el("p", {}, `${statusText(member)}. The seat shown is their last one.`) : "",
+    member.status === "unconfirmed" ? el("p", { class: "notice" },
+      "We can’t confirm whether this person is still in office, because the public list of members has not caught up with a recent change.") : "",
     member.bioguideId ? "" : el("p", { class: "notice" },
       "This filer could not be matched to a member of Congress and may not be one."),
     unread ? el("p", { class: "notice" },
       `The list below is incomplete. ${plural(unread, "trade report")} could not be read automatically, usually because of scanning. Open ${unread === 1 ? "it" : "them"} under All filings.`) : "",
     ...(committees ? [el("h2", {}, "Current committees"), committeeList(committees),
-      el("p", { class: "muted" }, "Assignments today. They may have been different when a trade was made.")] : []),
+      el("p", { class: "muted" }, `Current assignments, which may have been different when a trade was made.${updatedText(committeesUpdated)}`)] : []),
     el("h2", {}, "Trades"),
     ...(trades.length ? tradeList(trades, false)
       : [el("p", {}, "No trades have been read from this member’s filings since 2025.")]),
     el("h2", {}, "All filings"),
+    filings.length ? "" : el("p", {}, "No filings found since January 2025."),
     el("ul", { class: "members" }, ...filings.map((f) => el("li", {},
       officialLink(f, FILINGS[f.filingType] || "Filing"),
       el("small", {}, `Filed ${showDate(f.filingDate)}`
@@ -330,9 +357,9 @@ async function showLobbying(id) {
 const CHAMBERS = [["house", "House"], ["senate", "Senate"], ["joint", "Joint"]];
 
 async function committeesPage() {
-  const { committees } = await load("committees/index.json");
+  const { committees, updated } = await load("committees/index.json");
   const short = (c) => c.name.replace(/^(House|Senate) (Committee on )?(the )?/, "");
-  app.replaceChildren(...CHAMBERS.flatMap(([key, label]) => [
+  app.replaceChildren(el("p", { class: "muted" }, updatedText(updated).trim()), ...CHAMBERS.flatMap(([key, label]) => [
     el("h2", {}, label),
     el("ul", { class: "members" }, ...committees.filter((c) => c.chamber === key)
       .sort((a, b) => short(a).localeCompare(short(b))).map((c) => el("li", {},
@@ -352,11 +379,12 @@ async function committeePage() {
     c.jurisdiction ? el("p", { class: "intro" }, c.jurisdiction) : "",
     c.url?.startsWith("https://") ? el("p", {}, el("a", { href: c.url, target: "_blank", rel: "noopener" }, "Committee website")) : "",
     el("h2", {}, "Members"),
+    el("p", { class: "muted" }, updatedText(c.updated).trim()),
     el("ul", { class: "members" }, ...c.members.map((m) => el("li", {}, person(m),
-      el("small", {}, [m.title, m.member && seat(m.member)].filter(Boolean).join(". ")),
+      el("small", {}, [m.title, m.member && seat(m.member), m.member && statusText(m.member)].filter(Boolean).join(". ")),
       el("small", {}, m.trades ? `${plural(m.trades, "trade")} reported since 2025` : "No trades read since 2025")))),
     ...(c.companies.length ? [el("h2", {}, "Stocks traded by the most members"),
-      el("p", { class: "muted" }, "Trades reported since 2025 by today’s members of this committee. Some were made before they joined it."),
+      el("p", { class: "muted" }, "Trades reported since 2025 by the members listed above. Some were made before they joined it."),
       el("ul", { class: "members" }, ...c.companies.map((x) => el("li", {},
         el("a", { href: `company.html?id=${encodeURIComponent(x.id)}` }, `${x.name} (${x.id})`),
         el("small", {}, `${x.members} of ${plural(c.members.length, "member")}`))))] : []),

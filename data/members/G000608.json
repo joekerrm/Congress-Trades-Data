@@ -1,12 +1,12 @@
 {
  "schemaVersion": 1,
  "member": {
-  "id": "unmatched-senate-graham-darline",
-  "bioguideId": null,
+  "id": "G000608",
+  "bioguideId": "G000608",
   "name": "Darline Graham",
-  "party": null,
+  "party": "Republican",
   "chamber": "senate",
-  "state": null,
+  "state": "SC",
   "district": null
  },
  "filings": [

@@ -1,6 +1,6 @@
 # The data files are large text; compressing them makes pages load faster.
 <IfModule mod_deflate.c>
   <IfModule mod_filter.c>
-    AddOutputFilterByType DEFLATE application/json application/javascript text/css image/svg+xml
+    AddOutputFilterByType DEFLATE application/json application/javascript text/javascript text/css image/svg+xml
   </IfModule>
 </IfModule>

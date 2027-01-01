@@ -86,6 +86,7 @@ def test_empty_index_is_an_error():
 
 
 def test_missing_index_is_tolerated_only_for_a_new_year():
+    assert house.fetch_index(FakeSession(403), 2027, date(2027, 1, 1), 1) is None
     missing = FakeSession(404)
     assert house.fetch_index(missing, 2027, date(2027, 1, 1), 1) is None
     with pytest.raises(RuntimeError):

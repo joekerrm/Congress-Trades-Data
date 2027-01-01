@@ -19,6 +19,7 @@ assignments and lobbying reports (from 2026 on) are added for context.
 | `data/members/index.json` | All members with filings, for lookups |
 | `data/members/<bioguideId>.json` | One member's filings |
 | `data/state.json` | IDs already processed, with parse status |
+| `data/roster.json` | Who is in office, from the public member list |
 | `data/committees.json` | Current committees, subcommittees and their members |
 | `data/lobbying/<month>.jsonl` | Lobbying reports by month posted, one per line |
 

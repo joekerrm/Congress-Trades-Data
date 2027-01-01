@@ -1,12 +1,19 @@
 """Helpers shared by the sources."""
 import re
 from datetime import datetime
+from email.utils import parsedate_to_datetime
 
 MONEY = r"\$([\d,]+(?:\.\d\d)?)"
 
 
 class SourceError(RuntimeError):
     """The source returned something we must not treat as 'no new filings'."""
+
+
+def last_modified(response) -> str | None:
+    """The date a downloaded file was last updated, if the server says."""
+    value = response.headers.get("Last-Modified")
+    return parsedate_to_datetime(value).date().isoformat() if value else None
 
 
 class ParseError(ValueError):

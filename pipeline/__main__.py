@@ -5,7 +5,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import committees, config, sync
+from . import committees, config, roster, sync
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
@@ -60,8 +60,19 @@ def main() -> None:
     )
     counts = sync.apply(new, store, directory)
     counts |= extract_pending(store, args.retry_failed)
+    member_ids = store.refresh_profiles(directory)
     store.finish()
 
+    try:
+        people = roster.snapshot(directory, member_ids)
+        store.save_roster(people)
+        for group in roster.overfilled(people["members"]):
+            logging.warning("Too many people for one seat: %s", ", ".join(
+                f"{m['name']} ({m['chamber']} {m['state']}-{m['district']}, term ends {m['termEnd']})"
+                for m in group))
+    except Exception:  # the last saved copy stays in use
+        logging.exception("The member list could not be saved")
+        failed.append("member list")
     try:
         store.save_committees(committees.download(session, config.TIMEOUT_SECONDS))
     except Exception:  # the last saved copy stays in use

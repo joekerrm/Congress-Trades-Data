@@ -2499,6 +2499,17 @@
    "latestFilingDate": "2026-09-05"
   },
   {
+   "id": "G000608",
+   "bioguideId": "G000608",
+   "name": "Darline Graham",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "SC",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2026-08-07"
+  },
+  {
    "id": "H000273",
    "bioguideId": "H000273",
    "name": "John W. Hickenlooper",
@@ -6699,17 +6710,6 @@
    "district": 2,
    "filingCount": 1,
    "latestFilingDate": "2025-09-18"
-  },
-  {
-   "id": "unmatched-senate-graham-darline",
-   "bioguideId": null,
-   "name": "Darline Graham",
-   "party": null,
-   "chamber": "senate",
-   "state": null,
-   "district": null,
-   "filingCount": 1,
-   "latestFilingDate": "2026-08-07"
   }
  ]
 }

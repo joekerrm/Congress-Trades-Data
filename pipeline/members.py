@@ -12,6 +12,8 @@ import unicodedata
 from datetime import date, timedelta
 from pathlib import Path
 
+from .sources.common import last_modified
+
 log = logging.getLogger(__name__)
 
 # A filing may come shortly before a term starts or well after it ends.
@@ -53,7 +55,9 @@ def unmatched_profile(filed_as: dict, chamber: str) -> dict:
 
 
 class MemberDirectory:
-    def __init__(self, legislators: list[dict], overrides: dict[str, str] | None = None):
+    def __init__(self, legislators: list[dict], overrides: dict[str, str] | None = None,
+                 current_ids: set[str] = frozenset(), updated: str | None = None):
+        self.current_ids, self.updated = current_ids, updated
         self._by_id = {person["id"]["bioguide"]: person for person in legislators}
         self._overrides = {k.lower(): v for k, v in (overrides or {}).items()}
         self._house_terms: dict[str, list] = {}
@@ -67,12 +71,23 @@ class MemberDirectory:
 
     @classmethod
     def download(cls, session, urls, overrides_file: Path, timeout: int):
-        legislators = []
+        """The first URL lists current members; the others, former ones."""
+        legislators, current_ids, updated = [], None, None
         for url in urls:
             response = session.get(url, timeout=timeout)
             response.raise_for_status()
-            legislators += response.json()
-        return cls(legislators, json.loads(overrides_file.read_text(encoding="utf-8")))
+            people = response.json()
+            if current_ids is None:
+                current_ids = {person["id"]["bioguide"] for person in people}
+                updated = last_modified(response)
+            legislators += people
+        return cls(legislators, json.loads(overrides_file.read_text(encoding="utf-8")), current_ids, updated)
+
+    def knows(self, bioguide: str) -> bool:
+        return bioguide in self._by_id
+
+    def term_end(self, bioguide: str) -> str:
+        return self._by_id[bioguide]["terms"][-1]["end"]
 
     def profile(self, bioguide: str) -> dict:
         person = self._by_id[bioguide]

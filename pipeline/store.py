@@ -95,6 +95,20 @@ class Store:
         paths = sorted(self.members_dir.glob("*.json"), key=lambda p: p.name)
         return [self._read(p) for p in paths if p.name != "index.json"]
 
+    def refresh_profiles(self, directory) -> list[str]:
+        """Update names, seats and parties. Return the IDs of matched members."""
+        ids = []
+        for record in self.member_records():
+            member_id = record["member"]["id"]
+            if directory.knows(member_id):
+                ids.append(member_id)
+                if record["member"] != (profile := directory.profile(member_id)):
+                    self.save_filings(profile, [])
+        return ids
+
+    def save_roster(self, roster: dict) -> None:
+        self._write(self.data_dir / "roster.json", {"schemaVersion": config.SCHEMA_VERSION, **roster})
+
     def save_committees(self, committees: dict) -> None:
         self._write(self.data_dir / "committees.json",
                     {"schemaVersion": config.SCHEMA_VERSION, **committees})
