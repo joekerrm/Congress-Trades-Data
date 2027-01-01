@@ -152,7 +152,7 @@ async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
   const { member, filings } = await load(`members/${id}.json`);
-  document.title = `${member.name} | Congress Trades`;
+  document.title = `${member.name} | KnowInfluence`;
   const trades = filings.flatMap((f) => (f.transactions || []).map((t) => [t, f]));
   const unread = filings.filter((f) => f.filingType === "ptr" && !f.transactions).length;
 

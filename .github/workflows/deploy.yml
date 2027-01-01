@@ -17,7 +17,7 @@ permissions:
 
 env:
   # Folder on DreamHost that holds the site, relative to the SFTP user's home.
-  REMOTE_DIR: trades.knowdebate.com
+  REMOTE_DIR: knowinfluence.knowdebate.com
 
 jobs:
   deploy:

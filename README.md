@@ -1,4 +1,6 @@
-# Congress Trades Data
+# KnowInfluence: congressional trades data
+
+Website: https://knowinfluence.knowdebate.com/
 
 Daily JSON data on U.S. congressional financial disclosures, with links to the
 official filings. Not affiliated with Congress. See [DISCLAIMER.md](DISCLAIMER.md),
