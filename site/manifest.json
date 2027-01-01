@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "KnowInfluence",
+  "short_name": "KnowInfluence",
+  "description": "Public records on money and Congress. Independent, and not affiliated with any government body.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f2f4f1",
+  "theme_color": "#f2f4f1",
+  "categories": ["news", "education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Members", "url": "/members.html" },
+    { "name": "Companies", "url": "/companies.html" }
+  ]
+}

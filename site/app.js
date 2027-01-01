@@ -40,8 +40,14 @@ function el(tag, attrs = {}, ...children) {
 
 async function load(path) {
   // "no-cache" still uses the saved copy, but asks the server if it changed.
-  const response = await fetch(`data/${path}`, { cache: "no-cache" });
+  const response = await fetch(`data/${path}`, { cache: "no-cache" }).catch((cause) => {
+    throw Object.assign(new Error(`${path}: no connection`, { cause }), { offline: true });
+  });
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
+  if (response.headers.has("X-Saved-Copy") && !document.getElementById("offline")) { // set by sw.js
+    document.getElementById("main").prepend(el("p", { class: "notice", id: "offline", role: "status" },
+      "You seem to be offline. This is the copy saved on your last visit and may be out of date."));
+  }
   return response.json();
 }
 
@@ -481,6 +487,18 @@ async function committeePage() {
       el("p", {}, ...s.members.flatMap((m, i) => [i ? ", " : "", person(known.get(m.id) || m), m.title ? ` (${m.title})` : ""]))))] : []));
 }
 
+// Browsers that can install the site say so; others get the steps on the About page.
+addEventListener("beforeinstallprompt", (event) => {
+  event.preventDefault();
+  const button = el("button", { type: "button", class: "more", onclick: async () => {
+    button.remove(); // the browser allows one use per offer
+    event.prompt();
+  } }, "Install as an app");
+  document.querySelector(".colophon .more")?.remove();
+  document.querySelector(".colophon").prepend(button);
+});
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(console.error);
+
 const page = document.body.dataset.page;
 document.querySelector(`nav a[href="${{ recent: "index", member: "members", company: "companies",
   committee: "committees" }[page] || page}.html"]`)
@@ -490,7 +508,7 @@ const start = { recent: recentPage, members: membersPage, member: memberPage,
   committees: committeesPage, committee: committeePage }[page];
 start?.().catch((error) => {
   console.error(error);
-  app.replaceChildren(el("p", { class: "notice" }, {
+  app.replaceChildren(el("p", { class: "notice" }, error.offline ? "Could not connect. Check your internet connection, then reload the page." : {
     member: "This member’s filings could not be loaded. Check the link, or search on the Members page.",
     company: "No trades were found for this link. Try searching on the Companies page.",
     committee: "This committee could not be loaded. Choose one on the Committees page.",
