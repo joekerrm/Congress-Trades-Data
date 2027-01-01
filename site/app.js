@@ -267,10 +267,40 @@ async function membersPage() {
   draw();
 }
 
+// Totals come from pipeline/outlay.py.
+function yearTotals(years) {
+  const heads = ["Year", "Bought", "Sold", "Net"];
+  const side = (s) => s.trades ? [`About ${money(round(s.estimate))}`,
+    el("small", {}, `${plural(s.trades, "trade")}, ${amount({ amountMin: s.min, amountMax: s.max })}`)] : ["None"];
+  const signed = (n) => `${n < 0 ? "−" : "+"}${money(Math.abs(n))}`;
+  const net = ({ bought, sold }) => {
+    const middle = round(bought.estimate - sold.estimate);
+    const low = sold.max === null ? "no lower limit" : signed(bought.min - sold.max);
+    const high = bought.max === null ? "no upper limit" : signed(bought.max - sold.min);
+    return [middle === 0 ? "About even" : `About ${money(Math.abs(middle))} ${middle > 0 ? "put in" : "taken out"}`,
+      el("small", {}, `Could be ${low} to ${high}`)];
+  };
+  // Trades can be reported 45 days later, so a year is not complete until mid-February.
+  const open = (year) => new Date() < new Date(Date.UTC(year + 1, 1, 16));
+  return [el("h2", {}, "Stocks and bonds by year"),
+    el("p", { class: "muted" }, "Purchases minus sales in each calendar year. Estimates use the middle of each reported range. This is money moved, not profit or wealth. ",
+      el("a", { href: "about.html#years" }, "How this is counted")),
+    el("table", {}, el("thead", {}, el("tr", {}, ...heads.map((h) => el("th", { scope: "col" }, h)))),
+      el("tbody", {}, ...years.map((y) => el("tr", {},
+        ...[[String(y.year), open(y.year) ? el("small", {}, "Still being reported") : ""], side(y.bought), side(y.sold), net(y)]
+          .map((content, i) => el("td", { "data-label": heads[i] }, el("div", {}, ...content)))))))];
+}
+
+// Two significant digits: the ranges do not support more.
+function round(n) {
+  const step = 10 ** Math.max(0, Math.floor(Math.log10(Math.abs(n) || 1)) - 1);
+  return Math.round(n / step) * step;
+}
+
 async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
-  const { member, filings, committees, committeesUpdated } = await load(`members/${id}.json`);
+  const { member, filings, years, committees, committeesUpdated } = await load(`members/${id}.json`);
   document.title = `${member.name} | KnowInfluence`;
   const trades = filings.filter((f) => !f.supersededBy)
     .flatMap((filing) => (filing.transactions || []).map((trade) => ({ trade, filing, member })));
@@ -287,6 +317,7 @@ async function memberPage() {
       `The list below is incomplete. ${plural(unread, "trade report")} could not be read automatically, usually because of scanning. Open ${unread === 1 ? "it" : "them"} under All filings.`) : "",
     ...(committees ? [el("h2", {}, "Current committees"), committeeList(committees),
       el("p", { class: "muted" }, `Current assignments, which may have been different when a trade was made.${updatedText(committeesUpdated)}`)] : []),
+    ...(years.length ? yearTotals(years) : []),
     el("h2", {}, "Trades"),
     ...(trades.length ? tradeList(trades, false)
       : [el("p", {}, "No trades have been read from this member’s filings since 2025.")]),

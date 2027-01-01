@@ -10,7 +10,7 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import committees, companies, config, lobbying, notes, roster
+from . import committees, companies, config, lobbying, notes, outlay, roster
 from .company_names import CompanyNames
 from .sources.lda import START, LobbyingStore
 from .store import Store
@@ -73,7 +73,7 @@ def _build_members(data_dir: Path, folder: Path, records: list[dict], today: dat
     status = roster.statuses(people, today)
     have = {record["member"]["id"] for record in records}
     records = records + [
-        {"member": {k: v for k, v in m.items() if k != "termEnd"}, "filings": []}
+        {"member": {k: v for k, v in m.items() if k != "termEnd"}, "filings": [], "years": []}
         for m in people["members"] if m["id"] not in have]
     records = [{**r, "member": {**r["member"], **status.get(r["member"]["id"], {"status": None, "leftOn": None})}}
                for r in records]
@@ -113,7 +113,8 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     shutil.copytree(data_dir / "members", output / "data" / "members")
     records = Store(data_dir).member_records()
     names = CompanyNames(records, config.COMPANY_NAMES_FILE)
-    records = [notes.annotate(record, names.company) for record in records]
+    records = [{**notes.annotate(record, names.company), "years": outlay.by_year(record["filings"])}
+               for record in records]
     _build_latest(data_dir, output, records)
     everyone = _build_members(data_dir, output / "data" / "members", records, today)
     _build_committees(data_dir, output, everyone, names)
