@@ -56,7 +56,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033488.pdf",
    "filedAs": {
@@ -65,7 +65,9 @@
     "last": "Stauber",
     "stateDistrict": "MN08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033488-1","sourceId":null,"owner":"self","assetName":"Newell Brands Inc.","ticker":"NWL","assetType":"ST","type":"purchase","transactionDate":"2025-10-27","notificationDate":"2025-10-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

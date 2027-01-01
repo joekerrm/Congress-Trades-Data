@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034413.pdf",
    "filedAs": {
@@ -46,7 +46,19 @@
     "last": "Fletcher",
     "stateDistrict": "TX07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034413-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-2","sourceId":null,"owner":"self","assetName":"Ameriprise Financial, Inc. Common Stock","ticker":"AMP","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-3","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-4","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-5","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-6","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-7","sourceId":null,"owner":"self","assetName":"KLA Corporation - Common Stock","ticker":"KLAC","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-8","sourceId":null,"owner":"self","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-9","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-10","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null},
+{"id":"house-20034413-11","sourceId":null,"owner":"self","assetName":"Quanta Services, Inc. Common Stock","ticker":"PWR","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-04-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Filer Brokerage Account (CB)","location":null,"description":"Asset inherited Jan. 2026","comments":null}
+]
   }
  ]
 }

@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034160.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Jayapal",
     "stateDistrict": "WA07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034160-1","sourceId":null,"owner":"self","assetName":"Newell Brands Inc.","ticker":"NWL","assetType":"ST","type":"sale","transactionDate":"2023-10-31","notificationDate":"2024-05-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Personal Account","location":null,"description":"All Shares sold","comments":"Notified and Disclosed on the 2023 Federal Disclosure"}
+]
   }
  ]
 }

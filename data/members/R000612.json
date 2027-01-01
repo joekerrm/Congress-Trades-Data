@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035445.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Rose",
     "stateDistrict": "TN06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035445-1","sourceId":"2000140446","owner":"self","assetName":"American Funds AMCAP Fund Class A M/F [MF}","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"amended","account":"Raymond James Brokerage Account","location":"US","description":"This Transaction was misidentified as a sale of AMERICAN FUNDS SMALLCAP WORLD FUND CL A M/F (SMCWX) when it should have been identified as American Funds AMCAP Fund Class A M/F [MF}","comments":null}
+]
   },
   {
    "id": "house-20035444",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035444.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Rose",
     "stateDistrict": "TN06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035444-1","sourceId":"2000140445","owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"amended","account":"Raymond James Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075338",
@@ -75,7 +79,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030611.pdf",
    "filedAs": {
@@ -84,7 +88,10 @@
     "last": "Rose",
     "stateDistrict": "TN06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030611-1","sourceId":null,"owner":"self","assetName":"FIMM MONEY MARKET PORT FUND INSTL CL M/M","ticker":"FNSXX","assetType":"OT","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"FIMM MONEY MARKET PORT FUND INSTL CL M/M (FNSXX)","comments":null},
+{"id":"house-20030611-2","sourceId":null,"owner":"self","assetName":"JPMORGAN U.S. GOVERNMENT MONEY MARKET FD CAPITAL CL M/M (Symbol: OGVXX) TDL: 006682076|4|N|4812C","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-24","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"JPMORGAN U.S. GOVERNMENT MONEY MARKET FD CAPITAL CL M/M (Symbol: OGVXX)","comments":null}
+]
   },
   {
    "id": "house-20030610",
@@ -94,7 +101,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030610.pdf",
    "filedAs": {
@@ -103,7 +110,18 @@
     "last": "Rose",
     "stateDistrict": "TN06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030610-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030610-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030610-3","sourceId":null,"owner":"self","assetName":"AMERICAN FUNDS CAPITAL WORLD GROWTH & INCOME FD CL A M/F (Symbol: CWGIX)","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-07-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"AMERICAN FUNDS CAPITAL WORLD GROWTH & INCOME FD CL A M/F (Symbol: CWGIX)","comments":null},
+{"id":"house-20030610-4","sourceId":null,"owner":"self","assetName":"AMERICAN FUNDS EUPAC FUND CL A M/F (Symbol: AEPGX)","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"AMERICAN FUNDS EUPAC FUND CL A M/F (Symbol: AEPGX)","comments":null},
+{"id":"house-20030610-5","sourceId":null,"owner":"self","assetName":"AMERICAN FUNDS GROWTH FUND OF AMERICA FUND CL A M/F (Symbol: AGTHX)","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"AMERICAN FUNDS GROWTH FUND OF AMERICA FUND CL A M/F (Symbol: AGTHX)","comments":null},
+{"id":"house-20030610-6","sourceId":null,"owner":"self","assetName":"AMERICAN FUNDS INVESTMENT CO OF AMERICA FD CL A M/F (Symbol: AIVSX)","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"AMERICAN FUNDS INVESTMENT CO OF AMERICA FD CL A M/F (Symbol: AIVSX)","comments":null},
+{"id":"house-20030610-7","sourceId":null,"owner":"self","assetName":"AMERICAN FUNDS SMALLCAP WORLD FUND CL A M/F","ticker":"SMCWX","assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"AMERICAN FUNDS SMALLCAP WORLD FUND CL A M/F (SMCWX)","comments":null},
+{"id":"house-20030610-8","sourceId":null,"owner":"self","assetName":"AMERICAN FUNDS SMALLCAP WORLD FUND CL A M/F (Symbol: SMCWX)","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"AMERICAN FUNDS SMALLCAP WORLD FUND CL A M/F (Symbol: SMCWX)","comments":null},
+{"id":"house-20030610-9","sourceId":null,"owner":"self","assetName":"JPMORGAN U.S. GOVERNMENT MONEY MARKET FD CAPITAL CL M/M (Symbol: OGVXX)","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Raymond James Brokerage Account","location":"US","description":"JPMORGAN U.S. GOVERNMENT MONEY MARKET FD CAPITAL CL M/M (Symbol: OGVXX)","comments":null},
+{"id":"house-20030610-10","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Raymond James Brokerage Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

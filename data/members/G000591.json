@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035130.pdf",
    "filedAs": {
@@ -27,7 +27,13 @@
     "last": "Guest",
     "stateDistrict": "MS03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035130-1","sourceId":null,"owner":"spouse","assetName":"Airbnb, Inc. - Class A Common Stock","ticker":"ABNB","assetType":"ST","type":"sale","transactionDate":"2025-12-16","notificationDate":"2026-08-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust - KF19","location":null,"description":null,"comments":null},
+{"id":"house-20035130-2","sourceId":null,"owner":"spouse","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"sale","transactionDate":"2025-12-16","notificationDate":"2026-08-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust - KF19","location":null,"description":null,"comments":null},
+{"id":"house-20035130-3","sourceId":null,"owner":"spouse","assetName":"e.l.f. Beauty, Inc. Common Stock","ticker":"ELF","assetType":"ST","type":"sale","transactionDate":"2025-12-16","notificationDate":"2026-08-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust - KF19","location":null,"description":null,"comments":null},
+{"id":"house-20035130-4","sourceId":null,"owner":"spouse","assetName":"ExxonMobil Holdings Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"exchange","transactionDate":"2026-07-02","notificationDate":"2026-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust - KF19","location":null,"description":"Shares surrendered through name change","comments":null},
+{"id":"house-20035130-5","sourceId":null,"owner":"spouse","assetName":"ExxonMobil Holdings Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"exchange","transactionDate":"2026-07-02","notificationDate":"2026-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"KINV - CP","location":null,"description":"Shares surrendered through name change","comments":null}
+]
   },
   {
    "id": "house-9116295",
@@ -56,7 +62,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033944.pdf",
    "filedAs": {
@@ -65,7 +71,12 @@
     "last": "Guest",
     "stateDistrict": "MS03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033944-1","sourceId":null,"owner":"spouse","assetName":"Chord Energy Corporation - Common Stock","ticker":"CHRD","assetType":"ST","type":"sale","transactionDate":"2026-01-09","notificationDate":"2026-02-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TR - SP","location":null,"description":null,"comments":null},
+{"id":"house-20033944-2","sourceId":null,"owner":"spouse","assetName":"Dynatrace, Inc. Common Stock","ticker":"DT","assetType":"ST","type":"sale","transactionDate":"2026-01-09","notificationDate":"2026-02-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TR - SP","location":null,"description":null,"comments":null},
+{"id":"house-20033944-3","sourceId":null,"owner":"spouse","assetName":"EVOLUTION AB UNSP/ADR","ticker":"EVVTY","assetType":"ST","type":"sale","transactionDate":"2026-01-09","notificationDate":"2026-02-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TR - SP","location":null,"description":null,"comments":null},
+{"id":"house-20033944-4","sourceId":null,"owner":"spouse","assetName":"OTC Markets Group Inc. Common Stock Class A","ticker":"OTCM","assetType":"ST","type":"sale","transactionDate":"2026-01-09","notificationDate":"2026-02-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TR - SP","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033416",
@@ -75,7 +86,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033416.pdf",
    "filedAs": {
@@ -84,7 +95,9 @@
     "last": "Guest",
     "stateDistrict": "MS03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033416-1","sourceId":null,"owner":"dependent_child","assetName":"Monolithic Power Systems, Inc. - Common Stock","ticker":"MPWR","assetType":"ST","type":"purchase","transactionDate":"2025-10-20","notificationDate":"2025-11-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TR - D1","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

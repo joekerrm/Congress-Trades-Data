@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
    "filedAs": {
@@ -27,7 +27,75 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035340-1","sourceId":null,"owner":"self","assetName":"Abbvie Inc Note MAT 3/15/34","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-2","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-3","sourceId":null,"owner":"self","assetName":"Alphabet Inc Note 4.70000% MAT 11/15/2035","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-4","sourceId":null,"owner":"self","assetName":"Alphabet Inc Note 4.8000% MAT 2/15/2036","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-5","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-6","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-7","sourceId":null,"owner":"self","assetName":"American Homes 4 Rent Common Shares of Beneficial Interest","ticker":"AMH","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-8","sourceId":null,"owner":"self","assetName":"Aramark Common Stock","ticker":"ARMK","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-9","sourceId":null,"owner":"self","assetName":"Artisan Intl Value Fund Instl","ticker":"APHKX","assetType":"OT","type":"purchase","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":"US","description":"Soft-closed ended fund","comments":null},
+{"id":"house-20035340-10","sourceId":null,"owner":"self","assetName":"AutoZone, Inc. Common Stock","ticker":"AZO","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-11","sourceId":null,"owner":"self","assetName":"Bank of America SER M 3.97000% MAT 3/5/2029","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null},
+{"id":"house-20035340-12","sourceId":null,"owner":"self","assetName":"Bank of America Ser N 6.20400% MAT 11/10/2028","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null},
+{"id":"house-20035340-13","sourceId":null,"owner":"self","assetName":"BJ's Wholesale Club Holdings, Inc. Common Stock","ticker":"BJ","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-14","sourceId":null,"owner":"self","assetName":"CACI International, Inc. Class A Common Stock","ticker":"CACI","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-15","sourceId":null,"owner":"self","assetName":"Capital One Finl Corp Note 7.62400% MAT 10/30/30","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null},
+{"id":"house-20035340-16","sourceId":null,"owner":"self","assetName":"CDW Corporation - Common Stock","ticker":"CDW","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-17","sourceId":null,"owner":"self","assetName":"Chubb INA HLDGS Note 5.000% MAT 3/15/2034","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-18","sourceId":null,"owner":"self","assetName":"Coca Cola Co Note 5.000% MAT 5/13/2034","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null},
+{"id":"house-20035340-19","sourceId":null,"owner":"self","assetName":"CoStar Group, Inc. - Common Stock","ticker":"CSGP","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-20","sourceId":null,"owner":"self","assetName":"Elevance Health Inc. Note MAT 3.65000% 12/01/27","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-21","sourceId":null,"owner":"self","assetName":"Fiserv, Inc. - Common Stock","ticker":"FISV","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-22","sourceId":null,"owner":"self","assetName":"General MTRS CO Note 5.6000% MAT 10/15/2032","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null},
+{"id":"house-20035340-23","sourceId":null,"owner":"self","assetName":"HCA INC 5.625000% Note MAT 9/1/2028","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null},
+{"id":"house-20035340-24","sourceId":null,"owner":"self","assetName":"Intercontinental Exchange Inc. Common Stock","ticker":"ICE","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-25","sourceId":null,"owner":"self","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-26","sourceId":null,"owner":"self","assetName":"Intuitive Surgical, Inc. - Common Stock","ticker":"ISRG","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-27","sourceId":null,"owner":"self","assetName":"Jacobs Solutions Inc. Common Stock","ticker":"J","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-28","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co Note 5.572000% MAT 4/22/2036","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null},
+{"id":"house-20035340-29","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-30","sourceId":null,"owner":"self","assetName":"JPMorgan Chase & Co Note 5.29900% Mat 7/24/2029","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null},
+{"id":"house-20035340-31","sourceId":null,"owner":"spouse","assetName":"KKR & Co. Inc. Common Stock","ticker":"KKR","assetType":"ST","type":"partial_sale","transactionDate":"2025-01-21","notificationDate":"2025-01-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-32","sourceId":null,"owner":"spouse","assetName":"KKR & Co. Inc. Common Stock","ticker":"KKR","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-33","sourceId":null,"owner":"self","assetName":"KLA Corporation - Common Stock","ticker":"KLAC","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-34","sourceId":null,"owner":"self","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-35","sourceId":null,"owner":"self","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-36","sourceId":null,"owner":"self","assetName":"Lowes Cos Inc Note 4.5000% MAT 4/15/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-37","sourceId":null,"owner":"self","assetName":"Mastercard Incorporated Common Stock","ticker":"MA","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-38","sourceId":null,"owner":"self","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-39","sourceId":null,"owner":"self","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-04","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-40","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-41","sourceId":null,"owner":"self","assetName":"Meta Platforms Inc. Note 4.95000% MAT 5/15/2033","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null},
+{"id":"house-20035340-42","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-43","sourceId":null,"owner":"self","assetName":"Moody's Corporation Common Stock","ticker":"MCO","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-44","sourceId":null,"owner":"self","assetName":"Morgan Stanley Ser I MTN Note 6.342000% MAT 10/18/2033","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null},
+{"id":"house-20035340-45","sourceId":null,"owner":"self","assetName":"Northrop Grumman Corporation Common Stock","ticker":"NOC","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-46","sourceId":null,"owner":"self","assetName":"Northrop Grumman Note 4.4000% Mat 5/1/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null},
+{"id":"house-20035340-47","sourceId":null,"owner":"self","assetName":"Otis Worldwide Corp 5.25000% Mat 8/16/2028","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed coupon","comments":null},
+{"id":"house-20035340-48","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-49","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-50","sourceId":null,"owner":"self","assetName":"PNC Financial Services Group, Inc.","ticker":"PNC","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-51","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-52","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-53","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-54","sourceId":null,"owner":"self","assetName":"Simon PPTY Group LP Note 5.12500% MAT 10/1/2035","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-55","sourceId":null,"owner":"self","assetName":"T Mobile USA Inc Note 5.05000% MAT 7/15/2033","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null},
+{"id":"house-20035340-56","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-57","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-58","sourceId":null,"owner":"self","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-59","sourceId":null,"owner":"self","assetName":"Transdigm Group Incorporated Common Stock","ticker":"TDG","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-60","sourceId":null,"owner":"self","assetName":"Union PAC Corp Note 3.9500% MAT 9/10/2028","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Fixed Coupon","comments":null},
+{"id":"house-20035340-61","sourceId":null,"owner":"self","assetName":"United Rentals, Inc. Common Stock","ticker":"URI","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-62","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-63","sourceId":null,"owner":"self","assetName":"US Treas Bills MAT 1/06/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-14","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-64","sourceId":null,"owner":"self","assetName":"Veeva Systems Inc. Class A Common Stock","ticker":"VEEV","assetType":"ST","type":"sale","transactionDate":"2025-04-04","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-65","sourceId":null,"owner":"self","assetName":"Vertex Pharmaceuticals Incorporated - Common Stock","ticker":"VRTX","assetType":"ST","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035340-66","sourceId":null,"owner":"self","assetName":"VMWARE LLC NOTE 4.7000% MAT 5/15/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Variable Coupon","comments":null},
+{"id":"house-20035340-67","sourceId":null,"owner":"self","assetName":"Wells Fargo & Co Ser W 5.24400% MAT 1/24/3031","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Floating Coupon","comments":null}
+]
   },
   {
    "id": "house-10082731",
@@ -56,7 +124,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035293.pdf",
    "filedAs": {
@@ -65,7 +133,9 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035293-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc Note Coupon 4.80000%Mat 2/15/2036","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-08-11","notificationDate":"2026-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"Corporate Note","comments":null}
+]
   },
   {
    "id": "house-20034898",
@@ -75,7 +145,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034898.pdf",
    "filedAs": {
@@ -84,7 +154,10 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034898-1","sourceId":null,"owner":"self","assetName":"CAPITAL ONE FINL CORP NOTE 7.62400% 10/30/2031","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-06-30","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"14040HDC6","comments":null},
+{"id":"house-20034898-2","sourceId":null,"owner":"self","assetName":"HCA INC. NOTE CALL MAKE WHOLE 5.62500% 09/01/2028","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-06-30","notificationDate":"2026-08-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Focus Partners IRA","location":null,"description":"404121AJ4","comments":null}
+]
   },
   {
    "id": "house-10078334",
@@ -113,7 +186,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034417.pdf",
    "filedAs": {
@@ -122,7 +195,16 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034417-1","sourceId":null,"owner":"self","assetName":"JPMORGAN CHASE &CO NOTE CALL MAKE WHOLE 5.57200% 04/22/2036","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-05-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"46647PEX0","comments":null},
+{"id":"house-20034417-2","sourceId":null,"owner":"self","assetName":"NORTHROP GRUMMAN CORP NOTE 4.40000% 05/01/2030 CALL MAKE WHOLE","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-05-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"666807BS0","comments":null},
+{"id":"house-20034417-3","sourceId":null,"owner":"self","assetName":"OTIS WORLDWIDE CORP NOTE CALL MAKE WHOLE 5.25000% 08/16/2028","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-04-29","notificationDate":"2026-05-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"68902VAP2","comments":null},
+{"id":"house-20034417-4","sourceId":null,"owner":"self","assetName":"SIMON PPTY GROUP LP NOTE CALL MAKE WHOLE 5.12500% 10/01/2035","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-05-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"46647PEX0","comments":null},
+{"id":"house-20034417-5","sourceId":null,"owner":"self","assetName":"T MOBILE USA INC NOTE CALL MAKE WHOLE 5.05000% 07/15/2033","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-04-17","notificationDate":"2026-04-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"87264ACY9","comments":null},
+{"id":"house-20034417-6","sourceId":null,"owner":"self","assetName":"THE CAMPBELLS COMPANY NOTE 5.40000% 03/21/2034 CALL MAKE WHOLE","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-05-06","notificationDate":"2026-05-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"134429BP3","comments":null},
+{"id":"house-20034417-7","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS BILLS ZERO CPN 0.00000% 05/28/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-30","notificationDate":"2026-05-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"912797SW8","comments":null},
+{"id":"house-20034417-8","sourceId":null,"owner":"self","assetName":"VMWARE LLC NOTE CALL MAKE WHOLE 4.70000% 05/15/2030","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-05-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"928563AF2","comments":null}
+]
   },
   {
    "id": "house-20034307",
@@ -132,7 +214,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034307.pdf",
    "filedAs": {
@@ -141,7 +223,9 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034307-1","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS BILLS ZERO CPN 0.00000% 04/28/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-03-26","notificationDate":"2026-04-08","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"912797TK3","comments":null}
+]
   },
   {
    "id": "house-20034177",
@@ -151,7 +235,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034177.pdf",
    "filedAs": {
@@ -160,7 +244,11 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034177-1","sourceId":null,"owner":"self","assetName":"ALPHABET INC NOTE CALL MAKE WHOLE 4.70000% 11/15/2035","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-02-20","notificationDate":"2026-03-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"02079KAY3","comments":null},
+{"id":"house-20034177-2","sourceId":null,"owner":"self","assetName":"CHUBB INA HLDGS INC NOTE CALL MAKE WHOLE 5.00000% 03/15/2034","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-02-20","notificationDate":"2026-03-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"171239AK2","comments":null},
+{"id":"house-20034177-3","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS BILLS ZERO CPN 0.00000% 03/24/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-20","notificationDate":"2026-03-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"912797TA5","comments":null}
+]
   },
   {
    "id": "house-20034068",
@@ -170,7 +258,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034068.pdf",
    "filedAs": {
@@ -179,7 +267,10 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034068-1","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS BILLS ZERO CPN 0.00000% 03/24/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-04","notificationDate":"2026-02-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"912797TA5","comments":null},
+{"id":"house-20034068-2","sourceId":null,"owner":"self","assetName":"VMWARE LLC NOTE CALL MAKE WHOLE 4.70000% 05/15/2030","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-02-04","notificationDate":"2026-02-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"928563AF2","comments":null}
+]
   },
   {
    "id": "house-20033946",
@@ -189,7 +280,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033946.pdf",
    "filedAs": {
@@ -198,7 +289,10 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033946-1","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS BILLS ZERO CPN 0.00000% 03/24/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-02-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"912797TA5","comments":null},
+{"id":"house-20033946-2","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS BILLS ZERO CPN 0.00000% 03/24/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-26","notificationDate":"2026-02-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"912797TA5","comments":null}
+]
   },
   {
    "id": "house-20033628",
@@ -208,7 +302,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033628.pdf",
    "filedAs": {
@@ -217,7 +311,9 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033628-1","sourceId":null,"owner":"self","assetName":"COMCAST CORP NEW NOTE CALL MAKE WHOLE 4.25000% 10/15/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2025-12-05","notificationDate":"2025-12-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"20030NCU3","comments":null}
+]
   },
   {
    "id": "house-20031014",
@@ -227,7 +323,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031014.pdf",
    "filedAs": {
@@ -236,7 +332,9 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20031014-1","sourceId":null,"owner":"self","assetName":"SIMON PPTY GROUP LP NOTE CALL MAKE WHOLE 5.12500% 10/01/2035","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-08-18","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"828807EA1","comments":null}
+]
   },
   {
    "id": "house-20030174",
@@ -246,7 +344,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030174.pdf",
    "filedAs": {
@@ -255,7 +353,10 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030174-1","sourceId":null,"owner":"self","assetName":"MICROSOFT CORP NOTE CALL MAKE WHOLE 3.12500% 11/03/2025","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2025-05-15","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"594918BJ2","comments":null},
+{"id":"house-20030174-2","sourceId":null,"owner":"self","assetName":"PEPSICO INC NOTE CALL MAKE WHOLE 3.90000% 07/18/2032","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2025-06-09","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"713448FM5","comments":null}
+]
   },
   {
    "id": "house-20028007",
@@ -265,7 +366,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028007.pdf",
    "filedAs": {
@@ -274,7 +375,12 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20028007-1","sourceId":null,"owner":"self","assetName":"BANK AMERICA CORP SER N MTN 6.20400% 11/10/2028 CALL MAKE WHOLE","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-03-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"06051GLC1","comments":null},
+{"id":"house-20028007-2","sourceId":null,"owner":"self","assetName":"BJ's Wholesale Club Holdings, Inc. Common Stock","ticker":"BJ","assetType":"ST","type":"sale","transactionDate":"2025-03-03","notificationDate":"2025-03-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20028007-3","sourceId":null,"owner":"self","assetName":"GOLDMAN SACHS GROUP INC NOTE 5.79800% 08/10/2026 CALL MAKE WHOLE","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-02-28","notificationDate":"2025-03-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"38145GAM2","comments":null},
+{"id":"house-20028007-4","sourceId":null,"owner":"self","assetName":"JPMORGAN CHASE &CO NOTE CALL MAKE WHOLE 5.29900% 07/24/2029","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-03-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"46647PDU7","comments":null}
+]
   },
   {
    "id": "house-20027837",
@@ -284,7 +390,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027837.pdf",
    "filedAs": {
@@ -293,7 +399,19 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027837-1","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-2","sourceId":null,"owner":"self","assetName":"Aramark Common Stock","ticker":"ARMK","assetType":"ST","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-3","sourceId":null,"owner":"self","assetName":"COCA COLA CO NOTE CALL MAKE WHOLE 5.00000% 05/13/2034","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-02-06","notificationDate":"2025-02-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"191216DR8","comments":null},
+{"id":"house-20027837-4","sourceId":null,"owner":"self","assetName":"CoStar Group, Inc. - Common Stock","ticker":"CSGP","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-5","sourceId":null,"owner":"self","assetName":"GENERAL MTRS CO NOTE CALL MAKE WHOLE 5.60000% 10/15/2032","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-02-06","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"37045VAZ3","comments":null},
+{"id":"house-20027837-6","sourceId":null,"owner":"self","assetName":"KLA Corporation - Common Stock","ticker":"KLAC","assetType":"ST","type":"purchase","transactionDate":"2025-01-24","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-7","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2025-01-24","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-8","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-9","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027837-10","sourceId":null,"owner":"self","assetName":"THE CAMPBELLS COMPANY NOTE 5.40000% 03/21/2034 CALL MAKE WHOLE","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-02-06","notificationDate":"2025-02-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"134429BP3","comments":null},
+{"id":"house-20027837-11","sourceId":null,"owner":"self","assetName":"WELLS FARGO &CO SER W MTN 5.24400% 01/24/2031 CALL MAKE WHOLE","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-02-06","notificationDate":"2025-02-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":"95000U3P6","comments":null}
+]
   },
   {
    "id": "house-20026556",
@@ -303,7 +421,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026556.pdf",
    "filedAs": {
@@ -312,7 +430,11 @@
     "last": "Keating",
     "stateDistrict": "MA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026556-1","sourceId":null,"owner":"self","assetName":"Airbnb, Inc. - Class A Common Stock","ticker":"ABNB","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026556-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026556-3","sourceId":null,"owner":"self","assetName":"Fiserv, Inc. Common Stock","ticker":"FI","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Bill's IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

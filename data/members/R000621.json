@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026756.pdf",
    "filedAs": {
@@ -46,7 +46,19 @@
     "last": "Randall",
     "stateDistrict": "WA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026756-1","sourceId":null,"owner":"spouse","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-2","sourceId":null,"owner":"spouse","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"partial_sale","transactionDate":"2025-01-07","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-3","sourceId":null,"owner":"spouse","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-4","sourceId":null,"owner":"spouse","assetName":"Exxon Mobil Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-5","sourceId":null,"owner":"spouse","assetName":"Fortive Corporation Common Stock","ticker":"FTV","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-6","sourceId":null,"owner":"spouse","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-7","sourceId":null,"owner":"spouse","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-8","sourceId":null,"owner":"spouse","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-9","sourceId":null,"owner":"spouse","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-10","sourceId":null,"owner":"spouse","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null},
+{"id":"house-20026756-11","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"ST","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Garret D. Leahey 2019 Irrevocable F/B/O Alison Leahey","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

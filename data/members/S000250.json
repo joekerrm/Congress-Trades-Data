@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
    "filedAs": {
@@ -27,7 +27,40 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035563-1","sourceId":null,"owner":"spouse","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-2","sourceId":null,"owner":"spouse","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-3","sourceId":null,"owner":"spouse","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-10-27","notificationDate":"2026-10-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035563-5","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-6","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-10-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"ET Invest","location":null,"description":null,"comments":null},
+{"id":"house-20035563-7","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"sale","transactionDate":"2026-10-14","notificationDate":"2026-10-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-8","sourceId":null,"owner":"spouse","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-9","sourceId":null,"owner":"spouse","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-10","sourceId":null,"owner":"self","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"sale","transactionDate":"2026-10-13","notificationDate":"2026-10-13","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"ET Invest","location":null,"description":null,"comments":null},
+{"id":"house-20035563-11","sourceId":null,"owner":"self","assetName":"ExxonMobil Holdings Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"sale","transactionDate":"2026-10-14","notificationDate":"2026-10-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035563-12","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-10-22","notificationDate":"2026-10-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-13","sourceId":null,"owner":"self","assetName":"Honeywell International Inc.","ticker":"HON","assetType":"ST","type":"sale","transactionDate":"2026-10-01","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-14","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-10-20","notificationDate":"2026-10-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-15","sourceId":null,"owner":"self","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"sale","transactionDate":"2026-10-22","notificationDate":"2026-10-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035563-16","sourceId":null,"owner":"spouse","assetName":"Mastercard Incorporated Common Stock","ticker":"MA","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-17","sourceId":null,"owner":"spouse","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-18","sourceId":null,"owner":"spouse","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"sale","transactionDate":"2026-10-27","notificationDate":"2026-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"IRA Two","location":null,"description":null,"comments":null},
+{"id":"house-20035563-19","sourceId":null,"owner":"spouse","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-20","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"IRA One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-21","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"sale","transactionDate":"2026-10-21","notificationDate":"2026-10-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-22","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-10-08","notificationDate":"2026-10-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-23","sourceId":null,"owner":"self","assetName":"Resideo Technologies, Inc. Common Stock","ticker":"REZI","assetType":"ST","type":"sale","transactionDate":"2026-10-21","notificationDate":"2026-10-21","amountMin":344.99,"amountMax":344.99,"capitalGainsOver200":false,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-24","sourceId":null,"owner":"self","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"sale","transactionDate":"2026-10-21","notificationDate":"2026-10-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035563-25","sourceId":null,"owner":"spouse","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-26","sourceId":null,"owner":"spouse","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-27","sourceId":null,"owner":"spouse","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-28","sourceId":null,"owner":"spouse","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-29","sourceId":null,"owner":"spouse","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-30","sourceId":null,"owner":"spouse","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-31","sourceId":null,"owner":"spouse","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20035563-32","sourceId":null,"owner":"self","assetName":"Walt Disney Company","ticker":"DIS","assetType":"ST","type":"sale","transactionDate":"2026-10-28","notificationDate":"2026-10-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035499",
@@ -37,7 +70,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035499.pdf",
    "filedAs": {
@@ -46,7 +79,9 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035499-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-09-22","notificationDate":"2026-09-22","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"IRA One","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035480",
@@ -56,7 +91,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf",
    "filedAs": {
@@ -65,7 +100,10 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035480-1","sourceId":null,"owner":"self","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"ST","type":"sale","transactionDate":"2026-09-14","notificationDate":"2026-09-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"ET IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035480-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2026-09-14","notificationDate":"2026-09-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"ET Invest","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035068",
@@ -75,7 +113,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035068.pdf",
    "filedAs": {
@@ -84,7 +122,9 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035068-1","sourceId":null,"owner":"spouse","assetName":"Ares Capital Corporation - Closed End Fund","ticker":"ARCC","assetType":"ST","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-07-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"IRA One","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075867",
@@ -113,7 +153,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033500.pdf",
    "filedAs": {
@@ -122,7 +162,9 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033500-1","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2026-03-09","notificationDate":"2026-03-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033427",
@@ -132,7 +174,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033427.pdf",
    "filedAs": {
@@ -141,7 +183,9 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033427-1","sourceId":null,"owner":"joint","assetName":"VLG FL CDD #14","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-10-14","notificationDate":"2025-10-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"FMS","location":null,"description":"VLG FL CDD #14","comments":null}
+]
   },
   {
    "id": "house-20033330",
@@ -151,7 +195,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033330.pdf",
    "filedAs": {
@@ -160,7 +204,9 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033330-1","sourceId":null,"owner":"joint","assetName":"VLG FL CDD #14 SPL ASSMNT REV DUE 05/01/2053 05.500%","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"FMS","location":null,"description":"VLG FL CDD #14 SPL ASSMNT REV DUE 05/01/2053 05.500%","comments":null}
+]
   },
   {
    "id": "house-20032080",
@@ -170,7 +216,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032080.pdf",
    "filedAs": {
@@ -179,7 +225,9 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032080-1","sourceId":null,"owner":"self","assetName":"Tomball TX 889858AE6","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-08-25","notificationDate":"2025-09-12","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"FMS IRA","location":null,"description":"Bond","comments":null}
+]
   },
   {
    "id": "house-20030544",
@@ -189,7 +237,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030544.pdf",
    "filedAs": {
@@ -198,7 +246,10 @@
     "last": "Sessions",
     "stateDistrict": "TX17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030544-1","sourceId":null,"owner":"spouse","assetName":"Danaher Corporation Common Stock","ticker":"DHR","assetType":"ST","type":"sale","transactionDate":"2025-06-12","notificationDate":"2025-06-21","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null},
+{"id":"house-20030544-2","sourceId":null,"owner":"spouse","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"sale","transactionDate":"2025-06-12","notificationDate":"2025-06-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust One","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

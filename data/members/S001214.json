@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Steube",
     "stateDistrict": "FL17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035057-1","sourceId":null,"owner":"spouse","assetName":"Pinnacle Financial Partners, Inc. - Common Stock","ticker":"PNFP","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-11-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"INVESTMENT","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075309",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034345.pdf",
    "filedAs": {
@@ -65,7 +67,10 @@
     "last": "Steube",
     "stateDistrict": "FL17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034345-1","sourceId":null,"owner":"spouse","assetName":"IonQ, Inc. Common Stock","ticker":"IONQ","assetType":"ST","type":"purchase","transactionDate":"2026-03-18","notificationDate":"2026-04-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034345-2","sourceId":null,"owner":"spouse","assetName":"MARRIOTT INTL INC NEW SER LL NOTE 5.45000% 09/15/2026 (571903BM4)","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-04-08","notificationDate":"2026-04-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"INVESTMENT","location":null,"description":"Corporate Bond","comments":null}
+]
   },
   {
    "id": "house-20030673",
@@ -75,7 +80,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030673.pdf",
    "filedAs": {
@@ -84,7 +89,9 @@
     "last": "Steube",
     "stateDistrict": "FL17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030673-1","sourceId":null,"owner":"spouse","assetName":"GENERAL MTRS FINL CO INC NOTE 5.40000% 04/06/2026 CALL MAKE WHOLE ( 37045XEF9)","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-07-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"INVESTMENT","location":null,"description":"Corporate Note","comments":null}
+]
   },
   {
    "id": "house-20024927",
@@ -94,7 +101,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20024927.pdf",
    "filedAs": {
@@ -103,7 +110,9 @@
     "last": "Steube",
     "stateDistrict": "FL17"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20024927-1","sourceId":null,"owner":"spouse","assetName":"Synovus Financial Corp. Common Stock","ticker":"SNV","assetType":"ST","type":"sale","transactionDate":"2025-02-19","notificationDate":"2025-03-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"INVESTMENT","location":null,"description":"Company distribution","comments":null}
+]
   }
  ]
 }

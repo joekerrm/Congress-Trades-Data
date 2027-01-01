@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033759.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Rouzer",
     "stateDistrict": "NC07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033759-1","sourceId":"2000152831","owner":"self","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"sale","transactionDate":"2025-12-09","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"amended","account":"Interactive Brokers LLC","location":null,"description":null,"comments":"Sold at a $1,440 loss."}
+]
   },
   {
    "id": "house-20033758",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033758.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Rouzer",
     "stateDistrict": "NC07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033758-1","sourceId":null,"owner":"self","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"sale","transactionDate":"2025-12-09","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Interactive Brokers LLC","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

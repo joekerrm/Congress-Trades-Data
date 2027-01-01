@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "James",
     "stateDistrict": "MI10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036884-1","sourceId":null,"owner":"spouse","assetName":"Anthropic, PBC - Class A Common Stock","ticker":"ANT","assetType":"ST","type":"purchase","transactionDate":"2026-11-19","notificationDate":"2026-11-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076053",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034949.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "James",
     "stateDistrict": "MI10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034949-1","sourceId":null,"owner":"spouse","assetName":"Space Exploration Technologies Corp.","ticker":"SPCX","assetType":"OT","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-06-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Purchase of SPCX public stock.","comments":null}
+]
   }
  ]
 }

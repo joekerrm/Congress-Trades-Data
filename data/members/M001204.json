@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036848-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-27","notificationDate":"2026-11-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035662",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035662-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-25","notificationDate":"2026-10-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035487",
@@ -56,7 +60,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035487.pdf",
    "filedAs": {
@@ -65,7 +69,9 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035487-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076074",
@@ -94,7 +100,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034774.pdf",
    "filedAs": {
@@ -103,7 +109,10 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034774-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-27","notificationDate":"2026-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034774-2","sourceId":null,"owner":"dependent_child","assetName":"Space Exploration Technologies Corp. - Class A Common Stock","ticker":"SPCX","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-06-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab DM Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034547",
@@ -113,7 +122,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034547.pdf",
    "filedAs": {
@@ -122,7 +131,9 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034547-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-24","notificationDate":"2026-05-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034359",
@@ -132,7 +143,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034359.pdf",
    "filedAs": {
@@ -141,7 +152,9 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034359-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-25","notificationDate":"2026-04-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034158",
@@ -151,7 +164,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034158.pdf",
    "filedAs": {
@@ -160,7 +173,9 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034158-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-02-25","notificationDate":"2026-03-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034016",
@@ -170,7 +185,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034016.pdf",
    "filedAs": {
@@ -179,7 +194,10 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034016-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-14","notificationDate":"2026-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034016-2","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-30","notificationDate":"2026-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030922",
@@ -189,7 +207,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030922.pdf",
    "filedAs": {
@@ -198,7 +216,17 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030922-1","sourceId":null,"owner":"spouse","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-2","sourceId":null,"owner":"spouse","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-3","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-4","sourceId":null,"owner":"spouse","assetName":"Aptiv PLC Ordinary Shares","ticker":"APTV","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-5","sourceId":null,"owner":"spouse","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-6","sourceId":null,"owner":"spouse","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-7","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-8","sourceId":null,"owner":"spouse","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030922-9","sourceId":null,"owner":"spouse","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-02-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030884",
@@ -208,7 +236,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030884.pdf",
    "filedAs": {
@@ -217,7 +245,10 @@
     "last": "Meuser",
     "stateDistrict": "PA09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030884-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2024-08-07","notificationDate":"2024-08-07","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20030884-2","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2024-10-01","notificationDate":"2024-10-01","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035700.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Issa",
     "stateDistrict": "CA48"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035700-1","sourceId":null,"owner":"self","assetName":"US Treasury Note 3.375% due 09/15/28 CUSIP 91282CNY3","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-08","notificationDate":"2026-10-09","amountMin":5000001,"amountMax":25000000,"capitalGainsOver200":false,"status":"new","account":"Account 1-Investment account-496","location":null,"description":"Purchase of US Treasury Bond with $10 million face value","comments":null},
+{"id":"house-20035700-2","sourceId":null,"owner":"self","assetName":"US Treasury Note 3.375% due 09/15/28 CUSIP 91282CNY3","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-14","notificationDate":"2026-10-15","amountMin":5000001,"amountMax":25000000,"capitalGainsOver200":false,"status":"new","account":"Account 1-Investment account-496","location":null,"description":"Sale of US Treasury Note before Maturity. Face Value $10 million","comments":null}
+]
   },
   {
    "id": "house-10075815",
@@ -56,7 +59,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030181.pdf",
    "filedAs": {
@@ -65,7 +68,9 @@
     "last": "Issa",
     "stateDistrict": "CA48"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030181-1","sourceId":null,"owner":"self","assetName":"Interest Rate Cap Transaction UBS","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-04-11","amountMin":25000001,"amountMax":50000000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"Sale of two interest rate cap investments reported as purchases in 2023 and two interest rate cap investments that were purchased in 2024 and will be reported in the 2024 annual report. All four were sold prior to their maturity date thus triggering this report. The total of the 4 sales was $30 million.","comments":null}
+]
   }
  ]
 }

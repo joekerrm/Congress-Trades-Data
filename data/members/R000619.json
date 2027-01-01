@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
    "filedAs": {
@@ -27,7 +27,14 @@
     "last": "Rulli",
     "stateDistrict": "OH06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036855-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-04","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20036855-2","sourceId":null,"owner":"self","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-12","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20036855-3","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-04","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20036855-4","sourceId":null,"owner":"self","assetName":"Lumentum Holdings Inc. - Common Stock","ticker":"LITE","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-04","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20036855-5","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-11-04","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20036855-6","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-28","notificationDate":"2026-10-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035671",
@@ -37,7 +44,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035671.pdf",
    "filedAs": {
@@ -46,7 +53,10 @@
     "last": "Rulli",
     "stateDistrict": "OH06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035671-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"sale","transactionDate":"2026-10-16","notificationDate":"2026-10-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035671-2","sourceId":null,"owner":"self","assetName":"WesBanco, Inc. - Common Stock","ticker":"WSBC","assetType":"ST","type":"sale","transactionDate":"2026-10-16","notificationDate":"2026-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035558",
@@ -56,7 +66,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035558.pdf",
    "filedAs": {
@@ -65,7 +75,11 @@
     "last": "Rulli",
     "stateDistrict": "OH06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035558-1","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035558-2","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-28","notificationDate":"2026-09-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035558-3","sourceId":null,"owner":"self","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-03","notificationDate":"2026-09-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035365",
@@ -75,7 +89,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035365.pdf",
    "filedAs": {
@@ -84,7 +98,10 @@
     "last": "Rulli",
     "stateDistrict": "OH06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035365-1","sourceId":null,"owner":"self","assetName":"Allstate Corporation","ticker":"ALL","assetType":"ST","type":"sale","transactionDate":"2026-08-12","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035365-2","sourceId":null,"owner":"self","assetName":"Equinix, Inc. - Common Stock","ticker":"EQIX","assetType":"ST","type":"purchase","transactionDate":"2026-08-07","notificationDate":"2026-08-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SIMPLE Managed Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035309",
@@ -94,7 +111,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035309.pdf",
    "filedAs": {
@@ -103,7 +120,9 @@
     "last": "Rulli",
     "stateDistrict": "OH06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035309-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-24","notificationDate":"2026-08-24","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10081567",
@@ -132,7 +151,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf",
    "filedAs": {
@@ -141,7 +160,40 @@
     "last": "Rulli",
     "stateDistrict": "OH06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035147-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-06-29","notificationDate":"2026-06-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-06-25","notificationDate":"2026-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-3","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-07-03","notificationDate":"2025-07-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2025-07-03","notificationDate":"2025-07-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-5","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-06-25","notificationDate":"2026-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-6","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-06-25","notificationDate":"2026-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-7","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2025-10-27","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-8","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-9","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2025-12-03","notificationDate":"2025-12-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-10","sourceId":null,"owner":"self","assetName":"Crown Castle Inc. Common Stock","ticker":"CCI","assetType":"ST","type":"sale","transactionDate":"2026-08-06","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-11","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2025-12-02","notificationDate":"2025-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-12","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2026-07-01","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-13","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2026-01-02","notificationDate":"2026-01-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-14","sourceId":null,"owner":"self","assetName":"GE Vernova Inc. Common Stock","ticker":"GEV","assetType":"ST","type":"sale","transactionDate":"2025-10-06","notificationDate":"2025-10-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-15","sourceId":null,"owner":"self","assetName":"KLA Corporation - Common Stock","ticker":"KLAC","assetType":"ST","type":"purchase","transactionDate":"2026-07-01","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-16","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"sale","transactionDate":"2026-01-09","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-17","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-05-06","notificationDate":"2026-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-18","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-09-18","notificationDate":"2025-09-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-19","sourceId":null,"owner":"self","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"ST","type":"purchase","transactionDate":"2026-06-25","notificationDate":"2026-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-20","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-06-25","notificationDate":"2026-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-21","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-02-20","notificationDate":"2026-02-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-22","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-02-05","notificationDate":"2026-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-23","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-06-25","notificationDate":"2026-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-24","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-25","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"sale","transactionDate":"2025-07-31","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-26","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"ST","type":"purchase","transactionDate":"2025-01-14","notificationDate":"2025-01-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-27","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"sale","transactionDate":"2026-05-06","notificationDate":"2026-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-28","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2026-01-09","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-29","sourceId":null,"owner":"self","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"ST","type":"sale","transactionDate":"2024-11-26","notificationDate":"2024-11-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-30","sourceId":null,"owner":"self","assetName":"Prudential Financial, Inc. Common Stock","ticker":"PRU","assetType":"ST","type":"sale","transactionDate":"2025-05-07","notificationDate":"2025-05-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-31","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"sale","transactionDate":"2024-12-16","notificationDate":"2024-12-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null},
+{"id":"house-20035147-32","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"sale","transactionDate":"2024-12-12","notificationDate":"2024-12-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Managed Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

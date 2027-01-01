@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20019182.pdf",
    "filedAs": {
@@ -46,7 +46,16 @@
     "last": "Smucker",
     "stateDistrict": "PA11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20019182-1","sourceId":null,"owner":"self","assetName":"ENB FINANCIAL CORP PA","ticker":"ENBP","assetType":"ST","type":"sale","transactionDate":"2026-04-23","notificationDate":"2026-04-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-2","sourceId":null,"owner":"self","assetName":"Fulton Financial Corporation - Common Stock","ticker":"FULT","assetType":"ST","type":"sale","transactionDate":"2026-04-23","notificationDate":"2026-04-23","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-3","sourceId":null,"owner":"self","assetName":"Fulton Financial Corporation - Common Stock","ticker":"FULT","assetType":"ST","type":"sale","transactionDate":"2026-04-17","notificationDate":"2026-04-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-4","sourceId":null,"owner":"self","assetName":"Fulton Financial Corporation - Common Stock","ticker":"FULT","assetType":"ST","type":"sale","transactionDate":"2026-04-17","notificationDate":"2026-04-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-5","sourceId":null,"owner":"self","assetName":"Prudential Financial, Inc. Common Stock","ticker":"PRU","assetType":"ST","type":"sale","transactionDate":"2026-04-23","notificationDate":"2026-04-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-6","sourceId":null,"owner":"self","assetName":"Truist Financial Corporation Common Stock","ticker":"TFC","assetType":"ST","type":"sale","transactionDate":"2026-04-17","notificationDate":"2026-04-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-7","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2026-04-23","notificationDate":"2026-04-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null},
+{"id":"house-20019182-8","sourceId":null,"owner":"self","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"ST","type":"sale","transactionDate":"2026-04-23","notificationDate":"2026-04-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Sale of Spouse Inherited Assets","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

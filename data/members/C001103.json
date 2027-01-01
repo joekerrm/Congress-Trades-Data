@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034502.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Carter",
     "stateDistrict": "GA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034502-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-05-07","notificationDate":"2026-05-08","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":true,"status":"new","account":"Stifel","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030632",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030632.pdf",
    "filedAs": {
@@ -65,7 +67,10 @@
     "last": "Carter",
     "stateDistrict": "GA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030632-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-06-17","notificationDate":"2025-07-07","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":true,"status":"new","account":"Stifel","location":null,"description":null,"comments":null},
+{"id":"house-20030632-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-06-17","notificationDate":"2025-07-07","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Stifel","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030215",
@@ -75,7 +80,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030215.pdf",
    "filedAs": {
@@ -84,7 +89,9 @@
     "last": "Carter",
     "stateDistrict": "GA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030215-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-15","notificationDate":"2025-04-22","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Stifel","location":null,"description":"Due 6/17/25","comments":null}
+]
   },
   {
    "id": "house-20027913",
@@ -94,7 +101,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027913.pdf",
    "filedAs": {
@@ -103,7 +110,9 @@
     "last": "Carter",
     "stateDistrict": "GA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027913-1","sourceId":null,"owner":"self","assetName":"US TREASURY BILL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-28","notificationDate":"2025-03-06","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Stifel","location":null,"description":"Due 04/15/25","comments":null}
+]
   }
  ]
 }

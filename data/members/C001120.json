@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035024.pdf",
    "filedAs": {
@@ -27,7 +27,16 @@
     "last": "Crenshaw",
     "stateDistrict": "TX02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035024-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"sale","transactionDate":"2026-06-01","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035024-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-06-01","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035024-3","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-06-01","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035024-4","sourceId":null,"owner":"self","assetName":"FAS","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2026-06-01","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"FAS is an ETF but was no searchable as an asset for some reason","comments":null},
+{"id":"house-20035024-5","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"OP","type":"purchase","transactionDate":"2026-04-28","notificationDate":"2026-04-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"10 puts at $11.80","comments":null},
+{"id":"house-20035024-6","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"OP","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"10 puts at $22.00","comments":null},
+{"id":"house-20035024-7","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"sale","transactionDate":"2026-06-01","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035024-8","sourceId":null,"owner":"self","assetName":"United States 3x Oil Fund","ticker":"USOU","assetType":"ST","type":"purchase","transactionDate":"2026-06-01","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

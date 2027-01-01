@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035743-1","sourceId":null,"owner":"joint","assetName":"California CMNTY VAR 11/01/54","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-07","notificationDate":"2026-11-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"30,000 units of California CMNTY VAR 11/01/54","comments":null}
+]
   },
   {
    "id": "house-20035555",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035555.pdf",
    "filedAs": {
@@ -46,7 +48,11 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035555-1","sourceId":null,"owner":"joint","assetName":"Curators Univ Mo 5.00% 11/01/34","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-23","notificationDate":"2026-10-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"35,000 units","comments":null},
+{"id":"house-20035555-2","sourceId":null,"owner":"joint","assetName":"Indiana ST 5.00% 02/01/32","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-15","notificationDate":"2026-10-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"65,000 units","comments":null},
+{"id":"house-20035555-3","sourceId":null,"owner":"joint","assetName":"Ohio St Gen Oblig 5.00% 11/01/34","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"sale of 35,000 units","comments":null}
+]
   },
   {
    "id": "house-20035349",
@@ -56,7 +62,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
    "filedAs": {
@@ -65,7 +71,11 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035349-1","sourceId":null,"owner":"joint","assetName":"California St 4.00% 8/01/36","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2026-08-03","notificationDate":"2026-09-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"CALLED security","comments":null},
+{"id":"house-20035349-2","sourceId":null,"owner":"joint","assetName":"Long Is Pwr Auth Var 9/01/55","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-05","notificationDate":"2026-09-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Long Island Power Authority Bond 09/01/55","comments":null},
+{"id":"house-20035349-3","sourceId":null,"owner":"joint","assetName":"Washington St Various 5.00% 08/01/30","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2026-08-03","notificationDate":"2026-09-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"CALLED Security","comments":null}
+]
   },
   {
    "id": "house-20035106",
@@ -75,7 +85,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035106.pdf",
    "filedAs": {
@@ -84,7 +94,10 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035106-1","sourceId":null,"owner":"joint","assetName":"King Cnty Wash 4.00% 12/01/32","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2026-07-26","notificationDate":"2026-08-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Called Security, $35,000","comments":null},
+{"id":"house-20035106-2","sourceId":null,"owner":"joint","assetName":"Tri-Creek 5.00% 7/15/33","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-27","notificationDate":"2026-08-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"50,000 units of Tri-Creek 5.00%","comments":null}
+]
   },
   {
    "id": "house-10081234",
@@ -113,7 +126,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034891.pdf",
    "filedAs": {
@@ -122,7 +135,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034891-1","sourceId":null,"owner":"joint","assetName":"Virginia Commlth 5.00% 09/15/29","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-18","notificationDate":"2026-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"60,000 units of Virginia Commonwealth 5.00% bond, 9/15/29","comments":null}
+]
   },
   {
    "id": "house-10075444",
@@ -151,7 +166,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034085.pdf",
    "filedAs": {
@@ -160,7 +175,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034085-1","sourceId":null,"owner":"joint","assetName":"Arlington Cnty VA 5.00% 7/01/35","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-19","notificationDate":"2026-03-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"35,000 units of Arlington County, VA 5.00% 07/01/35","comments":null}
+]
   },
   {
    "id": "house-20033903",
@@ -170,7 +187,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-31",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033903.pdf",
    "filedAs": {
@@ -179,7 +196,12 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033903-1","sourceId":null,"owner":"joint","assetName":"Madison Conn Go Bd 3.5% 12/18/25","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"75,000 units","comments":null},
+{"id":"house-20033903-2","sourceId":null,"owner":"joint","assetName":"Ohio St Gen Oblig 5.00% 11/01/34","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"35,000 units","comments":null},
+{"id":"house-20033903-3","sourceId":null,"owner":"joint","assetName":"University Wash Univ 4.00% 12/01/33","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"30,000 units","comments":null},
+{"id":"house-20033903-4","sourceId":null,"owner":"joint","assetName":"Virginia St Pub Bldg 4.00% 08/01/36","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-15","notificationDate":"2026-01-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"50,000 units","comments":null}
+]
   },
   {
    "id": "house-20033714",
@@ -189,7 +211,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033714.pdf",
    "filedAs": {
@@ -198,7 +220,11 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033714-1","sourceId":null,"owner":"joint","assetName":"King CNTY Wash Ltd 4.00% 12/1/32","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-12-18","notificationDate":"2026-01-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Bond reached maturity","comments":null},
+{"id":"house-20033714-2","sourceId":null,"owner":"joint","assetName":"Madison Conn GO BD 3.5% 12/18/25","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-12-18","notificationDate":"2026-01-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Bonds reached maturity","comments":null},
+{"id":"house-20033714-3","sourceId":null,"owner":"joint","assetName":"Virginia ST 4.00% 8/1/38","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-12-10","notificationDate":"2026-01-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Maturity 60,000 units","comments":null}
+]
   },
   {
    "id": "house-20033325",
@@ -208,7 +234,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033325.pdf",
    "filedAs": {
@@ -217,7 +243,12 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033325-1","sourceId":null,"owner":"joint","assetName":"Connecticut St SPL Tax 5.00% 01/01/37","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-22","notificationDate":"2025-11-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"40,000 units of Connecticut St SPL Tax 5.00% 01/01/37","comments":null},
+{"id":"house-20033325-2","sourceId":null,"owner":"joint","assetName":"King Cnty Wash 4.00% 12/01/32","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-31","notificationDate":"2025-11-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"35,000 units of King Cnty Wash 4.00% 12/01/32","comments":null},
+{"id":"house-20033325-3","sourceId":null,"owner":"joint","assetName":"North Allegheny PA Sch 5.00% 05/01/2030","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2025-10-14","notificationDate":"2025-10-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"redemption of municipal bond","comments":null},
+{"id":"house-20033325-4","sourceId":null,"owner":"joint","assetName":"St John Baptist Parish Var 06/01/37","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-23","notificationDate":"2025-11-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"55,000 units of St John Baptist Parish Var 06/01/37","comments":null}
+]
   },
   {
    "id": "house-20032200",
@@ -227,7 +258,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032200.pdf",
    "filedAs": {
@@ -236,7 +267,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032200-1","sourceId":null,"owner":"joint","assetName":"Massachusetts St Sch Bld 5.00%","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2025-09-18","notificationDate":"2025-10-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"redemption of municipal bond","comments":null}
+]
   },
   {
    "id": "house-20030746",
@@ -246,7 +279,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030746.pdf",
    "filedAs": {
@@ -255,7 +288,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030746-1","sourceId":null,"owner":"joint","assetName":"Oklahoma Cnt OK Independent 3:00% 07/01/25","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2025-07-01","notificationDate":"2025-07-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Bond Reached Maturity","comments":null}
+]
   },
   {
    "id": "house-20030262",
@@ -265,7 +300,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030262.pdf",
    "filedAs": {
@@ -274,7 +309,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030262-1","sourceId":null,"owner":"joint","assetName":"University of Washington 4.00% 12/01/33","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-05-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"30,000 units University of Washington 4.00% maturing 12/01/33","comments":null}
+]
   },
   {
    "id": "house-20027932",
@@ -284,7 +321,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027932.pdf",
    "filedAs": {
@@ -293,7 +330,9 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027932-1","sourceId":null,"owner":"joint","assetName":"Maryland St Health Var 07/01/45","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-03-08","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"50,000 units Maryland State Healthy Var 07/01/45","comments":null}
+]
   },
   {
    "id": "house-20026517",
@@ -303,7 +342,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026517.pdf",
    "filedAs": {
@@ -312,7 +351,12 @@
     "last": "Beyer",
     "stateDistrict": "VA08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026517-1","sourceId":null,"owner":"joint","assetName":"Dallas Tex Area Rapid 5.00% 12/01/25","ticker":null,"assetType":"GS","type":"exchange","transactionDate":"2024-12-02","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"Called Security","comments":null},
+{"id":"house-20026517-2","sourceId":null,"owner":"joint","assetName":"Duke Street LLC, 50% Interest","ticker":null,"assetType":"OI","type":"sale","transactionDate":"2024-12-23","notificationDate":"2024-12-26","amountMin":5000001,"amountMax":25000000,"capitalGainsOver200":true,"status":"new","account":"Real estate investments","location":null,"description":"sale of 2712 Duke Street, Alexandria, Virginia","comments":null},
+{"id":"house-20026517-3","sourceId":null,"owner":"joint","assetName":"Oklahoma Cnty OK Indep 3.00% 07.01.25","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-04","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"15,000 units Oklahoma County, OK, Indep 3.00% 07/01/25","comments":null},
+{"id":"house-20026517-4","sourceId":null,"owner":"joint","assetName":"Oklahoma Cnty OK Indep 3.00% 07.01.25","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-04","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"5,000 units Oklahoma County, OK, Indep 3.00% 07/01/25","comments":null}
+]
   }
  ]
 }

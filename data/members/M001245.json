@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035157.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Menefee",
     "stateDistrict": "TX18"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035157-1","sourceId":null,"owner":"spouse","assetName":"Pinterest, Inc. Class A Common Stock","ticker":"PINS","assetType":"ST","type":"sale","transactionDate":"2026-08-07","notificationDate":"2026-08-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Spouse received these restricted stock units (RSUs) as part of her compensation as a former employee of Pinterest (she did not purchase the shares). RSUs vest periodically and can be sold only during predetermined \"trading windows\" -- time periods the company opens after publicly releasing its quarterly financial results -- to prevent insider trading. Spouse completed this transaction after the company's most recent earnings call, consistent with those requirements.","comments":"Spouse received these restricted stock units (RSUs) as part of her compensation as a former employee of Pinterest (she did not purchase the shares). RSUs vest periodically and can be sold only during predetermined \"trading windows\" -- time periods the company opens after publicly releasing its quarterly financial results -- to prevent insider trading. Spouse completed this transaction after the company's most recent earnings call, consistent with those requirements."}
+]
   },
   {
    "id": "house-20034099",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034099.pdf",
    "filedAs": {
@@ -46,7 +48,15 @@
     "last": "Menefee",
     "stateDistrict": "TX18"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034099-1","sourceId":null,"owner":"joint","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-02-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034099-2","sourceId":null,"owner":"spouse","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-02-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034099-3","sourceId":null,"owner":"joint","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034099-4","sourceId":null,"owner":"spouse","assetName":"Pinterest, Inc. Class A Common Stock","ticker":"PINS","assetType":"ST","type":"sale","transactionDate":"2026-05-28","notificationDate":"2026-05-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading.","comments":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading."},
+{"id":"house-20034099-5","sourceId":null,"owner":"spouse","assetName":"Pinterest, Inc. Class A Common Stock","ticker":"PINS","assetType":"ST","type":"sale","transactionDate":"2026-06-11","notificationDate":"2026-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading.","comments":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading."},
+{"id":"house-20034099-6","sourceId":null,"owner":"spouse","assetName":"Pinterest, Inc. Class A Common Stock","ticker":"PINS","assetType":"ST","type":"sale","transactionDate":"2026-02-17","notificationDate":"2026-03-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading.","comments":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading."},
+{"id":"house-20034099-7","sourceId":null,"owner":"spouse","assetName":"Pinterest, Inc. Class A Common Stock","ticker":"PINS","assetType":"ST","type":"sale","transactionDate":"2026-02-23","notificationDate":"2026-02-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading.","comments":"Spouse received restricted stock units (RSUs) as part of compensation as employee of Pinterest. The RSUs vest quarterly and can only be sold during predetermined trading windows that the company schedules after quarterly earnings calls to prevent insider trading."}
+]
   },
   {
    "id": "house-10075931",

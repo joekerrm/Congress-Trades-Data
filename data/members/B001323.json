@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034920.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Begich",
     "stateDistrict": "AK00"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034920-1","sourceId":null,"owner":"self","assetName":"Physical Superintelligence, Inc.","ticker":null,"assetType":"PS","type":"exchange","transactionDate":"2026-06-07","notificationDate":"2026-06-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Preferred stock equating to ~0.06% interest.","comments":null}
+]
   },
   {
    "id": "house-20020055",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20020055.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Begich",
     "stateDistrict": "AK00"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20020055-1","sourceId":null,"owner":"self","assetName":"Listen Ventures IV, LP","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-05-13","notificationDate":"2026-05-13","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

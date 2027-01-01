@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035669.pdf",
    "filedAs": {
@@ -27,7 +27,12 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035669-1","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20035669-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20035669-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035669-4","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-10-09","notificationDate":"2026-10-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035464",
@@ -37,7 +42,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035464.pdf",
    "filedAs": {
@@ -46,7 +51,13 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035464-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2026-09-14","notificationDate":"2026-09-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20035464-2","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-09-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035464-3","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-09-10","notificationDate":"2026-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20035464-4","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-09-10","notificationDate":"2026-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20035464-5","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2026-09-14","notificationDate":"2026-09-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035345",
@@ -56,7 +67,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035345.pdf",
    "filedAs": {
@@ -65,7 +76,9 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035345-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-08-13","notificationDate":"2026-08-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035023",
@@ -75,7 +88,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035023.pdf",
    "filedAs": {
@@ -84,7 +97,9 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035023-1","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-07-10","notificationDate":"2026-07-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034894",
@@ -94,7 +109,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034894.pdf",
    "filedAs": {
@@ -103,7 +118,11 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034894-1","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-06-26","notificationDate":"2026-06-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034894-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-06-26","notificationDate":"2026-06-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034894-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-06-26","notificationDate":"2026-06-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034800",
@@ -113,7 +132,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034800.pdf",
    "filedAs": {
@@ -122,7 +141,12 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034800-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-06-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034800-2","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-06-11","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034800-3","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-06-11","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20034800-4","sourceId":null,"owner":"self","assetName":"Quantinuum Inc. - Class A Common Stock","ticker":"QNT","assetType":"ST","type":"purchase","transactionDate":"2026-06-04","notificationDate":"2026-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034591",
@@ -132,7 +156,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034591.pdf",
    "filedAs": {
@@ -141,7 +165,9 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034591-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-05-14","notificationDate":"2026-05-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10074378",
@@ -170,7 +196,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034357.pdf",
    "filedAs": {
@@ -179,7 +205,9 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034357-1","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-04-09","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034295",
@@ -189,7 +217,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034295.pdf",
    "filedAs": {
@@ -198,7 +226,9 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034295-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2026-03-16","notificationDate":"2026-03-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034179",
@@ -208,7 +238,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034179.pdf",
    "filedAs": {
@@ -217,7 +247,10 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034179-1","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20034179-2","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034018",
@@ -227,7 +260,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034018.pdf",
    "filedAs": {
@@ -236,7 +269,14 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034018-1","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034018-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034018-3","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-02-12","notificationDate":"2026-02-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034018-4","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034018-5","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20034018-6","sourceId":null,"owner":"self","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"ST","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033858",
@@ -246,7 +286,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033858.pdf",
    "filedAs": {
@@ -255,7 +295,14 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033858-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2026-01-12","notificationDate":"2026-01-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033858-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033858-3","sourceId":null,"owner":"self","assetName":"IREN Limited - Ordinary Shares","ticker":"IREN","assetType":"ST","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-20","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033858-4","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-20","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033858-5","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-20","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033858-6","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033732",
@@ -265,7 +312,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033732.pdf",
    "filedAs": {
@@ -274,7 +321,13 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033732-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-12-26","notificationDate":"2025-12-26","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033732-2","sourceId":null,"owner":"self","assetName":"FIGMA INC CLASS A","ticker":"FIG","assetType":"OT","type":"partial_sale","transactionDate":"2025-12-26","notificationDate":"2025-12-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":"US","description":"Stock","comments":null},
+{"id":"house-20033732-3","sourceId":null,"owner":"self","assetName":"FIGMA INC CLASS A","ticker":"FIG","assetType":"OT","type":"sale","transactionDate":"2025-12-26","notificationDate":"2025-12-26","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":"US","description":"Stock","comments":null},
+{"id":"house-20033732-4","sourceId":null,"owner":"self","assetName":"IREN Limited - Ordinary Shares","ticker":"IREN","assetType":"ST","type":"sale","transactionDate":"2025-12-26","notificationDate":"2025-12-26","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033732-5","sourceId":null,"owner":"self","assetName":"Opendoor Technologies Inc - Common Stock","ticker":"OPEN","assetType":"ST","type":"sale","transactionDate":"2025-12-26","notificationDate":"2025-12-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033616",
@@ -284,7 +337,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033616.pdf",
    "filedAs": {
@@ -293,7 +346,23 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033616-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-3","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-12-09","notificationDate":"2025-12-09","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-4","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-12-01","notificationDate":"2025-12-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-5","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-6","sourceId":null,"owner":"self","assetName":"Arm Holdings plc - American Depositary Shares","ticker":"ARM","assetType":"ST","type":"sale","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-7","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-8","sourceId":null,"owner":"self","assetName":"CoreWeave, Inc. - Class A Common Stock","ticker":"CRWV","assetType":"ST","type":"sale","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-9","sourceId":null,"owner":"self","assetName":"IREN Limited - Ordinary Shares","ticker":"IREN","assetType":"ST","type":"purchase","transactionDate":"2025-12-09","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-10","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033616-11","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-12","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-12-03","notificationDate":"2025-12-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #1","location":null,"description":null,"comments":null},
+{"id":"house-20033616-13","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-12-03","notificationDate":"2025-12-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033616-14","sourceId":null,"owner":"self","assetName":"SoundHound AI, Inc. - Class A Common Stock","ticker":"SOUN","assetType":"ST","type":"sale","transactionDate":"2025-12-15","notificationDate":"2025-12-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033616-15","sourceId":null,"owner":"self","assetName":"Uber Technologies, Inc. Common Stock","ticker":"UBER","assetType":"ST","type":"sale","transactionDate":"2025-12-11","notificationDate":"2025-12-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033559",
@@ -303,7 +372,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033559.pdf",
    "filedAs": {
@@ -312,7 +381,10 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033559-1","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-11-20","notificationDate":"2025-11-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033559-2","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-11-20","notificationDate":"2025-11-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033493",
@@ -322,7 +394,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033493.pdf",
    "filedAs": {
@@ -331,7 +403,12 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033493-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-11-13","notificationDate":"2025-11-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033493-2","sourceId":null,"owner":"self","assetName":"Celestica, Inc. Common Stock","ticker":"CLS","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033493-3","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033493-4","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033424",
@@ -341,7 +418,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033424.pdf",
    "filedAs": {
@@ -350,7 +427,19 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033424-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-10-23","notificationDate":"2025-10-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-10-29","notificationDate":"2025-10-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-3","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-10-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-4","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-10-23","notificationDate":"2025-10-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-5","sourceId":null,"owner":"self","assetName":"Celestica, Inc. Common Stock","ticker":"CLS","assetType":"ST","type":"purchase","transactionDate":"2025-10-31","notificationDate":"2025-10-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-6","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2025-10-30","notificationDate":"2025-10-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033424-7","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-10-31","notificationDate":"2025-10-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-8","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-10-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-9","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-10-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033424-10","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-10-23","notificationDate":"2025-10-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033424-11","sourceId":null,"owner":"self","assetName":"UNITED STATES TREASURY BILL; DUE 01/22/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-23","notificationDate":"2025-10-23","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033326",
@@ -360,7 +449,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033326.pdf",
    "filedAs": {
@@ -369,7 +458,16 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033326-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033326-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033326-3","sourceId":null,"owner":"self","assetName":"CoreWeave, Inc. - Class A Common Stock","ticker":"CRWV","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033326-4","sourceId":null,"owner":"self","assetName":"CoreWeave, Inc. - Class A Common Stock","ticker":"CRWV","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-10-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033326-5","sourceId":null,"owner":"self","assetName":"Figma Inc Class A","ticker":"FIG","assetType":"OT","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":"US","description":"Stock","comments":null},
+{"id":"house-20033326-6","sourceId":null,"owner":"self","assetName":"IREN Limited - Ordinary Shares","ticker":"IREN","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033326-7","sourceId":null,"owner":"self","assetName":"IREN Limited - Ordinary Shares","ticker":"IREN","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20033326-8","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032106",
@@ -379,7 +477,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032106.pdf",
    "filedAs": {
@@ -388,7 +486,29 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032106-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-3","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-4","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-09-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-5","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-09-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-6","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-7","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-8","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-9","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-09-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-10","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-11","sourceId":null,"owner":"self","assetName":"Figma Inc. Class A","ticker":"FIG","assetType":"OT","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":"US","description":"Stock","comments":null},
+{"id":"house-20032106-12","sourceId":null,"owner":"self","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-13","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-14","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-15","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-09-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-16","sourceId":null,"owner":"self","assetName":"Opendoor Technologies Inc - Common Stock","ticker":"OPEN","assetType":"ST","type":"purchase","transactionDate":"2025-09-19","notificationDate":"2025-09-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-17","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"ST","type":"purchase","transactionDate":"2025-09-23","notificationDate":"2025-09-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-18","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"ST","type":"purchase","transactionDate":"2025-09-18","notificationDate":"2025-09-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-19","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"ST","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-17","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-20","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20032106-21","sourceId":null,"owner":"self","assetName":"Uber Technologies, Inc. Common Stock","ticker":"UBER","assetType":"ST","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20031017",
@@ -398,7 +518,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031017.pdf",
    "filedAs": {
@@ -407,7 +527,46 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20031017-1","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-2","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-3","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-5","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-6","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-7","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-08-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-8","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-9","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-10","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-11","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-12","sourceId":null,"owner":"self","assetName":"Figma Inc. Class A","ticker":"FIG","assetType":"OT","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":"US","description":"Stock","comments":null},
+{"id":"house-20031017-13","sourceId":null,"owner":"self","assetName":"Figma Inc. Class A","ticker":"FIG","assetType":"OT","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":"US","description":"Stock","comments":null},
+{"id":"house-20031017-14","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-15","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-16","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-17","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-18","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-19","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-20","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-06","notificationDate":"2025-08-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-21","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-22","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-23","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-24","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-25","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-26","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-27","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-28","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-20","notificationDate":"2025-08-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-29","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-22","notificationDate":"2025-08-25","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-30","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-08-22","notificationDate":"2025-08-25","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-31","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-32","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-33","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-34","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-35","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-36","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-37","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20031017-38","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030803",
@@ -417,7 +576,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030803.pdf",
    "filedAs": {
@@ -426,7 +585,66 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030803-1","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-07-30","notificationDate":"2025-07-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-07-30","notificationDate":"2025-07-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-3","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-4","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-5","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-6","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-7","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-8","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-9","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-10","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-11","sourceId":null,"owner":"self","assetName":"Arm Holdings plc - American Depositary Shares","ticker":"ARM","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-12","sourceId":null,"owner":"self","assetName":"BITMINE IMMERSIN TECH INC","ticker":"BMNR","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-13","sourceId":null,"owner":"self","assetName":"BITMINE IMMERSIN TECH INC","ticker":"BMNR","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-14","sourceId":null,"owner":"self","assetName":"BITMINE IMMERSIN TECH INC","ticker":"BMNR","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-15","sourceId":null,"owner":"self","assetName":"BITMINE IMMERSIN TECH INC","ticker":"BMNR","assetType":"ST","type":"sale","transactionDate":"2025-07-28","notificationDate":"2025-07-28","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-16","sourceId":null,"owner":"self","assetName":"BITMINE IMMERSIN TECH INC","ticker":"BMNR","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-17","sourceId":null,"owner":"self","assetName":"BITMINE IMMERSIN TECH INC","ticker":"BMNR","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-18","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-07-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-19","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-20","sourceId":null,"owner":"self","assetName":"IREN Limited - Ordinary Shares","ticker":"IREN","assetType":"ST","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-07-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-21","sourceId":null,"owner":"self","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-22","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-23","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-24","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-25","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-26","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-27","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-28","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-29","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-30","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-31","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-32","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-07-28","notificationDate":"2025-07-28","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-33","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-34","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-07-29","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-35","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-36","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-37","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-38","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-39","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-40","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-41","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-42","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-43","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-44","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-45","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-14","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-46","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-47","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-14","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-48","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-49","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-07-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-50","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-07-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-51","sourceId":null,"owner":"self","assetName":"Opendoor Technologies Inc - Common Stock","ticker":"OPEN","assetType":"ST","type":"purchase","transactionDate":"2025-07-21","notificationDate":"2025-07-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-52","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-07-18","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-53","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-07-28","notificationDate":"2025-07-28","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-54","sourceId":null,"owner":"self","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-07-21","notificationDate":"2025-07-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-55","sourceId":null,"owner":"self","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-56","sourceId":null,"owner":"self","assetName":"SoundHound AI, Inc. - Class A Common Stock","ticker":"SOUN","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-57","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030803-58","sourceId":null,"owner":"self","assetName":"Uber Technologies, Inc. Common Stock","ticker":"UBER","assetType":"ST","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-07-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030472",
@@ -436,7 +654,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030472.pdf",
    "filedAs": {
@@ -445,7 +663,52 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030472-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-06-05","notificationDate":"2025-06-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-3","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-5","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-6","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-7","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-05","notificationDate":"2025-06-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-8","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-9","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-10","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #1","location":null,"description":null,"comments":null},
+{"id":"house-20030472-11","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-12","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-13","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #1","location":null,"description":null,"comments":null},
+{"id":"house-20030472-14","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-15","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-16","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-17","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-18","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-19","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-20","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-21","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-22","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030472-23","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-24","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"sale","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-25","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-26","sourceId":null,"owner":"self","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-27","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-28","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #1","location":null,"description":null,"comments":null},
+{"id":"house-20030472-29","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-30","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-31","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-32","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-33","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-34","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #1","location":null,"description":null,"comments":null},
+{"id":"house-20030472-35","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-05","notificationDate":"2025-06-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-36","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-37","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-38","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-39","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-26","notificationDate":"2025-06-26","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null},
+{"id":"house-20030472-40","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-06-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-41","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-42","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-43","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE - Fields Law Firm 2, LLC","location":null,"description":null,"comments":null},
+{"id":"house-20030472-44","sourceId":null,"owner":"self","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - E*TRADE #2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027855",
@@ -455,7 +718,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027855.pdf",
    "filedAs": {
@@ -464,7 +727,9 @@
     "last": "Fields",
     "stateDistrict": "LA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027855-1","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley - E*Trade","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

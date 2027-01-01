@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Goldman",
     "stateDistrict": "NY10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037942-1","sourceId":null,"owner":"self","assetName":"Taboola.com Ltd. - Ordinary Shares","ticker":"TBLA","assetType":"ST","type":"sale","transactionDate":"2026-11-16","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Daniel Goldman 1997 Trust","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075172",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027916.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Goldman",
     "stateDistrict": "NY10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027916-1","sourceId":null,"owner":"self","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"sale","transactionDate":"2025-02-11","notificationDate":"2025-03-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Daniel Goldman 1997 Trust > DSG Investment Holdings LLC > Brokerage","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

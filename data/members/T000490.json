@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038113-1","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"purchase","transactionDate":"2026-12-21","notificationDate":"2026-12-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20038015",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
    "filedAs": {
@@ -46,7 +48,12 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038015-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2026-12-09","notificationDate":"2026-12-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20038015-2","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2026-12-09","notificationDate":"2026-12-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20038015-3","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2026-12-09","notificationDate":"2026-12-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20038015-4","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2026-12-09","notificationDate":"2026-12-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20037919",
@@ -56,7 +63,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
    "filedAs": {
@@ -65,7 +72,11 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037919-1","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-11-24","notificationDate":"2026-11-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20037919-2","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2026-11-24","notificationDate":"2026-11-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20037919-3","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-11-24","notificationDate":"2026-11-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035831",
@@ -75,7 +86,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf",
    "filedAs": {
@@ -84,7 +95,27 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035831-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-3","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-4","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-5","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-6","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-7","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-8","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-9","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-10","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-11","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-12","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-11-05","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-13","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-14","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-15","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-16","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-17","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-11-05","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035831-18","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035831-19","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-11-03","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035727",
@@ -94,7 +125,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035727.pdf",
    "filedAs": {
@@ -103,7 +134,16 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035727-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035727-2","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035727-3","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035727-4","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035727-5","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035727-6","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035727-7","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035727-8","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10083090",
@@ -132,7 +172,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035660.pdf",
    "filedAs": {
@@ -141,7 +181,12 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035660-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-10-09","notificationDate":"2026-10-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035660-2","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"purchase","transactionDate":"2026-10-09","notificationDate":"2026-10-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035660-3","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-10-12","notificationDate":"2026-10-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035660-4","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2026-10-09","notificationDate":"2026-10-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035549",
@@ -151,7 +196,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf",
    "filedAs": {
@@ -160,7 +205,13 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035549-1","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035549-2","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035549-3","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035549-4","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035549-5","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035471",
@@ -170,7 +221,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035471.pdf",
    "filedAs": {
@@ -179,7 +230,10 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035471-1","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-09-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035471-2","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-09-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035392",
@@ -189,7 +243,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035392.pdf",
    "filedAs": {
@@ -198,7 +252,17 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035392-1","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Dave's IRA @ Schwab (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-2","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-3","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Dave's IRA @ Schwab (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-4","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-5","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Dave's IRA @ Schwab (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-6","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-7","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"purchase","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-8","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035392-9","sourceId":null,"owner":"self","assetName":"Vertex Pharmaceuticals Incorporated - Common Stock","ticker":"VRTX","assetType":"ST","type":"sale","transactionDate":"2026-08-26","notificationDate":"2026-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035289",
@@ -208,7 +272,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf",
    "filedAs": {
@@ -217,7 +281,13 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035289-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-08-11","notificationDate":"2026-08-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035289-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-08-11","notificationDate":"2026-08-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035289-3","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-08-14","notificationDate":"2026-08-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035289-4","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035289-5","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-08-11","notificationDate":"2026-08-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035146",
@@ -227,7 +297,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035146.pdf",
    "filedAs": {
@@ -236,7 +306,18 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035146-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-07-17","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035146-2","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035146-3","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035146-4","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035146-5","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035146-6","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035146-7","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20035146-8","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035146-9","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20035146-10","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034897",
@@ -246,7 +327,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034897.pdf",
    "filedAs": {
@@ -255,7 +336,10 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034897-1","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034897-2","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034780",
@@ -265,7 +349,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf",
    "filedAs": {
@@ -274,7 +358,15 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034780-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034780-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034780-3","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034780-4","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034780-5","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034780-6","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034780-7","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-06-05","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034650",
@@ -284,7 +376,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034650.pdf",
    "filedAs": {
@@ -293,7 +385,20 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034650-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034650-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034650-3","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034650-4","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034650-5","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034650-6","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034650-7","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034650-8","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034650-9","sourceId":null,"owner":"self","assetName":"Medpace Holdings, Inc. - Common Stock","ticker":"MEDP","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034650-10","sourceId":null,"owner":"self","assetName":"Medpace Holdings, Inc. - Common Stock","ticker":"MEDP","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034650-11","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034650-12","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075596",
@@ -322,7 +427,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034489.pdf",
    "filedAs": {
@@ -331,7 +436,18 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034489-1","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"sale","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034489-2","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"sale","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034489-3","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034489-4","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034489-5","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034489-6","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034489-7","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034489-8","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034489-9","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034489-10","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2026-04-27","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034280",
@@ -341,7 +457,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034280.pdf",
    "filedAs": {
@@ -350,7 +466,10 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034280-1","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-03-24","notificationDate":"2026-03-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034280-2","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"sale","transactionDate":"2026-03-24","notificationDate":"2026-03-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034207",
@@ -360,7 +479,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034207.pdf",
    "filedAs": {
@@ -369,7 +488,19 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034207-1","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"sale","transactionDate":"2026-03-12","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-2","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"sale","transactionDate":"2026-03-11","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-3","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"purchase","transactionDate":"2026-03-11","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-4","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-5","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-6","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-7","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-03-11","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034207-8","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-03-11","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-9","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034207-10","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034207-11","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2026-03-11","notificationDate":"2026-03-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034138",
@@ -379,7 +510,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf",
    "filedAs": {
@@ -388,7 +519,36 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034138-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-3","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-4","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-5","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-6","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-7","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-8","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-9","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-10","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-11","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-12","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-13","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034138-14","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-15","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-16","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034138-17","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-18","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-19","sourceId":null,"owner":"self","assetName":"Medpace Holdings, Inc. - Common Stock","ticker":"MEDP","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-20","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-21","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-22","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034138-23","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-24","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-25","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-26","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20034138-27","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"sale","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034138-28","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2026-02-26","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034036",
@@ -398,7 +558,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034036.pdf",
    "filedAs": {
@@ -407,7 +567,16 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034036-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-2","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-3","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-4","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"sale","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-5","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-6","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2026-02-10","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-7","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20034036-8","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2026-02-09","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033918",
@@ -417,7 +586,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033918.pdf",
    "filedAs": {
@@ -426,7 +595,12 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033918-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033918-2","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033918-3","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033918-4","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033916",
@@ -436,7 +610,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf",
    "filedAs": {
@@ -445,7 +619,40 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033916-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-3","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-4","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-5","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-6","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-7","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-8","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-9","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-10","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-11","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-12","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-13","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-14","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-15","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-16","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-17","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-18","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-19","sourceId":null,"owner":"self","assetName":"Medpace Holdings, Inc. - Common Stock","ticker":"MEDP","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-20","sourceId":null,"owner":"self","assetName":"Medpace Holdings, Inc. - Common Stock","ticker":"MEDP","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-21","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-22","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-23","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-24","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-25","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-26","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-27","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-28","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-29","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-30","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-31","sourceId":null,"owner":"self","assetName":"Vertex Pharmaceuticals Incorporated - Common Stock","ticker":"VRTX","assetType":"ST","type":"sale","transactionDate":"2026-01-29","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033916-32","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2026-01-16","notificationDate":"2026-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033845",
@@ -455,7 +662,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033845.pdf",
    "filedAs": {
@@ -464,7 +671,17 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033845-1","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"sale","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033845-2","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"sale","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033845-3","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033845-4","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033845-5","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033845-6","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033845-7","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033845-8","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-01-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033845-9","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-01-09","notificationDate":"2026-01-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033666",
@@ -474,7 +691,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033666.pdf",
    "filedAs": {
@@ -483,7 +700,11 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033666-1","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"purchase","transactionDate":"2025-12-10","notificationDate":"2025-12-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033666-2","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2025-12-10","notificationDate":"2025-12-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033666-3","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-12-10","notificationDate":"2025-12-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033590",
@@ -493,7 +714,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033590.pdf",
    "filedAs": {
@@ -502,7 +723,11 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033590-1","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2025-12-03","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033590-2","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2025-12-03","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033590-3","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-12-03","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033495",
@@ -512,7 +737,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033495.pdf",
    "filedAs": {
@@ -521,7 +746,19 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033495-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033495-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033495-3","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"sale","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033495-4","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"sale","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033495-5","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-11-11","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033495-6","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033495-7","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033495-8","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033495-9","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033495-10","sourceId":null,"owner":"self","assetName":"RPM International Inc. Common Stock","ticker":"RPM","assetType":"ST","type":"purchase","transactionDate":"2025-11-11","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033495-11","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-11-12","notificationDate":"2025-11-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033395",
@@ -531,7 +768,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033395.pdf",
    "filedAs": {
@@ -540,7 +777,12 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033395-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2025-10-30","notificationDate":"2025-10-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033395-2","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2025-10-30","notificationDate":"2025-10-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20033395-3","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-10-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20033395-4","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-10-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032236",
@@ -550,7 +792,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032236.pdf",
    "filedAs": {
@@ -559,7 +801,15 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032236-1","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20032236-2","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20032236-3","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20032236-4","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20032236-5","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20032236-6","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20032236-7","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-09-22","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032094",
@@ -569,7 +819,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032094.pdf",
    "filedAs": {
@@ -578,7 +828,11 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032094-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-09-03","notificationDate":"2025-09-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20032094-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-09-03","notificationDate":"2025-09-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20032094-3","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-09-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030782",
@@ -588,7 +842,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030782.pdf",
    "filedAs": {
@@ -597,7 +851,29 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030782-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-2","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-3","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-08-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-4","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-5","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"sale","transactionDate":"2025-08-13","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-6","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"sale","transactionDate":"2025-08-07","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-7","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-8","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-9","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-10","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"sale","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-11","sourceId":null,"owner":"self","assetName":"Marathon Petroleum Corporation Common Stock","ticker":"MPC","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-12","sourceId":null,"owner":"self","assetName":"Medpace Holdings, Inc. - Common Stock","ticker":"MEDP","assetType":"ST","type":"sale","transactionDate":"2025-07-23","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-13","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-14","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-15","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-07-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-16","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030782-17","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-18","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-19","sourceId":null,"owner":"self","assetName":"Vertex Pharmaceuticals Incorporated - Common Stock","ticker":"VRTX","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-20","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030782-21","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-08-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030567",
@@ -607,7 +883,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030567.pdf",
    "filedAs": {
@@ -616,7 +892,10 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030567-1","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"sale","transactionDate":"2025-06-11","notificationDate":"2025-06-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030567-2","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2025-06-11","notificationDate":"2025-06-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030402",
@@ -626,7 +905,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030402.pdf",
    "filedAs": {
@@ -635,7 +914,16 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030402-1","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030402-2","sourceId":null,"owner":"self","assetName":"Fifth Third Bancorp - Common Stock","ticker":"FITB","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030402-3","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2025-05-15","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030402-4","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2025-05-12","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null},
+{"id":"house-20030402-5","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2025-05-13","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030402-6","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2025-05-12","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030402-7","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2025-05-14","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20030402-8","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2025-05-14","notificationDate":"2025-05-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Sardinia Ready Mix 401(k) - Dave","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029069",
@@ -645,7 +933,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029069.pdf",
    "filedAs": {
@@ -654,7 +942,15 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029069-1","sourceId":null,"owner":"self","assetName":"Installed Building Products, Inc. Common Stock","ticker":"IBP","assetType":"ST","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029069-2","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"sale","transactionDate":"2025-01-30","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029069-3","sourceId":null,"owner":"self","assetName":"Kroger Company","ticker":"KR","assetType":"ST","type":"purchase","transactionDate":"2025-02-20","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029069-4","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-02-10","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029069-5","sourceId":null,"owner":"self","assetName":"The J.M. Smucker Company Common Stock","ticker":"SJM","assetType":"ST","type":"purchase","transactionDate":"2025-02-10","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029069-6","sourceId":null,"owner":"self","assetName":"The J.M. Smucker Company Common Stock","ticker":"SJM","assetType":"ST","type":"sale","transactionDate":"2025-02-20","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029069-7","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2025-01-30","notificationDate":"2025-02-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029060",
@@ -664,7 +960,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029060.pdf",
    "filedAs": {
@@ -673,7 +969,14 @@
     "last": "Taylor",
     "stateDistrict": "OH02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029060-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-03-27","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029060-2","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029060-3","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029060-4","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029060-5","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null},
+{"id":"house-20029060-6","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"David Taylor Trust > Schwab Joint Brokerage #1 (Home Grown)","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

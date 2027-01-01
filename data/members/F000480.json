@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035539.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Fong",
     "stateDistrict": "CA20"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035539-1","sourceId":null,"owner":"self","assetName":"U.S. Treasury Bill 0.0% Int Mat 12/10/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-09-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"529 College Savings Plan DC1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076689",

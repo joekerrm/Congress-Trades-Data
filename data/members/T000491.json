@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035183.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Tran",
     "stateDistrict": "CA45"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035183-1","sourceId":null,"owner":"self","assetName":"Litecoin","ticker":"LTC","assetType":"CT","type":"sale","transactionDate":"2025-07-28","notificationDate":"2026-07-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Coinbase cryptocurrency wallet","location":null,"description":null,"comments":"Filer believes that the value of the coin was <$1,000 when filer initiated trade; when trade settled, value had fluctuated to just over $1,000. Filer did not realize that sale was >$1,000 until preparing 2025 FD."}
+]
   },
   {
    "id": "house-10074943",

@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033318.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Norton",
     "stateDistrict": "DC00"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033318-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-14","notificationDate":"2025-10-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"MERRILL LYNCH #806","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027950",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027950.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Norton",
     "stateDistrict": "DC00"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027950-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-05","notificationDate":"2025-03-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"MERRILL LYNCH #806","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

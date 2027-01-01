@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034892.pdf",
    "filedAs": {
@@ -27,7 +27,16 @@
     "last": "Clark",
     "stateDistrict": "MA05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034892-1","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AF- 2027; 4.125%; Due 10/31/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Judith S. Clark Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034892-2","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AF- 2027; 4.125%; Due 10/31/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Katherine Clark - Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034892-3","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AJ- 2028; 4.25%; Due 01/15/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Katherine Clark - Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034892-4","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AJ- 2028; 4.25%; Due 01/15/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Judith S. Clark Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034892-5","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AK- 2028; 4.25%; Due 02/15/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Judith S. Clark Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034892-6","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AK- 2028; 4.25%; Due 02/15/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Katherine Clark - Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034892-7","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AV- 2027; 4.0%; Due 12/15/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Katherine Clark - Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034892-8","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AV- 2027; 4.0%; Due 12/15/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-16","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Judith S. Clark Irrevocable Trust","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075831",
@@ -56,7 +65,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033393.pdf",
    "filedAs": {
@@ -65,7 +74,12 @@
     "last": "Clark",
     "stateDistrict": "MA05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033393-1","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AU- 2026; 4.625%; 11/15/2026 NTS NOTE","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-27","notificationDate":"2025-11-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Judith S. Clark Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20033393-2","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AU- 2026; 4.625%; 11/15/2026 NTS NOTE","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-27","notificationDate":"2025-11-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Katherine M. Clark Exempt Trust","location":null,"description":null,"comments":null},
+{"id":"house-20033393-3","sourceId":null,"owner":"spouse","assetName":"UNITED STATES TREAS SER AU- 2026; 4.625%; 11/15/2026 NTS NOTE","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-27","notificationDate":"2025-11-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033393-4","sourceId":null,"owner":"self","assetName":"UNITED STATES TREAS SER AU- 2026; 4.625%; 11/15/2026; NTS NOTE","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-27","notificationDate":"2025-11-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Katherine M. Clark Separate Share Trust","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032205",
@@ -75,7 +89,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032205.pdf",
    "filedAs": {
@@ -84,7 +98,10 @@
     "last": "Clark",
     "stateDistrict": "MA05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032205-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2025-09-17","notificationDate":"2025-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Katherine M. Clark Exempt Trust","location":null,"description":null,"comments":null},
+{"id":"house-20032205-2","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2025-09-17","notificationDate":"2025-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Katherine M. Clark Separate Share Trust","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

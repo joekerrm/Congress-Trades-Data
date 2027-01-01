@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033803.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Jordan",
     "stateDistrict": "OH04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033803-1","sourceId":null,"owner":"spouse","assetName":"Central Bancshares, Inc. New","ticker":"CBSI","assetType":"ST","type":"sale","transactionDate":"2025-10-27","notificationDate":"2025-10-27","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

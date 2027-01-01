@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030952.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Garbarino",
     "stateDistrict": "NY02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030952-1","sourceId":null,"owner":"self","assetName":"Gap, Inc.","ticker":"GAP","assetType":"ST","type":"sale","transactionDate":"2025-08-21","notificationDate":"2025-08-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stock Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

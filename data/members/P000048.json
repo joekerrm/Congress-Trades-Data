@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035432.pdf",
    "filedAs": {
@@ -27,7 +27,12 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035432-1","sourceId":null,"owner":"dependent_child","assetName":"Charter Communications, Inc. - Class A Common Stock","ticker":"CHTR","assetType":"ST","type":"exchange","transactionDate":"2026-08-20","notificationDate":"2026-09-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CP Roth IRA","location":null,"description":"Shares received thru merger","comments":null},
+{"id":"house-20035432-2","sourceId":null,"owner":"self","assetName":"Charter Communications, Inc. - Class A Common Stock","ticker":"CHTR","assetType":"ST","type":"exchange","transactionDate":"2026-08-20","notificationDate":"2026-09-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Roth IRA","location":null,"description":"Shares received thru merger","comments":null},
+{"id":"house-20035432-3","sourceId":null,"owner":"self","assetName":"Liberty Broadband Corporation - Class C Common Stock","ticker":"LBRDK","assetType":"ST","type":"exchange","transactionDate":"2026-08-20","notificationDate":"2026-09-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Roth IRA","location":null,"description":"Shares surrendered thru merger","comments":null},
+{"id":"house-20035432-4","sourceId":null,"owner":"dependent_child","assetName":"Liberty Broadband Corporation - Class C Common Stock","ticker":"LBRDK","assetType":"ST","type":"exchange","transactionDate":"2026-08-20","notificationDate":"2026-09-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CP Roth IRA","location":null,"description":"Shares surrendered thru merger","comments":null}
+]
   },
   {
    "id": "house-10075620",
@@ -56,7 +61,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf",
    "filedAs": {
@@ -65,7 +70,14 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034348-1","sourceId":null,"owner":"self","assetName":"Amerco - Series N Non-Voting","ticker":"UHALB","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment","location":null,"description":null,"comments":null},
+{"id":"house-20034348-2","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment","location":null,"description":null,"comments":null},
+{"id":"house-20034348-3","sourceId":null,"owner":"self","assetName":"Dorchester Minerals, L.P. - Common Units Representing Limited Partnership Interests","ticker":"DMLP","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment","location":null,"description":null,"comments":null},
+{"id":"house-20034348-4","sourceId":null,"owner":"self","assetName":"Enterprise Products Partners L.P. Common Stock","ticker":"EPD","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment","location":null,"description":null,"comments":null},
+{"id":"house-20034348-5","sourceId":null,"owner":"self","assetName":"Kimbell Royalty Partners Common Units Representing Limited Partner Interests","ticker":"KRP","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment","location":null,"description":null,"comments":null},
+{"id":"house-20034348-6","sourceId":null,"owner":"self","assetName":"Viper Energy, Inc. - Class A Common Stock","ticker":"VNOM","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034054",
@@ -75,7 +87,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034054.pdf",
    "filedAs": {
@@ -84,7 +96,9 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034054-1","sourceId":null,"owner":"self","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-02-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033920",
@@ -94,7 +108,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033920.pdf",
    "filedAs": {
@@ -103,7 +117,10 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033920-1","sourceId":null,"owner":"self","assetName":"Fidelity National Financial, Inc. Common Stock","ticker":"FNF","assetType":"ST","type":"sale","transactionDate":"2026-01-12","notificationDate":"2026-02-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033920-2","sourceId":null,"owner":"dependent_child","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"ST","type":"sale","transactionDate":"2026-01-13","notificationDate":"2026-02-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CP Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033804",
@@ -113,7 +130,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033804.pdf",
    "filedAs": {
@@ -122,7 +139,10 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033804-1","sourceId":null,"owner":"dependent_child","assetName":"Liberty Media Corporation - Series C Liberty Formula One Common Stock","ticker":"FWONK","assetType":"ST","type":"exchange","transactionDate":"2025-12-16","notificationDate":"2026-01-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CP Roth IRA","location":null,"description":"Shares surrendered thru merger","comments":null},
+{"id":"house-20033804-2","sourceId":null,"owner":"dependent_child","assetName":"Liberty Media Corporation - Series C Liberty Live Common Stock","ticker":"LLYVK","assetType":"ST","type":"exchange","transactionDate":"2025-12-16","notificationDate":"2026-01-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CP Roth IRA","location":null,"description":"Shares received thru merger","comments":null}
+]
   },
   {
    "id": "house-20030737",
@@ -132,7 +152,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030737.pdf",
    "filedAs": {
@@ -141,7 +161,10 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030737-1","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"ST","type":"exchange","transactionDate":"2024-09-10","notificationDate":"2025-07-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"RBC Roth IRA","location":null,"description":"Originally Liberty Media LSXMK. Split off of companies.","comments":null},
+{"id":"house-20030737-2","sourceId":null,"owner":"self","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"ST","type":"exchange","transactionDate":"2024-09-10","notificationDate":"2025-07-25","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Roth IRA","location":null,"description":"Originally Liberty Media LSXMK. Split off of companies.","comments":null}
+]
   },
   {
    "id": "house-20030714",
@@ -151,7 +174,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030714.pdf",
    "filedAs": {
@@ -160,7 +183,11 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030714-1","sourceId":null,"owner":"self","assetName":"Liberty Media Corporation - Series C Liberty Live Common Stock","ticker":"LLYVK","assetType":"ST","type":"sale","transactionDate":"2025-07-01","notificationDate":"2025-07-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030714-2","sourceId":null,"owner":"self","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"ST","type":"sale","transactionDate":"2025-07-01","notificationDate":"2025-07-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030714-3","sourceId":null,"owner":"self","assetName":"Walt Disney Company","ticker":"DIS","assetType":"ST","type":"sale","transactionDate":"2025-07-01","notificationDate":"2025-07-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20021220",
@@ -170,7 +197,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20021220.pdf",
    "filedAs": {
@@ -179,7 +206,9 @@
     "last": "Pfluger",
     "stateDistrict": "TX11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20021220-1","sourceId":null,"owner":"spouse","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2025-01-13","notificationDate":"2025-02-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"RBC Roth IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

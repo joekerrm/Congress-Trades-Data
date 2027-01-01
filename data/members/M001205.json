@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
    "filedAs": {
@@ -27,7 +27,11 @@
     "last": "Miller",
     "stateDistrict": "WV01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037987-1","sourceId":null,"owner":"spouse","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-02","notificationDate":"2026-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037987-2","sourceId":null,"owner":"spouse","assetName":"EOG Resources, Inc. Common Stock","ticker":"EOG","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-02","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037987-3","sourceId":null,"owner":"spouse","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"purchase","transactionDate":"2026-11-02","notificationDate":"2026-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035734",
@@ -37,7 +41,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035734.pdf",
    "filedAs": {
@@ -46,7 +50,9 @@
     "last": "Miller",
     "stateDistrict": "WV01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035734-1","sourceId":null,"owner":"spouse","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONA","assetType":"ST","type":"sale","transactionDate":"2026-09-29","notificationDate":"2026-10-29","amountMin":710.52,"amountMax":710.52,"capitalGainsOver200":true,"status":"new","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033779",
@@ -56,7 +62,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033779.pdf",
    "filedAs": {
@@ -65,7 +71,12 @@
     "last": "Miller",
     "stateDistrict": "WV01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033779-1","sourceId":"2000134514","owner":"spouse","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"amended","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033779-2","sourceId":"2000134517","owner":"spouse","assetName":"Quest Diagnostics Incorporated Common Stock","ticker":"DGX","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"amended","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033779-3","sourceId":"2000134515","owner":"spouse","assetName":"Target Corporation Common Stock","ticker":"TGT","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"amended","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033779-4","sourceId":"2000134527","owner":"spouse","assetName":"U.S. Bancorp Common Stock","ticker":"USB","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"amended","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076025",
@@ -94,7 +105,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029135.pdf",
    "filedAs": {
@@ -103,7 +114,22 @@
     "last": "Miller",
     "stateDistrict": "WV01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029135-1","sourceId":null,"owner":"self","assetName":"AFLAC Incorporated Common Stock","ticker":"AFL","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-2","sourceId":null,"owner":"self","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-3","sourceId":null,"owner":"self","assetName":"CME Group Inc. - Class A Common Stock","ticker":"CME","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-4","sourceId":null,"owner":"self","assetName":"Gilead Sciences, Inc. - Common Stock","ticker":"GILD","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-5","sourceId":null,"owner":"self","assetName":"Honeywell International Inc. - Common Stock","ticker":"HON","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-6","sourceId":null,"owner":"self","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-7","sourceId":null,"owner":"self","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-8","sourceId":null,"owner":"self","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-9","sourceId":null,"owner":"self","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029135-10","sourceId":null,"owner":"self","assetName":"Quest Diagnostics Incorporated Common Stock","ticker":"DGX","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-11","sourceId":null,"owner":"self","assetName":"Target Corporation Common Stock","ticker":"TGT","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-12","sourceId":null,"owner":"self","assetName":"The Hershey Company Common Stock","ticker":"HSY","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-13","sourceId":null,"owner":"self","assetName":"U.S. Bancorp Common Stock","ticker":"USB","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null},
+{"id":"house-20029135-14","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Matt Miller Investment Management Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

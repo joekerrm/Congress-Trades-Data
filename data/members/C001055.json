@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Case",
     "stateDistrict": "HI01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036891-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-11-16","notificationDate":"2026-11-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic stock dividend reinvestment","comments":null}
+]
   },
   {
    "id": "house-20035275",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035275.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Case",
     "stateDistrict": "HI01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035275-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-08-13","notificationDate":"2026-08-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic stock dividend reinvestment.","comments":null}
+]
   },
   {
    "id": "house-20034668",
@@ -56,7 +60,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-31",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034668.pdf",
    "filedAs": {
@@ -65,7 +69,9 @@
     "last": "Case",
     "stateDistrict": "HI01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034668-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-05-14","notificationDate":"2026-05-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic stock dividend reinvestment","comments":null}
+]
   },
   {
    "id": "house-10074497",
@@ -94,7 +100,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf",
    "filedAs": {
@@ -103,7 +109,15 @@
     "last": "Case",
     "stateDistrict": "HI01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034221-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2024-05-16","notificationDate":"2024-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null},
+{"id":"house-20034221-2","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2024-08-15","notificationDate":"2024-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null},
+{"id":"house-20034221-3","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2024-11-14","notificationDate":"2024-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null},
+{"id":"house-20034221-4","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-02-13","notificationDate":"2025-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null},
+{"id":"house-20034221-5","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-05-15","notificationDate":"2025-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null},
+{"id":"house-20034221-6","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null},
+{"id":"house-20034221-7","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-11-13","notificationDate":"2025-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic dividend reinvestment.","comments":null}
+]
   },
   {
    "id": "house-20034176",
@@ -113,7 +127,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034176.pdf",
    "filedAs": {
@@ -122,7 +136,9 @@
     "last": "Case",
     "stateDistrict": "HI01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034176-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-02-12","notificationDate":"2026-03-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic stock dividend reinvestment.","comments":null}
+]
   },
   {
    "id": "house-20033691",
@@ -132,7 +148,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033691.pdf",
    "filedAs": {
@@ -141,7 +157,9 @@
     "last": "Case",
     "stateDistrict": "HI01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033691-1","sourceId":null,"owner":"spouse","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2025-12-01","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

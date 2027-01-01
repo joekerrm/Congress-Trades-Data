@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf",
    "filedAs": {
@@ -27,7 +27,20 @@
     "last": "Onder",
     "stateDistrict": "MO03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036908-1","sourceId":null,"owner":"self","assetName":"Ameriprise Financial, Inc. Common Stock","ticker":"AMP","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-2","sourceId":null,"owner":"self","assetName":"Comcast Corporation - Class A Common Stock","ticker":"CMCSA","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-3","sourceId":null,"owner":"self","assetName":"Duke Energy Corporation","ticker":"DUK","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-4","sourceId":null,"owner":"self","assetName":"GE HealthCare Technologies Inc.","ticker":"GEHCV","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-5","sourceId":null,"owner":"self","assetName":"HP Inc. Common Stock","ticker":"HPQ","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-6","sourceId":null,"owner":"self","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-7","sourceId":null,"owner":"self","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-8","sourceId":null,"owner":"self","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-9","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-10","sourceId":null,"owner":"self","assetName":"US Bancorp Del DEPOSITARY SH S G","ticker":"USB$N","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-11","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null},
+{"id":"house-20036908-12","sourceId":null,"owner":"self","assetName":"Walt Disney Company","ticker":"DIS","assetType":"ST","type":"sale","transactionDate":"2026-10-29","notificationDate":"2026-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Edward Jones Acct","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10081471",

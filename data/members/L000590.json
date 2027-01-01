@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034790.pdf",
    "filedAs": {
@@ -46,7 +46,10 @@
     "last": "Lee",
     "stateDistrict": "NV03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034790-1","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-01","notificationDate":"2026-06-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Investments IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034790-2","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2026-07-01","notificationDate":"2026-07-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Investments IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034552",
@@ -56,7 +59,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034552.pdf",
    "filedAs": {
@@ -65,7 +68,9 @@
     "last": "Lee",
     "stateDistrict": "NV03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034552-1","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-21","notificationDate":"2026-05-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Investments IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030822",
@@ -75,7 +80,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030822.pdf",
    "filedAs": {
@@ -84,7 +89,9 @@
     "last": "Lee",
     "stateDistrict": "NV03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030822-1","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"sale","transactionDate":"2025-07-23","notificationDate":"2025-07-23","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Investments Brokerage 249","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030558",
@@ -94,7 +101,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030558.pdf",
    "filedAs": {
@@ -103,7 +110,10 @@
     "last": "Lee",
     "stateDistrict": "NV03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030558-1","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-06-13","notificationDate":"2025-06-13","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Investments Brokerage 249","location":null,"description":null,"comments":null},
+{"id":"house-20030558-2","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-06-13","notificationDate":"2025-06-13","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Investments Brokerage 249","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029082",
@@ -113,7 +123,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029082.pdf",
    "filedAs": {
@@ -122,7 +132,19 @@
     "last": "Lee",
     "stateDistrict": "NV03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029082-1","sourceId":null,"owner":"self","assetName":"Carnival Corporation Common Stock","ticker":"CCL","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-2","sourceId":null,"owner":"self","assetName":"Century Casinos, Inc. - Common Stock","ticker":"CNTY","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-3","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-03-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investments Brokerage 249","location":null,"description":null,"comments":null},
+{"id":"house-20029082-4","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-28","notificationDate":"2025-03-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investments Brokerage 249","location":null,"description":null,"comments":null},
+{"id":"house-20029082-5","sourceId":null,"owner":"self","assetName":"Golden Entertainment, Inc. - Common Stock","ticker":"GDEN","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-6","sourceId":null,"owner":"self","assetName":"Marriott International - Class A Common Stock","ticker":"MAR","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-7","sourceId":null,"owner":"self","assetName":"MGM Resorts International Common Stock","ticker":"MGM","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-8","sourceId":null,"owner":"self","assetName":"Sony Group Corporation American Depositary Shares","ticker":"SONY","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-9","sourceId":null,"owner":"self","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-10","sourceId":null,"owner":"self","assetName":"Tennant Company Common Stock","ticker":"TNC","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null},
+{"id":"house-20029082-11","sourceId":null,"owner":"self","assetName":"Wynn Resorts, Limited - Common Stock","ticker":"WYNN","assetType":"ST","type":"sale","transactionDate":"2025-03-14","notificationDate":"2025-03-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Suzanne K Lee Trust > Fidelity Brokerage 402","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027805",
@@ -132,7 +154,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027805.pdf",
    "filedAs": {
@@ -141,7 +163,12 @@
     "last": "Lee",
     "stateDistrict": "NV03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027805-1","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-13","notificationDate":"2025-02-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investments Brokerage #1","location":null,"description":null,"comments":null},
+{"id":"house-20027805-2","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-21","notificationDate":"2025-02-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investments Brokerage #1","location":null,"description":null,"comments":null},
+{"id":"house-20027805-3","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-24","notificationDate":"2025-02-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investments Brokerage #1","location":null,"description":null,"comments":null},
+{"id":"house-20027805-4","sourceId":null,"owner":"self","assetName":"Full House Resorts, Inc. - Common Stock","ticker":"FLL","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-12","notificationDate":"2025-03-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investments Brokerage #1","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

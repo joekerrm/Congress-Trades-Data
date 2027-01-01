@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf",
    "filedAs": {
@@ -27,7 +27,11 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035821-1","sourceId":null,"owner":"spouse","assetName":"Sherwin-Williams Company","ticker":"SHW","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-09","notificationDate":"2026-11-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20035821-2","sourceId":null,"owner":"self","assetName":"US Treasury Note 3.5% DUE 1/31/30 (91282CGJ4)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-02","notificationDate":"2026-11-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null},
+{"id":"house-20035821-3","sourceId":null,"owner":"self","assetName":"US Treasury Note 4% DUE 7/31/29 (91282CLC3)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-02","notificationDate":"2026-11-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035648",
@@ -37,7 +41,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035648.pdf",
    "filedAs": {
@@ -46,7 +50,10 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035648-1","sourceId":null,"owner":"spouse","assetName":"AutoZone, Inc. Common Stock","ticker":"AZO","assetType":"ST","type":"sale","transactionDate":"2026-09-22","notificationDate":"2026-10-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20035648-2","sourceId":null,"owner":"spouse","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"sale","transactionDate":"2026-09-18","notificationDate":"2026-10-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035492",
@@ -56,7 +63,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035492.pdf",
    "filedAs": {
@@ -65,7 +72,11 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035492-1","sourceId":null,"owner":"spouse","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20035492-2","sourceId":null,"owner":"spouse","assetName":"Rollins, Inc. Common Stock","ticker":"ROL","assetType":"ST","type":"sale","transactionDate":"2026-08-12","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20035492-3","sourceId":null,"owner":"spouse","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035260",
@@ -75,7 +86,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035260.pdf",
    "filedAs": {
@@ -84,7 +95,11 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035260-1","sourceId":null,"owner":"spouse","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2026-07-14","notificationDate":"2026-08-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20035260-2","sourceId":null,"owner":"spouse","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2026-07-14","notificationDate":"2026-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20035260-3","sourceId":null,"owner":"spouse","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2026-07-14","notificationDate":"2026-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10074380",
@@ -113,7 +128,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034945.pdf",
    "filedAs": {
@@ -122,7 +137,9 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034945-1","sourceId":null,"owner":"spouse","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-06-10","notificationDate":"2026-07-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034740",
@@ -132,7 +149,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034740.pdf",
    "filedAs": {
@@ -141,7 +158,12 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034740-1","sourceId":null,"owner":"spouse","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2026-05-08","notificationDate":"2026-06-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20034740-2","sourceId":null,"owner":"spouse","assetName":"American Express Company Common Stock","ticker":"AXP","assetType":"ST","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-06-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20034740-3","sourceId":null,"owner":"spouse","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-06-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20034740-4","sourceId":null,"owner":"self","assetName":"US Treasury Note 4% DUE 5/31/30 (91282CNG2)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-19","notificationDate":"2026-06-08","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034473",
@@ -151,7 +173,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034473.pdf",
    "filedAs": {
@@ -160,7 +182,15 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034473-1","sourceId":null,"owner":"spouse","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2026-04-16","notificationDate":"2026-05-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034473-2","sourceId":null,"owner":"spouse","assetName":"Ameriprise Financial, Inc. Common Stock","ticker":"AMP","assetType":"ST","type":"sale","transactionDate":"2026-04-15","notificationDate":"2026-05-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034473-3","sourceId":null,"owner":"spouse","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-04-16","notificationDate":"2026-05-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034473-4","sourceId":null,"owner":"spouse","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-04-16","notificationDate":"2026-05-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034473-5","sourceId":null,"owner":"spouse","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"sale","transactionDate":"2026-04-16","notificationDate":"2026-05-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034473-6","sourceId":null,"owner":"spouse","assetName":"US Treasury Note 3.75% DUE 12/31/28 (91282CJR3))","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-16","notificationDate":"2026-05-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034473-7","sourceId":null,"owner":"spouse","assetName":"US Treasury Note 4/375% DUE 12/15/26 (91282CJP7)","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-16","notificationDate":"2026-05-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034315",
@@ -170,7 +200,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034315.pdf",
    "filedAs": {
@@ -179,7 +209,9 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034315-1","sourceId":null,"owner":"self","assetName":"US Treasury Note 3.5% DUE 1/31/30 (91282CGJ4)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-03-24","notificationDate":"2026-04-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034133",
@@ -189,7 +221,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034133.pdf",
    "filedAs": {
@@ -198,7 +230,13 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034133-1","sourceId":null,"owner":"spouse","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-02-19","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20034133-2","sourceId":null,"owner":"spouse","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-02-18","notificationDate":"2026-03-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20034133-3","sourceId":null,"owner":"spouse","assetName":"Kinder Morgan, Inc. Common Stock","ticker":"KMI","assetType":"ST","type":"purchase","transactionDate":"2026-02-19","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20034133-4","sourceId":null,"owner":"spouse","assetName":"Taiwan Semiconductor Manufacturing Company Ltd.","ticker":"TSM","assetType":"ST","type":"purchase","transactionDate":"2026-02-19","notificationDate":"2026-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20034133-5","sourceId":null,"owner":"self","assetName":"US Treasury Note 4% DUE 7/31/29 (91282CLC3)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-18","notificationDate":"2026-03-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033945",
@@ -208,7 +246,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033945.pdf",
    "filedAs": {
@@ -217,7 +255,12 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033945-1","sourceId":null,"owner":"spouse","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"sale","transactionDate":"2026-01-14","notificationDate":"2026-02-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20033945-2","sourceId":null,"owner":"spouse","assetName":"Paychex, Inc. - Common Stock","ticker":"PAYX","assetType":"ST","type":"sale","transactionDate":"2026-01-14","notificationDate":"2026-02-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20033945-3","sourceId":null,"owner":"spouse","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"purchase","transactionDate":"2026-01-14","notificationDate":"2026-02-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20033945-4","sourceId":null,"owner":"self","assetName":"US Treasury Note 3.5% DUE 01/31/28 (91282CGH8)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-26","notificationDate":"2026-02-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033751",
@@ -227,7 +270,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033751.pdf",
    "filedAs": {
@@ -236,7 +279,10 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033751-1","sourceId":null,"owner":"spouse","assetName":"Ferguson Enterprises Inc. Common Stock","ticker":"FERG","assetType":"ST","type":"purchase","transactionDate":"2025-12-12","notificationDate":"2026-01-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20033751-2","sourceId":null,"owner":"spouse","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"sale","transactionDate":"2025-12-12","notificationDate":"2026-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033589",
@@ -246,7 +292,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033589.pdf",
    "filedAs": {
@@ -255,7 +301,9 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033589-1","sourceId":null,"owner":"self","assetName":"US TREASUR NOTE 3.75% DUE 08/15/27 (91282CLG4)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-14","notificationDate":"2025-12-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033415",
@@ -265,7 +313,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033415.pdf",
    "filedAs": {
@@ -274,7 +322,10 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033415-1","sourceId":null,"owner":"spouse","assetName":"Church & Dwight Company, Inc. Common Stock","ticker":"CHD","assetType":"ST","type":"sale","transactionDate":"2025-10-10","notificationDate":"2025-11-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20033415-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill 91282CLP4 3.5% Due 9/30/26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-11-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032204",
@@ -284,7 +335,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032204.pdf",
    "filedAs": {
@@ -293,7 +344,9 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032204-1","sourceId":null,"owner":"spouse","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2025-09-12","notificationDate":"2025-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032052",
@@ -303,7 +356,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032052.pdf",
    "filedAs": {
@@ -312,7 +365,11 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032052-1","sourceId":null,"owner":"spouse","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2025-08-19","notificationDate":"2025-09-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null},
+{"id":"house-20032052-2","sourceId":null,"owner":"spouse","assetName":"Atmos Energy Corporation Common Stock","ticker":"ATO","assetType":"ST","type":"purchase","transactionDate":"2025-08-19","notificationDate":"2025-09-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20032052-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill 91282CHB0 DUE 5/15/26 3.625%","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-19","notificationDate":"2025-09-08","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030850",
@@ -322,7 +379,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030850.pdf",
    "filedAs": {
@@ -331,7 +388,11 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030850-1","sourceId":null,"owner":"spouse","assetName":"Charles Schwab Corporation","ticker":"SCHW","assetType":"ST","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-08-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20030850-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill 912797PD3","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-08-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null},
+{"id":"house-20030850-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill 912797PV3","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-08-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030608",
@@ -341,7 +402,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030608.pdf",
    "filedAs": {
@@ -350,7 +411,9 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030608-1","sourceId":null,"owner":"spouse","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"purchase","transactionDate":"2025-06-20","notificationDate":"2025-07-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030502",
@@ -360,7 +423,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030502.pdf",
    "filedAs": {
@@ -369,7 +432,11 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030502-1","sourceId":null,"owner":"spouse","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-05-16","notificationDate":"2025-06-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20030502-2","sourceId":null,"owner":"spouse","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"sale","transactionDate":"2025-05-16","notificationDate":"2025-06-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20030502-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill 912797MS3 DUE 10/02/25","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-16","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030316",
@@ -379,7 +446,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030316.pdf",
    "filedAs": {
@@ -388,7 +455,12 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030316-1","sourceId":null,"owner":"spouse","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"sale","transactionDate":"2025-04-11","notificationDate":"2025-05-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc.","location":null,"description":null,"comments":null},
+{"id":"house-20030316-2","sourceId":null,"owner":"spouse","assetName":"US Treasury Bill - Due 12/31/2025 4.25% - 91282CJS1","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-04-15","notificationDate":"2025-05-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > R.W. ALLEN, LLC > LIFE INSURANCE TRUST","location":null,"description":null,"comments":null},
+{"id":"house-20030316-3","sourceId":null,"owner":"spouse","assetName":"US Treasury Bill - Due 3/15/2027 4.25% - 91282CKE0","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-04-15","notificationDate":"2025-05-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > R.W. ALLEN, LLC > LIFE INSURANCE TRUST","location":null,"description":null,"comments":null},
+{"id":"house-20030316-4","sourceId":null,"owner":"spouse","assetName":"US Treasury Bill - Due 5/15/26 3.625% - 91282CHB0","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-04-15","notificationDate":"2025-05-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"R.W. Allen & Associates, Inc. > R.W. ALLEN, LLC > LIFE INSURANCE TRUST","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027927",
@@ -398,7 +470,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027927.pdf",
    "filedAs": {
@@ -407,7 +479,9 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027927-1","sourceId":null,"owner":"spouse","assetName":"US Treasury Bill - Due 12/15/26 4.375% - 91282CJP7","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-26","notificationDate":"2025-03-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"LIVTR","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026727",
@@ -417,7 +491,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026727.pdf",
    "filedAs": {
@@ -426,7 +500,13 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026727-1","sourceId":null,"owner":"spouse","assetName":"AutoZone, Inc. Common Stock","ticker":"AZO","assetType":"ST","type":"purchase","transactionDate":"2025-01-17","notificationDate":"2025-02-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20026727-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill 912797JR9","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-01-08","notificationDate":"2025-02-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"SCH1","location":null,"description":null,"comments":null},
+{"id":"house-20026727-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill 912797JR9","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-01-08","notificationDate":"2025-02-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"SCH1","location":null,"description":null,"comments":null},
+{"id":"house-20026727-4","sourceId":null,"owner":"self","assetName":"US Treasury Bill 91282CHB0","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-01-27","notificationDate":"2025-02-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null},
+{"id":"house-20026727-5","sourceId":null,"owner":"self","assetName":"US Treasury Bill 91282CKE0","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-01-27","notificationDate":"2025-02-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026537",
@@ -436,7 +516,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026537.pdf",
    "filedAs": {
@@ -445,7 +525,12 @@
     "last": "Allen",
     "stateDistrict": "GA12"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026537-1","sourceId":null,"owner":"spouse","assetName":"Rollins, Inc. Common Stock","ticker":"ROL","assetType":"ST","type":"purchase","transactionDate":"2024-12-12","notificationDate":"2025-01-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20026537-2","sourceId":null,"owner":"spouse","assetName":"US TREASU NOTE 4.375% DUE 12/15/26 (91282CJP7)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-03","notificationDate":"2025-01-08","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"R.W. Allen & Associates, Inc. > RWA&A - Securities","location":null,"description":null,"comments":null},
+{"id":"house-20026537-3","sourceId":null,"owner":"self","assetName":"US TREASURY BILL DUE 03/20/25 (912797KJ5)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-03","notificationDate":"2024-01-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null},
+{"id":"house-20026537-4","sourceId":null,"owner":"self","assetName":"US TREASURY NOTE 4.25% DUE 12/31/25 (91282CJS1)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-03","notificationDate":"2024-01-08","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH1","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

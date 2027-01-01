@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035244.pdf",
    "filedAs": {
@@ -27,7 +27,15 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035244-1","sourceId":null,"owner":"spouse","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20035244-2","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20035244-3","sourceId":null,"owner":"spouse","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust 8","location":null,"description":null,"comments":null},
+{"id":"house-20035244-4","sourceId":null,"owner":"spouse","assetName":"Mobility Global Inc. Common Stock","ticker":"MBGL","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 8","location":null,"description":"Asset acquired through a S&P Global (SPGI) spinoff.","comments":null},
+{"id":"house-20035244-5","sourceId":null,"owner":"spouse","assetName":"Mobility Global Inc. Common Stock","ticker":"MBGL","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":"Asset acquired through a S&P Global (SPGI) spinoff.","comments":null},
+{"id":"house-20035244-6","sourceId":null,"owner":"self","assetName":"Mobility Global Inc. Common Stock","ticker":"MBGL","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":"Asset acquired through a S&P Global (SPGI) spinoff.","comments":null},
+{"id":"house-20035244-7","sourceId":null,"owner":"spouse","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"sale","transactionDate":"2026-08-11","notificationDate":"2026-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075173",
@@ -56,7 +64,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034972.pdf",
    "filedAs": {
@@ -65,7 +73,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034972-1","sourceId":null,"owner":"spouse","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONAV","assetType":"ST","type":"exchange","transactionDate":"2026-06-29","notificationDate":"2026-07-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":"Asset acquired when certain Honeywell International Inc. (HON) shares were exchanged for Honeywell Aerospace Inc. (HONAV) shares due to a spinoff.","comments":null}
+]
   },
   {
    "id": "house-20034806",
@@ -75,7 +85,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034806.pdf",
    "filedAs": {
@@ -84,7 +94,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034806-1","sourceId":null,"owner":"joint","assetName":"Andersen Corporation","ticker":null,"assetType":"OL","type":"partial_sale","transactionDate":"2026-06-19","notificationDate":"2026-06-22","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":"Bayport, MN, US","description":"Window manufacturer","comments":null}
+]
   },
   {
    "id": "house-20034520",
@@ -94,7 +106,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034520.pdf",
    "filedAs": {
@@ -103,7 +115,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034520-1","sourceId":null,"owner":"joint","assetName":"StarCloud","ticker":null,"assetType":"OI","type":"sale","transactionDate":"2026-05-04","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Data Centers, Redmond, WA","comments":null}
+]
   },
   {
    "id": "house-20034300",
@@ -113,7 +127,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034300.pdf",
    "filedAs": {
@@ -122,7 +136,15 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034300-1","sourceId":null,"owner":"joint","assetName":"Artistry in Motion, LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Live events special effects, Northridge, CA","comments":null},
+{"id":"house-20034300-2","sourceId":null,"owner":"joint","assetName":"Cavall","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-04-14","notificationDate":"2026-04-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Sports Software, London, UK","comments":null},
+{"id":"house-20034300-3","sourceId":null,"owner":"joint","assetName":"Hermeus Corp","ticker":null,"assetType":"OI","type":"sale","transactionDate":"2026-05-04","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"High speed aircraft manufacturer, Atlanta, GA","comments":null},
+{"id":"house-20034300-4","sourceId":null,"owner":"joint","assetName":"Pelvital USA, Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-04-17","notificationDate":"2026-04-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Medical devices, Minneapolis, MN","comments":null},
+{"id":"house-20034300-5","sourceId":null,"owner":"joint","assetName":"Saronic Technologies","ticker":null,"assetType":"OI","type":"sale","transactionDate":"2026-05-04","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Autonomous maritime vessels, Austin, TX","comments":null},
+{"id":"house-20034300-6","sourceId":null,"owner":"joint","assetName":"Star Catcher Industries, Inc.","ticker":null,"assetType":"OI","type":"sale","transactionDate":"2026-05-04","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Energy infrastructure in space, Jacksonville, FL","comments":null},
+{"id":"house-20034300-7","sourceId":null,"owner":"joint","assetName":"Star Catcher Industries, Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-04-06","notificationDate":"2026-04-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Energy infrastructure in space, Jacksonville, FL","comments":null}
+]
   },
   {
    "id": "house-20034213",
@@ -132,7 +154,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034213.pdf",
    "filedAs": {
@@ -141,7 +163,18 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034213-1","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2025-01-20","notificationDate":"2026-03-19","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-2","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2025-03-15","notificationDate":"2026-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-3","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2025-06-15","notificationDate":"2026-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-4","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2025-09-15","notificationDate":"2026-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-5","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2025-10-15","notificationDate":"2026-03-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-6","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2026-01-20","notificationDate":"2026-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-7","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2026-03-15","notificationDate":"2026-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer, Bayport, WI","comments":null},
+{"id":"house-20034213-8","sourceId":null,"owner":"self","assetName":"Cavall","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-12-22","notificationDate":"2025-12-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Sports Software, London, UK","comments":null},
+{"id":"house-20034213-9","sourceId":null,"owner":"self","assetName":"FluxAI","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-12-22","notificationDate":"2025-12-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"AI Hardware Engineer, San Francisco, CA","comments":null},
+{"id":"house-20034213-10","sourceId":null,"owner":"self","assetName":"StarCloud","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-03-15","notificationDate":"2026-03-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Data Centers, Redmond, WA","comments":null}
+]
   },
   {
    "id": "house-20034156",
@@ -151,7 +184,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034156.pdf",
    "filedAs": {
@@ -160,7 +193,14 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034156-1","sourceId":null,"owner":"self","assetName":"Arthur J. Gallagher & Co. Common Stock","ticker":"AJG","assetType":"ST","type":"sale","transactionDate":"2026-03-08","notificationDate":"2026-03-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20034156-2","sourceId":null,"owner":"self","assetName":"Arthur J. Gallagher & Co. Common Stock","ticker":"AJG","assetType":"ST","type":"sale","transactionDate":"2026-03-08","notificationDate":"2026-03-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20034156-3","sourceId":null,"owner":"self","assetName":"Arthur J. Gallagher & Co. Common Stock","ticker":"AJG","assetType":"ST","type":"sale","transactionDate":"2026-03-08","notificationDate":"2026-03-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 8","location":null,"description":null,"comments":null},
+{"id":"house-20034156-4","sourceId":null,"owner":"self","assetName":"Saronic Technologies","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-03-09","notificationDate":"2026-03-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Autonomous maritime vessels; Austin, TX","comments":null},
+{"id":"house-20034156-5","sourceId":null,"owner":"self","assetName":"The Magnum Ice Cream Company N.V. Ordinary Shares","ticker":"MICC","assetType":"ST","type":"sale","transactionDate":"2026-03-08","notificationDate":"2026-03-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20034156-6","sourceId":null,"owner":"self","assetName":"The Magnum Ice Cream Company N.V. Ordinary Shares","ticker":"MICC","assetType":"ST","type":"sale","transactionDate":"2026-03-08","notificationDate":"2026-03-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 8","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034123",
@@ -170,7 +210,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034123.pdf",
    "filedAs": {
@@ -179,7 +219,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034123-1","sourceId":null,"owner":"self","assetName":"Hermeus Corp","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-03-02","notificationDate":"2026-03-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"High speed aircraft manufacturer, Atlanta, GA","comments":null}
+]
   },
   {
    "id": "house-20034102",
@@ -189,7 +231,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034102.pdf",
    "filedAs": {
@@ -198,7 +240,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034102-1","sourceId":null,"owner":"self","assetName":"Arcade AI. Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-03-02","notificationDate":"2026-03-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"San Francisco, CA","comments":null}
+]
   },
   {
    "id": "house-20034082",
@@ -208,7 +252,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034082.pdf",
    "filedAs": {
@@ -217,7 +261,10 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034082-1","sourceId":null,"owner":"self","assetName":"Axiom Quant Inc. (dba Axiom Math)","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-02-11","notificationDate":"2026-02-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"San Francisco, CA","comments":null},
+{"id":"house-20034082-2","sourceId":null,"owner":"self","assetName":"HM Companies LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-02-11","notificationDate":"2026-02-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Boca Raton, FL","comments":null}
+]
   },
   {
    "id": "house-20034056",
@@ -227,7 +274,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034056.pdf",
    "filedAs": {
@@ -236,7 +283,10 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034056-1","sourceId":null,"owner":"self","assetName":"Project Stardust","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-02-11","notificationDate":"2026-02-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Fetal Monitoring Medical Equipment Manufacturing; Palo Alto, CA","comments":null},
+{"id":"house-20034056-2","sourceId":null,"owner":"self","assetName":"Rhoda AI","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-02-20","notificationDate":"2026-02-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Robotics; San Jose, CA","comments":null}
+]
   },
   {
    "id": "house-20033989",
@@ -246,7 +296,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033989.pdf",
    "filedAs": {
@@ -255,7 +305,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033989-1","sourceId":null,"owner":"self","assetName":"Advanced Machine Intelligence (AMI) Labs","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"World Model AI, Paris, France","comments":null}
+]
   },
   {
    "id": "house-20033928",
@@ -265,7 +317,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033928.pdf",
    "filedAs": {
@@ -274,7 +326,13 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033928-1","sourceId":null,"owner":"self","assetName":"Aalo Atomics","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Nuclear Power, Austin, TX","comments":null},
+{"id":"house-20033928-2","sourceId":null,"owner":"self","assetName":"CogniChip, Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"AI Chip Design, Redwood City, CA","comments":null},
+{"id":"house-20033928-3","sourceId":null,"owner":"self","assetName":"Modak Communities Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Financial Technology, Menlo Park, CA","comments":null},
+{"id":"house-20033928-4","sourceId":null,"owner":"self","assetName":"Sygaldry Technologies, Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-01-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Computer Servers, Santa Monica, CA","comments":null},
+{"id":"house-20033928-5","sourceId":null,"owner":"self","assetName":"Varda Space Industries, Inc.","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-01-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Microgravity Manufacturing, El Segundo, CA","comments":null}
+]
   },
   {
    "id": "house-20033830",
@@ -284,7 +342,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033830.pdf",
    "filedAs": {
@@ -293,7 +351,12 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033830-1","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC S/ADR","ticker":"ASHGY","assetType":"ST","type":"exchange","transactionDate":"2025-12-10","notificationDate":"2026-01-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":"Mandatory Exchange 1:1 ASHTEAD GROUP PLC ADR for ASHTEAD GROUP PLC-UNSPON ADR","comments":null},
+{"id":"house-20033830-2","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC S/ADR","ticker":"ASHGY","assetType":"ST","type":"exchange","transactionDate":"2025-12-10","notificationDate":"2026-01-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":"Mandatory Exchange 1:1 ASHTEAD GROUP PLC ADR for ASHTEAD GROUP PLC-UNSPON ADR","comments":null},
+{"id":"house-20033830-3","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC S/ADR","ticker":"ASHGY","assetType":"ST","type":"exchange","transactionDate":"2025-12-10","notificationDate":"2026-01-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 3","location":null,"description":"Mandatory Exchange 1:1 ASHTEAD GROUP PLC ADR for ASHTEAD GROUP PLC-UNSPON ADR","comments":null},
+{"id":"house-20033830-4","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC S/ADR","ticker":"ASHGY","assetType":"ST","type":"exchange","transactionDate":"2025-12-10","notificationDate":"2026-01-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 4","location":null,"description":"Mandatory Exchange 1:1 ASHTEAD GROUP PLC ADR for ASHTEAD GROUP PLC-UNSPON ADR","comments":null}
+]
   },
   {
    "id": "house-20033651",
@@ -303,7 +366,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033651.pdf",
    "filedAs": {
@@ -312,7 +375,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033651-1","sourceId":null,"owner":"self","assetName":"Benable","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Social commerce company, Richmond, VA","comments":null}
+]
   },
   {
    "id": "house-20033425",
@@ -322,7 +387,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033425.pdf",
    "filedAs": {
@@ -331,7 +396,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033425-1","sourceId":null,"owner":"self","assetName":"Lazurite Holdings LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Medical devices","comments":null}
+]
   },
   {
    "id": "house-20032061",
@@ -341,7 +408,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032061.pdf",
    "filedAs": {
@@ -350,7 +417,19 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032061-1","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20032061-2","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20032061-3","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20032061-4","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null},
+{"id":"house-20032061-5","sourceId":null,"owner":"self","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20032061-6","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20032061-7","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20032061-8","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20032061-9","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20032061-10","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null},
+{"id":"house-20032061-11","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2025-08-19","notificationDate":"2025-08-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030893",
@@ -360,7 +439,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030893.pdf",
    "filedAs": {
@@ -369,7 +448,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030893-1","sourceId":null,"owner":"self","assetName":"Tree Care Partners","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-08-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Tree Care Services","comments":null}
+]
   },
   {
    "id": "house-20030802",
@@ -379,7 +460,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030802.pdf",
    "filedAs": {
@@ -388,7 +469,10 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030802-1","sourceId":null,"owner":"self","assetName":"Kwikbit Inc","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-07-25","notificationDate":"2025-07-25","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Communications technology and service","comments":null},
+{"id":"house-20030802-2","sourceId":null,"owner":"self","assetName":"MM Fox LP","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-07-25","notificationDate":"2025-07-25","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"B2B software","comments":null}
+]
   },
   {
    "id": "house-20030475",
@@ -398,7 +482,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030475.pdf",
    "filedAs": {
@@ -407,7 +491,27 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030475-1","sourceId":"2000137338","owner":"self","assetName":"CHASKA MN ELEC REVENUE REF - SER A DTD 10/01/15","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"deleted","account":"Trust 2","location":null,"description":"Interest","comments":null},
+{"id":"house-20030475-2","sourceId":null,"owner":"self","assetName":"Houlihan Lokey, Inc. Class A Common Stock","ticker":"HLI","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20030475-3","sourceId":"2000137339","owner":"self","assetName":"MINNESOTA ST MUNI PWR AGY ELEC DTD 08/25/16","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"deleted","account":"Trust 2","location":null,"description":"Interest","comments":null},
+{"id":"house-20030475-4","sourceId":null,"owner":"self","assetName":"Nike, Inc. Common Stock","ticker":"NKE","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20030475-5","sourceId":null,"owner":"self","assetName":"Nike, Inc. Common Stock","ticker":"NKE","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null},
+{"id":"house-20030475-6","sourceId":null,"owner":"self","assetName":"ResMed Inc. Common Stock","ticker":"RMD","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null},
+{"id":"house-20030475-7","sourceId":null,"owner":"self","assetName":"ResMed Inc. Common Stock","ticker":"RMD","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20030475-8","sourceId":null,"owner":"self","assetName":"ResMed Inc. Common Stock","ticker":"RMD","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20030475-9","sourceId":null,"owner":"self","assetName":"ResMed Inc. Common Stock","ticker":"RMD","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20030475-10","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20030475-11","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20030475-12","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20030475-13","sourceId":null,"owner":"self","assetName":"WEX Inc. common stock","ticker":"WEX","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null},
+{"id":"house-20030475-14","sourceId":null,"owner":"self","assetName":"WEX Inc. common stock","ticker":"WEX","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20030475-15","sourceId":null,"owner":"self","assetName":"WEX Inc. common stock","ticker":"WEX","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20030475-16","sourceId":null,"owner":"self","assetName":"Zebra Technologies Corporation - Class A Common Stock","ticker":"ZBRA","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20030475-17","sourceId":null,"owner":"self","assetName":"Zebra Technologies Corporation - Class A Common Stock","ticker":"ZBRA","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20030475-18","sourceId":null,"owner":"self","assetName":"Zebra Technologies Corporation - Class A Common Stock","ticker":"ZBRA","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20030475-19","sourceId":null,"owner":"self","assetName":"Zebra Technologies Corporation - Class A Common Stock","ticker":"ZBRA","assetType":"ST","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030448",
@@ -417,7 +521,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030448.pdf",
    "filedAs": {
@@ -426,7 +530,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030448-1","sourceId":null,"owner":"self","assetName":"Aero Engineering Holdings LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Aviation parts manufacturer","comments":null}
+]
   },
   {
    "id": "house-20030313",
@@ -436,7 +542,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030313.pdf",
    "filedAs": {
@@ -445,7 +551,19 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030313-1","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC UNSP/ADR","ticker":"ASHTY","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-10","notificationDate":"2025-05-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20030313-2","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC UNSP/ADR","ticker":"ASHTY","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-10","notificationDate":"2025-05-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20030313-3","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC UNSP/ADR","ticker":"ASHTY","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-10","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 3","location":null,"description":null,"comments":null},
+{"id":"house-20030313-4","sourceId":null,"owner":"self","assetName":"ASHTED GRP PLC UNSP/ADR","ticker":"ASHTY","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-10","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 4","location":null,"description":null,"comments":null},
+{"id":"house-20030313-5","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-04-11","notificationDate":"2025-05-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20030313-6","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-04-11","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20030313-7","sourceId":null,"owner":"self","assetName":"CHASKA MN ELEC REVENUE REF - SER A DTD 10/01/15","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":"Interest","comments":null},
+{"id":"house-20030313-8","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-04-11","notificationDate":"2025-05-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20030313-9","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-04-11","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20030313-10","sourceId":null,"owner":"self","assetName":"MINNESOTA ST MUNI PWR AGY ELEC DTD 08/25/16","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":"Interest","comments":null},
+{"id":"house-20030313-11","sourceId":null,"owner":"self","assetName":"ResMed Inc. Common Stock","ticker":"RMD","assetType":"ST","type":"sale","transactionDate":"2025-04-28","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030267",
@@ -455,7 +573,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030267.pdf",
    "filedAs": {
@@ -464,7 +582,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030267-1","sourceId":null,"owner":"self","assetName":"SMX Industrial Solutions","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Advanced Fabrication & Welding Solutions Company","comments":null}
+]
   },
   {
    "id": "house-20029121",
@@ -474,7 +594,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029121.pdf",
    "filedAs": {
@@ -483,7 +603,26 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029121-1","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-03-21","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20029121-2","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-03-21","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20029121-3","sourceId":null,"owner":"self","assetName":"CACI International, Inc. Class A Common Stock","ticker":"CACI","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20029121-4","sourceId":null,"owner":"self","assetName":"CACI International, Inc. Class A Common Stock","ticker":"CACI","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20029121-5","sourceId":null,"owner":"self","assetName":"CACI International, Inc. Class A Common Stock","ticker":"CACI","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20029121-6","sourceId":null,"owner":"self","assetName":"D.R. Horton, Inc. Common Stock","ticker":"DHI","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20029121-7","sourceId":null,"owner":"self","assetName":"D.R. Horton, Inc. Common Stock","ticker":"DHI","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20029121-8","sourceId":null,"owner":"self","assetName":"Diageo plc Common Stock","ticker":"DEO","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20029121-9","sourceId":null,"owner":"self","assetName":"Diageo plc Common Stock","ticker":"DEO","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20029121-10","sourceId":null,"owner":"self","assetName":"Diageo plc Common Stock","ticker":"DEO","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20029121-11","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20029121-12","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20029121-13","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20029121-14","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-04-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20029121-15","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 1","location":null,"description":null,"comments":null},
+{"id":"house-20029121-16","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 2","location":null,"description":null,"comments":null},
+{"id":"house-20029121-17","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-20","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null},
+{"id":"house-20029121-18","sourceId":null,"owner":"self","assetName":"US Treasury Note DTD 02/28/26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029067",
@@ -493,7 +632,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029067.pdf",
    "filedAs": {
@@ -502,7 +641,12 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029067-1","sourceId":null,"owner":"self","assetName":"Monomyth Anonvion LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Advanced Materials Technology Company","comments":null},
+{"id":"house-20029067-2","sourceId":null,"owner":"self","assetName":"Target Corporation Common Stock","ticker":"TGT","assetType":"ST","type":"sale","transactionDate":"2025-03-21","notificationDate":"2025-03-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Retirement Account 1","location":null,"description":null,"comments":null},
+{"id":"house-20029067-3","sourceId":null,"owner":"self","assetName":"Target Corporation Common Stock","ticker":"TGT","assetType":"ST","type":"sale","transactionDate":"2025-03-21","notificationDate":"2025-03-21","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Brokerage Account 1","location":null,"description":null,"comments":null},
+{"id":"house-20029067-4","sourceId":null,"owner":"self","assetName":"Target Corporation Common Stock","ticker":"TGT","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-03-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Brokerage Account 1","location":null,"description":"Dividend Received","comments":null}
+]
   },
   {
    "id": "house-20027951",
@@ -512,7 +656,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027951.pdf",
    "filedAs": {
@@ -521,7 +665,9 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027951-1","sourceId":null,"owner":"self","assetName":"US Treasury Note DTD 02/28/23","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-02-28","notificationDate":"2025-03-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Trust 5","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027907",
@@ -531,7 +677,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027907.pdf",
    "filedAs": {
@@ -540,7 +686,10 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027907-1","sourceId":null,"owner":"self","assetName":"Intek Plastics LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-02-20","notificationDate":"2025-02-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Plastics","comments":null},
+{"id":"house-20027907-2","sourceId":null,"owner":"self","assetName":"Rise & Puff Inc","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-02-18","notificationDate":"2025-02-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Food Manufacturing","comments":null}
+]
   },
   {
    "id": "house-20026695",
@@ -550,7 +699,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026695.pdf",
    "filedAs": {
@@ -559,7 +708,13 @@
     "last": "Morrison",
     "stateDistrict": "MN03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026695-1","sourceId":null,"owner":"self","assetName":"Aero Engineering Holdings LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-01-27","notificationDate":"2025-01-27","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Aviation parts manufacturer","comments":null},
+{"id":"house-20026695-2","sourceId":null,"owner":"self","assetName":"Andersen Corporation","ticker":null,"assetType":"OI","type":"partial_sale","transactionDate":"2025-01-24","notificationDate":"2025-01-25","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Investment Fund 1","location":null,"description":"Window Manufacturer","comments":null},
+{"id":"house-20026695-3","sourceId":null,"owner":"self","assetName":"Pathfinder 360 v.2","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-01-10","notificationDate":"2025-01-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":null,"comments":null},
+{"id":"house-20026695-4","sourceId":null,"owner":"self","assetName":"Pathfinder 360 v.2","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-01-10","notificationDate":"2025-01-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":null,"comments":null},
+{"id":"house-20026695-5","sourceId":null,"owner":"self","assetName":"Urban SKY","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-01-06","notificationDate":"2025-01-25","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Investment Fund 1","location":null,"description":"Stratospheric Flight Technology","comments":null}
+]
   }
  ]
 }

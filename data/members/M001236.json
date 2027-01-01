@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035291.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035291-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2026-08-14","notificationDate":"2026-08-14","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034952",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034952.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034952-1","sourceId":null,"owner":"self","assetName":"DoorDash, Inc. - Common Stock","ticker":"DASH","assetType":"ST","type":"sale","transactionDate":"2026-06-09","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034721",
@@ -56,7 +60,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034721.pdf",
    "filedAs": {
@@ -65,7 +69,10 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034721-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2026-05-21","notificationDate":"2026-05-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034721-2","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-06-04","notificationDate":"2026-06-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034587",
@@ -75,7 +82,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034587.pdf",
    "filedAs": {
@@ -84,7 +91,11 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034587-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-05-18","notificationDate":"2026-05-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034587-2","sourceId":null,"owner":"self","assetName":"Intercontinental Hotels Group American Depositary Shares","ticker":"IHG","assetType":"ST","type":"purchase","transactionDate":"2026-05-07","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034587-3","sourceId":null,"owner":"self","assetName":"ROLLS ROYCE HLDGS S/ADR","ticker":"RYCEY","assetType":"ST","type":"purchase","transactionDate":"2026-05-07","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075481",
@@ -113,7 +124,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034424.pdf",
    "filedAs": {
@@ -122,7 +133,12 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034424-1","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"sale","transactionDate":"2026-04-01","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034424-2","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034424-3","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"sale","transactionDate":"2026-03-26","notificationDate":"2026-04-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034424-4","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"sale","transactionDate":"2026-03-24","notificationDate":"2026-04-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034217",
@@ -132,7 +148,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034217.pdf",
    "filedAs": {
@@ -141,7 +157,17 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034217-1","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"purchase","transactionDate":"2026-03-23","notificationDate":"2026-03-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-2","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-3","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-17","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-4","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"purchase","transactionDate":"2026-03-18","notificationDate":"2026-03-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-5","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-03-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-6","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"purchase","transactionDate":"2026-03-20","notificationDate":"2026-03-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-7","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-8","sourceId":null,"owner":"self","assetName":"The Simply Good Foods Company - Common Stock","ticker":"SMPL","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-03-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034217-9","sourceId":null,"owner":"self","assetName":"The Simply Good Foods Company - Common Stock","ticker":"SMPL","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034034",
@@ -151,7 +177,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034034.pdf",
    "filedAs": {
@@ -160,7 +186,16 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034034-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2026-01-30","notificationDate":"2026-01-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-2","sourceId":null,"owner":"self","assetName":"Coinbase Global, Inc. - 3Class A Common Stock","ticker":"COIN","assetType":"ST","type":"sale","transactionDate":"2026-02-18","notificationDate":"2026-02-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-3","sourceId":null,"owner":"self","assetName":"Genprex, Inc. - Common Stock","ticker":"GNPX","assetType":"ST","type":"purchase","transactionDate":"2026-02-05","notificationDate":"2026-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-4","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2026-01-23","notificationDate":"2026-01-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-5","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"purchase","transactionDate":"2026-02-12","notificationDate":"2026-02-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-6","sourceId":null,"owner":"self","assetName":"The Simply Good Foods Company - Common Stock","ticker":"SMPL","assetType":"ST","type":"purchase","transactionDate":"2026-02-11","notificationDate":"2026-02-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-7","sourceId":null,"owner":"self","assetName":"The Simply Good Foods Company - Common Stock","ticker":"SMPL","assetType":"ST","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034034-8","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2026-01-30","notificationDate":"2026-01-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033856",
@@ -170,7 +205,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033856.pdf",
    "filedAs": {
@@ -179,7 +214,12 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033856-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"purchase","transactionDate":"2026-01-09","notificationDate":"2026-01-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033856-2","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"sale","transactionDate":"2026-01-05","notificationDate":"2026-01-22","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033856-3","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-12-31","notificationDate":"2026-01-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033856-4","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"sale","transactionDate":"2026-01-05","notificationDate":"2026-01-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033746",
@@ -189,7 +229,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033746.pdf",
    "filedAs": {
@@ -198,7 +238,11 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033746-1","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"purchase","transactionDate":"2025-12-31","notificationDate":"2026-01-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033746-2","sourceId":null,"owner":"self","assetName":"Genprex, Inc. - Common Stock","ticker":"GNPX","assetType":"ST","type":"purchase","transactionDate":"2025-12-18","notificationDate":"2026-01-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033746-3","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-12-18","notificationDate":"2026-01-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033670",
@@ -208,7 +252,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033670.pdf",
    "filedAs": {
@@ -217,7 +261,14 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033670-1","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"purchase","transactionDate":"2025-12-09","notificationDate":"2025-12-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033670-2","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"purchase","transactionDate":"2025-12-16","notificationDate":"2025-12-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033670-3","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"sale","transactionDate":"2025-12-10","notificationDate":"2025-12-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033670-4","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-12-09","notificationDate":"2025-12-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033670-5","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"sale","transactionDate":"2025-12-03","notificationDate":"2025-12-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033670-6","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"purchase","transactionDate":"2025-12-10","notificationDate":"2025-12-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033564",
@@ -227,7 +278,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033564.pdf",
    "filedAs": {
@@ -236,7 +287,22 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033564-1","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"purchase","transactionDate":"2025-11-20","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-2","sourceId":null,"owner":"self","assetName":"Cracker Barrel Old Country Store, Inc. - Common Stock","ticker":"CBRL","assetType":"ST","type":"sale","transactionDate":"2025-11-28","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-3","sourceId":null,"owner":"self","assetName":"Genprex, Inc. - Common Stock","ticker":"GNPX","assetType":"ST","type":"purchase","transactionDate":"2025-11-07","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-4","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-11-28","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-5","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-11-21","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-6","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-11-20","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-7","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-11-12","notificationDate":"2025-12-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-8","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-11-14","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-9","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-11-03","notificationDate":"2025-12-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-10","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-11","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"purchase","transactionDate":"2025-11-04","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-12","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"sale","transactionDate":"2025-11-05","notificationDate":"2025-12-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-13","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033564-14","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2025-11-19","notificationDate":"2025-12-01","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033413",
@@ -246,7 +312,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033413.pdf",
    "filedAs": {
@@ -255,7 +321,18 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033413-1","sourceId":null,"owner":"self","assetName":"Genprex, Inc. - Common Stock","ticker":"GNPX","assetType":"ST","type":"purchase","transactionDate":"2025-10-29","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-2","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"sale","transactionDate":"2025-10-24","notificationDate":"2025-11-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-3","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-10-08","notificationDate":"2025-11-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-4","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-5","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-10-14","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-6","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"sale","transactionDate":"2025-10-22","notificationDate":"2025-11-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-7","sourceId":null,"owner":"self","assetName":"LGI Homes, Inc. - Common Stock","ticker":"LGIH","assetType":"ST","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-8","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"purchase","transactionDate":"2025-10-31","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-9","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"purchase","transactionDate":"2025-10-07","notificationDate":"2025-11-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20033413-10","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032256",
@@ -265,7 +342,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032256.pdf",
    "filedAs": {
@@ -274,7 +351,13 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032256-1","sourceId":null,"owner":"self","assetName":"Coinbase Global, Inc. - Class A Common Stock","ticker":"COIN","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-10-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null},
+{"id":"house-20032256-2","sourceId":null,"owner":"self","assetName":"Colgate-Palmolive Company Common Stock","ticker":"CL","assetType":"ST","type":"sale","transactionDate":"2025-09-10","notificationDate":"2025-10-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null},
+{"id":"house-20032256-3","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-10-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20032256-4","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"sale","transactionDate":"2025-09-19","notificationDate":"2025-10-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Schwab One","location":null,"description":null,"comments":null},
+{"id":"house-20032256-5","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2025-09-10","notificationDate":"2025-10-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20031020",
@@ -284,7 +367,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031020.pdf",
    "filedAs": {
@@ -293,7 +376,35 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20031020-1","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-2","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-08-08","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-3","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"sale","transactionDate":"2025-08-18","notificationDate":"2025-09-02","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-4","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bear 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-5","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bear 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-6","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bear 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-25","notificationDate":"2025-09-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-7","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bear 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-8","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-08-12","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-9","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"sale","transactionDate":"2025-08-13","notificationDate":"2025-09-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-10","sourceId":null,"owner":"self","assetName":"Hyster-Yale, Inc. Class A common stock","ticker":"HY","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-11","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-08-08","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-12","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-13","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"sale","transactionDate":"2025-08-13","notificationDate":"2025-09-02","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-14","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-08-11","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-15","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-16","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-17","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-18","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-08-08","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-19","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2025-08-15","notificationDate":"2025-09-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-20","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"sale","transactionDate":"2025-08-01","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20031020-21","sourceId":null,"owner":"self","assetName":"Yieldmax MSTR Opt Incm Strtgy ETF","ticker":"MSTY","assetType":"OT","type":"purchase","transactionDate":"2025-08-11","notificationDate":"2025-09-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-22","sourceId":null,"owner":"self","assetName":"Yieldmax MSTR Opt Incm Strtgy ETF","ticker":"MSTY","assetType":"OT","type":"purchase","transactionDate":"2025-08-20","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-23","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-20","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-24","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-21","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-25","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-09-02","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-26","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-06","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20031020-27","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-08-29","notificationDate":"2025-09-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null}
+]
   },
   {
    "id": "house-20030824",
@@ -303,7 +414,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030824.pdf",
    "filedAs": {
@@ -312,7 +423,29 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030824-1","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-2","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-3","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-07-21","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-4","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-07-22","notificationDate":"2025-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-5","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-6","sourceId":null,"owner":"self","assetName":"Centene Corporation Common Stock","ticker":"CNC","assetType":"ST","type":"purchase","transactionDate":"2025-07-30","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-7","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-24","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030824-8","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-21","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030824-9","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-18","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null},
+{"id":"house-20030824-10","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-07-16","notificationDate":"2025-08-04","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030824-11","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-03","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030824-12","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-09","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030824-13","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-10","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030824-14","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TZA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-11","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null},
+{"id":"house-20030824-15","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-07-30","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-16","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-17","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-18","sourceId":null,"owner":"self","assetName":"Krispy Kreme, Inc. - Common Stock","ticker":"DNUT","assetType":"ST","type":"purchase","transactionDate":"2025-07-30","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-19","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-07-21","notificationDate":"2025-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-20","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-07-16","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030824-21","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-08-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030637",
@@ -322,7 +455,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030637.pdf",
    "filedAs": {
@@ -331,7 +464,18 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030637-1","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"sale","transactionDate":"2025-06-17","notificationDate":"2025-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030637-2","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-06-16","notificationDate":"2025-07-01","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030637-3","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"partial_sale","transactionDate":"2025-06-16","notificationDate":"2025-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030637-4","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2025-06-02","notificationDate":"2025-07-01","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030637-5","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-06-02","notificationDate":"2025-07-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030637-6","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bear 3X ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-27","notificationDate":"2025-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030637-7","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bear 3X ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030637-8","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-09","notificationDate":"2025-07-01","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030637-9","sourceId":null,"owner":"self","assetName":"Yieldmax SMCI Optn Inc Strg ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-16","notificationDate":"2025-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030637-10","sourceId":null,"owner":"self","assetName":"Yieldmax SMCI Optn Inc Strg ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-17","notificationDate":"2025-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20030522",
@@ -341,7 +485,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030522.pdf",
    "filedAs": {
@@ -350,7 +494,32 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030522-1","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-2","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-04-02","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-3","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-4","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-04-07","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-5","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-04-18","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-6","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-04-22","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-7","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-8","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-9","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-10","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-11","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-04-07","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-12","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-13","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-14","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-15","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2025-04-15","notificationDate":"2025-05-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-16","sourceId":null,"owner":"self","assetName":"Global X NASDAQ 100 Covered ETF","ticker":"QYLD","assetType":"OT","type":"purchase","transactionDate":"2025-04-07","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-17","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-18","sourceId":null,"owner":"self","assetName":"Proshares Ultrapro QQQ ETF","ticker":"TQQQ","assetType":"OT","type":"purchase","transactionDate":"2025-04-22","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-19","sourceId":null,"owner":"self","assetName":"Proshares Ultrapro QQQ ETF","ticker":"TQQQ","assetType":"OT","type":"purchase","transactionDate":"2025-04-17","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-20","sourceId":null,"owner":"self","assetName":"Proshares Ultrapro QQQ ETF","ticker":"TQQQ","assetType":"OT","type":"sale","transactionDate":"2025-04-23","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-21","sourceId":null,"owner":"self","assetName":"Super Micro Computer, Inc. - Common Stock","ticker":"SMCI","assetType":"ST","type":"purchase","transactionDate":"2025-04-30","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030522-22","sourceId":null,"owner":"self","assetName":"Yieldmax MSCI Optn Inc Strg ETF","ticker":"SMCY","assetType":"OT","type":"purchase","transactionDate":"2025-04-17","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-23","sourceId":null,"owner":"self","assetName":"Yieldmax MSCI Optn Inc Strg ETF","ticker":"SMCY","assetType":"OT","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030522-24","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-04-22","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20030516",
@@ -360,7 +529,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030516.pdf",
    "filedAs": {
@@ -369,7 +538,17 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030516-1","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"sale","transactionDate":"2025-05-02","notificationDate":"2025-06-02","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030516-2","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-05-22","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030516-3","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-05-27","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030516-4","sourceId":null,"owner":"self","assetName":"Global X Nasdaq 100 Covered Call ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-05-02","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030516-5","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-05-14","notificationDate":"2025-06-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030516-6","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-05-01","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030516-7","sourceId":null,"owner":"self","assetName":"Super Micro Computer, Inc. - Common Stock","ticker":"SMCI","assetType":"ST","type":"sale","transactionDate":"2025-05-02","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030516-8","sourceId":null,"owner":"self","assetName":"Yieldmax MSCI Optn Inc Strg ETF","ticker":"SMCY","assetType":"OT","type":"purchase","transactionDate":"2025-05-09","notificationDate":"2025-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20030516-9","sourceId":null,"owner":"self","assetName":"Yieldmax MSCI Optn Inc Strg ETF","ticker":"SMCY","assetType":"OT","type":"sale","transactionDate":"2025-05-15","notificationDate":"2025-06-02","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20029134",
@@ -379,7 +558,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029134.pdf",
    "filedAs": {
@@ -388,7 +567,38 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029134-1","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-03-12","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-2","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-03-13","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-3","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-03-14","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-4","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-5","sourceId":null,"owner":"self","assetName":"American Airlines Group, Inc. - Common Stock","ticker":"AAL","assetType":"ST","type":"purchase","transactionDate":"2025-03-31","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-6","sourceId":null,"owner":"self","assetName":"Baker Hughes Company - Common Stock","ticker":"BKR","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null},
+{"id":"house-20029134-7","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null},
+{"id":"house-20029134-8","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF -","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-9","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF -","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-10","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-11","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-12","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-12","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-13","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-11","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-14","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-15","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF","ticker":"TNA","assetType":"OT","type":"purchase","transactionDate":"2025-03-31","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-16","sourceId":null,"owner":"self","assetName":"DoorDash, Inc. - Common Stock","ticker":"DASH","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null},
+{"id":"house-20029134-17","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-03-05","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-18","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-19","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-03-31","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-20","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2025-03-03","notificationDate":"2025-04-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-21","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-03-25","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-22","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-03-14","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-23","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-03-10","notificationDate":"2025-04-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-24","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-25","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-26","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029134-27","sourceId":null,"owner":"self","assetName":"US Foods Holding Corp. Common Stock","ticker":"USFD","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TradeWinds","location":null,"description":null,"comments":null},
+{"id":"house-20029134-28","sourceId":null,"owner":"self","assetName":"Yieldmax MSCI Optn Inc Strg ETF","ticker":"SMCY","assetType":"OT","type":"purchase","transactionDate":"2025-03-28","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-29","sourceId":null,"owner":"self","assetName":"Yieldmax SMCI Optn Inc Strg ETF","ticker":"SCMY","assetType":"OT","type":"purchase","transactionDate":"2025-03-31","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20029134-30","sourceId":null,"owner":"self","assetName":"Yieldmax SMCI Optn Inc Strg ETRF","ticker":"SMCY","assetType":"OT","type":"purchase","transactionDate":"2025-03-27","notificationDate":"2025-04-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20027944",
@@ -398,7 +608,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027944.pdf",
    "filedAs": {
@@ -407,7 +617,30 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027944-1","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-24","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null},
+{"id":"house-20027944-2","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-25","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null},
+{"id":"house-20027944-3","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-26","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20027944-4","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-28","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20027944-5","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-02-07","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-6","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-02-10","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-7","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-02-04","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-8","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2025-02-05","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-9","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-02-06","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-10","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-02-13","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-11","sourceId":null,"owner":"self","assetName":"General Dynamics Corporation Common Stock","ticker":"GD","assetType":"ST","type":"sale","transactionDate":"2025-02-20","notificationDate":"2025-03-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-12","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-02-04","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-13","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-02-06","notificationDate":"2025-03-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-14","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-02-05","notificationDate":"2025-03-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-15","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-02-12","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-16","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-03-10","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-17","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-02-10","notificationDate":"2025-03-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-18","sourceId":null,"owner":"self","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"sale","transactionDate":"2025-02-21","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-19","sourceId":null,"owner":"self","assetName":"SIMCORP A/S UN/ADR","ticker":"SMCYY","assetType":"ST","type":"purchase","transactionDate":"2025-02-04","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-20","sourceId":null,"owner":"self","assetName":"SIMCORP A/S UN/ADR","ticker":"SMCYY","assetType":"ST","type":"sale","transactionDate":"2025-02-06","notificationDate":"2025-03-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027944-21","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-04","notificationDate":"2025-03-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null},
+{"id":"house-20027944-22","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-02-06","notificationDate":"2025-03-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20026796",
@@ -417,7 +650,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026796.pdf",
    "filedAs": {
@@ -426,7 +659,32 @@
     "last": "Moore",
     "stateDistrict": "NC14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026796-1","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-01-02","notificationDate":"2025-02-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-2","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-03","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-3","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-01-06","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-4","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-13","notificationDate":"2025-02-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-5","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-14","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-6","sourceId":null,"owner":"self","assetName":"Direxion Daily Small Cap Bull 3X ETF - TNA","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-01-15","notificationDate":"2025-02-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-7","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-01-13","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-8","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-9","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-01-06","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-10","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-02-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-11","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"purchase","transactionDate":"2025-01-03","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-12","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2025-01-21","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-13","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-01-24","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-14","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-24","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-15","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-29","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-16","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-30","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-17","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-03","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-18","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-02-05","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-19","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-09","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-20","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-13","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-21","sourceId":null,"owner":"self","assetName":"Harley-Davidson, Inc. Common Stock","ticker":"HOG","assetType":"ST","type":"sale","transactionDate":"2025-01-16","notificationDate":"2025-02-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026796-22","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-17","notificationDate":"2025-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-23","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-15","notificationDate":"2025-02-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"ETF","comments":null},
+{"id":"house-20026796-24","sourceId":null,"owner":"self","assetName":"Yieldmax Smci Optn Inc Strg ETF - SMCY","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-28","notificationDate":"2025-02-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"EFT","comments":null}
+]
   }
  ]
 }

@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030594.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Schneider",
     "stateDistrict": "IL10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030594-1","sourceId":"2000140313","owner":"self","assetName":"Questek International, LLC","ticker":null,"assetType":"PS","type":"sale","transactionDate":"2025-06-09","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"amended","account":"25 - Other Individual Investments","location":"US","description":"Redeemed stock with the company","comments":null}
+]
   },
   {
    "id": "house-20030591",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030591.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Schneider",
     "stateDistrict": "IL10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030591-1","sourceId":null,"owner":"self","assetName":"Questek International, LLC","ticker":null,"assetType":"PS","type":"sale","transactionDate":"2024-06-09","notificationDate":"2024-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"25 - Other Individual Investments","location":"US","description":"Redeemed stock with the company","comments":null}
+]
   },
   {
    "id": "house-20027911",
@@ -75,7 +79,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027911.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Schneider",
     "stateDistrict": "IL10"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027911-1","sourceId":null,"owner":"spouse","assetName":"Alliant Holdings, LP","ticker":null,"assetType":"OL","type":"partial_sale","transactionDate":"2025-01-24","notificationDate":"2025-02-04","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"25-S Other Individual Investments Spouse","location":"San Diego, CA, US","description":"Partial redemption of stock","comments":null}
+]
   }
  ]
 }

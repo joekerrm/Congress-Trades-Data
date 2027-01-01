@@ -56,7 +56,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033695.pdf",
    "filedAs": {
@@ -65,7 +65,12 @@
     "last": "Matsui",
     "stateDistrict": "CA07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033695-1","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Note due 2/28/2029","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-16","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033695-2","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Note due 2/28/2030","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-16","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033695-3","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Note due 8/31/2029","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-16","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033695-4","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Note due 8/31/2030","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2025-12-16","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

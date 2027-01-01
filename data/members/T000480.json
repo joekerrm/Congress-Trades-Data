@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Timmons",
     "stateDistrict": "SC04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038054-1","sourceId":null,"owner":"self","assetName":"Space Exploration Technologies Corp. - Class A Common Stock","ticker":"SPCX","assetType":"ST","type":"sale","transactionDate":"2026-11-17","notificationDate":"2026-11-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH Invest","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076954",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035042.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Timmons",
     "stateDistrict": "SC04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035042-1","sourceId":"2000164887","owner":"self","assetName":"SpaceX","ticker":"SPCX","assetType":"OT","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-06-22","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"amended","account":"SCH Invest","location":"US","description":"Stock Ticker not available in system","comments":null}
+]
   },
   {
    "id": "house-20022577",
@@ -75,7 +79,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20022577.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Timmons",
     "stateDistrict": "SC04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20022577-1","sourceId":null,"owner":"self","assetName":"SpaceX","ticker":"SPCX","assetType":"OT","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-06-17","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"SCH Invest","location":"US","description":"Stock Ticker not available in system","comments":null}
+]
   }
  ]
 }

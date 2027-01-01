@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035067.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Smith",
     "stateDistrict": "NE03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035067-1","sourceId":null,"owner":"spouse","assetName":"CarterBaldwin","ticker":null,"assetType":"PS","type":"purchase","transactionDate":"2026-07-31","notificationDate":"2026-07-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"purchase of CarterBaldwin stock","comments":null}
+]
   },
   {
    "id": "house-10076487",

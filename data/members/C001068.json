@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038013-1","sourceId":null,"owner":"self","assetName":"US Tres Bill Int 0.000% mat 11/26/2027 dtd 11/27/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-27","notificationDate":"2026-12-08","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20037975",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037975-1","sourceId":null,"owner":"self","assetName":"US Treas Bills Int 0.000% Mat 2/25/2027 dtd 8/27/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-25","notificationDate":"2026-12-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20036849",
@@ -56,7 +60,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
    "filedAs": {
@@ -65,7 +69,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036849-1","sourceId":null,"owner":"self","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-10-07","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035350",
@@ -75,7 +81,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035350.pdf",
    "filedAs": {
@@ -84,7 +90,10 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035350-1","sourceId":null,"owner":"self","assetName":"US Treas Bills Int Rate 0.000% MAT 2/18/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-21","notificationDate":"2026-08-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035350-2","sourceId":null,"owner":"self","assetName":"US Treas Bills Int Rate 0.000% MAT 8/5/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-21","notificationDate":"2026-08-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035235",
@@ -94,7 +103,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035235.pdf",
    "filedAs": {
@@ -103,7 +112,10 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035235-1","sourceId":null,"owner":"self","assetName":"JPMorgan Chase BK N A INSTL CTF DEP ACT/365 4.200% MAT 8/11/2027","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-08-05","notificationDate":"2026-08-11","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":"Corporate Bond","comments":null},
+{"id":"house-20035235-2","sourceId":null,"owner":"self","assetName":"U.S. Tres Bill Int. Rate 0.00% Mat 8/5/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-06","notificationDate":"2026-08-11","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034796",
@@ -113,7 +125,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034796.pdf",
    "filedAs": {
@@ -122,7 +134,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034796-1","sourceId":null,"owner":"self","assetName":"US Treas Bills MAT 11/19/26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-27","notificationDate":"2026-06-12","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034589",
@@ -132,7 +146,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034589.pdf",
    "filedAs": {
@@ -141,7 +155,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034589-1","sourceId":null,"owner":"self","assetName":"US Treas Bill Mat 10/29/2026 DTD 10/30/2025","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-04","notificationDate":"2026-05-12","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034452",
@@ -151,7 +167,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034452.pdf",
    "filedAs": {
@@ -160,7 +176,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034452-1","sourceId":"2000154444","owner":"self","assetName":"SONY FINL GROUP INC U/ADR","ticker":"SFGYY","assetType":"ST","type":"purchase","transactionDate":"2025-12-26","notificationDate":"2026-01-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"amended","account":"Stephens SEP IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10074620",
@@ -189,7 +207,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034368.pdf",
    "filedAs": {
@@ -198,7 +216,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034368-1","sourceId":null,"owner":"self","assetName":"METROPOLITAN GOVT NA DAVIDSON CNTY TENN HEALTH & ED L FACS BRD 3.750% 03/15/28 B","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-03-16","notificationDate":"2026-04-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034167",
@@ -208,7 +228,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034167.pdf",
    "filedAs": {
@@ -217,7 +237,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034167-1","sourceId":null,"owner":"self","assetName":"US Treasury Bills, due 8/20/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-23","notificationDate":"2026-03-11","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034119",
@@ -227,7 +249,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034119.pdf",
    "filedAs": {
@@ -236,7 +258,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034119-1","sourceId":null,"owner":"self","assetName":"United States Treasury Bill Mat 5/21/26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-20","notificationDate":"2026-02-27","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033889",
@@ -246,7 +270,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033889.pdf",
    "filedAs": {
@@ -255,7 +279,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033889-1","sourceId":null,"owner":"self","assetName":"Sony Group Corporation American Depositary Shares","ticker":"SONY","assetType":"ST","type":"purchase","transactionDate":"2026-12-26","notificationDate":"2026-01-21","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stephens SEP IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033813",
@@ -265,7 +291,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033813.pdf",
    "filedAs": {
@@ -274,7 +300,10 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033813-1","sourceId":null,"owner":"self","assetName":"Fluor Corporation Common Stock","ticker":"FLR","assetType":"ST","type":"sale","transactionDate":"2025-12-29","notificationDate":"2026-01-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033813-2","sourceId":null,"owner":"self","assetName":"Northrop Grumman Corporation Common Stock","ticker":"NOC","assetType":"ST","type":"partial_sale","transactionDate":"2025-12-29","notificationDate":"2026-01-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033754",
@@ -284,7 +313,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033754.pdf",
    "filedAs": {
@@ -293,7 +322,13 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033754-1","sourceId":null,"owner":"self","assetName":"Bank OZK - 4.625% Series A Non- Cumulative Perpetual Preferred Stock","ticker":"OZKAP","assetType":"ST","type":"partial_sale","transactionDate":"2025-12-17","notificationDate":"2025-12-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033754-2","sourceId":null,"owner":"self","assetName":"Cohen & Steers Total Return Realty Fund, Inc. Common Stock","ticker":"RFI","assetType":"ST","type":"sale","transactionDate":"2025-12-17","notificationDate":"2025-12-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033754-3","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"partial_sale","transactionDate":"2025-12-17","notificationDate":"2025-12-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033754-4","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"partial_sale","transactionDate":"2025-12-17","notificationDate":"2025-12-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033754-5","sourceId":null,"owner":"self","assetName":"Morgan Stanley Common Stock","ticker":"MS","assetType":"ST","type":"partial_sale","transactionDate":"2025-12-17","notificationDate":"2025-12-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033572",
@@ -303,7 +338,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033572.pdf",
    "filedAs": {
@@ -312,7 +347,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033572-1","sourceId":null,"owner":"self","assetName":"US Treas Bill Mat 5/14/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-18","notificationDate":"2025-11-18","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20031011",
@@ -322,7 +359,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031011.pdf",
    "filedAs": {
@@ -331,7 +368,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20031011-1","sourceId":null,"owner":"self","assetName":"US Treas Bill Maturity 2/19/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-21","notificationDate":"2025-08-21","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030416",
@@ -341,7 +380,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030416.pdf",
    "filedAs": {
@@ -350,7 +389,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030416-1","sourceId":null,"owner":"self","assetName":"United States Treas Bills Maturity 11/13/2025","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-19","notificationDate":"2025-05-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20028025",
@@ -360,7 +401,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028025.pdf",
    "filedAs": {
@@ -369,7 +410,9 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20028025-1","sourceId":null,"owner":"self","assetName":"United States Treas Bills Maturity 8/21/2025","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-24","notificationDate":"2025-03-17","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Stephens Advantage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026548",
@@ -379,7 +422,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026548.pdf",
    "filedAs": {
@@ -388,7 +431,10 @@
     "last": "Cohen",
     "stateDistrict": "TN09"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026548-1","sourceId":null,"owner":"self","assetName":"Emergent BioSolutions Inc. Common Stock","ticker":"EBS","assetType":"ST","type":"sale","transactionDate":"2024-12-11","notificationDate":"2024-12-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Stephens SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026548-2","sourceId":null,"owner":"self","assetName":"Host Hotels & Resorts, Inc. - Common Stock","ticker":"HST","assetType":"ST","type":"sale","transactionDate":"2024-12-11","notificationDate":"2024-12-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stephens SEP IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

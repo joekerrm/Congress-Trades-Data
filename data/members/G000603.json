@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035410.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Gill",
     "stateDistrict": "TX26"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035410-1","sourceId":null,"owner":"self","assetName":"RSP ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-08-13","notificationDate":"2026-08-13","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"RSP ETF","comments":null}
+]
   },
   {
    "id": "house-10077427",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033476.pdf",
    "filedAs": {
@@ -65,7 +67,10 @@
     "last": "Gill",
     "stateDistrict": "TX26"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033476-1","sourceId":null,"owner":"self","assetName":"BTC","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-10-20","notificationDate":"2025-10-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033476-2","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-10-29","notificationDate":"2025-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030889",
@@ -75,7 +80,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030889.pdf",
    "filedAs": {
@@ -84,7 +89,9 @@
     "last": "Gill",
     "stateDistrict": "TX26"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030889-1","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF - iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ET","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-07-17","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030641",
@@ -94,7 +101,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030641.pdf",
    "filedAs": {
@@ -103,7 +110,21 @@
     "last": "Gill",
     "stateDistrict": "TX26"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030641-1","sourceId":null,"owner":"self","assetName":"BTC","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-06-20","notificationDate":"2025-06-20","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030641-2","sourceId":null,"owner":"self","assetName":"BTC","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030641-3","sourceId":null,"owner":"self","assetName":"BTC","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-07-08","notificationDate":"2025-07-08","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030641-4","sourceId":null,"owner":"self","assetName":"DIA ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-20","notificationDate":"2025-06-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"DIA ETF","comments":null},
+{"id":"house-20030641-5","sourceId":null,"owner":"self","assetName":"DIA ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"DIA ETF","comments":null},
+{"id":"house-20030641-6","sourceId":null,"owner":"self","assetName":"QQQ ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"QQQ ETF","comments":null},
+{"id":"house-20030641-7","sourceId":null,"owner":"self","assetName":"QQQ ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-20","notificationDate":"2025-06-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"QQQ ETF","comments":null},
+{"id":"house-20030641-8","sourceId":null,"owner":"self","assetName":"QQQ ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-07","notificationDate":"2025-07-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"QQQ ETF","comments":null},
+{"id":"house-20030641-9","sourceId":null,"owner":"self","assetName":"QQQ ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-07","notificationDate":"2025-07-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"QQQ ETF","comments":null},
+{"id":"house-20030641-10","sourceId":null,"owner":"self","assetName":"RSP ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"RSP ETF","comments":null},
+{"id":"house-20030641-11","sourceId":null,"owner":"self","assetName":"RSP ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-20","notificationDate":"2025-06-20","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":"US","description":"RSP ETF","comments":null},
+{"id":"house-20030641-12","sourceId":null,"owner":"self","assetName":"TOIXX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030641-13","sourceId":null,"owner":"self","assetName":"TTTXX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030417",
@@ -113,7 +134,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030417.pdf",
    "filedAs": {
@@ -122,7 +143,15 @@
     "last": "Gill",
     "stateDistrict": "TX26"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030417-1","sourceId":null,"owner":"self","assetName":"Bitcoin","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-01-29","notificationDate":"2025-01-29","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030417-2","sourceId":null,"owner":"self","assetName":"Bitcoin","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-02-27","notificationDate":"2025-02-27","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030417-3","sourceId":null,"owner":"self","assetName":"Bitcoin","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-05-13","notificationDate":"2025-05-13","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030417-4","sourceId":null,"owner":"self","assetName":"Bitcoin","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-05-18","notificationDate":"2025-05-18","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030417-5","sourceId":null,"owner":"self","assetName":"Invesco S&P 500 Equal Weight ETF","ticker":"RSP","assetType":"OT","type":"purchase","transactionDate":"2025-03-28","notificationDate":"2025-05-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"S&P 500 ETF","comments":null},
+{"id":"house-20030417-6","sourceId":null,"owner":"self","assetName":"TOIXX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-16","notificationDate":"2025-05-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030417-7","sourceId":null,"owner":"self","assetName":"TOIXX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-12","notificationDate":"2025-05-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

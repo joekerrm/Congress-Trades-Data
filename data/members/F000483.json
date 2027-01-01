@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034563.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Friedman",
     "stateDistrict": "CA30"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034563-1","sourceId":null,"owner":"self","assetName":"Hologic, Inc.","ticker":null,"assetType":"PS","type":"exchange","transactionDate":"2026-04-08","notificationDate":"2026-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Brokerage Services, LLC","location":"US","description":"Exchange of Hologic, Inc. common stock (HOLX) for undetermined amount of non-tradable contingent value right (CVR) to be paid in 2026-27.","comments":null},
+{"id":"house-20034563-2","sourceId":null,"owner":"self","assetName":"Hologic, Inc. - Common Stock","ticker":"HOLX","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-08","notificationDate":"2026-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Brokerage Services, LLC","location":null,"description":"Cash-out payment due to privatization of Hologic, Inc. A non-tradable contingent value right of an undetermined amount is still held within the now-private company.","comments":null}
+]
   },
   {
    "id": "house-10076263",
@@ -56,7 +59,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034355.pdf",
    "filedAs": {
@@ -65,7 +68,9 @@
     "last": "Friedman",
     "stateDistrict": "CA30"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034355-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"exchange","transactionDate":"2026-03-24","notificationDate":"2026-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Brokerage Services, LLC","location":null,"description":"Exact Sciences Corp Stock (EXAS) exchanged for Abbot Laboratories (ABT) stock following merger.","comments":null}
+]
   },
   {
    "id": "house-20032250",
@@ -75,7 +80,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032250.pdf",
    "filedAs": {
@@ -84,7 +89,9 @@
     "last": "Friedman",
     "stateDistrict": "CA30"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032250-1","sourceId":null,"owner":"self","assetName":"Paramount Skydance Corporation - Class B Common Stock","ticker":"PSKY","assetType":"ST","type":"sale","transactionDate":"2025-09-10","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Brokerage Services, LLC","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032051",
@@ -94,7 +101,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032051.pdf",
    "filedAs": {
@@ -103,7 +110,10 @@
     "last": "Friedman",
     "stateDistrict": "CA30"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032051-1","sourceId":null,"owner":"self","assetName":"Paramount Skydance Corporation - Class B Common Stock","ticker":"PSKY","assetType":"ST","type":"exchange","transactionDate":"2025-08-07","notificationDate":"2025-08-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Brokerage Services, LLC","location":null,"description":"Paramount Class B Stock (PARA) exchanged for Paramount Skydance Class B Stock (PSKY) following merger","comments":null},
+{"id":"house-20032051-2","sourceId":null,"owner":"self","assetName":"Walt Disney Company","ticker":"DIS","assetType":"ST","type":"sale","transactionDate":"2025-08-26","notificationDate":"2025-08-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Roth IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

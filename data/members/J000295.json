@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026736.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Joyce",
     "stateDistrict": "OH14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026736-1","sourceId":null,"owner":"self","assetName":"MAI Managed","ticker":null,"assetType":"PS","type":"partial_sale","transactionDate":"2025-01-10","notificationDate":"2025-02-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"David P. Joyce Trust","location":"US","description":"MAI Managed funds","comments":null}
+]
   }
  ]
 }

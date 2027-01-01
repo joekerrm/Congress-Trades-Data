@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033402.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Pingree",
     "stateDistrict": "ME01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033402-1","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 3.875%; Due 1-15-26","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-10-20","notificationDate":"2025-11-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030492",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030492.pdf",
    "filedAs": {
@@ -65,7 +67,15 @@
     "last": "Pingree",
     "stateDistrict": "ME01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030492-1","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 3.875%; Due 1-15-26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030492-2","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 4.125%; Due 6-15-26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030492-3","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 4.25%; Due 10-15-25","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-06-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030492-4","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 4.25%; Due 10-15-25","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-05-09","notificationDate":"2025-06-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030492-5","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 4.25%; Due 3-15-27","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030492-6","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 4.375%; Due 12-15-26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030492-7","sourceId":null,"owner":"self","assetName":"United States Treasury Notes; 4.625%; Due 9-15-26","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

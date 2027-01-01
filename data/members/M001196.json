@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030756.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Moulton",
     "stateDistrict": "MA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030756-1","sourceId":null,"owner":"joint","assetName":"Divergent Technologies, Inc.","ticker":null,"assetType":"PS","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Lateralus Holdings IV, LLC","location":"US","description":"Industrial manufacturing company. Torrance, CA, US","comments":null}
+]
   }
  ]
 }

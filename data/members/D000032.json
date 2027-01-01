@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037998-1","sourceId":null,"owner":"self","assetName":"DexCom, Inc. - Common Stock","ticker":"DXCM","assetType":"ST","type":"purchase","transactionDate":"2026-11-10","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20037998-2","sourceId":null,"owner":"spouse","assetName":"DexCom, Inc. - Common Stock","ticker":"DXCM","assetType":"ST","type":"purchase","transactionDate":"2026-11-10","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035811",
@@ -37,7 +40,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
    "filedAs": {
@@ -46,7 +49,16 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035811-1","sourceId":null,"owner":"self","assetName":"Autodesk, Inc. - Common Stock","ticker":"ADSK","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-2","sourceId":null,"owner":"spouse","assetName":"Autodesk, Inc. - Common Stock","ticker":"ADSK","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-3","sourceId":null,"owner":"spouse","assetName":"Interactive Brokers Group, Inc. - Class A Common Stock","ticker":"IBKR","assetType":"ST","type":"purchase","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-4","sourceId":null,"owner":"self","assetName":"Interactive Brokers Group, Inc. - Class A Common Stock","ticker":"IBKR","assetType":"ST","type":"purchase","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-5","sourceId":null,"owner":"spouse","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-6","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-7","sourceId":null,"owner":"spouse","assetName":"Zoetis Inc. Class A Common Stock","ticker":"ZTS","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035811-8","sourceId":null,"owner":"self","assetName":"Zoetis Inc. Class A Common Stock","ticker":"ZTS","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035420",
@@ -56,7 +68,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf",
    "filedAs": {
@@ -65,7 +77,14 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035420-1","sourceId":null,"owner":"self","assetName":"Howmet Aerospace Inc. Common Stock","ticker":"HWM","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-11","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035420-2","sourceId":null,"owner":"spouse","assetName":"Howmet Aerospace Inc. Common Stock","ticker":"HWM","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-11","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035420-3","sourceId":null,"owner":"spouse","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035420-4","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035420-5","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-11","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035420-6","sourceId":null,"owner":"spouse","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-11","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075306",
@@ -94,7 +113,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034968.pdf",
    "filedAs": {
@@ -103,7 +122,14 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034968-1","sourceId":null,"owner":"self","assetName":"Cadence Design Systems, Inc. - Common Stock","ticker":"CDNS","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-05","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034968-2","sourceId":null,"owner":"spouse","assetName":"Cadence Design Systems, Inc. - Common Stock","ticker":"CDNS","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-05","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034968-3","sourceId":null,"owner":"spouse","assetName":"Monolithic Power Systems, Inc. - Common Stock","ticker":"MPWR","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-05","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034968-4","sourceId":null,"owner":"self","assetName":"Monolithic Power Systems, Inc. - Common Stock","ticker":"MPWR","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-05","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034968-5","sourceId":null,"owner":"self","assetName":"Zoetis Inc. Class A Common Stock","ticker":"ZTS","assetType":"ST","type":"purchase","transactionDate":"2026-06-09","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034968-6","sourceId":null,"owner":"spouse","assetName":"Zoetis Inc. Class A Common Stock","ticker":"ZTS","assetType":"ST","type":"purchase","transactionDate":"2026-06-09","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034478",
@@ -113,7 +139,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034478.pdf",
    "filedAs": {
@@ -122,7 +148,16 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034478-1","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-2","sourceId":null,"owner":"spouse","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-3","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-4","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-5","sourceId":null,"owner":"self","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-6","sourceId":null,"owner":"spouse","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"ST","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-7","sourceId":null,"owner":"spouse","assetName":"Marvell Technology, Inc. - Common Stock","ticker":"MRVL","assetType":"ST","type":"purchase","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034478-8","sourceId":null,"owner":"self","assetName":"Marvell Technology, Inc. - Common Stock","ticker":"MRVL","assetType":"ST","type":"purchase","transactionDate":"2026-04-02","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034297",
@@ -132,7 +167,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034297.pdf",
    "filedAs": {
@@ -141,7 +176,14 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034297-1","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2026-03-20","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034297-2","sourceId":null,"owner":"spouse","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2026-03-20","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034297-3","sourceId":null,"owner":"self","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034297-4","sourceId":null,"owner":"spouse","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"ST","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034297-5","sourceId":null,"owner":"self","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"sale","transactionDate":"2026-03-20","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034297-6","sourceId":null,"owner":"spouse","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"sale","transactionDate":"2026-03-20","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034134",
@@ -151,7 +193,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034134.pdf",
    "filedAs": {
@@ -160,7 +202,16 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034134-1","sourceId":null,"owner":"self","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-2","sourceId":null,"owner":"spouse","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-3","sourceId":null,"owner":"spouse","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-4","sourceId":null,"owner":"self","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"ST","type":"sale","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-5","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"purchase","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-6","sourceId":null,"owner":"spouse","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"purchase","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-7","sourceId":null,"owner":"spouse","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"purchase","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034134-8","sourceId":null,"owner":"self","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"purchase","transactionDate":"2026-02-10","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033981",
@@ -170,7 +221,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033981.pdf",
    "filedAs": {
@@ -179,7 +230,13 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033981-1","sourceId":null,"owner":"spouse","assetName":"Bitcoin (CRYPTO:BTC)","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2026-01-08","notificationDate":"2026-01-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033981-2","sourceId":null,"owner":"self","assetName":"Howmet Aerospace Inc. Common Stock","ticker":"HWM","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-08","notificationDate":"2026-02-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033981-3","sourceId":null,"owner":"self","assetName":"Parker-Hannifin Corporation Common Stock","ticker":"PH","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-08","notificationDate":"2026-02-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033981-4","sourceId":null,"owner":"self","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"sale","transactionDate":"2026-01-08","notificationDate":"2026-02-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033981-5","sourceId":null,"owner":"spouse","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"sale","transactionDate":"2026-01-08","notificationDate":"2026-02-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033780",
@@ -189,7 +246,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033780.pdf",
    "filedAs": {
@@ -198,7 +255,9 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033780-1","sourceId":"2000152815","owner":"spouse","assetName":"Bitcoin (CRYPTO:BTC)","ticker":null,"assetType":"CT","type":"purchase","transactionDate":"2025-12-18","notificationDate":"2025-12-18","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"amended","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033747",
@@ -208,7 +267,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033747.pdf",
    "filedAs": {
@@ -217,7 +276,13 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033747-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2025-12-04","notificationDate":"2026-01-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033747-2","sourceId":null,"owner":"spouse","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2025-12-04","notificationDate":"2026-01-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033747-3","sourceId":null,"owner":"self","assetName":"Bitcoin","ticker":"BTC","assetType":"CT","type":"purchase","transactionDate":"2025-12-18","notificationDate":"2025-12-18","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033747-4","sourceId":null,"owner":"self","assetName":"Comfort Systems USA, Inc. Common Stock","ticker":"FIX","assetType":"ST","type":"purchase","transactionDate":"2025-12-04","notificationDate":"2026-01-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033747-5","sourceId":null,"owner":"spouse","assetName":"Comfort Systems USA, Inc. Common Stock","ticker":"FIX","assetType":"ST","type":"purchase","transactionDate":"2025-12-04","notificationDate":"2026-01-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033491",
@@ -227,7 +292,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033491.pdf",
    "filedAs": {
@@ -236,7 +301,27 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033491-1","sourceId":null,"owner":"self","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-2","sourceId":null,"owner":"self","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-3","sourceId":null,"owner":"spouse","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-4","sourceId":null,"owner":"self","assetName":"Carnival Corporation Common Stock","ticker":"CCL","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-5","sourceId":null,"owner":"spouse","assetName":"Carnival Corporation Common Stock","ticker":"CCL","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-6","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-7","sourceId":null,"owner":"spouse","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-8","sourceId":null,"owner":"spouse","assetName":"Fortinet, Inc. - Common Stock","ticker":"FTNT","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-9","sourceId":null,"owner":"self","assetName":"Fortinet, Inc. - Common Stock","ticker":"FTNT","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-10","sourceId":null,"owner":"self","assetName":"Howmet Aerospace Inc. Common Stock","ticker":"HWM","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-23","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-11","sourceId":null,"owner":"spouse","assetName":"Howmet Aerospace Inc. Common Stock","ticker":"HWM","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-23","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-12","sourceId":null,"owner":"spouse","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-13","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-14","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-15","sourceId":null,"owner":"self","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-16","sourceId":null,"owner":"spouse","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-17","sourceId":null,"owner":"spouse","assetName":"Tradeweb Markets Inc. - Class A Common Stock","ticker":"TW","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-18","sourceId":null,"owner":"self","assetName":"Tradeweb Markets Inc. - Class A Common Stock","ticker":"TW","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033491-19","sourceId":null,"owner":"spouse","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032234",
@@ -246,7 +331,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032234.pdf",
    "filedAs": {
@@ -255,7 +340,26 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032234-1","sourceId":null,"owner":"self","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-2","sourceId":null,"owner":"spouse","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-3","sourceId":null,"owner":"spouse","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-4","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-5","sourceId":null,"owner":"self","assetName":"Fiserv, Inc. Common Stock","ticker":"FI","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-6","sourceId":null,"owner":"spouse","assetName":"Fiserv, Inc. Common Stock","ticker":"FI","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-7","sourceId":null,"owner":"spouse","assetName":"Fortinet, Inc. - Common Stock","ticker":"FTNT","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-8","sourceId":null,"owner":"self","assetName":"Fortinet, Inc. - Common Stock","ticker":"FTNT","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-9","sourceId":null,"owner":"self","assetName":"IDEXX Laboratories, Inc. - Common Stock","ticker":"IDXX","assetType":"ST","type":"purchase","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-10","sourceId":null,"owner":"spouse","assetName":"IDEXX Laboratories, Inc. - Common Stock","ticker":"IDXX","assetType":"ST","type":"purchase","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-11","sourceId":null,"owner":"spouse","assetName":"Molina Healthcare Inc Common Stock","ticker":"MOH","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-12","sourceId":null,"owner":"self","assetName":"Molina Healthcare Inc Common Stock","ticker":"MOH","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-13","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-14","sourceId":null,"owner":"spouse","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-15","sourceId":null,"owner":"spouse","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-16","sourceId":null,"owner":"self","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-17","sourceId":null,"owner":"self","assetName":"Tradeweb Markets Inc. - Class A Common Stock","ticker":"TW","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032234-18","sourceId":null,"owner":"spouse","assetName":"Tradeweb Markets Inc. - Class A Common Stock","ticker":"TW","assetType":"ST","type":"sale","transactionDate":"2025-09-04","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032038",
@@ -265,7 +369,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032038.pdf",
    "filedAs": {
@@ -274,7 +378,13 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032038-1","sourceId":null,"owner":"self","assetName":"Deckers Outdoor Corporation","ticker":"DECK","assetType":"ST","type":"sale","transactionDate":"2025-08-07","notificationDate":"2025-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032038-2","sourceId":null,"owner":"spouse","assetName":"Deckers Outdoor Corporation","ticker":"DECK","assetType":"ST","type":"sale","transactionDate":"2025-08-07","notificationDate":"2025-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032038-3","sourceId":null,"owner":"self","assetName":"Howmet Aerospace Inc. Common Stock","ticker":"HWM","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-07","notificationDate":"2025-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032038-4","sourceId":null,"owner":"spouse","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032038-5","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2025-08-07","notificationDate":"2025-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030342",
@@ -284,7 +394,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030342.pdf",
    "filedAs": {
@@ -293,7 +403,16 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030342-1","sourceId":null,"owner":"self","assetName":"Amphenol Corporation Common Stock","ticker":"APH","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-2","sourceId":null,"owner":"spouse","assetName":"Amphenol Corporation Common Stock","ticker":"APH","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-3","sourceId":null,"owner":"spouse","assetName":"Nu Holdings Ltd. Class A Ordinary Shares","ticker":"NU","assetType":"ST","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-4","sourceId":null,"owner":"self","assetName":"Nu Holdings Ltd. Class A Ordinary Shares","ticker":"NU","assetType":"ST","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-5","sourceId":null,"owner":"self","assetName":"Regeneron Pharmaceuticals, Inc. - Common Stock","ticker":"REGN","assetType":"ST","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-6","sourceId":null,"owner":"spouse","assetName":"Regeneron Pharmaceuticals, Inc. - Common Stock","ticker":"REGN","assetType":"ST","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-7","sourceId":null,"owner":"spouse","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030342-8","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029092",
@@ -303,7 +422,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029092.pdf",
    "filedAs": {
@@ -312,7 +431,58 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029092-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-2","sourceId":null,"owner":"spouse","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-3","sourceId":null,"owner":"spouse","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-5","sourceId":null,"owner":"self","assetName":"Arista Networks, Inc. Common Stock","ticker":"ANET","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-6","sourceId":null,"owner":"spouse","assetName":"Arista Networks, Inc. Common Stock","ticker":"ANET","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-7","sourceId":null,"owner":"self","assetName":"Autodesk, Inc. - Common Stock","ticker":"ADSK","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-8","sourceId":null,"owner":"spouse","assetName":"Autodesk, Inc. - Common Stock","ticker":"ADSK","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-9","sourceId":null,"owner":"spouse","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-10","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-11","sourceId":null,"owner":"self","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-12","sourceId":null,"owner":"spouse","assetName":"Brown & Brown, Inc. Common Stock","ticker":"BRO","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-13","sourceId":null,"owner":"spouse","assetName":"Chemed Corp","ticker":"CHE","assetType":"ST","type":"sale","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-14","sourceId":null,"owner":"self","assetName":"Chemed Corp","ticker":"CHE","assetType":"ST","type":"sale","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-15","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-16","sourceId":null,"owner":"spouse","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-17","sourceId":null,"owner":"self","assetName":"DoorDash, Inc. - Common Stock","ticker":"DASH","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-18","sourceId":null,"owner":"spouse","assetName":"DoorDash, Inc. - Common Stock","ticker":"DASH","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-19","sourceId":null,"owner":"spouse","assetName":"Equifax, Inc. Common Stock","ticker":"EFX","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-20","sourceId":null,"owner":"self","assetName":"Equifax, Inc. Common Stock","ticker":"EFX","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-21","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-22","sourceId":null,"owner":"spouse","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-23","sourceId":null,"owner":"self","assetName":"Fiserv, Inc. Common Stock","ticker":"FI","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-24","sourceId":null,"owner":"spouse","assetName":"Fiserv, Inc. Common Stock","ticker":"FI","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-25","sourceId":null,"owner":"self","assetName":"Gartner, Inc. Common Stock","ticker":"IT","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-26","sourceId":null,"owner":"spouse","assetName":"Gartner, Inc. Common Stock","ticker":"IT","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-27","sourceId":null,"owner":"spouse","assetName":"GoDaddy Inc. Class A Common Stock","ticker":"GDDY","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-28","sourceId":null,"owner":"self","assetName":"GoDaddy Inc. Class A Common Stock","ticker":"GDDY","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-29","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-30","sourceId":null,"owner":"spouse","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-31","sourceId":null,"owner":"spouse","assetName":"MSCI Inc. Common Stock","ticker":"MSCI","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-32","sourceId":null,"owner":"self","assetName":"MSCI Inc. Common Stock","ticker":"MSCI","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-33","sourceId":null,"owner":"self","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-34","sourceId":null,"owner":"spouse","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-35","sourceId":null,"owner":"spouse","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-36","sourceId":null,"owner":"self","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-37","sourceId":null,"owner":"self","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-38","sourceId":null,"owner":"spouse","assetName":"Progressive Corporation","ticker":"PGR","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-39","sourceId":null,"owner":"spouse","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-40","sourceId":null,"owner":"self","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-41","sourceId":null,"owner":"self","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-42","sourceId":null,"owner":"spouse","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-43","sourceId":null,"owner":"self","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-44","sourceId":null,"owner":"spouse","assetName":"The Trade Desk, Inc. - Class A Common Stock","ticker":"TTD","assetType":"ST","type":"purchase","transactionDate":"2025-03-06","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-45","sourceId":null,"owner":"self","assetName":"Tradeweb Markets Inc. - Class A Common Stock","ticker":"TW","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-46","sourceId":null,"owner":"spouse","assetName":"Tradeweb Markets Inc. - Class A Common Stock","ticker":"TW","assetType":"ST","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-47","sourceId":null,"owner":"spouse","assetName":"Veeva Systems Inc. Class A Common Stock","ticker":"VEEV","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-48","sourceId":null,"owner":"self","assetName":"Veeva Systems Inc. Class A Common Stock","ticker":"VEEV","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-49","sourceId":null,"owner":"self","assetName":"Vertex Pharmaceuticals Incorporated - Common Stock","ticker":"VRTX","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029092-50","sourceId":null,"owner":"spouse","assetName":"Vertex Pharmaceuticals Incorporated - Common Stock","ticker":"VRTX","assetType":"ST","type":"sale","transactionDate":"2025-03-20","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027903",
@@ -322,7 +492,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027903.pdf",
    "filedAs": {
@@ -331,7 +501,16 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027903-1","sourceId":null,"owner":"self","assetName":"DoorDash, Inc. - Common Stock","ticker":"DASH","assetType":"ST","type":"purchase","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-2","sourceId":null,"owner":"spouse","assetName":"DoorDash, Inc. - Common Stock","ticker":"DASH","assetType":"ST","type":"purchase","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-3","sourceId":null,"owner":"self","assetName":"FactSet Research Systems Inc. Common Stock","ticker":"FDS","assetType":"ST","type":"sale","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-4","sourceId":null,"owner":"spouse","assetName":"FactSet Research Systems Inc. Common Stock","ticker":"FDS","assetType":"ST","type":"sale","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-5","sourceId":null,"owner":"spouse","assetName":"Fortinet, Inc. - Common Stock","ticker":"FTNT","assetType":"ST","type":"purchase","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-6","sourceId":null,"owner":"self","assetName":"Fortinet, Inc. - Common Stock","ticker":"FTNT","assetType":"ST","type":"purchase","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-7","sourceId":null,"owner":"self","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"sale","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20027903-8","sourceId":null,"owner":"spouse","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"sale","transactionDate":"2025-02-13","notificationDate":"2025-03-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026712",
@@ -341,7 +520,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026712.pdf",
    "filedAs": {
@@ -350,7 +529,21 @@
     "last": "Donalds",
     "stateDistrict": "FL19"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026712-1","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-2","sourceId":null,"owner":"spouse","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-3","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"purchase","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-4","sourceId":null,"owner":"self","assetName":"GoDaddy Inc. Class A Common Stock","ticker":"GDDY","assetType":"ST","type":"purchase","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-5","sourceId":null,"owner":"spouse","assetName":"GoDaddy Inc. Class A Common Stock","ticker":"GDDY","assetType":"ST","type":"purchase","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-6","sourceId":null,"owner":"spouse","assetName":"GoDaddy Inc. Class A Common Stock","ticker":"GDDY","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-7","sourceId":null,"owner":"self","assetName":"GoDaddy Inc. Class A Common Stock","ticker":"GDDY","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-8","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"sale","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-9","sourceId":null,"owner":"spouse","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"sale","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-10","sourceId":null,"owner":"spouse","assetName":"RLI Corp. Common Stock","ticker":"RLI","assetType":"ST","type":"partial_sale","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-11","sourceId":null,"owner":"spouse","assetName":"RLI Corp. Common Stock","ticker":"RLI","assetType":"ST","type":"sale","transactionDate":"2025-01-21","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-12","sourceId":null,"owner":"self","assetName":"RLI Corp. Common Stock","ticker":"RLI","assetType":"ST","type":"partial_sale","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20026712-13","sourceId":null,"owner":"self","assetName":"RLI Corp. Common Stock","ticker":"RLI","assetType":"ST","type":"sale","transactionDate":"2025-01-16","notificationDate":"2025-01-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Moran Wealth IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

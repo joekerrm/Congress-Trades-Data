@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
    "filedAs": {
@@ -27,7 +27,28 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037940-1","sourceId":null,"owner":"self","assetName":"3M Company Common Stock","ticker":"MMM","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-2","sourceId":null,"owner":"self","assetName":"3M Company Common Stock","ticker":"MMM","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-3","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-5","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-6","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-7","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-11-30","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-8","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-9","sourceId":null,"owner":"self","assetName":"GE HealthCare Technologies Inc. - Common Stock","ticker":"GEHC","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-10","sourceId":null,"owner":"self","assetName":"GE HealthCare Technologies Inc. - Common Stock","ticker":"GEHC","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-11","sourceId":null,"owner":"self","assetName":"Marvell Technology, Inc. - Common Stock","ticker":"MRVL","assetType":"ST","type":"purchase","transactionDate":"2026-11-11","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-12","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-13","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-11-30","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-14","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-15","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-11-10","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-16","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-11-10","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-17","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-11-30","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-18","sourceId":null,"owner":"self","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-19","sourceId":null,"owner":"self","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20037940-20","sourceId":null,"owner":"self","assetName":"W.W. Grainger, Inc. Common Stock","ticker":"GWW","assetType":"ST","type":"purchase","transactionDate":"2026-11-05","notificationDate":"2026-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035778",
@@ -37,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf",
    "filedAs": {
@@ -46,7 +67,13 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035778-1","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"sale","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035778-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035778-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035778-4","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035778-5","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035562",
@@ -56,7 +83,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035562.pdf",
    "filedAs": {
@@ -65,7 +92,50 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035562-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-2","sourceId":null,"owner":"self","assetName":"Biogen Inc. - Common Stock","ticker":"BIIB","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-3","sourceId":null,"owner":"self","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-4","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-5","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"purchase","transactionDate":"2026-09-02","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-6","sourceId":null,"owner":"self","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-7","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-08","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-8","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-9","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-10","sourceId":null,"owner":"self","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-11","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-12","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-13","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-14","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-15","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-16","sourceId":null,"owner":"self","assetName":"Datadog, Inc. - Class A Common Stock","ticker":"DDOG","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-17","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-18","sourceId":null,"owner":"self","assetName":"GE Aerospace Common Stock","ticker":"GE","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-19","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-20","sourceId":null,"owner":"self","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONA","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-21","sourceId":null,"owner":"self","assetName":"Honeywell International Inc.","ticker":"HON","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-22","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-23","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-24","sourceId":null,"owner":"self","assetName":"Marvell Technology, Inc. - Common Stock","ticker":"MRVL","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-25","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-26","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-27","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-28","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-09-22","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-29","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-30","sourceId":null,"owner":"self","assetName":"Moderna, Inc. - Common Stock","ticker":"MRNA","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-31","sourceId":null,"owner":"self","assetName":"Okta, Inc. - Class A Common Stock","ticker":"OKTA","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-32","sourceId":null,"owner":"self","assetName":"Okta, Inc. - Class A Common Stock","ticker":"OKTA","assetType":"ST","type":"purchase","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-33","sourceId":null,"owner":"self","assetName":"Okta, Inc. - Class A Common Stock","ticker":"OKTA","assetType":"ST","type":"purchase","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-34","sourceId":null,"owner":"self","assetName":"Peloton Interactive, Inc. - Common Stock","ticker":"PTON","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-35","sourceId":null,"owner":"self","assetName":"RH Common Stock","ticker":"RH","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-36","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-37","sourceId":null,"owner":"self","assetName":"Snowflake Inc. Common Stock","ticker":"SNOW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-38","sourceId":null,"owner":"self","assetName":"Snowflake Inc. Common Stock","ticker":"SNOW","assetType":"ST","type":"purchase","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-39","sourceId":null,"owner":"self","assetName":"Snowflake Inc. Common Stock","ticker":"SNOW","assetType":"ST","type":"purchase","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-40","sourceId":null,"owner":"self","assetName":"Space Exploration Technologies Corp. - Class A Common Stock","ticker":"SPCX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-41","sourceId":null,"owner":"self","assetName":"United Rentals, Inc. Common Stock","ticker":"URI","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035562-42","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035411",
@@ -75,7 +145,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035411.pdf",
    "filedAs": {
@@ -84,7 +154,20 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035411-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2026-08-07","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-2","sourceId":null,"owner":"self","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"sale","transactionDate":"2026-08-19","notificationDate":"2026-09-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-3","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-24","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-4","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-24","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-5","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"purchase","transactionDate":"2026-08-19","notificationDate":"2026-09-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-6","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"purchase","transactionDate":"2026-08-19","notificationDate":"2026-09-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-7","sourceId":null,"owner":"self","assetName":"Moderna, Inc. - Common Stock","ticker":"MRNA","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-19","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-8","sourceId":null,"owner":"self","assetName":"Moderna, Inc. - Common Stock","ticker":"MRNA","assetType":"ST","type":"purchase","transactionDate":"2026-08-19","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-9","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"sale","transactionDate":"2026-08-19","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-10","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"sale","transactionDate":"2026-08-12","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-11","sourceId":null,"owner":"self","assetName":"Space Exploration Technologies Corp. - Class A Common Stock","ticker":"SPCX","assetType":"ST","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035411-12","sourceId":null,"owner":"self","assetName":"Space Exploration Technologies Corp. - Class A Common Stock","ticker":"SPCX","assetType":"ST","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075495",
@@ -113,7 +196,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035138.pdf",
    "filedAs": {
@@ -122,7 +205,14 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035138-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2026-07-28","notificationDate":"2026-08-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035138-2","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2026-07-28","notificationDate":"2026-08-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035138-3","sourceId":null,"owner":"self","assetName":"Carrier Global Corporation Common Stock","ticker":"CARR","assetType":"ST","type":"sale","transactionDate":"2026-07-28","notificationDate":"2026-08-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20035138-4","sourceId":null,"owner":"self","assetName":"Carrier Global Corporation Common Stock","ticker":"CARR","assetType":"ST","type":"sale","transactionDate":"2026-07-28","notificationDate":"2026-08-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035138-5","sourceId":null,"owner":"self","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"purchase","transactionDate":"2026-07-01","notificationDate":"2026-08-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20035138-6","sourceId":null,"owner":"self","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"purchase","transactionDate":"2026-07-01","notificationDate":"2026-08-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034928",
@@ -132,7 +222,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034928.pdf",
    "filedAs": {
@@ -141,7 +231,18 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034928-1","sourceId":null,"owner":"self","assetName":"Biogen Inc. - Common Stock","ticker":"BIIB","assetType":"ST","type":"sale","transactionDate":"2026-06-02","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-2","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-04","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-3","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-03","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-4","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-02","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-5","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-04","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-6","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-03","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-7","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-06-02","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-8","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2026-06-02","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-9","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2026-06-04","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034928-10","sourceId":null,"owner":"self","assetName":"Voyager Technologies, Inc. Class A Common Stock","ticker":"VOYG","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034709",
@@ -151,7 +252,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034709.pdf",
    "filedAs": {
@@ -160,7 +261,22 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034709-1","sourceId":null,"owner":"self","assetName":"Biogen Inc. - Common Stock","ticker":"BIIB","assetType":"ST","type":"purchase","transactionDate":"2026-05-11","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-2","sourceId":null,"owner":"self","assetName":"Biogen Inc. - Common Stock","ticker":"BIIB","assetType":"ST","type":"purchase","transactionDate":"2026-05-12","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-3","sourceId":null,"owner":"self","assetName":"Biogen Inc. - Common Stock","ticker":"BIIB","assetType":"ST","type":"purchase","transactionDate":"2026-05-11","notificationDate":"2026-06-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-4","sourceId":null,"owner":"self","assetName":"Brookfield Renewable Partners L.P. Limited Partnership Units","ticker":"BEP","assetType":"ST","type":"purchase","transactionDate":"2026-05-29","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-5","sourceId":null,"owner":"self","assetName":"Datadog, Inc. - Class A Common Stock","ticker":"DDOG","assetType":"ST","type":"purchase","transactionDate":"2026-05-19","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-6","sourceId":null,"owner":"self","assetName":"Datadog, Inc. - Class A Common Stock","ticker":"DDOG","assetType":"ST","type":"purchase","transactionDate":"2026-05-19","notificationDate":"2026-06-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-7","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-05-21","notificationDate":"2026-06-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-8","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-05-21","notificationDate":"2026-06-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-9","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"purchase","transactionDate":"2026-05-13","notificationDate":"2026-06-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-10","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"purchase","transactionDate":"2026-05-13","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-11","sourceId":null,"owner":"self","assetName":"Sherwin-Williams Company","ticker":"SHW","assetType":"ST","type":"sale","transactionDate":"2026-05-12","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-12","sourceId":null,"owner":"self","assetName":"Sherwin-Williams Company","ticker":"SHW","assetType":"ST","type":"sale","transactionDate":"2026-05-12","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-13","sourceId":null,"owner":"self","assetName":"Whirlpool Corporation Common Stock","ticker":"WHR","assetType":"ST","type":"sale","transactionDate":"2026-05-11","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034709-14","sourceId":null,"owner":"self","assetName":"Whirlpool Corporation Common Stock","ticker":"WHR","assetType":"ST","type":"sale","transactionDate":"2026-05-11","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034479",
@@ -170,7 +286,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034479.pdf",
    "filedAs": {
@@ -179,7 +295,20 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034479-1","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"sale","transactionDate":"2026-04-17","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-2","sourceId":null,"owner":"self","assetName":"Carrier Global Corporation Common Stock","ticker":"CARR","assetType":"ST","type":"purchase","transactionDate":"2026-05-01","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-3","sourceId":null,"owner":"self","assetName":"Carrier Global Corporation Common Stock","ticker":"CARR","assetType":"ST","type":"purchase","transactionDate":"2026-05-01","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-4","sourceId":null,"owner":"self","assetName":"Marvell Technology, Inc. - Common Stock","ticker":"MRVL","assetType":"ST","type":"purchase","transactionDate":"2026-04-06","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-5","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-04-17","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-6","sourceId":null,"owner":"self","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"purchase","transactionDate":"2026-04-06","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-7","sourceId":null,"owner":"self","assetName":"Sherwin-Williams Company","ticker":"SHW","assetType":"ST","type":"purchase","transactionDate":"2026-04-20","notificationDate":"2026-05-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-8","sourceId":null,"owner":"self","assetName":"Sherwin-Williams Company","ticker":"SHW","assetType":"ST","type":"purchase","transactionDate":"2026-04-20","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-9","sourceId":null,"owner":"self","assetName":"United Rentals, Inc. Common Stock","ticker":"URI","assetType":"ST","type":"purchase","transactionDate":"2026-04-24","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-10","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2026-04-22","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-11","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2026-04-22","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20034479-12","sourceId":null,"owner":"self","assetName":"Voyager Technologies, Inc. Class A Common Stock","ticker":"VOYG","assetType":"ST","type":"purchase","transactionDate":"2026-04-14","notificationDate":"2026-05-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033993",
@@ -189,7 +318,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033993.pdf",
    "filedAs": {
@@ -198,7 +327,33 @@
     "last": "Salazar",
     "stateDistrict": "FL27"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033993-1","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2026-03-24","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-2","sourceId":null,"owner":"self","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-3","sourceId":null,"owner":"self","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-4","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-5","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-6","sourceId":null,"owner":"self","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-7","sourceId":null,"owner":"self","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-8","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-9","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-10","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-11","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2026-03-25","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-12","sourceId":null,"owner":"self","assetName":"GE Aerospace Common Stock","ticker":"GE","assetType":"ST","type":"purchase","transactionDate":"2026-03-24","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-13","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-14","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-15","sourceId":null,"owner":"self","assetName":"Honeywell International Inc.","ticker":"HON","assetType":"ST","type":"purchase","transactionDate":"2026-03-24","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-16","sourceId":null,"owner":"self","assetName":"NVR, Inc. Common Stock","ticker":"NVR","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-17","sourceId":null,"owner":"self","assetName":"Peloton Interactive, Inc. - Common Stock","ticker":"PTON","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-18","sourceId":null,"owner":"self","assetName":"Peloton Interactive, Inc. - Common Stock","ticker":"PTON","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-19","sourceId":null,"owner":"self","assetName":"RH Common Stock","ticker":"RH","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-20","sourceId":null,"owner":"self","assetName":"RH Common Stock","ticker":"RH","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-21","sourceId":null,"owner":"self","assetName":"Ulta Beauty, Inc. - Common Stock","ticker":"ULTA","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-22","sourceId":null,"owner":"self","assetName":"United Rentals, Inc. Common Stock","ticker":"URI","assetType":"ST","type":"purchase","transactionDate":"2026-03-25","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-23","sourceId":null,"owner":"self","assetName":"Venture Global, Inc. Class A common stock","ticker":"VG","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-24","sourceId":null,"owner":"self","assetName":"Whirlpool Corporation Common Stock","ticker":"WHR","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
+{"id":"house-20033993-25","sourceId":null,"owner":"self","assetName":"Whirlpool Corporation Common Stock","ticker":"WHR","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

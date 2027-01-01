@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037956-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-19","notificationDate":"2026-12-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"National Securities- Advisor Discretion Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035014",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf",
    "filedAs": {
@@ -46,7 +48,10 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035014-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-13","notificationDate":"2026-11-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20035014-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-11-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10077078",
@@ -75,7 +80,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034747.pdf",
    "filedAs": {
@@ -84,7 +89,9 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034747-1","sourceId":null,"owner":"self","assetName":"American US govt money market fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-05-08","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"National Securities- Advisor Discretion Account","location":"US","description":"Mutual Fund- 100% US Treasury Fund","comments":null}
+]
   },
   {
    "id": "house-20034503",
@@ -94,7 +101,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034503.pdf",
    "filedAs": {
@@ -103,7 +110,11 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034503-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-09","notificationDate":"2026-05-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20034503-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-16","notificationDate":"2026-05-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20034503-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-07","notificationDate":"2026-05-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"National Securities- Advisor Discretion Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034188",
@@ -113,7 +124,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034188.pdf",
    "filedAs": {
@@ -122,7 +133,14 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034188-1","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc. - Common Stock","ticker":"AMD","assetType":"ST","type":"sale","transactionDate":"2026-02-18","notificationDate":"2026-02-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20034188-2","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-02-18","notificationDate":"2026-02-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20034188-3","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"sale","transactionDate":"2026-02-18","notificationDate":"2026-02-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20034188-4","sourceId":null,"owner":"self","assetName":"United Rentals, Inc. Common Stock","ticker":"URI","assetType":"ST","type":"sale","transactionDate":"2026-02-18","notificationDate":"2026-02-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20034188-5","sourceId":null,"owner":"self","assetName":"United States Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-18","notificationDate":"2026-03-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"National Securities- Advisor Discretion Account","location":null,"description":null,"comments":null},
+{"id":"house-20034188-6","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-02-17","notificationDate":"2026-03-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"National Securities- Advisor Discretion Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033565",
@@ -132,7 +150,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033565.pdf",
    "filedAs": {
@@ -141,7 +159,9 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033565-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-10","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033394",
@@ -151,7 +171,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033394.pdf",
    "filedAs": {
@@ -160,7 +180,11 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033394-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-02","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033394-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-02","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20033394-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-02","notificationDate":"2025-11-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033321",
@@ -170,7 +194,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033321.pdf",
    "filedAs": {
@@ -179,7 +203,14 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033321-1","sourceId":null,"owner":"self","assetName":"INTL PAPER CO 4 C PR","ticker":"INPAP","assetType":"ST","type":"sale","transactionDate":"2025-10-14","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Merrill Lynch- Advisor Discretion Account- IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033321-2","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"sale","transactionDate":"2025-10-14","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Merrill Lynch- Advisor Discretion Account- IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033321-3","sourceId":null,"owner":"self","assetName":"United States Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-02","notificationDate":"2025-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"National Securities- Advisor Discretion Account","location":null,"description":"US Treasury Bill","comments":null},
+{"id":"house-20033321-4","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-02","notificationDate":"2025-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":"US Treasury Bill","comments":null},
+{"id":"house-20033321-5","sourceId":null,"owner":"self","assetName":"Walmart Inc. Common Stock","ticker":"WMT","assetType":"ST","type":"sale","transactionDate":"2025-10-14","notificationDate":"2025-10-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Merrill Lynch- Advisor Discretion Account- IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033321-6","sourceId":null,"owner":"self","assetName":"Weyerhaeuser Company Common Stock","ticker":"WY","assetType":"ST","type":"sale","transactionDate":"2025-10-14","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch- Advisor Discretion Account- IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030307",
@@ -189,7 +220,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030307.pdf",
    "filedAs": {
@@ -198,7 +229,12 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030307-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-09-26","notificationDate":"2024-10-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20030307-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-11-07","notificationDate":"2024-12-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
+{"id":"house-20030307-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-09-19","notificationDate":"2024-10-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030307-4","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-10-24","notificationDate":"2024-11-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030188",
@@ -208,7 +244,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030188.pdf",
    "filedAs": {
@@ -217,7 +253,9 @@
     "last": "Suozzi",
     "stateDistrict": "NY03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030188-1","sourceId":null,"owner":"self","assetName":"Global Industrial Company Common Stock","ticker":"GIC","assetType":"ST","type":"sale","transactionDate":"2025-03-31","notificationDate":"2025-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

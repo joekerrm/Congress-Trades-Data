@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030542.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Kennedy",
     "stateDistrict": "UT03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030542-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-05-09","notificationDate":"2025-06-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab accounts","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

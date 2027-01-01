@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037960-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-11-16","notificationDate":"2026-12-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20035826",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035826-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-11-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20035580",
@@ -56,7 +60,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035580.pdf",
    "filedAs": {
@@ -65,7 +69,12 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035580-1","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-09-17","notificationDate":"2026-10-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20035580-2","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-09-10","notificationDate":"2026-10-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20035580-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-10-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20035580-4","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2026-09-11","notificationDate":"2026-10-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20035401",
@@ -75,7 +84,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035401.pdf",
    "filedAs": {
@@ -84,7 +93,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035401-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-08-17","notificationDate":"2026-09-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20035136",
@@ -94,7 +105,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035136.pdf",
    "filedAs": {
@@ -103,7 +114,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035136-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2026-07-01","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-10074933",
@@ -132,7 +145,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034923.pdf",
    "filedAs": {
@@ -141,7 +154,12 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034923-1","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-06-18","notificationDate":"2026-07-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20034923-2","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-06-10","notificationDate":"2026-07-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20034923-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2026-06-09","notificationDate":"2026-07-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20034923-4","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-07-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20034712",
@@ -151,7 +169,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034712.pdf",
    "filedAs": {
@@ -160,7 +178,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034712-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20034486",
@@ -170,7 +190,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034486.pdf",
    "filedAs": {
@@ -179,7 +199,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034486-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2026-04-01","notificationDate":"2026-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic Reinvestment of Dividends Earned.","comments":null}
+]
   },
   {
    "id": "house-20034292",
@@ -189,7 +211,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034292.pdf",
    "filedAs": {
@@ -198,7 +220,12 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034292-1","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-03-26","notificationDate":"2026-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20034292-2","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2026-03-10","notificationDate":"2026-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20034292-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2026-03-10","notificationDate":"2026-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20034292-4","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2026-03-12","notificationDate":"2026-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20034132",
@@ -208,7 +235,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034132.pdf",
    "filedAs": {
@@ -217,7 +244,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034132-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-02-17","notificationDate":"2026-03-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20033713",
@@ -227,7 +256,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033713.pdf",
    "filedAs": {
@@ -236,7 +265,13 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033713-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2025-12-15","notificationDate":"2026-01-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20033713-2","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-12-18","notificationDate":"2026-01-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20033713-3","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-12-12","notificationDate":"2026-01-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20033713-4","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-12-09","notificationDate":"2026-01-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null},
+{"id":"house-20033713-5","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2025-12-12","notificationDate":"2026-01-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends earned.","comments":null}
+]
   },
   {
    "id": "house-20030820",
@@ -246,7 +281,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030820.pdf",
    "filedAs": {
@@ -255,7 +290,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030820-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2025-07-01","notificationDate":"2025-08-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Automatic reinvestment of dividends","comments":null}
+]
   },
   {
    "id": "house-20030618",
@@ -265,7 +302,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030618.pdf",
    "filedAs": {
@@ -274,7 +311,12 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030618-1","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-06-18","notificationDate":"2025-07-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null},
+{"id":"house-20030618-2","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-06-10","notificationDate":"2025-07-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null},
+{"id":"house-20030618-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-06-10","notificationDate":"2025-07-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null},
+{"id":"house-20030618-4","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2025-06-12","notificationDate":"2025-07-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null}
+]
   },
   {
    "id": "house-20030454",
@@ -284,7 +326,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030454.pdf",
    "filedAs": {
@@ -293,7 +335,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030454-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-05-15","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null}
+]
   },
   {
    "id": "house-20030285",
@@ -303,7 +347,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030285.pdf",
    "filedAs": {
@@ -312,7 +356,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030285-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null}
+]
   },
   {
    "id": "house-20029088",
@@ -322,7 +368,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029088.pdf",
    "filedAs": {
@@ -331,7 +377,12 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029088-1","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-03-27","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null},
+{"id":"house-20029088-2","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-03-10","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null},
+{"id":"house-20029088-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null},
+{"id":"house-20029088-4","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2025-03-12","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null}
+]
   },
   {
    "id": "house-20027935",
@@ -341,7 +392,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027935.pdf",
    "filedAs": {
@@ -350,7 +401,9 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027935-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-02-18","notificationDate":"2025-03-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest shares","comments":null}
+]
   },
   {
    "id": "house-20026535",
@@ -360,7 +413,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026535.pdf",
    "filedAs": {
@@ -369,7 +422,13 @@
     "last": "Doggett",
     "stateDistrict": "TX37"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026535-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2024-12-16","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null},
+{"id":"house-20026535-2","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2024-12-12","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null},
+{"id":"house-20026535-3","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2024-12-10","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null},
+{"id":"house-20026535-4","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2024-12-10","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null},
+{"id":"house-20026535-5","sourceId":null,"owner":"self","assetName":"PPG Industries, Inc. Common Stock","ticker":"PPG","assetType":"ST","type":"purchase","transactionDate":"2024-12-12","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Reinvest Shares","comments":null}
+]
   }
  ]
 }

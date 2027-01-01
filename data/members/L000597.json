@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035490.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Lee",
     "stateDistrict": "FL15"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035490-1","sourceId":null,"owner":"spouse","assetName":"Bank of America Corporation Common Stock","ticker":"BAC","assetType":"ST","type":"sale","transactionDate":"2026-08-24","notificationDate":"2026-09-21","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035490-2","sourceId":null,"owner":"spouse","assetName":"NOKIA A SHS","ticker":"NOKBF","assetType":"ST","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-09-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10081525",
@@ -56,7 +59,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034694.pdf",
    "filedAs": {
@@ -65,7 +68,14 @@
     "last": "Lee",
     "stateDistrict": "FL15"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034694-1","sourceId":null,"owner":"spouse","assetName":"Bank of America Corporation Common Stock","ticker":"BAC","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Call option contracts.","comments":null},
+{"id":"house-20034694-2","sourceId":null,"owner":"spouse","assetName":"GE Aerospace Common Stock","ticker":"GE","assetType":"OP","type":"sale","transactionDate":"2026-06-16","notificationDate":"2026-07-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Put Option","comments":null},
+{"id":"house-20034694-3","sourceId":null,"owner":"spouse","assetName":"Nokia Corporation Sponsored American Depositary Shares","ticker":"NOK","assetType":"OP","type":"sale","transactionDate":"2026-07-06","notificationDate":"2026-07-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Put Option","comments":null},
+{"id":"house-20034694-4","sourceId":null,"owner":"spouse","assetName":"Nokia Corporation Sponsored American Depositary Shares","ticker":"NOK","assetType":"OP","type":"sale","transactionDate":"2026-07-06","notificationDate":"2026-07-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Call option","comments":null},
+{"id":"house-20034694-5","sourceId":null,"owner":"spouse","assetName":"Nokia Corporation Sponsored American Depositary Shares","ticker":"NOK","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-11","notificationDate":"2026-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034694-6","sourceId":null,"owner":"spouse","assetName":"Nokia Corporation Sponsored American Depositary Shares","ticker":"NOK","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Call option contracts","comments":null}
+]
   },
   {
    "id": "house-20030875",
@@ -75,7 +85,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030875.pdf",
    "filedAs": {
@@ -84,7 +94,10 @@
     "last": "Lee",
     "stateDistrict": "FL15"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030875-1","sourceId":"2000114315","owner":"spouse","assetName":"Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share","ticker":"BABA","assetType":"ST","type":"sale","transactionDate":"2023-12-29","notificationDate":"2024-01-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"amended","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030875-2","sourceId":"2000128986","owner":"spouse","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2024-11-29","notificationDate":"2025-01-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"amended","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030810",
@@ -94,7 +107,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030810.pdf",
    "filedAs": {
@@ -103,7 +116,9 @@
     "last": "Lee",
     "stateDistrict": "FL15"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030810-1","sourceId":null,"owner":"spouse","assetName":"TuHURA Biosciences, Inc. - Common Stock","ticker":"HURA","assetType":"ST","type":"purchase","transactionDate":"2025-07-13","notificationDate":"2025-08-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030458",
@@ -113,7 +128,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030458.pdf",
    "filedAs": {
@@ -122,7 +137,9 @@
     "last": "Lee",
     "stateDistrict": "FL15"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030458-1","sourceId":null,"owner":"spouse","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"partial_sale","transactionDate":"2025-05-08","notificationDate":"2025-06-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Five put contracts in Novo Nordisk (NVO) expiring June 20, 2025 at the $65 strike for $4 per share.","comments":null}
+]
   },
   {
    "id": "house-20026513",
@@ -132,7 +149,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026513.pdf",
    "filedAs": {
@@ -141,7 +158,10 @@
     "last": "Lee",
     "stateDistrict": "FL15"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026513-1","sourceId":null,"owner":"spouse","assetName":"TuHURA Biosciences, Inc. - Common Stock","ticker":"HURA","assetType":"ST","type":"purchase","transactionDate":"2024-11-25","notificationDate":"2025-01-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026513-2","sourceId":null,"owner":"spouse","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"partial_sale","transactionDate":"2024-11-29","notificationDate":"2025-01-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

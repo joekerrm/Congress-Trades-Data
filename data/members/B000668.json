@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034524.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Bentz",
     "stateDistrict": "OR02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034524-1","sourceId":null,"owner":"spouse","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"sale","transactionDate":"2026-04-09","notificationDate":"2026-05-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Charles Schwab SEP-IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030646",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030646.pdf",
    "filedAs": {
@@ -65,7 +67,10 @@
     "last": "Bentz",
     "stateDistrict": "OR02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030646-1","sourceId":null,"owner":"spouse","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Charles Schwab SEP-IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030646-2","sourceId":null,"owner":"spouse","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

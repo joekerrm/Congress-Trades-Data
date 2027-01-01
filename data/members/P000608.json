@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
    "filedAs": {
@@ -27,7 +27,14 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038024-1","sourceId":null,"owner":"spouse","assetName":"Fairfield-Suisun CA SCH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-11-20","notificationDate":"2026-11-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20038024-2","sourceId":null,"owner":"spouse","assetName":"Los Angeles CNTY EXCISE","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-11-06","notificationDate":"2026-11-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20038024-3","sourceId":null,"owner":"spouse","assetName":"Santa Rosa CA Wtr Util","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-19","notificationDate":"2026-11-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20038024-4","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-23","notificationDate":"2026-11-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20038024-5","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-02","notificationDate":"2026-11-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20038024-6","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-09","notificationDate":"2026-11-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035786",
@@ -37,7 +44,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf",
    "filedAs": {
@@ -46,7 +53,17 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035786-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-10-07","notificationDate":"2026-10-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035786-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-10-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035786-3","sourceId":null,"owner":"spouse","assetName":"Berks Cnty PA GO UTX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-08","notificationDate":"2026-10-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035786-4","sourceId":null,"owner":"spouse","assetName":"Charlotte-Meckle HLTH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-10-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035786-5","sourceId":null,"owner":"spouse","assetName":"Illinois State GO UTX","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-10-28","notificationDate":"2026-10-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035786-6","sourceId":null,"owner":"spouse","assetName":"Inverted Capital I LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-10-22","notificationDate":"2026-10-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035786-7","sourceId":null,"owner":"spouse","assetName":"Smash Capital Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-10-06","notificationDate":"2026-10-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035786-8","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-16","notificationDate":"2026-10-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035786-9","sourceId":null,"owner":"spouse","assetName":"Watsonville CA W SWR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-22","notificationDate":"2026-10-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035637",
@@ -56,7 +73,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035637.pdf",
    "filedAs": {
@@ -65,7 +82,12 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035637-1","sourceId":null,"owner":"spouse","assetName":"CA ST GO UTX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035637-2","sourceId":null,"owner":"spouse","assetName":"CA ST GO UTX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035637-3","sourceId":null,"owner":"spouse","assetName":"Charlotte-Meckle HLTH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-25","notificationDate":"2026-09-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035637-4","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-09-24","notificationDate":"2026-09-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035434",
@@ -75,7 +97,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
    "filedAs": {
@@ -84,7 +106,25 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035434-1","sourceId":null,"owner":"spouse","assetName":"Energy Northwest WA PWR UTIL","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-08-13","notificationDate":"2026-08-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-2","sourceId":null,"owner":"spouse","assetName":"Enterprise CA","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-08-04","notificationDate":"2026-08-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-3","sourceId":null,"owner":"spouse","assetName":"Irvine Ranch CA WRSR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-20","notificationDate":"2026-08-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-4","sourceId":null,"owner":"spouse","assetName":"Kent Street O&M Holdings LLC","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-08-12","notificationDate":"2026-08-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Private Equity General Partnership","comments":null},
+{"id":"house-20035434-5","sourceId":null,"owner":"spouse","assetName":"New York, NY City COMB TX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-08-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-6","sourceId":null,"owner":"spouse","assetName":"Palmdale CA Sch","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-08-03","notificationDate":"2026-08-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-7","sourceId":null,"owner":"spouse","assetName":"Petaluma CA WASTE SWR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-19","notificationDate":"2026-08-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-8","sourceId":null,"owner":"spouse","assetName":"Ro","ticker":null,"assetType":"OL","type":"purchase","transactionDate":"2026-08-03","notificationDate":"2026-08-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"TPT RO Affiliate I LLC","location":"New York, NY, US","description":"Online Health","comments":null},
+{"id":"house-20035434-9","sourceId":null,"owner":"spouse","assetName":"Smash Capital Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-08-05","notificationDate":"2026-08-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035434-10","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-10","notificationDate":"2026-08-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-11","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-08-13","notificationDate":"2026-08-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-12","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-08-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-13","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-03","notificationDate":"2026-08-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-14","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-08-05","notificationDate":"2026-08-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-15","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-08-13","notificationDate":"2026-08-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-16","sourceId":null,"owner":"spouse","assetName":"UNIV CA PUB EDUC","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-13","notificationDate":"2026-08-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035434-17","sourceId":null,"owner":"spouse","assetName":"West VY Mission CMN EDUC","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-06","notificationDate":"2026-08-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035191",
@@ -94,7 +134,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035191.pdf",
    "filedAs": {
@@ -103,7 +143,23 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035191-1","sourceId":null,"owner":"spouse","assetName":"Audax Senior Loan Fund ST LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-07-29","notificationDate":"2026-07-31","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035191-2","sourceId":null,"owner":"spouse","assetName":"Charlotte-Meckle HLTH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-07-22","notificationDate":"2026-07-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-3","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA GO UTX","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-07-24","notificationDate":"2026-07-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-4","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA IMPT SCH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-5","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA IMPTSch","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-07-24","notificationDate":"2026-07-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-6","sourceId":null,"owner":"spouse","assetName":"Los Angeles Cnty CA TRANs","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-01","notificationDate":"2026-07-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-7","sourceId":null,"owner":"spouse","assetName":"Pittsburgh, CA Successor Agency","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-30","notificationDate":"2026-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-8","sourceId":null,"owner":"spouse","assetName":"Smash Capital Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-07-28","notificationDate":"2026-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20035191-9","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-07-23","notificationDate":"2026-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-10","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-27","notificationDate":"2026-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-11","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-07-28","notificationDate":"2026-07-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-12","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-27","notificationDate":"2026-07-31","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-13","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-07-28","notificationDate":"2026-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-14","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-07-28","notificationDate":"2026-07-31","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035191-15","sourceId":null,"owner":"spouse","assetName":"Valo Ventures GP II, LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-07-22","notificationDate":"2026-07-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null}
+]
   },
   {
    "id": "house-10076386",
@@ -132,7 +188,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034911.pdf",
    "filedAs": {
@@ -141,7 +197,21 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034911-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-06-24","notificationDate":"2026-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034911-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-06-24","notificationDate":"2026-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034911-3","sourceId":null,"owner":"spouse","assetName":"Charlotte-Meckle HLTH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-26","notificationDate":"2026-06-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-4","sourceId":null,"owner":"spouse","assetName":"Dublin CA UNIF SCH DIST","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-06-24","notificationDate":"2026-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-5","sourceId":null,"owner":"spouse","assetName":"Form Energy","ticker":null,"assetType":"OL","type":"purchase","transactionDate":"2026-06-26","notificationDate":"2026-06-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Blindspot Ventures Fund I LLC","location":"Weirton, WV, US","description":"Energy Storage","comments":null},
+{"id":"house-20034911-6","sourceId":null,"owner":"spouse","assetName":"Grapevine-Colleyville TX GO UTX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-06-04","notificationDate":"2026-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-7","sourceId":null,"owner":"spouse","assetName":"New York, NY City COMB TX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-11","notificationDate":"2026-06-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-8","sourceId":null,"owner":"spouse","assetName":"San Juan CA UNI GO UTX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-24","notificationDate":"2026-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-9","sourceId":null,"owner":"spouse","assetName":"Smash Capital Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-06-18","notificationDate":"2026-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034911-10","sourceId":null,"owner":"spouse","assetName":"Southwestern Community Coll Educ","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-03","notificationDate":"2026-06-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-11","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-06-25","notificationDate":"2026-06-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-12","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bill","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-06-11","notificationDate":"2026-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034911-13","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-01","notificationDate":"2026-06-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034784",
@@ -151,7 +221,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034784.pdf",
    "filedAs": {
@@ -160,7 +230,38 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034784-1","sourceId":null,"owner":"spouse","assetName":"Austin TX ARPT SYS TRAN","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-05","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-2","sourceId":null,"owner":"spouse","assetName":"Bonita CA UNI SCH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-05","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-3","sourceId":null,"owner":"spouse","assetName":"Burbank Glendale PA Air Tran","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-14","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-4","sourceId":null,"owner":"spouse","assetName":"CA Infrastructure","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-05-01","notificationDate":"2026-05-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-5","sourceId":null,"owner":"spouse","assetName":"Chabot-Las Positas COLL EDUC","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-19","notificationDate":"2026-05-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-6","sourceId":null,"owner":"spouse","assetName":"Dublin CA UNIF SCH DIST","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-05-21","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-7","sourceId":null,"owner":"spouse","assetName":"East Bay CA MUN WTR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-06","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-8","sourceId":null,"owner":"spouse","assetName":"East Bay CA Muni Util","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-06","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-9","sourceId":null,"owner":"spouse","assetName":"EEMA O&M Services Group","ticker":null,"assetType":"OL","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Kent Street Group LLC","location":"Elverson, PA, US","description":"Water/Wastewater O&M","comments":null},
+{"id":"house-20034784-10","sourceId":null,"owner":"spouse","assetName":"Energy Northwest WA PWR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-20","notificationDate":"2026-05-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-11","sourceId":null,"owner":"spouse","assetName":"Fairfield-Suisun CA","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-05","notificationDate":"2026-05-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-12","sourceId":null,"owner":"spouse","assetName":"Franklin-McKinley IMPT SCH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-06","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-13","sourceId":null,"owner":"spouse","assetName":"Kent Street Group LLC","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034784-14","sourceId":null,"owner":"spouse","assetName":"Kentucky PUB UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-21","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-15","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA IMPT SCH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-11","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-16","sourceId":null,"owner":"spouse","assetName":"Miami-Dade Cnty FL SCH COPS","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-19","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-17","sourceId":null,"owner":"spouse","assetName":"San Diego CA Unif Sch","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-06","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-18","sourceId":null,"owner":"spouse","assetName":"San Juan CA","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-05-04","notificationDate":"2026-05-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-19","sourceId":null,"owner":"spouse","assetName":"San Juan CA USD IMPT SCH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-05-29","notificationDate":"2026-05-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-20","sourceId":null,"owner":"spouse","assetName":"Torch Capital III LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-05-07","notificationDate":"2026-05-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034784-21","sourceId":null,"owner":"spouse","assetName":"U. S. Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-05-26","notificationDate":"2026-05-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-22","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-05-14","notificationDate":"2026-05-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-23","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-18","notificationDate":"2026-05-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-24","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-05-04","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-25","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-05-07","notificationDate":"2026-05-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-26","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-05-08","notificationDate":"2026-05-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-27","sourceId":null,"owner":"spouse","assetName":"Val Verde CA UNIF SCH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-19","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-28","sourceId":null,"owner":"spouse","assetName":"Visalia CA Unif Imp Sch","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-05-15","notificationDate":"2026-05-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-29","sourceId":null,"owner":"spouse","assetName":"Westminster CA Impt Sch","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-07","notificationDate":"2026-05-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034784-30","sourceId":null,"owner":"spouse","assetName":"Westminster CA IMPT SCH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-07","notificationDate":"2026-05-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034579",
@@ -170,7 +271,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034579.pdf",
    "filedAs": {
@@ -179,7 +280,48 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034579-1","sourceId":null,"owner":"spouse","assetName":"Anaheim CA Hsg Elec Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-2","sourceId":null,"owner":"spouse","assetName":"Audax Senior Loan Fund ST LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-04-28","notificationDate":"2026-04-30","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034579-3","sourceId":null,"owner":"spouse","assetName":"Austin TX WTR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-21","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-4","sourceId":null,"owner":"spouse","assetName":"Berks Cnty PA GO UTX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-28","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-5","sourceId":null,"owner":"spouse","assetName":"CA ST PUB W BLDG","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-09","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-6","sourceId":null,"owner":"spouse","assetName":"CA ST PUB W BLDG","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-09","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-7","sourceId":null,"owner":"spouse","assetName":"California Health SYS","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-09","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-8","sourceId":null,"owner":"spouse","assetName":"Chester Cnty PA SCH","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-14","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-9","sourceId":null,"owner":"spouse","assetName":"Grapevine-Colleyville TX GO UTX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-09","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-10","sourceId":null,"owner":"spouse","assetName":"Illinois State GO UTX","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-24","notificationDate":"2026-04-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-11","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA GO UTX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-24","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-12","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA Pwr Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-09","notificationDate":"2026-04-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-13","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA Wtr Swr Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-06","notificationDate":"2026-04-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-14","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA Wtr Swr Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-04-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-15","sourceId":null,"owner":"spouse","assetName":"Los Angeles Cnty CA EXCISE","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-21","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-16","sourceId":null,"owner":"spouse","assetName":"Los Angeles CNTY EXCISE","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-24","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-17","sourceId":null,"owner":"spouse","assetName":"Los Angeles CNTY EXCISE","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-21","notificationDate":"2026-04-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-18","sourceId":null,"owner":"spouse","assetName":"Los Angeles County Excise Tax","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-22","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-19","sourceId":null,"owner":"spouse","assetName":"Met Govt Nashville, TN HLTH SYS","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-21","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-20","sourceId":null,"owner":"spouse","assetName":"Novato CA UNI SCH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-22","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-21","sourceId":null,"owner":"spouse","assetName":"Pasadena CA COLL EDUC","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-13","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-22","sourceId":null,"owner":"spouse","assetName":"Pittsburgh CA WTR UTIL","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-23","sourceId":null,"owner":"spouse","assetName":"Sacramento Muni Util Dist","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-04-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-24","sourceId":null,"owner":"spouse","assetName":"Sacramento Muni Util Dist","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-02","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-25","sourceId":null,"owner":"spouse","assetName":"San Diego CNTY CA WTR UTIL","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-24","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-26","sourceId":null,"owner":"spouse","assetName":"San Francisco CA Bay Mass Tran","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-22","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-27","sourceId":null,"owner":"spouse","assetName":"Trinity River Auth SWR UTIL","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-16","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-28","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-17","notificationDate":"2026-04-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-29","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-30","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-30","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-13","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-31","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-22","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-32","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-23","notificationDate":"2026-04-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-33","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-24","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-34","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-16","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-35","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-02","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-36","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-06","notificationDate":"2026-04-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-37","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-09","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-38","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-10","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-39","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-13","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034579-40","sourceId":null,"owner":"spouse","assetName":"UNIV CA PUB EDUC","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-04-24","notificationDate":"2026-04-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034342",
@@ -189,7 +331,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034342.pdf",
    "filedAs": {
@@ -198,7 +340,18 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034342-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-03-26","notificationDate":"2026-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034342-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-03-25","notificationDate":"2026-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034342-3","sourceId":null,"owner":"spouse","assetName":"Inverted Capital I LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-03-25","notificationDate":"2026-03-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034342-4","sourceId":null,"owner":"spouse","assetName":"Riverside CA Elec Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-03-30","notificationDate":"2026-03-31","amountMin":1000000,"amountMax":null,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034342-5","sourceId":null,"owner":"spouse","assetName":"San Diego CA UNI GO UTX","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-03-27","notificationDate":"2026-03-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034342-6","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-03-24","notificationDate":"2026-03-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034342-7","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-03-30","notificationDate":"2026-03-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034342-8","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-03-25","notificationDate":"2026-03-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034342-9","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-03-30","notificationDate":"2026-03-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034342-10","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Notes","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-03-24","notificationDate":"2026-03-31","amountMin":1000000,"amountMax":null,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034178",
@@ -208,7 +361,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034178.pdf",
    "filedAs": {
@@ -217,7 +370,12 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034178-1","sourceId":null,"owner":"spouse","assetName":"Kent Street O&M Holdings LLC","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-02-04","notificationDate":"2026-02-28","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Private Equity General Partnership","comments":null},
+{"id":"house-20034178-2","sourceId":null,"owner":"spouse","assetName":"Stepstone Tactical Growth Fund III, LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-02-13","notificationDate":"2026-02-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20034178-3","sourceId":null,"owner":"spouse","assetName":"U. S. Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-02-19","notificationDate":"2026-02-28","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034178-4","sourceId":null,"owner":"spouse","assetName":"Valo Ventures GP II, LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-02-03","notificationDate":"2026-02-28","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Venture Capital Fund","comments":null}
+]
   },
   {
    "id": "house-20034010",
@@ -227,7 +385,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034010.pdf",
    "filedAs": {
@@ -236,7 +394,11 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034010-1","sourceId":null,"owner":"spouse","assetName":"Regeneration VC Fund 1 LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-01-21","notificationDate":"2026-01-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Venture Capital Fund","comments":null},
+{"id":"house-20034010-2","sourceId":null,"owner":"spouse","assetName":"Solace Health","ticker":null,"assetType":"OL","type":"purchase","transactionDate":"2026-01-14","notificationDate":"2026-01-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Torch Opportunity II LLC","location":"Redwood City, CA, US","description":"Digital Patient Advocacy Platform","comments":null},
+{"id":"house-20034010-3","sourceId":null,"owner":"spouse","assetName":"Valo Ventures GP II, LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2026-01-21","notificationDate":"2026-01-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Venture Capital Fund","comments":null}
+]
   },
   {
    "id": "house-20033815",
@@ -246,7 +408,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033815.pdf",
    "filedAs": {
@@ -255,7 +417,14 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033815-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-12-19","notificationDate":"2025-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20033815-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-12-19","notificationDate":"2025-12-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20033815-3","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-12-26","notificationDate":"2025-12-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033815-4","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-29","notificationDate":"2025-12-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033815-5","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-12-04","notificationDate":"2025-12-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033815-6","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-08","notificationDate":"2025-12-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033588",
@@ -265,7 +434,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033588.pdf",
    "filedAs": {
@@ -274,7 +443,14 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033588-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-11-19","notificationDate":"2025-11-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20033588-2","sourceId":null,"owner":"spouse","assetName":"Kent Street Group LLC","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-11-20","notificationDate":"2025-11-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Poole Investment Fund/Venture Capital","comments":null},
+{"id":"house-20033588-3","sourceId":null,"owner":"spouse","assetName":"Motesto CA Waste","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-12","notificationDate":"2025-11-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033588-4","sourceId":null,"owner":"spouse","assetName":"Palmdale CA Sch","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-19","notificationDate":"2025-11-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033588-5","sourceId":null,"owner":"spouse","assetName":"Sacramento CA WTR UTIL","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-11-03","notificationDate":"2025-11-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033588-6","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Notes","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-11-18","notificationDate":"2025-11-30","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033472",
@@ -284,7 +460,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033472.pdf",
    "filedAs": {
@@ -293,7 +469,11 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033472-1","sourceId":null,"owner":"spouse","assetName":"San Francisco CA Sewer Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-10-01","notificationDate":"2025-10-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033472-2","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-10-02","notificationDate":"2025-10-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033472-3","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-06","notificationDate":"2025-10-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032283",
@@ -303,7 +483,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032283.pdf",
    "filedAs": {
@@ -312,7 +492,19 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032283-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-09-24","notificationDate":"2025-09-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20032283-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-09-22","notificationDate":"2025-09-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20032283-3","sourceId":null,"owner":"spouse","assetName":"Anaheim CA Hsg Elec Util","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032283-4","sourceId":null,"owner":"spouse","assetName":"Inverted Capital I LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-09-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20032283-5","sourceId":null,"owner":"spouse","assetName":"Inverted Capital I LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-09-25","notificationDate":"2025-09-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20032283-6","sourceId":null,"owner":"spouse","assetName":"Riverside CA Sewer Util","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-09-29","notificationDate":"2025-09-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032283-7","sourceId":null,"owner":"spouse","assetName":"San Francisco CA Bay Mass Tran","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-09-09","notificationDate":"2025-09-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032283-8","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-09-04","notificationDate":"2025-09-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032283-9","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-09-08","notificationDate":"2025-09-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032283-10","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-09-08","notificationDate":"2025-09-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032283-11","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-09-25","notificationDate":"2025-09-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032054",
@@ -322,7 +514,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032054.pdf",
    "filedAs": {
@@ -331,7 +523,14 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032054-1","sourceId":null,"owner":"spouse","assetName":"CA ST UNIV PUB EDUC","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-05","notificationDate":"2025-08-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032054-2","sourceId":null,"owner":"spouse","assetName":"Mammoth CA USD IMPT SCH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-08-01","notificationDate":"2025-08-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032054-3","sourceId":null,"owner":"spouse","assetName":"San Jose CA Uni Sch","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-05","notificationDate":"2025-08-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032054-4","sourceId":null,"owner":"spouse","assetName":"San Juan CA USD IMPT SCH","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-08-01","notificationDate":"2025-08-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032054-5","sourceId":null,"owner":"spouse","assetName":"Santa Clara CN CA HLTH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-08-01","notificationDate":"2025-08-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032054-6","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-01","notificationDate":"2025-08-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030876",
@@ -341,7 +540,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030876.pdf",
    "filedAs": {
@@ -350,7 +549,12 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030876-1","sourceId":null,"owner":"spouse","assetName":"GV Livingston LLC","ticker":null,"assetType":"OL","type":"purchase","transactionDate":"2025-07-03","notificationDate":"2025-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"Livingston, MT, US","description":"Mobile Home Park","comments":null},
+{"id":"house-20030876-2","sourceId":null,"owner":"spouse","assetName":"Kent Street Group LLC","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-07-24","notificationDate":"2025-07-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund/Venture Capital","comments":null},
+{"id":"house-20030876-3","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA FINL SCH","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-07-01","notificationDate":"2025-07-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030876-4","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-31","notificationDate":"2025-07-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030663",
@@ -360,7 +564,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030663.pdf",
    "filedAs": {
@@ -369,7 +573,15 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030663-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-06-24","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Pooled Investment Fund","comments":null},
+{"id":"house-20030663-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Pooled Investment Fund","comments":null},
+{"id":"house-20030663-3","sourceId":null,"owner":"spouse","assetName":"East Bay MUD SYS CA","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-02","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030663-4","sourceId":null,"owner":"spouse","assetName":"Los Angeles CA Wtr Swr Util","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-06-10","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030663-5","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-12","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030663-6","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-06-16","notificationDate":"2025-06-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030663-7","sourceId":null,"owner":"spouse","assetName":"Valo Ventures GP II, LP","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-06-25","notificationDate":"2025-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Pooled Investment Fund","comments":null}
+]
   },
   {
    "id": "house-20030517",
@@ -379,7 +591,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030517.pdf",
    "filedAs": {
@@ -388,7 +600,11 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030517-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-05-27","notificationDate":"2025-05-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Pooled Investment Fund","comments":null},
+{"id":"house-20030517-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-05-23","notificationDate":"2025-05-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Pooled Investment Fund","comments":null},
+{"id":"house-20030517-3","sourceId":null,"owner":"spouse","assetName":"Lynett Capital Partners III","ticker":null,"assetType":"OI","type":"purchase","transactionDate":"2025-05-21","notificationDate":"2025-05-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Pooled Investment Fund/Venture Capital","comments":null}
+]
   },
   {
    "id": "house-20030340",
@@ -398,7 +614,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030340.pdf",
    "filedAs": {
@@ -407,7 +623,10 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030340-1","sourceId":null,"owner":"spouse","assetName":"Kent Street Group LLC","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-04-14","notificationDate":"2025-05-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund/Venture Capital","comments":null},
+{"id":"house-20030340-2","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-04-11","notificationDate":"2025-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029120",
@@ -417,7 +636,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029120.pdf",
    "filedAs": {
@@ -426,7 +645,10 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029120-1","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-27","notificationDate":"2025-03-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029120-2","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-31","notificationDate":"2025-03-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027961",
@@ -436,7 +658,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027961.pdf",
    "filedAs": {
@@ -445,7 +667,9 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027961-1","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-03","notificationDate":"2025-02-28","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026774",
@@ -455,7 +679,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026774.pdf",
    "filedAs": {
@@ -464,7 +688,10 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026774-1","sourceId":null,"owner":"spouse","assetName":"Kent Street Group LLC","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-10","notificationDate":"2025-01-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund/Venture Capital","comments":null},
+{"id":"house-20026774-2","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-01-28","notificationDate":"2025-01-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026577",
@@ -474,7 +701,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026577.pdf",
    "filedAs": {
@@ -483,7 +710,16 @@
     "last": "Peters",
     "stateDistrict": "CA50"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026577-1","sourceId":null,"owner":"spouse","assetName":"Allocate Alpha Fund II LP","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2024-12-23","notificationDate":"2024-12-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20026577-2","sourceId":null,"owner":"spouse","assetName":"Allocate Premier Access Fund","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2024-12-23","notificationDate":"2024-12-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Pooled Investment Fund","comments":null},
+{"id":"house-20026577-3","sourceId":null,"owner":"spouse","assetName":"CA ST DEPT WTR UTIL","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2024-12-02","notificationDate":"2024-12-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026577-4","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-16","notificationDate":"2024-12-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026577-5","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-16","notificationDate":"2024-12-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026577-6","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2024-12-26","notificationDate":"2024-12-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026577-7","sourceId":null,"owner":"spouse","assetName":"U.S Treasury Bills","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2024-12-30","notificationDate":"2024-12-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026577-8","sourceId":null,"owner":"spouse","assetName":"U.S. Treasury Notes","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2024-12-19","notificationDate":"2024-12-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034999.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034999-1","sourceId":null,"owner":"self","assetName":"Ichor Holdings - Ordinary Shares","ticker":"ICHR","assetType":"ST","type":"sale","transactionDate":"2026-06-17","notificationDate":"2026-07-14","amountMin":2722.5,"amountMax":2722.5,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Sale from Individual Retirement Account","comments":null}
+]
   },
   {
    "id": "house-20033581",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033581.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033581-1","sourceId":null,"owner":"dependent_child","assetName":"Innovex International, Inc. Common Stock","ticker":"INVX","assetType":"ST","type":"sale","transactionDate":"2025-11-25","notificationDate":"2025-11-26","amountMin":1140,"amountMax":1140,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Dependent Child C","comments":null}
+]
   },
   {
    "id": "house-20033320",
@@ -75,7 +79,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033320.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033320-1","sourceId":null,"owner":"dependent_child","assetName":"AngioDynamics, Inc. - Common Stock","ticker":"ANGO","assetType":"ST","type":"sale","transactionDate":"2025-10-20","notificationDate":"2025-10-21","amountMin":2000,"amountMax":2000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Dependent Child C","comments":null}
+]
   },
   {
    "id": "house-20032230",
@@ -94,7 +100,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032230.pdf",
    "filedAs": {
@@ -103,7 +109,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032230-1","sourceId":null,"owner":"self","assetName":"Berry Corporation","ticker":"BRY","assetType":"ST","type":"sale","transactionDate":"2025-09-15","notificationDate":"2025-09-16","amountMin":1972.55,"amountMax":1972.55,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Asset held in an IRA","comments":null}
+]
   },
   {
    "id": "house-20032087",
@@ -113,7 +121,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032087.pdf",
    "filedAs": {
@@ -122,7 +130,10 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032087-1","sourceId":null,"owner":"dependent_child","assetName":"Berry Corporation","ticker":"BRY","assetType":"ST","type":"sale","transactionDate":"2025-09-15","notificationDate":"2025-09-16","amountMin":2761.57,"amountMax":2761.57,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Dependent Child C","comments":null},
+{"id":"house-20032087-2","sourceId":null,"owner":"dependent_child","assetName":"Controladora Vuela Compania de Aviacion, S.A.B. de C.V. American Depositary Shares, each representing ten","ticker":"VLRS","assetType":"ST","type":"sale","transactionDate":"2025-09-29","notificationDate":"2025-09-30","amountMin":1118.07,"amountMax":1118.07,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Dependent Child C","comments":null}
+]
   },
   {
    "id": "house-20030929",
@@ -132,7 +143,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030929.pdf",
    "filedAs": {
@@ -141,7 +152,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030929-1","sourceId":null,"owner":"dependent_child","assetName":"Stratasys, Ltd. - Common Stock","ticker":"SSYS","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-08-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030839",
@@ -151,7 +164,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030839.pdf",
    "filedAs": {
@@ -160,7 +173,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030839-1","sourceId":null,"owner":"dependent_child","assetName":"Ichor Holdings - Ordinary Shares","ticker":"ICHR","assetType":"ST","type":"purchase","transactionDate":"2025-08-05","notificationDate":"2025-08-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030600",
@@ -170,7 +185,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030600.pdf",
    "filedAs": {
@@ -179,7 +194,11 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030600-1","sourceId":null,"owner":"dependent_child","assetName":"AngioDynamics, Inc. - Common Stock","ticker":"ANGO","assetType":"ST","type":"purchase","transactionDate":"2025-06-27","notificationDate":"2025-06-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030600-2","sourceId":null,"owner":"self","assetName":"AngioDynamics, Inc. - Common Stock","ticker":"ANGO","assetType":"ST","type":"sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030600-3","sourceId":null,"owner":"dependent_child","assetName":"ViaSat, Inc. - Common Stock","ticker":"VSAT","assetType":"ST","type":"sale","transactionDate":"2025-07-18","notificationDate":"2025-07-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030577",
@@ -189,7 +208,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030577.pdf",
    "filedAs": {
@@ -198,7 +217,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030577-1","sourceId":null,"owner":"self","assetName":"New Gold Inc.","ticker":"NGD","assetType":"ST","type":"purchase","transactionDate":"2024-02-28","notificationDate":"2025-06-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027912",
@@ -208,7 +229,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027912.pdf",
    "filedAs": {
@@ -217,7 +238,9 @@
     "last": "Wasserman Schultz",
     "stateDistrict": "FL25"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027912-1","sourceId":null,"owner":"dependent_child","assetName":"Hurco Companies, Inc. - Common Stock","ticker":"HURC","assetType":"ST","type":"sale","transactionDate":"2025-02-06","notificationDate":"2025-02-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

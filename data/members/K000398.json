@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
    "filedAs": {
@@ -27,7 +27,15 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038047-1","sourceId":null,"owner":"self","assetName":"Akamai Technologies, Inc. - Common Stock","ticker":"AKAM","assetType":"ST","type":"purchase","transactionDate":"2026-11-25","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20038047-2","sourceId":null,"owner":"self","assetName":"ESAB Corporation Common Stock","ticker":"ESAB","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-12","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20038047-3","sourceId":null,"owner":"self","assetName":"Fidelity National Information Services, Inc. Common Stock","ticker":"FIS","assetType":"ST","type":"sale","transactionDate":"2026-11-10","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20038047-4","sourceId":null,"owner":"self","assetName":"MasTec, Inc. Common Stock","ticker":"MTZ","assetType":"ST","type":"purchase","transactionDate":"2026-11-03","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20038047-5","sourceId":null,"owner":"self","assetName":"nVent Electric plc Ordinary Shares","ticker":"NVT","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-03","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20038047-6","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20038047-7","sourceId":null,"owner":"self","assetName":"Talen Energy Corporation","ticker":"TLN","assetType":"ST","type":"purchase","transactionDate":"2026-11-10","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20036844",
@@ -37,7 +45,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
    "filedAs": {
@@ -46,7 +54,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036844-1","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-27","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20036844-2","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-27","notificationDate":"2026-11-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20036844-3","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-27","notificationDate":"2026-11-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20036844-4","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":"3.875%, 06/15/2028","comments":null},
+{"id":"house-20036844-5","sourceId":null,"owner":"self","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-10-07","notificationDate":"2026-10-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":"Non-discretionary transaction to Filer as part of Paramount acquisition of WBD","comments":null},
+{"id":"house-20036844-6","sourceId":null,"owner":"spouse","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-10-07","notificationDate":"2026-10-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co. SP","location":null,"description":"Non-discretionary transaction to Filer as part of Paramount acquisition of WBD","comments":null}
+]
   },
   {
    "id": "house-20035591",
@@ -56,7 +71,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
    "filedAs": {
@@ -65,7 +80,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035591-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035591-2","sourceId":null,"owner":"self","assetName":"ESAB Corporation Common Stock","ticker":"ESAB","assetType":"ST","type":"purchase","transactionDate":"2026-09-29","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035591-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-30","notificationDate":"2026-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035591-4","sourceId":null,"owner":"self","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-23","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035591-5","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-30","notificationDate":"2026-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035591-6","sourceId":null,"owner":"self","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"purchase","transactionDate":"2026-09-17","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035431",
@@ -75,7 +97,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
    "filedAs": {
@@ -84,7 +106,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035431-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035431-2","sourceId":null,"owner":"self","assetName":"Amcor plc Ordinary Shares","ticker":"AMCR","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-10","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035431-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035431-4","sourceId":null,"owner":"self","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"purchase","transactionDate":"2026-08-10","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035431-5","sourceId":null,"owner":"self","assetName":"MasTec, Inc. Common Stock","ticker":"MTZ","assetType":"ST","type":"purchase","transactionDate":"2026-08-21","notificationDate":"2026-09-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035431-6","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-10","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035273",
@@ -94,7 +123,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
    "filedAs": {
@@ -103,7 +132,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035273-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-07-22","notificationDate":"2026-08-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035273-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-07-08","notificationDate":"2026-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035273-3","sourceId":null,"owner":"self","assetName":"EQT Corporation Common Stock","ticker":"EQT","assetType":"ST","type":"purchase","transactionDate":"2026-07-07","notificationDate":"2026-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035273-4","sourceId":null,"owner":"self","assetName":"ESAB Corporation Common Stock","ticker":"ESAB","assetType":"ST","type":"purchase","transactionDate":"2026-07-07","notificationDate":"2026-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035273-5","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2026-07-22","notificationDate":"2026-08-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035273-6","sourceId":null,"owner":"self","assetName":"Toast, Inc. Class A Common Stock","ticker":"TOST","assetType":"ST","type":"purchase","transactionDate":"2026-07-08","notificationDate":"2026-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075136",
@@ -132,7 +168,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035003.pdf",
    "filedAs": {
@@ -141,7 +177,26 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035003-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-24","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-3","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-30","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-4","sourceId":null,"owner":"self","assetName":"Check Point Software Technologies Ltd. - Ordinary Shares","ticker":"CHKP","assetType":"ST","type":"sale","transactionDate":"2026-06-01","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-5","sourceId":null,"owner":"self","assetName":"EQT Corporation Common Stock","ticker":"EQT","assetType":"ST","type":"purchase","transactionDate":"2026-06-01","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-6","sourceId":null,"owner":"self","assetName":"ESAB Corporation Common Stock","ticker":"ESAB","assetType":"ST","type":"purchase","transactionDate":"2026-06-22","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-7","sourceId":null,"owner":"self","assetName":"ESAB Corporation Common Stock","ticker":"ESAB","assetType":"ST","type":"purchase","transactionDate":"2026-06-24","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-8","sourceId":null,"owner":"self","assetName":"Gildan Activewear, Inc. Class A Sub. Vot. Common Stock","ticker":"GIL","assetType":"ST","type":"sale","transactionDate":"2026-06-17","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-9","sourceId":null,"owner":"self","assetName":"Gildan Activewear, Inc. Class A Sub. Vot. Common Stock","ticker":"GIL","assetType":"ST","type":"purchase","transactionDate":"2026-06-02","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-10","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-29","notificationDate":"2026-07-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-11","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-12","sourceId":null,"owner":"self","assetName":"Markel Group Inc. Common Stock","ticker":"MKL","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-13","sourceId":null,"owner":"self","assetName":"Markel Group Inc. Common Stock","ticker":"MKL","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-29","notificationDate":"2026-07-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-14","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-15","sourceId":null,"owner":"self","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-29","notificationDate":"2026-07-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-16","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-02","notificationDate":"2026-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20035003-17","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note 3.875% 6/15/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-06-17","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20035003-18","sourceId":null,"owner":"self","assetName":"Wheaton Precious Metals Corp Common Shares","ticker":"WPM","assetType":"ST","type":"purchase","transactionDate":"2026-06-04","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034783",
@@ -151,7 +206,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034783.pdf",
    "filedAs": {
@@ -160,7 +215,13 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034783-1","sourceId":null,"owner":"self","assetName":"Amcor plc Ordinary Shares","ticker":"AMCR","assetType":"ST","type":"purchase","transactionDate":"2026-05-14","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034783-2","sourceId":null,"owner":"self","assetName":"Becton, Dickinson and Company Common Stock","ticker":"BDX","assetType":"ST","type":"sale","transactionDate":"2026-05-21","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034783-3","sourceId":null,"owner":"self","assetName":"Check Point Software Technologies Ltd. - Ordinary Shares","ticker":"CHKP","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-01","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034783-4","sourceId":null,"owner":"self","assetName":"EQT Corporation Common Stock","ticker":"EQT","assetType":"ST","type":"purchase","transactionDate":"2026-06-01","notificationDate":"2026-06-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034783-5","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-04","notificationDate":"2026-06-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034616",
@@ -170,7 +231,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034616.pdf",
    "filedAs": {
@@ -179,7 +240,13 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034616-1","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-29","notificationDate":"2026-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034616-2","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"sale","transactionDate":"2026-04-14","notificationDate":"2026-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034616-3","sourceId":null,"owner":"self","assetName":"nVent Electric plc Ordinary Shares","ticker":"NVT","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-15","notificationDate":"2026-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034616-4","sourceId":null,"owner":"self","assetName":"Take-Two Interactive Software, Inc. - Common Stock","ticker":"TTWO","assetType":"ST","type":"sale","transactionDate":"2026-04-21","notificationDate":"2026-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034616-5","sourceId":null,"owner":"self","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"purchase","transactionDate":"2026-04-14","notificationDate":"2026-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034327",
@@ -189,7 +256,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034327.pdf",
    "filedAs": {
@@ -198,7 +265,16 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034327-1","sourceId":null,"owner":"self","assetName":"Amcor plc Ordinary Shares","ticker":"AMCR","assetType":"ST","type":"purchase","transactionDate":"2026-03-31","notificationDate":"2026-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034327-2","sourceId":null,"owner":"self","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-26","notificationDate":"2026-04-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034327-3","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-26","notificationDate":"2026-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034327-4","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-26","notificationDate":"2026-04-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034327-5","sourceId":null,"owner":"self","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"purchase","transactionDate":"2026-03-26","notificationDate":"2026-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034327-6","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-26","notificationDate":"2026-04-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034327-7","sourceId":null,"owner":"self","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-26","notificationDate":"2026-04-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034327-8","sourceId":null,"owner":"self","assetName":"Waters Corporation Common Stock","ticker":"WAT","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-10","notificationDate":"2026-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034190",
@@ -208,7 +284,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034190.pdf",
    "filedAs": {
@@ -217,7 +293,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034190-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"partial_sale","transactionDate":"2026-02-05","notificationDate":"2026-03-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034190-2","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"purchase","transactionDate":"2026-02-05","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034190-3","sourceId":null,"owner":"self","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"purchase","transactionDate":"2026-02-18","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034190-4","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-18","notificationDate":"2026-03-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":"0.750%, 4/30/2026","comments":null},
+{"id":"house-20034190-5","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-18","notificationDate":"2026-03-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":"4.625%, 10/15/2026","comments":null},
+{"id":"house-20034190-6","sourceId":null,"owner":"self","assetName":"Waters Corporation Common Stock","ticker":"WAT","assetType":"ST","type":"partial_sale","transactionDate":"2026-02-13","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034025",
@@ -227,7 +310,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034025.pdf",
    "filedAs": {
@@ -236,7 +319,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034025-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2026-01-29","notificationDate":"2026-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034025-2","sourceId":null,"owner":"self","assetName":"General Motors Company Common Stock","ticker":"GM","assetType":"ST","type":"sale","transactionDate":"2026-01-07","notificationDate":"2026-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20034025-3","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-23","notificationDate":"2026-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034025-4","sourceId":null,"owner":"self","assetName":"Markel Group Inc. Common Stock","ticker":"MKL","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-23","notificationDate":"2026-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034025-5","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-23","notificationDate":"2026-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20034025-6","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-23","notificationDate":"2026-02-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033821",
@@ -246,7 +336,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033821.pdf",
    "filedAs": {
@@ -255,7 +345,12 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033821-1","sourceId":null,"owner":"self","assetName":"Liberty Media Corporation - Series A Liberty Live Common Stock","ticker":"LLYVA","assetType":"ST","type":"exchange","transactionDate":"2025-12-16","notificationDate":"2026-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":"Shares of listed stock received in a share exchange of Liberty Media Corp LBTY Live CL A (LLYVA)","comments":null},
+{"id":"house-20033821-2","sourceId":null,"owner":"self","assetName":"Liberty Media Corporation - Series C Liberty Live Common Stock","ticker":"LLYVK","assetType":"ST","type":"exchange","transactionDate":"2025-12-16","notificationDate":"2026-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":"Shares of listed stock received in a share exchange of Liberty Media Corp LBTY Live CL C (LLYVK)","comments":null},
+{"id":"house-20033821-3","sourceId":null,"owner":"self","assetName":"SUNRISE COMMS AG ADR A","ticker":"SNREY","assetType":"ST","type":"sale","transactionDate":"2025-12-02","notificationDate":"2026-01-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":"Non-discretionary corporate action","comments":null},
+{"id":"house-20033821-4","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-31","notificationDate":"2026-01-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":"4.125%, maturity 6/15/26","comments":null}
+]
   },
   {
    "id": "house-20033659",
@@ -265,7 +360,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033659.pdf",
    "filedAs": {
@@ -274,7 +369,11 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033659-1","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-20","notificationDate":"2025-12-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20033659-2","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-20","notificationDate":"2025-12-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20033659-3","sourceId":null,"owner":"self","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"purchase","transactionDate":"2025-11-26","notificationDate":"2025-12-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033474",
@@ -284,7 +383,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033474.pdf",
    "filedAs": {
@@ -293,7 +392,10 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033474-1","sourceId":null,"owner":"self","assetName":"Fiserv, Inc.","ticker":"FISV","assetType":"ST","type":"sale","transactionDate":"2025-10-31","notificationDate":"2025-11-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20033474-2","sourceId":null,"owner":"self","assetName":"U.S. Treasury Note","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-17","notificationDate":"2025-11-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":"4.0%, Feb. 15, 2026","comments":null}
+]
   },
   {
    "id": "house-20032269",
@@ -303,7 +405,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032269.pdf",
    "filedAs": {
@@ -312,7 +414,16 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032269-1","sourceId":null,"owner":"self","assetName":"Danaher Corporation Common Stock","ticker":"DHR","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-10-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032269-2","sourceId":null,"owner":"self","assetName":"Franco-Nevada Corporation","ticker":"FNV","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-10-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032269-3","sourceId":null,"owner":"self","assetName":"Franklin Resources, Inc. Common Stock","ticker":"BEN","assetType":"ST","type":"sale","transactionDate":"2025-09-03","notificationDate":"2025-10-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032269-4","sourceId":null,"owner":"self","assetName":"Intercontinental Exchange Inc. Common Stock","ticker":"ICE","assetType":"ST","type":"purchase","transactionDate":"2025-09-25","notificationDate":"2025-10-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032269-5","sourceId":null,"owner":"self","assetName":"Markel Group Inc. Common Stock","ticker":"MKL","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-12","notificationDate":"2025-09-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20032269-6","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-15","notificationDate":"2025-10-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032269-7","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-12","notificationDate":"2025-09-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20032269-8","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-12","notificationDate":"2025-09-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032089",
@@ -322,7 +433,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032089.pdf",
    "filedAs": {
@@ -331,7 +442,13 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032089-1","sourceId":null,"owner":"self","assetName":"Amcor plc Ordinary Shares","ticker":"AMCR","assetType":"ST","type":"purchase","transactionDate":"2025-08-15","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032089-2","sourceId":null,"owner":"self","assetName":"Canadian Pacific Kansas City Limited Common Shares","ticker":"CP","assetType":"ST","type":"purchase","transactionDate":"2025-08-22","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032089-3","sourceId":null,"owner":"self","assetName":"Check Point Software Technologies Ltd. - Ordinary Shares","ticker":"CHKP","assetType":"ST","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20032089-4","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-25","notificationDate":"2025-09-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20032089-5","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2025-08-25","notificationDate":"2025-09-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030946",
@@ -341,7 +458,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030946.pdf",
    "filedAs": {
@@ -350,7 +467,14 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030946-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2025-07-21","notificationDate":"2025-08-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030946-2","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"sale","transactionDate":"2025-07-29","notificationDate":"2025-08-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030946-3","sourceId":null,"owner":"self","assetName":"Check Point Software Technologies Ltd. - Ordinary Shares","ticker":"CHKP","assetType":"ST","type":"purchase","transactionDate":"2025-07-29","notificationDate":"2025-08-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030946-4","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2025-07-31","notificationDate":"2025-08-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20030946-5","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Stock","ticker":"LBRDK","assetType":"ST","type":"exchange","transactionDate":"2025-07-15","notificationDate":"2025-08-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"State Street Bank & Trust Co. SP","location":null,"description":"Corporate action resulting in an exchange to new shares of LBRDK","comments":null},
+{"id":"house-20030946-6","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2025-07-31","notificationDate":"2025-08-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030671",
@@ -360,7 +484,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030671.pdf",
    "filedAs": {
@@ -369,7 +493,12 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030671-1","sourceId":null,"owner":"self","assetName":"Danaher Corporation Common Stock","ticker":"DHR","assetType":"ST","type":"purchase","transactionDate":"2025-06-11","notificationDate":"2025-07-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030671-2","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-07-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030671-3","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2025-06-26","notificationDate":"2025-07-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null},
+{"id":"house-20030671-4","sourceId":null,"owner":"self","assetName":"WESCO International, Inc. Common Stock","ticker":"WCC","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-07-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030491",
@@ -379,7 +508,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030491.pdf",
    "filedAs": {
@@ -388,7 +517,13 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030491-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-05-08","notificationDate":"2025-06-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030491-2","sourceId":null,"owner":"self","assetName":"Aon plc Class A Ordinary Shares","ticker":"AON","assetType":"ST","type":"purchase","transactionDate":"2025-05-27","notificationDate":"2025-06-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030491-3","sourceId":null,"owner":"self","assetName":"Becton, Dickinson and Company Common Stock","ticker":"BDX","assetType":"ST","type":"purchase","transactionDate":"2025-05-13","notificationDate":"2025-06-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030491-4","sourceId":null,"owner":"self","assetName":"Crown Holdings, Inc.","ticker":"CCK","assetType":"ST","type":"partial_sale","transactionDate":"2025-05-08","notificationDate":"2025-06-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030491-5","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-06-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030275",
@@ -398,7 +533,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030275.pdf",
    "filedAs": {
@@ -407,7 +542,19 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030275-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-04-24","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-2","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"purchase","transactionDate":"2025-04-24","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-3","sourceId":null,"owner":"self","assetName":"Canadian Pacific Kansas City Limited Common Shares","ticker":"CP","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-4","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-5","sourceId":null,"owner":"self","assetName":"First Citizens BancShares, Inc. - Class A Common Stock","ticker":"FCNCA","assetType":"ST","type":"purchase","transactionDate":"2025-04-11","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-6","sourceId":null,"owner":"self","assetName":"Fiserv, Inc. Common Stock","ticker":"FI","assetType":"ST","type":"purchase","transactionDate":"2025-04-24","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-7","sourceId":null,"owner":"self","assetName":"Fortive Corporation Common Stock","ticker":"FTV","assetType":"ST","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-8","sourceId":null,"owner":"self","assetName":"Franklin Resources, Inc. Common Stock","ticker":"BEN","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-28","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-9","sourceId":null,"owner":"self","assetName":"Illumina, Inc. - Common Stock","ticker":"ILMN","assetType":"ST","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-10","sourceId":null,"owner":"self","assetName":"nVent Electric plc Ordinary Shares","ticker":"NVT","assetType":"ST","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030275-11","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2025-04-24","notificationDate":"2025-05-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030155",
@@ -417,7 +564,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030155.pdf",
    "filedAs": {
@@ -426,7 +573,11 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030155-1","sourceId":null,"owner":"self","assetName":"Illumina, Inc. - Common Stock","ticker":"ILMN","assetType":"ST","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030155-2","sourceId":null,"owner":"self","assetName":"nVent Electric plc Ordinary Shares","ticker":"NVT","assetType":"ST","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20030155-3","sourceId":null,"owner":"self","assetName":"nVent Electric plc Ordinary Shares","ticker":"NVT","assetType":"ST","type":"purchase","transactionDate":"2025-04-01","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027931",
@@ -436,7 +587,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027931.pdf",
    "filedAs": {
@@ -445,7 +596,13 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027931-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-02-26","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20027931-2","sourceId":null,"owner":"self","assetName":"Magnera Corporation Common Stock","ticker":"MAGN","assetType":"ST","type":"sale","transactionDate":"2025-02-12","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20027931-3","sourceId":null,"owner":"self","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"purchase","transactionDate":"2025-02-07","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20027931-4","sourceId":null,"owner":"self","assetName":"PERNOD RICARD S A SP/ADR","ticker":"PRNDY","assetType":"ST","type":"sale","transactionDate":"2025-02-07","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20027931-5","sourceId":null,"owner":"self","assetName":"Stryker Corporation Common Stock","ticker":"SYK","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-26","notificationDate":"2025-03-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"State Street Bank & Trust Co.","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026802",
@@ -455,7 +612,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026802.pdf",
    "filedAs": {
@@ -464,7 +621,11 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026802-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-16","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026802-2","sourceId":null,"owner":"self","assetName":"Crown Holdings, Inc.","ticker":"CCK","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026802-3","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-01-31","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026591",
@@ -474,7 +635,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026591.pdf",
    "filedAs": {
@@ -483,7 +644,15 @@
     "last": "Kean",
     "stateDistrict": "NJ07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026591-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2024-12-16","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026591-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"sale","transactionDate":"2024-12-19","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026591-3","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"purchase","transactionDate":"2024-12-13","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026591-4","sourceId":null,"owner":"self","assetName":"Canadian Pacific Kansas City Limited Common Shares","ticker":"CP","assetType":"ST","type":"purchase","transactionDate":"2024-12-27","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026591-5","sourceId":null,"owner":"self","assetName":"Franklin Resources, Inc. Common Stock","ticker":"BEN","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-16","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026591-6","sourceId":null,"owner":"self","assetName":"PERNOD RICARD S A SP/ADR","ticker":"PRNDY","assetType":"ST","type":"purchase","transactionDate":"2024-12-27","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null},
+{"id":"house-20026591-7","sourceId":null,"owner":"self","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"purchase","transactionDate":"2024-12-16","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kean Family Partnership","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038041-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (17-Week, Matures 3/30/2027)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-12-14","notificationDate":"2026-12-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab (formerly TD Ameritrade)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035691",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035691.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035691-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (6-Week, Matures 12/3/2026)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-10-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab (formerly TD Ameritrade)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075193",
@@ -75,7 +79,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034984.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034984-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (3-Month, Matures 10/15/2026)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-13","notificationDate":"2026-07-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab (formerly TD Ameritrade)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034298",
@@ -94,7 +100,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034298.pdf",
    "filedAs": {
@@ -103,7 +109,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034298-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (3-Month, Matures 7/9/2026)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-06","notificationDate":"2026-04-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab (formerly TD Ameritrade)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033684",
@@ -113,7 +121,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033684.pdf",
    "filedAs": {
@@ -122,7 +130,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033684-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (3-month, matures 3/26/26)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-23","notificationDate":"2025-12-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab (formerly TD Ameritrade)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030933",
@@ -132,7 +142,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030933.pdf",
    "filedAs": {
@@ -141,7 +151,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030933-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (3-month, matures 11/20/2025)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-18","notificationDate":"2025-08-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Schwab (formerly TD Ameritrade)","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030311",
@@ -151,7 +163,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030311.pdf",
    "filedAs": {
@@ -160,7 +172,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030311-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (3-Month, Matures 8/7/2025)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TD Ameritrade","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026666",
@@ -170,7 +184,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026666.pdf",
    "filedAs": {
@@ -179,7 +193,9 @@
     "last": "Yakym",
     "stateDistrict": "IN02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026666-1","sourceId":null,"owner":"self","assetName":"Treasury Bill (3-Month, Matures 5/1/2025)","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-01-27","notificationDate":"2025-01-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"TD Ameritrade","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

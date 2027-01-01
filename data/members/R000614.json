@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034762.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Roy",
     "stateDistrict": "TX21"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034762-1","sourceId":null,"owner":"spouse","assetName":"Atlas Energy Solutions Inc. Common Stock","ticker":"AESI","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-13","notificationDate":"2026-05-13","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10077199",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034528.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Roy",
     "stateDistrict": "TX21"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034528-1","sourceId":"2000159506","owner":"spouse","assetName":"Atlas Energy Solutions Inc. Common Stock","ticker":"AESI","assetType":"RS","type":"purchase","transactionDate":"2026-03-30","notificationDate":"2026-04-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"amended","account":null,"location":null,"description":"Spouse awarded RSUs as part of total comp package","comments":null}
+]
   },
   {
    "id": "house-20034375",
@@ -75,7 +79,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034375.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Roy",
     "stateDistrict": "TX21"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034375-1","sourceId":null,"owner":"spouse","assetName":"Atlas Energy Solutions Inc. Common Stock","ticker":"AESI","assetType":"RS","type":"purchase","transactionDate":"2026-04-30","notificationDate":"2026-04-30","amountMin":5000001,"amountMax":25000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Spouse awarded RSUs as part of total comp package","comments":null}
+]
   }
  ]
 }

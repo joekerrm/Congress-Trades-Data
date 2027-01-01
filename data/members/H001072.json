@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Hill",
     "stateDistrict": "AR02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035807-1","sourceId":null,"owner":"self","assetName":"JBG SMITH Properties Common Shares","ticker":"JBGS","assetType":"ST","type":"sale","transactionDate":"2026-11-09","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"HILL 1998 TRUST","location":null,"description":"FULL-LIQUIDATION.","comments":null}
+]
   },
   {
    "id": "house-10076109",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033661.pdf",
    "filedAs": {
@@ -65,7 +67,12 @@
     "last": "Hill",
     "stateDistrict": "AR02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033661-1","sourceId":null,"owner":"self","assetName":"Kyndryl Holdings, Inc. Common Stock","ticker":"KD","assetType":"ST","type":"sale","transactionDate":"2025-12-31","notificationDate":"2025-12-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"HILL 1998 TRUST","location":null,"description":null,"comments":null},
+{"id":"house-20033661-2","sourceId":null,"owner":"self","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"ST","type":"sale","transactionDate":"2025-12-31","notificationDate":"2025-12-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"HILL 2012 TRUST","location":null,"description":"Sale of full position for tax loss purposes.","comments":null},
+{"id":"house-20033661-3","sourceId":null,"owner":"self","assetName":"SFL Corporation Ltd","ticker":"SFL","assetType":"ST","type":"sale","transactionDate":"2025-12-31","notificationDate":"2025-12-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"HILL 2012 TRUST","location":null,"description":"Sale of full position for tax loss purposes.","comments":null},
+{"id":"house-20033661-4","sourceId":null,"owner":"self","assetName":"Solventum Corporation Common Stock","ticker":"SOLV","assetType":"ST","type":"sale","transactionDate":"2025-12-31","notificationDate":"2025-12-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"HILL 1998 TRUST","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030551",
@@ -75,7 +82,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030551.pdf",
    "filedAs": {
@@ -84,7 +91,22 @@
     "last": "Hill",
     "stateDistrict": "AR02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030551-1","sourceId":null,"owner":"spouse","assetName":"AT&T Inc.","ticker":"T","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Martha M Hill - Revocable Trust","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-2","sourceId":null,"owner":"self","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"J French Hill - IRA","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-3","sourceId":null,"owner":"spouse","assetName":"Fortrea Holdings Inc. - Common Stock","ticker":"FTRE","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Martha M Hill - SEP IRA","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-4","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"J French Hill - Revocable Trust","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-5","sourceId":null,"owner":"self","assetName":"Lazard, Inc. Common Stock","ticker":"LAZ","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"J French Hill - IRA","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-6","sourceId":null,"owner":"self","assetName":"Loews Corporation Common Stock","ticker":"L","assetType":"ST","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"J French Hill - IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030551-7","sourceId":null,"owner":"spouse","assetName":"Markel Group Inc. Common Stock","ticker":"MKL","assetType":"ST","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Martha M Hill - SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030551-8","sourceId":null,"owner":"self","assetName":"Markel Group Inc. Common Stock","ticker":"MKL","assetType":"ST","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"J French Hill - Revocable Trust","location":null,"description":"EXISTING HOLDING.","comments":null},
+{"id":"house-20030551-9","sourceId":null,"owner":"self","assetName":"Regions Financial Corporation Common Stock","ticker":"RF","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"J French Hill - Revocable Trust","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-10","sourceId":null,"owner":"self","assetName":"Simmons First National Corporation - Common Stock","ticker":"SFNC","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"J French Hill - IRA","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-11","sourceId":null,"owner":"self","assetName":"Spectrum Brands Holdings, Inc. Common Stock","ticker":"SPB","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"J French Hill - Revocable Trust","location":null,"description":"FULL LIQUIDATION","comments":null},
+{"id":"house-20030551-12","sourceId":null,"owner":"self","assetName":"Vitesse Energy, Inc. Common Stock","ticker":"VTS","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"J French Hill - Revocable Trust","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-13","sourceId":null,"owner":"self","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"ST","type":"sale","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"J French Hill - Revocable Trust","location":null,"description":"FULL LIQUIDATION.","comments":null},
+{"id":"house-20030551-14","sourceId":null,"owner":"self","assetName":"White Mountains Insurance Group, Ltd. Common Stock","ticker":"WTM","assetType":"ST","type":"purchase","transactionDate":"2025-06-23","notificationDate":"2025-06-23","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"J French Hill - IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026706",
@@ -94,7 +116,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026706.pdf",
    "filedAs": {
@@ -103,7 +125,9 @@
     "last": "Hill",
     "stateDistrict": "AR02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026706-1","sourceId":null,"owner":"self","assetName":"CVS Health Corporation Common Stock","ticker":"CVS","assetType":"ST","type":"sale","transactionDate":"2025-01-31","notificationDate":"2025-01-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"HILL FAMILY FUND","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

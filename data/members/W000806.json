@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034562.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Webster",
     "stateDistrict": "FL11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034562-1","sourceId":null,"owner":"self","assetName":"Rexford Industrial Realty, Inc. Common Stock","ticker":"REXR","assetType":"ST","type":"sale","transactionDate":"2025-02-26","notificationDate":"2025-03-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch Portfolio","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076872",

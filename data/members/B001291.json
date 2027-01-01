@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034522.pdf",
    "filedAs": {
@@ -27,7 +27,20 @@
     "last": "Babin",
     "stateDistrict": "TX36"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034522-1","sourceId":null,"owner":"self","assetName":"D/B/A Compass Diversified Holdings Shares of Beneficial Interest","ticker":"CODI","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-2","sourceId":null,"owner":"self","assetName":"Enbridge Inc Common Stock","ticker":"ENB","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-3","sourceId":null,"owner":"self","assetName":"Energy Transfer LP Common Units","ticker":"ET","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-4","sourceId":null,"owner":"self","assetName":"FTAI Aviation Ltd. - Common Stock","ticker":"FTAI","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-5","sourceId":null,"owner":"self","assetName":"FTAI Infrastructure Inc. - Common Stock","ticker":"FIP","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-6","sourceId":null,"owner":"self","assetName":"Huntington Ingalls Industries, Inc. Common Stock","ticker":"HII","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-7","sourceId":null,"owner":"self","assetName":"Iamgold Corporation Ordinary Shares","ticker":"IAG","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-8","sourceId":null,"owner":"self","assetName":"Range Resources Corporation Common Stock","ticker":"RRC","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-9","sourceId":null,"owner":"self","assetName":"SOUTH32 LTD SPNS/ADR","ticker":"SOUHY","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-10","sourceId":null,"owner":"self","assetName":"WESTSHORE TERM INVST CP","ticker":"WTSHF","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-11","sourceId":null,"owner":"self","assetName":"Wheaton Precious Metals Corp Common Shares","ticker":"WPM","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034522-12","sourceId":null,"owner":"self","assetName":"Woodside Energy Group Limited American Depositary Shares, each representing one Ordinary Share","ticker":"WDS","assetType":"ST","type":"sale","transactionDate":"2026-05-05","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS SEP IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076043",

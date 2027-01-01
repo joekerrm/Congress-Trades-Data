@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Kustoff",
     "stateDistrict": "TN08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20024921-1","sourceId":null,"owner":"joint","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-10-07","notificationDate":"2026-10-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Retail Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076393",

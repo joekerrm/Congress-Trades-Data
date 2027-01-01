@@ -4,20 +4,23 @@ Daily JSON data on U.S. congressional financial disclosures, with links to the
 official filings. Not affiliated with Congress. See [DISCLAIMER.md](DISCLAIMER.md),
 including the legal limits on using this data.
 
-**Status:** House filings are indexed and linked. Individual trades are not
-extracted yet (`transactions` is `null`), and the Senate is not covered yet.
+**Status:** House filings are indexed and linked, and trades are extracted from
+electronic Periodic Transaction Reports. Scanned reports and annual reports are
+links only (`transactions` is `null`). The Senate is not covered yet.
 
 ## Data
 
 | File | Contents |
 |---|---|
-| `data/latest.json` | 100 most recent filings |
+| `data/latest.json` | 100 most recent filings, with up to 25 trades each |
 | `data/members/index.json` | All members with filings, for lookups |
 | `data/members/<bioguideId>.json` | One member's filings |
 | `data/state.json` | IDs already processed, with parse status |
 
 Format: [schema/disclosures.schema.json](schema/disclosures.schema.json).
-Scanned filings have `"needsManualReview": true`. `unmatched-*.json` files hold
+Trades can be `amended` or `deleted` versions of earlier ones (see `status`), so
+do not simply add them all up. Scanned filings, and any the parser cannot read
+with confidence, have `"needsManualReview": true`. `unmatched-*.json` files hold
 filers who could not be confidently matched to a member; they are retried on
 each run. To settle one by hand, add `"STATEDISTRICT|last|first": "bioguideId"`
 to `config/member_overrides.json`.

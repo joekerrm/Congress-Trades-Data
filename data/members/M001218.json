@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035651.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035651-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-10-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035204",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035204.pdf",
    "filedAs": {
@@ -46,7 +48,34 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035204-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-2","sourceId":null,"owner":"self","assetName":"Air Products and Chemicals, Inc. Common Stock","ticker":"APD","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-3","sourceId":null,"owner":"self","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-4","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-5","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-6","sourceId":null,"owner":"self","assetName":"Automatic Data Processing, Inc. - Common Stock","ticker":"ADP","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-7","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-8","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-9","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-10","sourceId":null,"owner":"self","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-11","sourceId":null,"owner":"self","assetName":"Emerson Electric Company Common Stock","ticker":"EMR","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-12","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-13","sourceId":null,"owner":"self","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-14","sourceId":null,"owner":"self","assetName":"Intercontinental Exchange Inc. Common Stock","ticker":"ICE","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-15","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-16","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-17","sourceId":null,"owner":"self","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-18","sourceId":null,"owner":"self","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-19","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-20","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-21","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-22","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-23","sourceId":null,"owner":"self","assetName":"Realty Income Corporation Common Stock","ticker":"O","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-24","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-25","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035204-26","sourceId":null,"owner":"self","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"sale","transactionDate":"2026-07-30","notificationDate":"2026-08-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075846",
@@ -75,7 +104,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034954.pdf",
    "filedAs": {
@@ -84,7 +113,24 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034954-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-2","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-3","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-4","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-5","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-6","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-7","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-8","sourceId":null,"owner":"self","assetName":"Intercontinental Exchange Inc. Common Stock","ticker":"ICE","assetType":"ST","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-9","sourceId":null,"owner":"self","assetName":"Ishares Morningstar ETF Mid Cap","ticker":"IMCB","assetType":"OT","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":"US","description":"ETF","comments":null},
+{"id":"house-20034954-10","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-11","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"purchase","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-12","sourceId":null,"owner":"self","assetName":"State Street SPDR ETF Portfolio S&P 600 Small","ticker":"SPSM","assetType":"OT","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":"US","description":"ETF","comments":null},
+{"id":"house-20034954-13","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-14","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034954-15","sourceId":null,"owner":"self","assetName":"Vanguard Mega Cap Growth ETF","ticker":"MGK","assetType":"OT","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"ETF","comments":null},
+{"id":"house-20034954-16","sourceId":null,"owner":"self","assetName":"Vanguard Mega Cap Growth ETF","ticker":"MGK","assetType":"OT","type":"partial_sale","transactionDate":"2026-06-12","notificationDate":"2026-07-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20034542",
@@ -94,7 +140,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034542.pdf",
    "filedAs": {
@@ -103,7 +149,9 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034542-1","sourceId":null,"owner":"self","assetName":"American Tower Corporation","ticker":"AMT","assetType":"ST","type":"sale","transactionDate":"2026-04-17","notificationDate":"2026-05-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033648",
@@ -113,7 +161,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033648.pdf",
    "filedAs": {
@@ -122,7 +170,28 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033648-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-2","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-3","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-4","sourceId":null,"owner":"self","assetName":"Automatic Data Processing, Inc. - Common Stock","ticker":"ADP","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-5","sourceId":null,"owner":"self","assetName":"Automatic Data Processing, Inc. - Common Stock","ticker":"ADP","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-6","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-7","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-8","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-9","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-10","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-11","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-12","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-13","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-14","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-15","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"partial_sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-16","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-17","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033648-18","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-12","notificationDate":"2025-12-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033648-19","sourceId":null,"owner":"self","assetName":"Vanguard Mega Cap Growth ETF","ticker":"MGK","assetType":"OT","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"ETF","comments":null},
+{"id":"house-20033648-20","sourceId":null,"owner":"self","assetName":"Vanguard Mega Cap Growth ETF","ticker":"MGK","assetType":"OT","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners IRA","location":"US","description":"ETF","comments":null}
+]
   },
   {
    "id": "house-20033610",
@@ -132,7 +201,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033610.pdf",
    "filedAs": {
@@ -141,7 +210,34 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033610-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-2","sourceId":null,"owner":"self","assetName":"Air Products and Chemicals, Inc. Common Stock","ticker":"APD","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-3","sourceId":null,"owner":"self","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-4","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-5","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-6","sourceId":null,"owner":"self","assetName":"Automatic Data Processing, Inc. - Common Stock","ticker":"ADP","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-7","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-8","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-9","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-10","sourceId":null,"owner":"self","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-11","sourceId":null,"owner":"self","assetName":"Emerson Electric Company Common Stock","ticker":"EMR","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-12","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-13","sourceId":null,"owner":"self","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-14","sourceId":null,"owner":"self","assetName":"Intercontinental Exchange Inc. Common Stock","ticker":"ICE","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-15","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-16","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-17","sourceId":null,"owner":"self","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-18","sourceId":null,"owner":"self","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-19","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-20","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-21","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-22","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-23","sourceId":null,"owner":"self","assetName":"Realty Income Corporation Common Stock","ticker":"O","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-24","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-25","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033610-26","sourceId":null,"owner":"self","assetName":"Walmart Inc. Common Stock","ticker":"WMT","assetType":"ST","type":"purchase","transactionDate":"2025-11-05","notificationDate":"2025-12-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032255",
@@ -151,7 +247,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032255.pdf",
    "filedAs": {
@@ -160,7 +256,12 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032255-1","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-18","notificationDate":"2025-10-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032255-2","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-18","notificationDate":"2025-10-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032255-3","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-18","notificationDate":"2025-10-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032255-4","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-18","notificationDate":"2025-10-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030699",
@@ -170,7 +271,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030699.pdf",
    "filedAs": {
@@ -179,7 +280,41 @@
     "last": "McCormick",
     "stateDistrict": "GA06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030699-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-2","sourceId":null,"owner":"self","assetName":"Air Products and Chemicals, Inc. Common Stock","ticker":"APD","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-3","sourceId":null,"owner":"self","assetName":"American Tower Corporation","ticker":"AMT","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-4","sourceId":null,"owner":"self","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-5","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-6","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-7","sourceId":null,"owner":"self","assetName":"Automatic Data Processing, Inc. - Common Stock","ticker":"ADP","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-8","sourceId":null,"owner":"self","assetName":"Baron Asset Fund Inst Shs","ticker":"BARIX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-9","sourceId":null,"owner":"self","assetName":"Baron Emerging Markets Fd Inst Shs","ticker":"BEXIX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-10","sourceId":null,"owner":"self","assetName":"BlackRock, Inc. Common Stock","ticker":"BLK","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-11","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-12","sourceId":null,"owner":"self","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-13","sourceId":null,"owner":"self","assetName":"Emerson Electric Company Common Stock","ticker":"EMR","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-14","sourceId":null,"owner":"self","assetName":"Fidelity Advisor International Capital Appreciation Fund: Class I","ticker":"FCPIX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-15","sourceId":null,"owner":"self","assetName":"Fidelity Advisor Total Bond Fund: Class I","ticker":"FEPIX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-16","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-17","sourceId":null,"owner":"self","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-18","sourceId":null,"owner":"self","assetName":"Intercontinental Exchange Inc. Common Stock","ticker":"ICE","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-19","sourceId":null,"owner":"self","assetName":"Janus Henderson Flexible Bond Fund - I Shares","ticker":"JFLEX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-20","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-21","sourceId":null,"owner":"self","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-22","sourceId":null,"owner":"self","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-23","sourceId":null,"owner":"self","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-24","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-25","sourceId":null,"owner":"self","assetName":"Neuberger Berman Genesis Institutional","ticker":"NBGIX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-26","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-27","sourceId":null,"owner":"self","assetName":"Nuveen Real Estate Securities Fund Cl I","ticker":"FARCX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-28","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-29","sourceId":null,"owner":"self","assetName":"Realty Income Corporation Common Stock","ticker":"O","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-30","sourceId":null,"owner":"self","assetName":"Thornburg Strategic Income Fund Class 1 Shs","ticker":"TSIIX","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"Mutual Fund","comments":null},
+{"id":"house-20030699-31","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030699-32","sourceId":null,"owner":"self","assetName":"Vanguard Mega Cap Growth ETF","ticker":"MGK","assetType":"OT","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":"US","description":"ETF","comments":null},
+{"id":"house-20030699-33","sourceId":null,"owner":"self","assetName":"Walmart Inc. Common Stock","ticker":"WMT","assetType":"ST","type":"purchase","transactionDate":"2023-03-15","notificationDate":"2023-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Growth Partners Roth IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

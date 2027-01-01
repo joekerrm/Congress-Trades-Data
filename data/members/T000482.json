@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034414.pdf",
    "filedAs": {
@@ -46,7 +46,18 @@
     "last": "Trahan",
     "stateDistrict": "MA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034414-1","sourceId":null,"owner":"spouse","assetName":"United States Treasury Bill Zero CPN; Due 7/16/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Fidelity 401K","location":null,"description":null,"comments":null},
+{"id":"house-20034414-2","sourceId":null,"owner":"spouse","assetName":"United States Treasury Bills Zero CPN; Due 7/16/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity SEP-IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034414-3","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser A AJ- 2027; 4.0%; Due 1/15/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity SEP-IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034414-4","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser AA-2027; 3.25%; Due 6/30/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity SEP-IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034414-5","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser AA-2027; 3.25%; Due 6/30/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Fidelity 401K","location":null,"description":null,"comments":null},
+{"id":"house-20034414-6","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser AD-2026; 0.875%; Due 9/30/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity SEP-IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034414-7","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser AD-2026; 0.875%; Due 9/30/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Fidelity 401K","location":null,"description":null,"comments":null},
+{"id":"house-20034414-8","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser AJ-2027; 4.0%; Due 1/15/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Fidelity 401K","location":null,"description":null,"comments":null},
+{"id":"house-20034414-9","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser BC-2007; 3.875%; Due 5/31/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity SEP-IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034414-10","sourceId":null,"owner":"spouse","assetName":"United States Treasury Ser BC-2027; 3.875%; Due 5/31/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-15","notificationDate":"2026-04-15","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Fidelity 401K","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

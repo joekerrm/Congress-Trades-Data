@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032062.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Aderholt",
     "stateDistrict": "AL04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032062-1","sourceId":null,"owner":"self","assetName":"GSK plc American Depositary Shares","ticker":"GSK","assetType":"ST","type":"sale","transactionDate":"2025-07-28","notificationDate":"2025-08-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

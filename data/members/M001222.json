@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037954-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2026-11-05","notificationDate":"2026-12-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"2012 Trust","location":null,"description":"distribution of $1,423.90","comments":null}
+]
   },
   {
    "id": "house-20035715",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035715.pdf",
    "filedAs": {
@@ -46,7 +48,10 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035715-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2026-10-01","notificationDate":"2026-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"2012 Trust","location":null,"description":"Distribution of $6,923.58","comments":null},
+{"id":"house-20035715-2","sourceId":null,"owner":"self","assetName":"Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2026-09-30","notificationDate":"2026-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"2012 Trust","location":null,"description":"Distribution of $2,375.01","comments":null}
+]
   },
   {
    "id": "house-20035528",
@@ -56,7 +61,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035528.pdf",
    "filedAs": {
@@ -65,7 +70,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035528-1","sourceId":null,"owner":"self","assetName":"Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-09-04","notificationDate":"2026-09-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $3,014.00","comments":null}
+]
   },
   {
    "id": "house-10076162",
@@ -94,7 +101,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035075.pdf",
    "filedAs": {
@@ -103,7 +110,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035075-1","sourceId":null,"owner":"self","assetName":"Riverside Acceleration Capital Opportunity Fund II (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-07-22","notificationDate":"2026-07-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $3,723.39 for RAC II","comments":null}
+]
   },
   {
    "id": "house-20034869",
@@ -113,7 +122,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034869.pdf",
    "filedAs": {
@@ -122,7 +131,10 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034869-1","sourceId":null,"owner":"self","assetName":"Cliffwater Corporate Lending Fund (Ticker: CCLFX)","ticker":null,"assetType":"OT","type":"partial_sale","transactionDate":"2026-05-29","notificationDate":"2026-06-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":"US","description":"Sale of 3,791.421 units","comments":null},
+{"id":"house-20034869-2","sourceId":null,"owner":"self","assetName":"Cliffwater Corporate Lending Fund (Ticker: CCLFX)","ticker":null,"assetType":"OT","type":"partial_sale","transactionDate":"2026-05-29","notificationDate":"2026-06-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2009 Trust","location":"US","description":"Sale of 3,438.348 units","comments":null}
+]
   },
   {
    "id": "house-20034651",
@@ -132,7 +144,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034651.pdf",
    "filedAs": {
@@ -141,7 +153,10 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034651-1","sourceId":null,"owner":"self","assetName":"Alpine Investors IX, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $4,321.10","comments":null},
+{"id":"house-20034651-2","sourceId":null,"owner":"self","assetName":"GLAS Funds, LP","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2026-05-11","notificationDate":"2026-05-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Return of capital - $9,887.40","comments":null}
+]
   },
   {
    "id": "house-20034419",
@@ -151,7 +166,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034419.pdf",
    "filedAs": {
@@ -160,7 +175,11 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034419-1","sourceId":null,"owner":"self","assetName":"Alta Park Endurance Fund, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-04-10","notificationDate":"2026-04-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $40,112.60","comments":null},
+{"id":"house-20034419-2","sourceId":null,"owner":"self","assetName":"GLAS Funds, LP","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-04-06","notificationDate":"2026-04-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital contribution of $50,000","comments":null},
+{"id":"house-20034419-3","sourceId":null,"owner":"self","assetName":"Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-04-02","notificationDate":"2026-04-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $1,005","comments":null}
+]
   },
   {
    "id": "house-20034247",
@@ -170,7 +189,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034247.pdf",
    "filedAs": {
@@ -179,7 +198,14 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034247-1","sourceId":null,"owner":"self","assetName":"Alpine Investors IX, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $4,339.39","comments":null},
+{"id":"house-20034247-2","sourceId":null,"owner":"self","assetName":"New Water Capital Partners II, LP (GLAS Funds LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-02-27","notificationDate":"2026-03-30","amountMin":318.74,"amountMax":318.74,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital Call of $318.74","comments":null},
+{"id":"house-20034247-3","sourceId":null,"owner":"self","assetName":"New Water Capital Partners II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2026-02-27","notificationDate":"2026-03-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"2012 Trust","location":null,"description":"Recallable Distribution of $6,366.21","comments":null},
+{"id":"house-20034247-4","sourceId":null,"owner":"self","assetName":"Riverside Acceleration Capital Opportunity Fund II (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-03-13","notificationDate":"2026-03-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $6,381.59","comments":null},
+{"id":"house-20034247-5","sourceId":null,"owner":"self","assetName":"Trimer Capital Partners I LP (GLAS Funds LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-03-03","notificationDate":"2026-03-30","amountMin":707.21,"amountMax":707.21,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $707.21","comments":null},
+{"id":"house-20034247-6","sourceId":null,"owner":"self","assetName":"Trimer Capital Select I LP (GLAS Funds LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-03-03","notificationDate":"2026-03-30","amountMin":584.22,"amountMax":584.22,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $584.22","comments":null}
+]
   },
   {
    "id": "house-20033881",
@@ -189,7 +215,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033881.pdf",
    "filedAs": {
@@ -198,7 +224,10 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033881-1","sourceId":null,"owner":"self","assetName":"Alpine Investors IX, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $1,432.26","comments":null},
+{"id":"house-20033881-2","sourceId":null,"owner":"self","assetName":"GLAS Funds, LP","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital Call of $3,100 for fees","comments":null}
+]
   },
   {
    "id": "house-20032187",
@@ -208,7 +237,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032187.pdf",
    "filedAs": {
@@ -217,7 +246,13 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032187-1","sourceId":null,"owner":"self","assetName":"Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-10-27","notificationDate":"2025-10-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for $1,256","comments":null},
+{"id":"house-20032187-2","sourceId":null,"owner":"self","assetName":"New Water Capital Partners II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-09-17","notificationDate":"2025-09-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for New Water Capital II ($2,951.81)","comments":null},
+{"id":"house-20032187-3","sourceId":null,"owner":"self","assetName":"RAC Opportunity Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-09-23","notificationDate":"2025-09-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call of $6,011.50","comments":null},
+{"id":"house-20032187-4","sourceId":null,"owner":"self","assetName":"Trimer Capital Partners I LP (GLAS) - Core","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for $1,823.83","comments":null},
+{"id":"house-20032187-5","sourceId":null,"owner":"self","assetName":"Trimer Capital Partners I LP (GLAS) - Select","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-28","amountMin":459.77,"amountMax":459.77,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for $459.77","comments":null}
+]
   },
   {
    "id": "house-20030989",
@@ -227,7 +262,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030989.pdf",
    "filedAs": {
@@ -236,7 +271,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030989-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-08-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital Call for AIX Ventures Fund II, L.P. (GLAS LP) for $2,749.30","comments":null}
+]
   },
   {
    "id": "house-20030742",
@@ -246,7 +283,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030742.pdf",
    "filedAs": {
@@ -255,7 +292,10 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030742-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-27","amountMin":647.63,"amountMax":647.63,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital Call for AIX Ventures Fund II, LP (GLAS Funds, LP)","comments":null},
+{"id":"house-20030742-2","sourceId":null,"owner":"self","assetName":"GLAS Funds, LP","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Transfer of $25,000 to GLAS Funds, LP to fund capital calls for future investments.","comments":null}
+]
   },
   {
    "id": "house-20030585",
@@ -265,7 +305,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030585.pdf",
    "filedAs": {
@@ -274,7 +314,12 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030585-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-06-16","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital Call for AIX Ventures Fund II, LP (GLAS Funds LP) for $7,459.87","comments":null},
+{"id":"house-20030585-2","sourceId":null,"owner":"self","assetName":"Mercato Partners Traverse IV QP, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":null,"comments":null},
+{"id":"house-20030585-3","sourceId":null,"owner":"self","assetName":"Trimer Capital Partners I LP (GLAS) - Core","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-06-12","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for $2,388.63 for Trimer Capital Partners I - Core","comments":null},
+{"id":"house-20030585-4","sourceId":null,"owner":"self","assetName":"Trimer Capital Partners I LP (GLAS) - Select","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-06-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call ($1,231.34) for Trimer Capital Partners I LP (GLAS) - Select","comments":null}
+]
   },
   {
    "id": "house-20030401",
@@ -284,7 +329,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030401.pdf",
    "filedAs": {
@@ -293,7 +338,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030401-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-05-08","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for AIX Ventures Fund II, LP","comments":null}
+]
   },
   {
    "id": "house-20030236",
@@ -303,7 +350,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030236.pdf",
    "filedAs": {
@@ -312,7 +359,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030236-1","sourceId":null,"owner":"self","assetName":"New Water Capital Partners II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-28","amountMin":823.45,"amountMax":823.45,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital Call for New Water Capital Partners II, LP (GLAS Funds LP)","comments":null}
+]
   },
   {
    "id": "house-20029035",
@@ -322,7 +371,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029035.pdf",
    "filedAs": {
@@ -331,7 +380,9 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029035-1","sourceId":null,"owner":"self","assetName":"Alpine Investors IX, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2025-03-10","notificationDate":"2025-03-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"2012 Trust","location":null,"description":"Distribution from Alpine Investors IX LP of $2,202.88","comments":null}
+]
   },
   {
    "id": "house-20027838",
@@ -341,7 +392,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027838.pdf",
    "filedAs": {
@@ -350,7 +401,10 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027838-1","sourceId":null,"owner":"self","assetName":"GLAS Funds, LP","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Pre-fund future capital calls of $17,965","comments":null},
+{"id":"house-20027838-2","sourceId":null,"owner":"self","assetName":"Mercato Partners Travers IV QP, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-02-05","notificationDate":"2025-02-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for $7,035","comments":null}
+]
   },
   {
    "id": "house-20026684",
@@ -360,7 +414,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-31",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026684.pdf",
    "filedAs": {
@@ -369,7 +423,11 @@
     "last": "Miller",
     "stateDistrict": "OH07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026684-1","sourceId":null,"owner":"self","assetName":"AIX Ventures Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-01-17","notificationDate":"2025-01-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for AIX Ventures Fund II, LP for $3,500","comments":null},
+{"id":"house-20026684-2","sourceId":null,"owner":"self","assetName":"Alpine Investors IX, LP","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-01-29","notificationDate":"2025-01-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Alpine Investors IX, LP capital call of $1,039.72","comments":null},
+{"id":"house-20026684-3","sourceId":null,"owner":"self","assetName":"RAC Opportunity Fund II, LP (GLAS Funds, LP)","ticker":null,"assetType":"HN","type":"purchase","transactionDate":"2025-01-27","notificationDate":"2025-01-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"2012 Trust","location":null,"description":"Capital call for RAC Opportunity Fund II, LP for $6,277.11","comments":null}
+]
   }
  ]
 }

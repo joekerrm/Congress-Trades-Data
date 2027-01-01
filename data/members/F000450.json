@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034895.pdf",
    "filedAs": {
@@ -27,7 +27,11 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034895-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-18","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034895-2","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. 7.00% Series D Cumulative Perpetual Redeemable Preferred Stock","ticker":"EFC$D","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-18","notificationDate":"2026-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034895-3","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. 7.00% Series D Cumulative Perpetual Redeemable Preferred Stock","ticker":"EFC$D","assetType":"ST","type":"purchase","transactionDate":"2026-06-30","notificationDate":"2026-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034670",
@@ -37,7 +41,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034670.pdf",
    "filedAs": {
@@ -46,7 +50,9 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034670-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2026-05-15","notificationDate":"2026-06-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076776",
@@ -75,7 +81,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034095.pdf",
    "filedAs": {
@@ -84,7 +90,9 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034095-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2026-02-13","notificationDate":"2026-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033947",
@@ -94,7 +102,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033947.pdf",
    "filedAs": {
@@ -103,7 +111,10 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033947-1","sourceId":null,"owner":"self","assetName":"Hercules Capital, Inc. Common Stock","ticker":"HTGC","assetType":"ST","type":"sale","transactionDate":"2026-01-12","notificationDate":"2026-02-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033947-2","sourceId":null,"owner":"self","assetName":"Public Storage Common Stock","ticker":"PSA","assetType":"ST","type":"sale","transactionDate":"2026-01-12","notificationDate":"2026-02-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033734",
@@ -113,7 +124,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033734.pdf",
    "filedAs": {
@@ -122,7 +133,9 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033734-1","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. Common Stock","ticker":"EFC","assetType":"ST","type":"purchase","transactionDate":"2025-12-30","notificationDate":"2026-01-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033553",
@@ -132,7 +145,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033553.pdf",
    "filedAs": {
@@ -141,7 +154,11 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033553-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2025-11-14","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033553-2","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2025-11-17","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033553-3","sourceId":null,"owner":"self","assetName":"Hercules Capital, Inc. Common Stock","ticker":"HTGC","assetType":"ST","type":"purchase","transactionDate":"2025-11-19","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032215",
@@ -151,7 +168,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032215.pdf",
    "filedAs": {
@@ -160,7 +177,11 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032215-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-25","notificationDate":"2025-10-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032215-2","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. 7.00% Series D Cumulative Perpetual Redeemable Preferred Stock","ticker":"EFC$D","assetType":"ST","type":"purchase","transactionDate":"2025-09-30","notificationDate":"2025-10-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032215-3","sourceId":null,"owner":"self","assetName":"Hercules Capital, Inc. Common Stock","ticker":"HTGC","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-25","notificationDate":"2025-10-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032040",
@@ -170,7 +191,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032040.pdf",
    "filedAs": {
@@ -179,7 +200,10 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032040-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2025-08-14","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032040-2","sourceId":null,"owner":"self","assetName":"Hercules Capital, Inc. Common Stock","ticker":"HTGC","assetType":"ST","type":"purchase","transactionDate":"2025-08-19","notificationDate":"2025-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030587",
@@ -189,7 +213,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030587.pdf",
    "filedAs": {
@@ -198,7 +222,11 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030587-1","sourceId":null,"owner":"self","assetName":"Bristol-Myers Squibb Company Common Stock","ticker":"BMY","assetType":"ST","type":"sale","transactionDate":"2025-06-24","notificationDate":"2025-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030587-2","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. Common Stock","ticker":"EFC","assetType":"ST","type":"purchase","transactionDate":"2025-06-30","notificationDate":"2025-07-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030587-3","sourceId":null,"owner":"self","assetName":"Energy Transfer LP Common Units","ticker":"ET","assetType":"ST","type":"partial_sale","transactionDate":"2025-06-24","notificationDate":"2025-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030450",
@@ -208,7 +236,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030450.pdf",
    "filedAs": {
@@ -217,7 +245,10 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030450-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2025-05-15","notificationDate":"2025-06-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030450-2","sourceId":null,"owner":"self","assetName":"Hercules Capital, Inc. Common Stock","ticker":"HTGC","assetType":"ST","type":"purchase","transactionDate":"2025-05-20","notificationDate":"2025-06-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029061",
@@ -227,7 +258,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-04",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029061.pdf",
    "filedAs": {
@@ -236,7 +267,14 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029061-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-07","notificationDate":"2025-04-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029061-2","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. Common Stock","ticker":"EFC","assetType":"ST","type":"purchase","transactionDate":"2025-03-31","notificationDate":"2025-04-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029061-3","sourceId":null,"owner":"self","assetName":"Energy Transfer LP Common Units","ticker":"ET","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-07","notificationDate":"2025-04-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029061-4","sourceId":null,"owner":"self","assetName":"FLEX LNG Ltd. Ordinary Shares","ticker":"FLNG","assetType":"ST","type":"sale","transactionDate":"2025-03-07","notificationDate":"2025-04-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029061-5","sourceId":null,"owner":"self","assetName":"Hercules Capital, Inc. Common Stock","ticker":"HTGC","assetType":"ST","type":"purchase","transactionDate":"2025-03-05","notificationDate":"2025-04-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029061-6","sourceId":null,"owner":"self","assetName":"Pembina Pipeline Corp. Ordinary Shares","ticker":"PBA","assetType":"ST","type":"sale","transactionDate":"2025-03-07","notificationDate":"2025-04-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027876",
@@ -246,7 +284,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027876.pdf",
    "filedAs": {
@@ -255,7 +293,10 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027876-1","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"purchase","transactionDate":"2025-02-14","notificationDate":"2025-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027876-2","sourceId":null,"owner":"self","assetName":"Energy Transfer LP Common Units","ticker":"ET","assetType":"ST","type":"purchase","transactionDate":"2025-02-19","notificationDate":"2025-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026516",
@@ -265,7 +306,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026516.pdf",
    "filedAs": {
@@ -274,7 +315,23 @@
     "last": "Foxx",
     "stateDistrict": "NC05"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026516-1","sourceId":null,"owner":"self","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-2","sourceId":null,"owner":"self","assetName":"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests","ticker":"ARLP","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-3","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-4","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-5","sourceId":null,"owner":"self","assetName":"Ardmore Shipping Corporation Common Stock","ticker":"ASC","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-6","sourceId":null,"owner":"self","assetName":"AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A","ticker":"T$A","assetType":"ST","type":"sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-7","sourceId":null,"owner":"self","assetName":"Bristol-Myers Squibb Company Common Stock","ticker":"BMY","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-8","sourceId":null,"owner":"self","assetName":"Duke Energy Corporation","ticker":"DUK","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-9","sourceId":null,"owner":"self","assetName":"Ellington Financial Inc. 7.00% Series D Cumulative Perpetual Redeemable Preferred Stock","ticker":"EFC$D","assetType":"ST","type":"purchase","transactionDate":"2024-12-30","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-10","sourceId":null,"owner":"self","assetName":"Energy Transfer LP Common Units","ticker":"ET","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-11","sourceId":null,"owner":"self","assetName":"FLEX LNG Ltd. Ordinary Shares","ticker":"FLNG","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-12","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-13","sourceId":null,"owner":"self","assetName":"Pembina Pipeline Corp. Ordinary Shares","ticker":"PBA","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-14","sourceId":null,"owner":"self","assetName":"Public Storage Common Stock","ticker":"PSA","assetType":"ST","type":"purchase","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026516-15","sourceId":null,"owner":"self","assetName":"Via Renewables, Inc. - 8.75% Series A Fixed-to-Floating Rate Cumulative Redeemable Perpetual Preferred Stock","ticker":"VIASP","assetType":"ST","type":"sale","transactionDate":"2024-12-06","notificationDate":"2025-01-06","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

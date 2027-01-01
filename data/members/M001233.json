@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Messmer",
     "stateDistrict": "IN08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038123-1","sourceId":null,"owner":"self","assetName":"2026 Promissory Note","ticker":null,"assetType":"CS","type":"exchange","transactionDate":"2026-12-15","notificationDate":"2026-12-15","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Loan by filer (Rep. Messmer) to Messmer Mechanical, Inc. (Jasper, IN), a family-owned Indiana corporation, evidenced by an unsecured promissory note dated December 2026, in the principal amount of $550,000, bearing interest at 4.0% per annum, payable in 144 equal monthly installments of $4,815.41 beginning January 1, 2027, and maturing December 1, 2038. Note is non-transferable without consent of both parties.","comments":null}
+]
   },
   {
    "id": "house-20037968",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Messmer",
     "stateDistrict": "IN08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037968-1","sourceId":null,"owner":"self","assetName":"SVB&T CORP","ticker":"SVBT","assetType":"ST","type":"sale","transactionDate":"2026-11-20","notificationDate":"2026-11-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"D.A. Davidson account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10077191",

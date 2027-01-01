@@ -125,6 +125,7 @@ def test_sync_is_idempotent_and_rematches(tmp_path):
     ))
     store = Store(tmp_path)
     counts = sync.apply(sync.new_filings(filings, store), store, MemberDirectory(PEOPLE))
+    store.finish()
     assert (counts["added"], counts["unmatched"], counts["needsManualReview"]) == (2, 1, 1)
     validate(tmp_path / "latest.json", "latestFile")
     validate(tmp_path / "members" / "A000372.json", "memberFile")
@@ -139,6 +140,7 @@ def test_sync_is_idempotent_and_rematches(tmp_path):
     store = Store(tmp_path)
     assert sync.new_filings(filings, store) == []
     sync.apply([], store, MemberDirectory(PEOPLE))
+    store.finish()
     assert before == {p: p.read_bytes() for p in tmp_path.rglob("*.json")}
 
     # The roster catches up: the filing moves to the real member file.

@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
    "filedAs": {
@@ -27,7 +27,11 @@
     "last": "Meng",
     "stateDistrict": "NY06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20021826-1","sourceId":null,"owner":"dependent_child","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-11-20","notificationDate":"2026-11-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"ETrade - Custodian UTMA/UGMA","location":null,"description":null,"comments":null},
+{"id":"house-20021826-2","sourceId":null,"owner":"joint","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2026-11-20","notificationDate":"2026-11-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"ETrade - Joint","location":null,"description":null,"comments":null},
+{"id":"house-20021826-3","sourceId":null,"owner":"spouse","assetName":"L3Harris Technologies, Inc. Common Stock","ticker":"LHX","assetType":"ST","type":"sale","transactionDate":"2026-11-16","notificationDate":"2026-11-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Etrade Brokerage","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075835",

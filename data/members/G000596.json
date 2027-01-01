@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033649.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033649-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-12","notificationDate":"2025-12-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033570",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033570.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033570-1","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-11-21","notificationDate":"2025-12-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033505",
@@ -75,7 +79,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033505.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033505-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-13","notificationDate":"2025-11-14","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033462",
@@ -94,7 +100,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033462.pdf",
    "filedAs": {
@@ -103,7 +109,10 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033462-1","sourceId":null,"owner":"self","assetName":"Automatic Data Processing, Inc. - Common Stock","ticker":"ADP","assetType":"ST","type":"purchase","transactionDate":"2025-11-12","notificationDate":"2025-11-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033462-2","sourceId":null,"owner":"self","assetName":"Paychex, Inc. - Common Stock","ticker":"PAYX","assetType":"ST","type":"purchase","transactionDate":"2025-11-12","notificationDate":"2025-11-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033428",
@@ -113,7 +122,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033428.pdf",
    "filedAs": {
@@ -122,7 +131,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033428-1","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2025-11-06","notificationDate":"2025-11-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033360",
@@ -132,7 +143,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
    "filedAs": {
@@ -141,7 +152,22 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033360-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-2","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-3","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-4","sourceId":null,"owner":"self","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-5","sourceId":null,"owner":"self","assetName":"Cardinal Health, Inc. Common Stock","ticker":"CAH","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-6","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-7","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-8","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF - iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-9","sourceId":null,"owner":"self","assetName":"Kinder Morgan, Inc. Common Stock","ticker":"KMI","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-10","sourceId":null,"owner":"self","assetName":"MercadoLibre, Inc. - Common Stock","ticker":"MELI","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-11","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-12","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-13","sourceId":null,"owner":"self","assetName":"Occidental Petroleum Corporation Common Stock","ticker":"OXY","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033360-14","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2025-10-24","notificationDate":"2025-10-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033314",
@@ -151,7 +177,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
    "filedAs": {
@@ -160,7 +186,18 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033314-1","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-2","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-3","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-4","sourceId":null,"owner":"self","assetName":"Exelon Corporation","ticker":"EXC","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-5","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF - iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-6","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF - iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-7","sourceId":null,"owner":"self","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-8","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-9","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-10-09","notificationDate":"2025-10-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033314-10","sourceId":null,"owner":"self","assetName":"Xemex Group Inc. Common stock","ticker":"XMEX","assetType":"ST","type":"purchase","transactionDate":"2025-10-15","notificationDate":"2025-10-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032174",
@@ -170,7 +207,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032174.pdf",
    "filedAs": {
@@ -179,7 +216,19 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032174-1","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-3","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-4","sourceId":null,"owner":"self","assetName":"ASML Holding N.V. - New York Registry Shares","ticker":"ASML","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-5","sourceId":null,"owner":"self","assetName":"CrowdStrike Holdings, Inc. - Class A Common Stock","ticker":"CRWD","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-6","sourceId":null,"owner":"self","assetName":"Digital Realty Trust, Inc. Common Stock","ticker":"DLR","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-7","sourceId":null,"owner":"self","assetName":"Duke Energy Corporation","ticker":"DUK","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-8","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-9","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF - iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-10","sourceId":null,"owner":"self","assetName":"Morgan Stanley Common Stock","ticker":"MS","assetType":"ST","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032174-11","sourceId":null,"owner":"self","assetName":"US TREASURY BILL 09/03/2025","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-09-11","notificationDate":"2025-09-12","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030996",
@@ -189,7 +238,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030996.pdf",
    "filedAs": {
@@ -198,7 +247,21 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030996-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-2","sourceId":null,"owner":"self","assetName":"Exelon Corporation","ticker":"EXC","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-3","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-4","sourceId":null,"owner":"self","assetName":"MercadoLibre, Inc. - Common Stock","ticker":"MELI","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-5","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-6","sourceId":null,"owner":"self","assetName":"Morgan Stanley Common Stock","ticker":"MS","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-7","sourceId":null,"owner":"self","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-8","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-9","sourceId":null,"owner":"self","assetName":"Ryman Hospitality Properties, Inc.","ticker":"RHP","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-10","sourceId":null,"owner":"self","assetName":"Southern Company","ticker":"SO","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-11","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-12","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030996-13","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-08-28","notificationDate":"2025-08-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030944",
@@ -208,7 +271,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030944.pdf",
    "filedAs": {
@@ -217,7 +280,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030944-1","sourceId":null,"owner":"self","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"purchase","transactionDate":"2025-08-19","notificationDate":"2025-08-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030925",
@@ -227,7 +292,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030925.pdf",
    "filedAs": {
@@ -236,7 +301,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030925-1","sourceId":null,"owner":"self","assetName":"FIG","ticker":"NYSE","assetType":"OT","type":"purchase","transactionDate":"2025-08-06","notificationDate":"2025-08-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"NYSE Listed Stock purchased post IPO","comments":null}
+]
   },
   {
    "id": "house-20030924",
@@ -246,7 +313,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030924.pdf",
    "filedAs": {
@@ -255,7 +322,12 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030924-1","sourceId":null,"owner":"self","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"ST","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030924-2","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030924-3","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030924-4","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-04","notificationDate":"2025-08-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030711",
@@ -265,7 +337,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030711.pdf",
    "filedAs": {
@@ -274,7 +346,13 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030711-1","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030711-2","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030711-3","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-16","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030711-4","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-07-15","notificationDate":"2025-07-16","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030711-5","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-07-14","notificationDate":"2025-07-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030548",
@@ -284,7 +362,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030548.pdf",
    "filedAs": {
@@ -293,7 +371,11 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030548-1","sourceId":null,"owner":"self","assetName":"lululemon athletica inc. - Common Stock","ticker":"LULU","assetType":"ST","type":"sale","transactionDate":"2025-06-17","notificationDate":"2025-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030548-2","sourceId":null,"owner":"self","assetName":"Snowflake Inc. Class A Common Stock","ticker":"SNOW","assetType":"ST","type":"purchase","transactionDate":"2025-06-17","notificationDate":"2025-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030548-3","sourceId":null,"owner":"self","assetName":"Tractor Supply Company - Common Stock","ticker":"TSCO","assetType":"ST","type":"purchase","transactionDate":"2025-06-17","notificationDate":"2025-06-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030539",
@@ -303,7 +385,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030539.pdf",
    "filedAs": {
@@ -312,7 +394,16 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030539-1","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-2","sourceId":null,"owner":"self","assetName":"Applied Materials, Inc. - Common Stock","ticker":"AMAT","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-3","sourceId":null,"owner":"self","assetName":"Gilead Sciences, Inc. - Common Stock","ticker":"GILD","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-4","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-5","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-6","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-7","sourceId":null,"owner":"self","assetName":"Snowflake Inc. Class A Common Stock","ticker":"SNOW","assetType":"ST","type":"purchase","transactionDate":"2025-06-06","notificationDate":"2025-06-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030539-8","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-06-12","notificationDate":"2025-06-13","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030389",
@@ -322,7 +413,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030389.pdf",
    "filedAs": {
@@ -331,7 +422,29 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030389-1","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-3","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-4","sourceId":null,"owner":"self","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-5","sourceId":null,"owner":"self","assetName":"Cardinal Health, Inc. Common Stock","ticker":"CAH","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-6","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-7","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-8","sourceId":null,"owner":"self","assetName":"Dollar General Corporation Common Stock","ticker":"DG","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-9","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-10","sourceId":null,"owner":"self","assetName":"Impinj, Inc. - Common Stock","ticker":"PI","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-11","sourceId":null,"owner":"self","assetName":"MercadoLibre, Inc. - Common Stock","ticker":"MELI","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-12","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-13","sourceId":null,"owner":"self","assetName":"Morgan Stanley Common Stock","ticker":"MS","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-14","sourceId":null,"owner":"self","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-15","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-16","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-17","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-18","sourceId":null,"owner":"self","assetName":"The Hershey Company Common Stock","ticker":"HSY","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-19","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-05-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-20","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"purchase","transactionDate":"2025-05-16","notificationDate":"2025-05-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030389-21","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-16","notificationDate":"2025-05-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030295",
@@ -341,7 +454,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf",
    "filedAs": {
@@ -350,7 +463,69 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030295-1","sourceId":null,"owner":"self","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-2","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-3","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-4","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-5","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-6","sourceId":null,"owner":"self","assetName":"American Express Company Common Stock","ticker":"AXP","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-7","sourceId":null,"owner":"self","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-8","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-9","sourceId":null,"owner":"self","assetName":"Applied Materials, Inc. - Common Stock","ticker":"AMAT","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-10","sourceId":null,"owner":"self","assetName":"Bank of America Corporation Common Stock","ticker":"BAC","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-11","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-12","sourceId":null,"owner":"self","assetName":"BHP Group Limited American Depositary Shares","ticker":"BHP","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-13","sourceId":null,"owner":"self","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-14","sourceId":null,"owner":"self","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-15","sourceId":null,"owner":"self","assetName":"BP p.l.c. Common Stock","ticker":"BP","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-16","sourceId":null,"owner":"self","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-17","sourceId":null,"owner":"self","assetName":"Cardinal Health, Inc. Common Stock","ticker":"CAH","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-18","sourceId":null,"owner":"self","assetName":"Caterpillar, Inc. Common Stock","ticker":"CAT","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-19","sourceId":null,"owner":"self","assetName":"Charles Schwab Corporation","ticker":"SCHW","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030295-20","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-21","sourceId":null,"owner":"self","assetName":"Corning Incorporated Common Stock","ticker":"GLW","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-22","sourceId":null,"owner":"self","assetName":"Cummins Inc. Common Stock","ticker":"CMI","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-23","sourceId":null,"owner":"self","assetName":"Dell Technologies Inc. Class C Common Stock","ticker":"DELL","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-24","sourceId":null,"owner":"self","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-25","sourceId":null,"owner":"self","assetName":"Digital Realty Trust, Inc. Common Stock","ticker":"DLR","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-26","sourceId":null,"owner":"self","assetName":"Duke Energy Corporation","ticker":"DUK","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-27","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-28","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-29","sourceId":null,"owner":"self","assetName":"Frontline Plc Ordinary Shares","ticker":"FRO","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-30","sourceId":null,"owner":"self","assetName":"Gilead Sciences, Inc. - Common Stock","ticker":"GILD","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-31","sourceId":null,"owner":"self","assetName":"Gilead Sciences, Inc. - Common Stock","ticker":"GILD","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030295-32","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-33","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-34","sourceId":null,"owner":"self","assetName":"Impinj, Inc. - Common Stock","ticker":"PI","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030295-35","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-36","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-37","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-38","sourceId":null,"owner":"self","assetName":"Kinder Morgan, Inc. Common Stock","ticker":"KMI","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-39","sourceId":null,"owner":"self","assetName":"MercadoLibre, Inc. - Common Stock","ticker":"MELI","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie 401K","location":null,"description":null,"comments":null},
+{"id":"house-20030295-40","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-41","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-42","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-43","sourceId":null,"owner":"self","assetName":"Morgan Stanley Common Stock","ticker":"MS","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-44","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-45","sourceId":null,"owner":"self","assetName":"Norfolk Southern Corporation Common Stock","ticker":"NSC","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-46","sourceId":null,"owner":"self","assetName":"Norfolk Southern Corporation Common Stock","ticker":"NSC","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-47","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-48","sourceId":null,"owner":"self","assetName":"Occidental Petroleum Corporation Common Stock","ticker":"OXY","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-49","sourceId":null,"owner":"self","assetName":"Occidental Petroleum Corporation Common Stock","ticker":"OXY","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030295-50","sourceId":null,"owner":"self","assetName":"Old Dominion Freight Line, Inc. - Common Stock","ticker":"ODFL","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-51","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-52","sourceId":null,"owner":"self","assetName":"Paychex, Inc. - Common Stock","ticker":"PAYX","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-53","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-54","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-55","sourceId":null,"owner":"self","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-56","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-57","sourceId":null,"owner":"self","assetName":"The Hershey Company Common Stock","ticker":"HSY","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-58","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-59","sourceId":null,"owner":"self","assetName":"VANGUARD S&P 500 ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":"US","description":"VANGUARD S&P 500 ETF","comments":null},
+{"id":"house-20030295-60","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030295-61","sourceId":null,"owner":"self","assetName":"Walmart Inc. Common Stock","ticker":"WMT","assetType":"ST","type":"purchase","transactionDate":"2025-05-05","notificationDate":"2025-05-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Marjorie IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029138",
@@ -360,7 +535,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029138.pdf",
    "filedAs": {
@@ -369,7 +544,30 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029138-1","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-2","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-3","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-4","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-5","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-6","sourceId":null,"owner":"self","assetName":"Applied Materials, Inc. - Common Stock","ticker":"AMAT","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-7","sourceId":null,"owner":"self","assetName":"ASML Holding N.V. - New York Registry Shares","ticker":"ASML","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-8","sourceId":null,"owner":"self","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-9","sourceId":null,"owner":"self","assetName":"Cummins Inc. Common Stock","ticker":"CMI","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-10","sourceId":null,"owner":"self","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-11","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-12","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-13","sourceId":null,"owner":"self","assetName":"lululemon athletica inc. - Common Stock","ticker":"LULU","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-14","sourceId":null,"owner":"self","assetName":"Merck & Company, Inc. Common Stock","ticker":"MRK","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-15","sourceId":null,"owner":"self","assetName":"Nike, Inc. Common Stock","ticker":"NKE","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-16","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-17","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-18","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-19","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-20","sourceId":null,"owner":"self","assetName":"Southern Copper Corporation Common Stock","ticker":"SCCO","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-21","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029138-22","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-04-08","notificationDate":"2025-04-09","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029089",
@@ -379,7 +577,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029089.pdf",
    "filedAs": {
@@ -388,7 +586,27 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029089-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-2","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-3","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-4","sourceId":null,"owner":"self","assetName":"Caterpillar, Inc. Common Stock","ticker":"CAT","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-5","sourceId":null,"owner":"self","assetName":"Dell Technologies Inc. Class C Common Stock","ticker":"DELL","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-6","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-7","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-8","sourceId":null,"owner":"self","assetName":"Impinj, Inc. - Common Stock","ticker":"PI","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-9","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-10","sourceId":null,"owner":"self","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-11","sourceId":null,"owner":"self","assetName":"lululemon athletica inc. - Common Stock","ticker":"LULU","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-12","sourceId":null,"owner":"self","assetName":"Nike, Inc. Common Stock","ticker":"NKE","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-13","sourceId":null,"owner":"self","assetName":"Norfolk Southern Corporation Common Stock","ticker":"NSC","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-14","sourceId":null,"owner":"self","assetName":"Old Dominion Freight Line, Inc. - Common Stock","ticker":"ODFL","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-15","sourceId":null,"owner":"self","assetName":"Old Dominion Freight Line, Inc. - Common Stock","ticker":"ODFL","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-16","sourceId":null,"owner":"self","assetName":"QUALCOMM Incorporated - Common Stock","ticker":"QCOM","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-17","sourceId":null,"owner":"self","assetName":"RH Common Stock","ticker":"RH","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-18","sourceId":null,"owner":"self","assetName":"Southern Company","ticker":"SO","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029089-19","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029028",
@@ -398,7 +616,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029028.pdf",
    "filedAs": {
@@ -407,7 +625,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029028-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-25","notificationDate":"2025-03-26","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20028016",
@@ -417,7 +637,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028016.pdf",
    "filedAs": {
@@ -426,7 +646,9 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20028016-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-20","notificationDate":"2025-03-21","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20028002",
@@ -436,7 +658,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028002.pdf",
    "filedAs": {
@@ -445,7 +667,21 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20028002-1","sourceId":null,"owner":"self","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-3","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-4","sourceId":null,"owner":"self","assetName":"Applied Materials, Inc. - Common Stock","ticker":"AMAT","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-5","sourceId":null,"owner":"self","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-6","sourceId":null,"owner":"self","assetName":"Cardinal Health, Inc. Common Stock","ticker":"CAH","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-7","sourceId":null,"owner":"self","assetName":"Caterpillar, Inc. Common Stock","ticker":"CAT","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-8","sourceId":null,"owner":"self","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-9","sourceId":null,"owner":"self","assetName":"Digital Realty Trust, Inc. Common Stock","ticker":"DLR","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-10","sourceId":null,"owner":"self","assetName":"Kinder Morgan, Inc. Common Stock","ticker":"KMI","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-11","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-12","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20028002-13","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-03-18","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027933",
@@ -455,7 +691,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027933.pdf",
    "filedAs": {
@@ -464,7 +700,15 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027933-1","sourceId":null,"owner":"self","assetName":"CrowdStrike Holdings, Inc. - Class A Common Stock","ticker":"CRWD","assetType":"ST","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027933-2","sourceId":null,"owner":"self","assetName":"Dollar General Corporation Common Stock","ticker":"DG","assetType":"ST","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027933-3","sourceId":null,"owner":"self","assetName":"Dollar General Corporation Common Stock","ticker":"DG","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-03-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027933-4","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027933-5","sourceId":null,"owner":"self","assetName":"Impinj, Inc. - Common Stock","ticker":"PI","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-03-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027933-6","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-03-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027933-7","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-03-07","notificationDate":"2025-03-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026791",
@@ -474,7 +718,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026791.pdf",
    "filedAs": {
@@ -483,7 +727,19 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026791-1","sourceId":null,"owner":"self","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-2","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-3","sourceId":null,"owner":"self","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-4","sourceId":null,"owner":"self","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-5","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-6","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-7","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-8","sourceId":null,"owner":"self","assetName":"Norfolk Southern Corporation Common Stock","ticker":"NSC","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-9","sourceId":null,"owner":"self","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-10","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026791-11","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-13","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026658",
@@ -493,7 +749,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026658.pdf",
    "filedAs": {
@@ -502,7 +758,64 @@
     "last": "Greene",
     "stateDistrict": "GA14"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026658-1","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-2","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-3","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-4","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-5","sourceId":null,"owner":"self","assetName":"Advanced Micro Devices, Inc.","ticker":"AMD","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-6","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-7","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-8","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-9","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-10","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-11","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-12","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-13","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-14","sourceId":null,"owner":"self","assetName":"ASML Holding N.V. - New York Registry Shares","ticker":"ASML","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-15","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-16","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-17","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-18","sourceId":null,"owner":"self","assetName":"Cardinal Health, Inc. Common Stock","ticker":"CAH","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-19","sourceId":null,"owner":"self","assetName":"Caterpillar, Inc. Common Stock","ticker":"CAT","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-20","sourceId":null,"owner":"self","assetName":"Caterpillar, Inc. Common Stock","ticker":"CAT","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-21","sourceId":null,"owner":"self","assetName":"Caterpillar, Inc. Common Stock","ticker":"CAT","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-22","sourceId":null,"owner":"self","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-23","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-24","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-25","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-26","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-27","sourceId":null,"owner":"self","assetName":"iShares Bitcoin Trust ETF","ticker":"IBIT","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-28","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-29","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-30","sourceId":null,"owner":"self","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-31","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-32","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-33","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-34","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-35","sourceId":null,"owner":"self","assetName":"Kinder Morgan, Inc. Common Stock","ticker":"KMI","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-36","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-37","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-38","sourceId":null,"owner":"self","assetName":"Norfolk Southern Corporation Common Stock","ticker":"NSC","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-39","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-40","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-41","sourceId":null,"owner":"self","assetName":"Occidental Petroleum Corporation Common Stock","ticker":"OXY","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-42","sourceId":null,"owner":"self","assetName":"Old Dominion Freight Line, Inc. - Common Stock","ticker":"ODFL","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-43","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-44","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-45","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-46","sourceId":null,"owner":"self","assetName":"Southern Copper Corporation Common Stock","ticker":"SCCO","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-47","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-48","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"DG Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-49","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-50","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-51","sourceId":null,"owner":"self","assetName":"The Hershey Company Common Stock","ticker":"HSY","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-52","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"TGR Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-53","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"LGS Trust","location":null,"description":null,"comments":null},
+{"id":"house-20026658-54","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-01-08","notificationDate":"2025-01-10","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-55","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026658-56","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"purchase","transactionDate":"2025-01-21","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

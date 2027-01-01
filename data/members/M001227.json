@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "McClellan",
     "stateDistrict": "VA04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036883-1","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-19","notificationDate":"2026-11-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investment Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076903",
@@ -56,7 +58,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034311.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "McClellan",
     "stateDistrict": "VA04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034311-1","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"ST","type":"partial_sale","transactionDate":"2026-04-07","notificationDate":"2026-04-07","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Investment Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

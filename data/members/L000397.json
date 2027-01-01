@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033738.pdf",
    "filedAs": {
@@ -46,7 +46,10 @@
     "last": "Lofgren",
     "stateDistrict": "CA18"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033738-1","sourceId":null,"owner":"joint","assetName":"California State Public Works Board Lease Revenue Bonds, Ser. D","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-12-11","notificationDate":"2026-01-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Collins/Lofgren Family Trust","location":null,"description":null,"comments":null},
+{"id":"house-20033738-2","sourceId":null,"owner":"joint","assetName":"Lynwood Unified School District GO Bonds","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-12-11","notificationDate":"2026-01-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Collins/Lofgren Family Trust","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

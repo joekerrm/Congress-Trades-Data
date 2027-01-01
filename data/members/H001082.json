@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
    "filedAs": {
@@ -27,7 +27,56 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038076-1","sourceId":null,"owner":"joint","assetName":"ASML Holding N.V. - New York Registry Shares","ticker":"ASML","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-2","sourceId":null,"owner":"self","assetName":"BOK Financial Corporation - Common Stock","ticker":"BOKF","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-3","sourceId":null,"owner":"self","assetName":"BOK Financial Corporation - Common Stock","ticker":"BOKF","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-4","sourceId":null,"owner":"joint","assetName":"Cadence Design Systems, Inc. - Common Stock","ticker":"CDNS","assetType":"ST","type":"sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-5","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-6","sourceId":null,"owner":"joint","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-7","sourceId":null,"owner":"self","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-8","sourceId":null,"owner":"joint","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-9","sourceId":null,"owner":"joint","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-10","sourceId":null,"owner":"self","assetName":"CSX Corporation","ticker":"CSX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-11","sourceId":null,"owner":"self","assetName":"CSX Corporation","ticker":"CSX","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-12","sourceId":null,"owner":"joint","assetName":"Cummins Inc. Common Stock","ticker":"CMI","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-13","sourceId":null,"owner":"joint","assetName":"Cummins Inc. Common Stock","ticker":"CMI","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-14","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-14","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-15","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-16","sourceId":null,"owner":"joint","assetName":"ExxonMobil Holdings Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-17","sourceId":null,"owner":"joint","assetName":"ExxonMobil Holdings Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-18","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-19","sourceId":null,"owner":"joint","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-20","sourceId":null,"owner":"joint","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"sale","transactionDate":"2026-12-11","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-21","sourceId":null,"owner":"joint","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-22","sourceId":null,"owner":"joint","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-14","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-23","sourceId":null,"owner":"joint","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-14","notificationDate":"2026-12-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-24","sourceId":null,"owner":"joint","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-25","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-26","sourceId":null,"owner":"self","assetName":"OGE Energy Corp Common Stock","ticker":"OGE","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-27","sourceId":null,"owner":"self","assetName":"OGE Energy Corp Common Stock","ticker":"OGE","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-28","sourceId":null,"owner":"joint","assetName":"ONEOK, Inc. Common Stock","ticker":"OKE","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-29","sourceId":null,"owner":"joint","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-30","sourceId":null,"owner":"joint","assetName":"Phillips 66 Common Stock","ticker":"PSX","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-31","sourceId":null,"owner":"joint","assetName":"Quanta Services, Inc. Common Stock","ticker":"PWR","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-14","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-32","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-14","notificationDate":"2026-12-18","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-33","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-34","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-35","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-36","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-37","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"sale","transactionDate":"2026-12-15","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-38","sourceId":null,"owner":"joint","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-39","sourceId":null,"owner":"joint","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-11","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-40","sourceId":null,"owner":"joint","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20038076-41","sourceId":null,"owner":"joint","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-27","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20038076-42","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-43","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-44","sourceId":null,"owner":"self","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-45","sourceId":null,"owner":"self","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-46","sourceId":null,"owner":"self","assetName":"Welltower Inc. Common Stock","ticker":"WELL","assetType":"ST","type":"sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-47","sourceId":null,"owner":"self","assetName":"Welltower Inc. Common Stock","ticker":"WELL","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20038076-48","sourceId":null,"owner":"joint","assetName":"Williams Companies, Inc.","ticker":"WMB","assetType":"ST","type":"partial_sale","transactionDate":"2026-12-17","notificationDate":"2026-12-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20036875",
@@ -37,7 +86,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
    "filedAs": {
@@ -46,7 +95,20 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036875-1","sourceId":null,"owner":"joint","assetName":"ACCELLERON INDS U/ADR","ticker":"ACLLY","assetType":"ST","type":"sale","transactionDate":"2026-11-10","notificationDate":"2026-11-19","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20036875-2","sourceId":null,"owner":"joint","assetName":"ASML Holding N.V. - New York Registry Shares","ticker":"ASML","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-09","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20036875-3","sourceId":null,"owner":"joint","assetName":"Cummins Inc. Common Stock","ticker":"CMI","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-16","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20036875-4","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20036875-5","sourceId":null,"owner":"joint","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-09","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20036875-6","sourceId":null,"owner":"joint","assetName":"MARSHALL CNTY OKLA EDL FACS AUTH EDL 05.00000% 09/01/2031","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-06","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20036875-7","sourceId":null,"owner":"joint","assetName":"Phillips 66 Common Stock","ticker":"PSX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20036875-8","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-17","notificationDate":"2026-11-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20036875-9","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-17","notificationDate":"2026-11-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20036875-10","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-16","notificationDate":"2026-11-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20036875-11","sourceId":null,"owner":"joint","assetName":"ROYAL BK CDA MTN ZERO CPN 0.00000% 01/10/2031","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-10-27","notificationDate":"2026-11-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"Royal Bank of Canada Note","comments":null},
+{"id":"house-20036875-12","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":"2026-11-19","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035710",
@@ -56,7 +118,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035710.pdf",
    "filedAs": {
@@ -65,7 +127,11 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035710-1","sourceId":null,"owner":"joint","assetName":"ASML Holding N.V. - New York Registry Shares","ticker":"ASML","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-23","notificationDate":"2026-10-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035710-2","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-23","notificationDate":"2026-10-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035710-3","sourceId":null,"owner":"joint","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-14","notificationDate":"2026-10-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035588",
@@ -75,7 +141,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
    "filedAs": {
@@ -84,7 +150,32 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035588-1","sourceId":null,"owner":"joint","assetName":"Chevron Corporation Common Stock","ticker":"CVX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-2","sourceId":null,"owner":"joint","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-3","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-4","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-5","sourceId":null,"owner":"joint","assetName":"Emerson Electric Company Common Stock","ticker":"EMR","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-6","sourceId":null,"owner":"joint","assetName":"GRADY CNTY OKLA SCH FIN AUH EDL FACS 5.000% MAT 9/1/2033","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-7","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-8","sourceId":null,"owner":"joint","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-9","sourceId":null,"owner":"joint","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-10","sourceId":null,"owner":"joint","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-11","sourceId":null,"owner":"joint","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-12","sourceId":null,"owner":"joint","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-13","sourceId":null,"owner":"joint","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-14","sourceId":null,"owner":"joint","assetName":"Marsh Common Stock","ticker":"MRSH","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-15","sourceId":null,"owner":"joint","assetName":"Marsh Common Stock","ticker":"MRSH","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-16","sourceId":null,"owner":"joint","assetName":"MAYES CNTY OKLA PUB FACS AUTH REV 3.000% MAT 9/1/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-17","sourceId":null,"owner":"joint","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"sale","transactionDate":"2026-10-02","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-18","sourceId":null,"owner":"joint","assetName":"OKLAHOMA DEPT TRANSN REV GAN SER 2018 A 5.000% MAT 9/1/2033","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-21","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-19","sourceId":null,"owner":"joint","assetName":"PONTOTOC CNTY OKLA EDL FACS AUTH 5.000% MAT 09/01/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-21","notificationDate":"2026-10-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-20","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-17","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-21","sourceId":null,"owner":"joint","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-22","sourceId":null,"owner":"joint","assetName":"TULSA OKLA MET UTIL AUTH UTIL REV UTIL 3.000% MAT 4/1/2029","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035588-23","sourceId":null,"owner":"joint","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035588-24","sourceId":null,"owner":"joint","assetName":"Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest","ticker":"AIO","assetType":"ST","type":"sale","transactionDate":"2026-09-23","notificationDate":"2026-10-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035491",
@@ -94,7 +185,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
    "filedAs": {
@@ -103,7 +194,107 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035491-1","sourceId":null,"owner":"dependent_child","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-08","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kelby Austin Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-2","sourceId":null,"owner":"dependent_child","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-08","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kaden Everett Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-3","sourceId":null,"owner":"joint","assetName":"ARBUCKLE MEM HOSP AUTH OKLA SALES TAX 03.00000% 01/01/2027 REV BDS SER. 2018","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-08","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-4","sourceId":null,"owner":"joint","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-5","sourceId":null,"owner":"dependent_child","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Gabrielle Ashtyn Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-6","sourceId":null,"owner":"dependent_child","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kelby Austin Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-7","sourceId":null,"owner":"dependent_child","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kaden Everett Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-8","sourceId":null,"owner":"joint","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"sale","transactionDate":"2026-09-09","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-9","sourceId":null,"owner":"joint","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-10","sourceId":null,"owner":"joint","assetName":"Brookfield Real Assets Income Fund Inc. Common Stock","ticker":"RA","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-11","sourceId":null,"owner":"joint","assetName":"Cadence Design Systems, Inc. - Common Stock","ticker":"CDNS","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-12","sourceId":null,"owner":"joint","assetName":"Cadence Design Systems, Inc. - Common Stock","ticker":"CDNS","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-13","sourceId":null,"owner":"self","assetName":"CenterPoint Energy, Inc","ticker":"CNP","assetType":"ST","type":"sale","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-14","sourceId":null,"owner":"joint","assetName":"Chubb Limited Common Stock","ticker":"CB","assetType":"ST","type":"purchase","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-15","sourceId":null,"owner":"joint","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"purchase","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-16","sourceId":null,"owner":"self","assetName":"Colgate-Palmolive Company Common Stock","ticker":"CL","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-17","sourceId":null,"owner":"self","assetName":"Colgate-Palmolive Company Common Stock","ticker":"CL","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-18","sourceId":null,"owner":"joint","assetName":"Colgate-Palmolive Company Common Stock","ticker":"CL","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-19","sourceId":null,"owner":"joint","assetName":"Crane Company Common Stock","ticker":"CR","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-20","sourceId":null,"owner":"joint","assetName":"Crane NXT, Co. Common Stock","ticker":"CXT","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-21","sourceId":null,"owner":"self","assetName":"CSX Corporation","ticker":"CSX","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-22","sourceId":null,"owner":"self","assetName":"CSX Corporation","ticker":"CSX","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-23","sourceId":null,"owner":"joint","assetName":"Danaher Corporation Common Stock","ticker":"DHR","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-24","sourceId":null,"owner":"joint","assetName":"Danaher Corporation Common Stock","ticker":"DHR","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-25","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-26","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":"2026-09-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-27","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-28","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-29","sourceId":null,"owner":"self","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-30","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-10","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-31","sourceId":null,"owner":"dependent_child","assetName":"Eaton Vance Corporation Eaton Vance Tax-Managed Buy-Write Opportunities Fund Common Shares of Beneficial Interest","ticker":"ETV","assetType":"ST","type":"sale","transactionDate":"2026-09-08","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Gabrielle Ashtyn Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-32","sourceId":null,"owner":"joint","assetName":"Emerson Electric Company Common Stock","ticker":"EMR","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-33","sourceId":null,"owner":"joint","assetName":"Emerson Electric Company Common Stock","ticker":"EMR","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-34","sourceId":null,"owner":"joint","assetName":"ExxonMobil Holdings Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-35","sourceId":null,"owner":"self","assetName":"Ford Motor Company Common Stock","ticker":"F","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-36","sourceId":null,"owner":"joint","assetName":"GRAND RIVER DAM AUTH OKLA REV REV BDS 03.12500% 06/01/2029 SER.2014A","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-37","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-38","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-10","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-39","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-40","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-41","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-42","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-43","sourceId":null,"owner":"joint","assetName":"Honeywell International Inc.","ticker":"HON","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-44","sourceId":null,"owner":"joint","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-45","sourceId":null,"owner":"joint","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-46","sourceId":null,"owner":"joint","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-47","sourceId":null,"owner":"joint","assetName":"Illinois Tool Works Inc. Common Stock","ticker":"ITW","assetType":"ST","type":"sale","transactionDate":"2026-09-09","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-48","sourceId":null,"owner":"dependent_child","assetName":"IQVIA Holdings, Inc. Common Stock","ticker":"IQV","assetType":"ST","type":"sale","transactionDate":"2026-09-08","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Gabrielle Ashtyn Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-49","sourceId":null,"owner":"joint","assetName":"IQVIA Holdings, Inc. Common Stock","ticker":"IQV","assetType":"ST","type":"sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-50","sourceId":null,"owner":"dependent_child","assetName":"IQVIA Holdings, Inc. Common Stock","ticker":"IQV","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kaden Everett Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-51","sourceId":null,"owner":"joint","assetName":"JACKSON CNTY OKLA FACS AUTH SALES TAX 02.25000% 10/01/2029 REV BDS COURTHOUSE PROJ SER. 2022","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-52","sourceId":null,"owner":"joint","assetName":"JENKS OKLA UNLTD TAX GO BDS SER. 2020 02.00000% 11/01/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-53","sourceId":null,"owner":"joint","assetName":"JENKS OKLA UNLTD TAX GO BDS SER. 2020 02.00000% 11/01/2030","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-54","sourceId":null,"owner":"joint","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-55","sourceId":null,"owner":"joint","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-56","sourceId":null,"owner":"joint","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-57","sourceId":null,"owner":"joint","assetName":"Lockheed Martin Corporation Common Stock","ticker":"LMT","assetType":"ST","type":"sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-58","sourceId":null,"owner":"joint","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-59","sourceId":null,"owner":"joint","assetName":"Marsh Common Stock","ticker":"MRSH","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-60","sourceId":null,"owner":"joint","assetName":"Marsh Common Stock","ticker":"MRSH","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-61","sourceId":null,"owner":"joint","assetName":"Marsh Common Stock","ticker":"MRSH","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-09","notificationDate":"2026-09-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-62","sourceId":null,"owner":"joint","assetName":"MUSKOGEE CNTY OKLA PUB SAFETY AUTH CAP 04.00000% 12/01/2028 IMPT REV BDS SER. 2025","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-63","sourceId":null,"owner":"joint","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-64","sourceId":null,"owner":"joint","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-65","sourceId":null,"owner":"self","assetName":"Novartis AG Common Stock","ticker":"NVS","assetType":"ST","type":"sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-66","sourceId":null,"owner":"self","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-67","sourceId":null,"owner":"self","assetName":"Novo Nordisk A/S Common Stock","ticker":"NVO","assetType":"ST","type":"sale","transactionDate":"2026-09-10","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-68","sourceId":null,"owner":"joint","assetName":"OKLAHOMA CITY OKLA ARPT TRUST JR LIEN 05.00000% 07/01/2034 TAX EXEMPT BDS SER. 33","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-04","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-69","sourceId":null,"owner":"joint","assetName":"OKLAHOMA ST CAPITOL IMPT AUTH ST FACS 05.00000% 01/01/2034 REV BDS CAPITOL REPAIR PROJ SER. 2019 C","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-70","sourceId":null,"owner":"joint","assetName":"OKLAHOMA ST CAPITOL IMPT AUTH ST FACS 05.00000% 07/01/2034 REV BDS OKLAHOMA DEPT OF CORRECTIONS SER. 2018 D","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-71","sourceId":null,"owner":"joint","assetName":"OKLAHOMA ST CAPITOL IMPT AUTH ST FACS 05.00000% 07/01/2034 REV BDS OKLAHOMA DEPT OF CORRECTIONS SER. 2018 D","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-72","sourceId":null,"owner":"joint","assetName":"ONEOK, Inc. Common Stock","ticker":"OKE","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-73","sourceId":null,"owner":"joint","assetName":"ONEOK, Inc. Common Stock","ticker":"OKE","assetType":"ST","type":"exchange","transactionDate":"2026-09-11","notificationDate":"2026-09-15","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"OKE exchange for CUSIP 30609A109","comments":null},
+{"id":"house-20035491-74","sourceId":null,"owner":"joint","assetName":"ONEOK, Inc. Common Stock","ticker":"OKE","assetType":"ST","type":"exchange","transactionDate":"2026-09-11","notificationDate":"2026-09-15","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"OKE exchange for CUSIP 30609A109","comments":null},
+{"id":"house-20035491-75","sourceId":null,"owner":"joint","assetName":"ONEOK, Inc. Common Stock","ticker":"OKE","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-76","sourceId":null,"owner":"joint","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-77","sourceId":null,"owner":"joint","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-78","sourceId":null,"owner":"self","assetName":"Pembina Pipeline Corp. Ordinary Shares","ticker":"PBA","assetType":"ST","type":"sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-79","sourceId":null,"owner":"joint","assetName":"Progress Software Corporation - Common Stock","ticker":"PRGS","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-80","sourceId":null,"owner":"joint","assetName":"PTC Inc. - Common Stock","ticker":"PTC","assetType":"ST","type":"sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-81","sourceId":null,"owner":"joint","assetName":"PTC Inc. - Common Stock","ticker":"PTC","assetType":"ST","type":"sale","transactionDate":"2026-09-09","notificationDate":"2026-09-15","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-82","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-83","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-84","sourceId":null,"owner":"joint","assetName":"Rockwell Automation, Inc. Common Stock","ticker":"ROK","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-85","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-86","sourceId":null,"owner":"joint","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-87","sourceId":null,"owner":"self","assetName":"STERIS plc","ticker":"STE","assetType":"ST","type":"sale","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-88","sourceId":null,"owner":"self","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"sale","transactionDate":"2026-09-15","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-89","sourceId":null,"owner":"joint","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-02","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-90","sourceId":null,"owner":"joint","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-91","sourceId":null,"owner":"self","assetName":"TJX Companies, Inc.","ticker":"TJX","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035491-92","sourceId":null,"owner":"joint","assetName":"TULSA OKLA MET UTIL AUTH UTIL REV UTIL 03.00000% 04/01/2029 REV BDS SER. A","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-09","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-93","sourceId":null,"owner":"joint","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2026-09-10","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-94","sourceId":null,"owner":"joint","assetName":"Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest","ticker":"AIO","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-14","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-95","sourceId":null,"owner":"dependent_child","assetName":"Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest","ticker":"AIO","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Gabrielle Ashtyn Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-96","sourceId":null,"owner":"joint","assetName":"Virtus Artificial Intelligence & Technology Opportunities Fund Common Shares of Beneficial Interest","ticker":"AIO","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-31","notificationDate":"2026-09-15","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035491-97","sourceId":null,"owner":"dependent_child","assetName":"Vuzix Corporation","ticker":"VUZI","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Gabrielle Ashtyn Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-98","sourceId":null,"owner":"dependent_child","assetName":"Vuzix Corporation","ticker":"VUZI","assetType":"ST","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kelby Austin Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035491-99","sourceId":null,"owner":"self","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-27","notificationDate":"2026-09-15","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035326",
@@ -113,7 +304,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-01",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
    "filedAs": {
@@ -122,7 +313,37 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035326-1","sourceId":null,"owner":"joint","assetName":"Adobe Inc. - Common Stock","ticker":"ADBE","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-14","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-2","sourceId":null,"owner":"self","assetName":"Alcon Inc. Ordinary Shares","ticker":"ALC","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-3","sourceId":null,"owner":"self","assetName":"Anheuser-Busch Inbev SA Sponsored ADR","ticker":"BUD","assetType":"ST","type":"sale","transactionDate":"2026-08-18","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-4","sourceId":null,"owner":"self","assetName":"Biogen Inc. - Common Stock","ticker":"BIIB","assetType":"ST","type":"sale","transactionDate":"2026-08-18","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-5","sourceId":null,"owner":"joint","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"sale","transactionDate":"2026-08-13","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-6","sourceId":null,"owner":"joint","assetName":"Boeing Company","ticker":"BA","assetType":"ST","type":"sale","transactionDate":"2026-08-13","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-7","sourceId":null,"owner":"joint","assetName":"CANADIAN CNTY OKLA EDL FACS AUTH EDL 3.00000% 09/01/2029","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-24","notificationDate":"2026-08-27","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-8","sourceId":null,"owner":"joint","assetName":"Carrier Global Corporation Common Stock","ticker":"CARR","assetType":"ST","type":"sale","transactionDate":"2026-08-14","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-9","sourceId":null,"owner":"joint","assetName":"Colgate-Palmolive Company Common Stock","ticker":"CL","assetType":"ST","type":"sale","transactionDate":"2026-08-19","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-10","sourceId":null,"owner":"self","assetName":"Gap, Inc.","ticker":"GAP","assetType":"ST","type":"sale","transactionDate":"2026-08-13","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-11","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-24","notificationDate":"2026-08-27","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-12","sourceId":null,"owner":"joint","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONA","assetType":"ST","type":"sale","transactionDate":"2026-08-19","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-13","sourceId":null,"owner":"self","assetName":"Hormel Foods Corporation Common Stock","ticker":"HRL","assetType":"ST","type":"sale","transactionDate":"2026-08-13","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-14","sourceId":null,"owner":"joint","assetName":"ICON plc - Ordinary Shares","ticker":"ICLR","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-14","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-15","sourceId":null,"owner":"self","assetName":"Kimberly-Clark Corporation - Common Stock","ticker":"KMB","assetType":"ST","type":"sale","transactionDate":"2026-08-18","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-16","sourceId":null,"owner":"joint","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"ST","type":"sale","transactionDate":"2026-08-24","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-17","sourceId":null,"owner":"joint","assetName":"Marsh Common Stock","ticker":"MRSH","assetType":"ST","type":"sale","transactionDate":"2026-08-24","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-18","sourceId":null,"owner":"joint","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"sale","transactionDate":"2026-08-24","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-19","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-21","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-20","sourceId":null,"owner":"self","assetName":"Nike, Inc. Common Stock","ticker":"NKE","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-13","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035326-21","sourceId":null,"owner":"joint","assetName":"Otis Worldwide Corporation Common Stock","ticker":"OTIS","assetType":"ST","type":"sale","transactionDate":"2026-08-10","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-22","sourceId":null,"owner":"joint","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-23","sourceId":null,"owner":"joint","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"sale","transactionDate":"2026-08-24","notificationDate":"2026-08-27","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-24","sourceId":null,"owner":"joint","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-25","sourceId":null,"owner":"joint","assetName":"Veralto Corp Common Stock","ticker":"VLTO","assetType":"ST","type":"sale","transactionDate":"2026-08-10","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035326-26","sourceId":null,"owner":"joint","assetName":"Veralto Corp Common Stock","ticker":"VLTO","assetType":"ST","type":"sale","transactionDate":"2026-08-21","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-27","sourceId":null,"owner":"joint","assetName":"Veralto Corp Common Stock","ticker":"VLTO","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-14","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-28","sourceId":null,"owner":"joint","assetName":"Walt Disney Company","ticker":"DIS","assetType":"ST","type":"sale","transactionDate":"2026-08-10","notificationDate":"2026-08-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035326-29","sourceId":null,"owner":"joint","assetName":"Waters Corporation Common Stock","ticker":"WAT","assetType":"ST","type":"sale","transactionDate":"2026-08-13","notificationDate":"2026-08-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035196",
@@ -132,7 +353,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035196.pdf",
    "filedAs": {
@@ -141,7 +362,10 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035196-1","sourceId":"2000166537","owner":"joint","assetName":"Organon & Co. Common Stock","ticker":"OGN","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"amended","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035196-2","sourceId":"2000166538","owner":"joint","assetName":"Versant Media Group, Inc. - Class A Common Stock","ticker":"VSNT","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"deleted","account":"Hern Family Foundation","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035134",
@@ -151,7 +375,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035134.pdf",
    "filedAs": {
@@ -160,7 +384,22 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035134-1","sourceId":null,"owner":"joint","assetName":"CADDO CNTY OKLA GOVERNMENTAL BLDG 05.00000% 09/01/2030","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-2","sourceId":null,"owner":"joint","assetName":"Comcast Corporation - Class A Common Stock","ticker":"CMCSA","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035134-3","sourceId":null,"owner":"joint","assetName":"Diageo plc Common Stock","ticker":"DEO","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035134-4","sourceId":null,"owner":"joint","assetName":"EDMOND OKLA PUB WKS AUTH SALES TAX & 03.00000% 07/01/2033","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-16","notificationDate":"2026-08-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-5","sourceId":null,"owner":"joint","assetName":"Estee Lauder Companies, Inc.","ticker":"EL","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035134-6","sourceId":null,"owner":"joint","assetName":"GRAND RIVER DAM AUTH OKLA REV REV BDS 03.12500% 06/01/2029","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-20","notificationDate":"2026-08-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-7","sourceId":null,"owner":"joint","assetName":"Kenvue Inc. Common Stock","ticker":"KVUE","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035134-8","sourceId":null,"owner":"joint","assetName":"KINGFISHER CNTY OKLA EDL FACS AUTH EDL 03.00000% 03/01/2031","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-20","notificationDate":"2026-08-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-9","sourceId":null,"owner":"joint","assetName":"LAWTON OKLA GO BDS SER. 2019 02.00000% 12/01/2027","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-17","notificationDate":"2026-08-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-10","sourceId":null,"owner":"joint","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035134-11","sourceId":null,"owner":"joint","assetName":"OKLAHOMA CNTY OKLA FIN AUTH LEASE REV 03.00000% 12/01/2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-17","notificationDate":"2026-08-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-12","sourceId":null,"owner":"joint","assetName":"Organon & Co. Common Stock","ticker":"OGN","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20035134-13","sourceId":null,"owner":"joint","assetName":"TULSA CNTY OKLA INDPT SCH DIST NO 02.00000% 09/01/2026","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-24","notificationDate":"2026-08-05","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20035134-14","sourceId":null,"owner":"joint","assetName":"Versant Media Group, Inc. - Class A Common Stock","ticker":"VSNT","assetType":"ST","type":"sale","transactionDate":"2026-08-05","notificationDate":"2026-08-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035013",
@@ -170,7 +409,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035013.pdf",
    "filedAs": {
@@ -179,7 +418,11 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035013-1","sourceId":null,"owner":"joint","assetName":"Exxon Mobil Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"exchange","transactionDate":"2026-07-02","notificationDate":"2026-07-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"Exxon Mobile began trading as Exxon Mobile Holdings","comments":null},
+{"id":"house-20035013-2","sourceId":null,"owner":"joint","assetName":"Exxon Mobil Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"exchange","transactionDate":"2026-07-02","notificationDate":"2026-07-03","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Exxon Mobile began trading as Exxon Mobile Holdings","comments":null},
+{"id":"house-20035013-3","sourceId":null,"owner":"joint","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONAV","assetType":"ST","type":"exchange","transactionDate":"2026-06-29","notificationDate":"2026-06-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Shares received in spin off from HON","comments":null}
+]
   },
   {
    "id": "house-10075834",
@@ -208,7 +451,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034695.pdf",
    "filedAs": {
@@ -217,7 +460,13 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034695-1","sourceId":null,"owner":"joint","assetName":"Coterra Energy Inc. Common Stock","ticker":"CTRA","assetType":"ST","type":"exchange","transactionDate":"2026-05-08","notificationDate":"2026-05-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"merged with DVN Energy Corp.","comments":null},
+{"id":"house-20034695-2","sourceId":null,"owner":"self","assetName":"Coterra Energy Inc. Common Stock","ticker":"CTRA","assetType":"ST","type":"exchange","transactionDate":"2026-05-08","notificationDate":"2026-05-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":"Coterra merged into Devon","comments":null},
+{"id":"house-20034695-3","sourceId":null,"owner":"self","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"exchange","transactionDate":"2026-05-08","notificationDate":"2026-05-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":"Coterra merged into Devon","comments":null},
+{"id":"house-20034695-4","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"exchange","transactionDate":"2026-05-08","notificationDate":"2026-05-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"CRTA Merged into DVN","comments":null},
+{"id":"house-20034695-5","sourceId":null,"owner":"self","assetName":"MORGAN STANLEY FIN LLC MTN ZERO CPN","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-05-06","notificationDate":"2026-05-07","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Charitable Remainder Trust","location":null,"description":"Note redeemed by the issuer.","comments":null}
+]
   },
   {
    "id": "house-20034461",
@@ -227,7 +476,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034461.pdf",
    "filedAs": {
@@ -236,7 +485,9 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034461-1","sourceId":null,"owner":"joint","assetName":"Goldman Sachs MTN 4/29/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2026-04-29","notificationDate":"2026-04-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Note called by issuer","comments":null}
+]
   },
   {
    "id": "house-20034262",
@@ -246,7 +497,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034262.pdf",
    "filedAs": {
@@ -255,7 +506,24 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034262-1","sourceId":null,"owner":"joint","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2026-03-16","notificationDate":"2026-03-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-2","sourceId":null,"owner":"joint","assetName":"Becton, Dickinson and Company Common Stock","ticker":"BDX","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-3","sourceId":null,"owner":"joint","assetName":"Blackrock MuniAssets Fund, Inc Common Stock","ticker":"MUA","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-4","sourceId":null,"owner":"joint","assetName":"Cognizant Technology Solutions Corporation - Class A Common Stock","ticker":"CTSH","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-5","sourceId":null,"owner":"joint","assetName":"Comcast Corporation - Class A Common Stock","ticker":"CMCSA","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-6","sourceId":null,"owner":"dependent_child","assetName":"Exact Sciences Corporation - Common Stock","ticker":"EXAS","assetType":"ST","type":"sale","transactionDate":"2026-03-24","notificationDate":"2026-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Gabrielle Ashtyn Hern Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-7","sourceId":null,"owner":"joint","assetName":"ICON plc - Ordinary Shares","ticker":"ICLR","assetType":"ST","type":"sale","transactionDate":"2026-03-05","notificationDate":"2026-03-31","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-8","sourceId":null,"owner":"joint","assetName":"Invesco Ltd Common Stock","ticker":"IVZ","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-9","sourceId":null,"owner":"joint","assetName":"IQVIA Holdings, Inc. Common Stock","ticker":"IQV","assetType":"ST","type":"sale","transactionDate":"2026-03-16","notificationDate":"2026-03-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-10","sourceId":null,"owner":"joint","assetName":"Kenvue Inc. Common Stock","ticker":"KVUE","assetType":"ST","type":"sale","transactionDate":"2026-03-17","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-11","sourceId":null,"owner":"joint","assetName":"Medtronic plc. Ordinary Shares","ticker":"MDT","assetType":"ST","type":"sale","transactionDate":"2026-03-20","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-12","sourceId":null,"owner":"joint","assetName":"Progress Software Corporation - Common Stock","ticker":"PRGS","assetType":"ST","type":"sale","transactionDate":"2026-03-16","notificationDate":"2026-03-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-13","sourceId":null,"owner":"joint","assetName":"Prologis, Inc. Common Stock","ticker":"PLD","assetType":"ST","type":"sale","transactionDate":"2026-03-20","notificationDate":"2026-03-31","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-14","sourceId":null,"owner":"joint","assetName":"SmartStop Self Storage REIT, Inc. Common Stock","ticker":"SMA","assetType":"ST","type":"sale","transactionDate":"2026-03-18","notificationDate":"2026-03-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-15","sourceId":null,"owner":"joint","assetName":"T. Rowe Price Group, Inc. - Common Stock","ticker":"TROW","assetType":"ST","type":"sale","transactionDate":"2026-03-20","notificationDate":"2026-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20034262-16","sourceId":null,"owner":"joint","assetName":"Texas Instruments Incorporated - Common Stock","ticker":"TXN","assetType":"ST","type":"sale","transactionDate":"2026-03-18","notificationDate":"2026-03-31","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034128",
@@ -265,7 +533,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034128.pdf",
    "filedAs": {
@@ -274,7 +542,9 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034128-1","sourceId":null,"owner":"joint","assetName":"Waters Corporation Common Stock","ticker":"WAT","assetType":"ST","type":"exchange","transactionDate":"2026-02-09","notificationDate":"2026-03-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"Share received as a result of spinoff from BDX","comments":null}
+]
   },
   {
    "id": "house-20034012",
@@ -284,7 +554,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034012.pdf",
    "filedAs": {
@@ -293,7 +563,9 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034012-1","sourceId":null,"owner":"joint","assetName":"ROYAL BANK OF CANADA 31F DUE 01/10/31","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-08","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"Buy to open","comments":null}
+]
   },
   {
    "id": "house-20033829",
@@ -303,7 +575,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033829.pdf",
    "filedAs": {
@@ -312,7 +584,9 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033829-1","sourceId":null,"owner":"joint","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2025-12-23","notificationDate":"2025-12-24","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"sell to close","comments":null}
+]
   },
   {
    "id": "house-20033458",
@@ -322,7 +596,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033458.pdf",
    "filedAs": {
@@ -331,7 +605,23 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033458-1","sourceId":null,"owner":"joint","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"sale","transactionDate":"2025-10-27","notificationDate":"2025-10-28","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"sell to close","comments":null},
+{"id":"house-20033458-2","sourceId":null,"owner":"joint","assetName":"BNP Paribas MTN 4/9/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2025-10-09","notificationDate":"2025-10-10","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"note redeemed/called by issuer","comments":null},
+{"id":"house-20033458-3","sourceId":null,"owner":"joint","assetName":"BNP Paribas MTN 4/9/2030","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2025-10-09","notificationDate":"2025-10-10","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"note redeemed/called by the issuer","comments":null},
+{"id":"house-20033458-4","sourceId":null,"owner":"joint","assetName":"Boston Scientific Corporation Common Stock","ticker":"BSX","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-28","notificationDate":"2025-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20033458-5","sourceId":null,"owner":"self","assetName":"CSX Corporation","ticker":"CSX","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-28","notificationDate":"2025-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033458-6","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033458-7","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-28","notificationDate":"2025-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033458-8","sourceId":null,"owner":"joint","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"sale","transactionDate":"2025-10-23","notificationDate":"2025-10-24","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20033458-9","sourceId":null,"owner":"joint","assetName":"McDonald's Corporation Common Stock","ticker":"MCD","assetType":"ST","type":"sale","transactionDate":"2025-10-23","notificationDate":"2025-10-24","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20033458-10","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-28","notificationDate":"2025-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20033458-11","sourceId":null,"owner":"joint","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-28","notificationDate":"2025-10-29","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20033458-12","sourceId":null,"owner":"joint","assetName":"RBC 11.25% 30F DUE 10/16/30","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-13","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Buy to open Royal Bank of Canada Note","comments":null},
+{"id":"house-20033458-13","sourceId":null,"owner":"joint","assetName":"RBC 11.25% 30F DUE 10/16/30","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-10-10","notificationDate":"2025-10-13","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust","location":null,"description":"Buy to open","comments":null},
+{"id":"house-20033458-14","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-28","notificationDate":"2025-10-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033458-15","sourceId":null,"owner":"self","assetName":"Seagate Technology Holdings PLC - Ordinary Shares","ticker":"STX","assetType":"ST","type":"partial_sale","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Kevin Hern Traditional IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032284",
@@ -341,7 +631,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032284.pdf",
    "filedAs": {
@@ -350,7 +640,12 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032284-1","sourceId":null,"owner":"joint","assetName":"Accenture plc Class A Ordinary Shares","ticker":"ACN","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-26","notificationDate":"2025-09-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20032284-2","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-26","notificationDate":"2025-09-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20032284-3","sourceId":null,"owner":"joint","assetName":"Masimo Corporation - Common Stock","ticker":"MASI","assetType":"ST","type":"sale","transactionDate":"2025-09-26","notificationDate":"2025-09-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null},
+{"id":"house-20032284-4","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2025-09-26","notificationDate":"2025-09-29","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Foundation","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030339",
@@ -360,7 +655,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030339.pdf",
    "filedAs": {
@@ -369,7 +664,11 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030339-1","sourceId":null,"owner":"joint","assetName":"BNP Paribas MTN 4/9/2030","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Buy to open","comments":null},
+{"id":"house-20030339-2","sourceId":null,"owner":"joint","assetName":"BNP Paribas MTN 4/9/2030","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-04-04","notificationDate":"2025-04-07","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"Buy to open","comments":null},
+{"id":"house-20030339-3","sourceId":null,"owner":"joint","assetName":"Goldman Sachs MTN 4/29/2030","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-04-24","notificationDate":"2025-04-25","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Buy to open","comments":null}
+]
   },
   {
    "id": "house-20030185",
@@ -379,7 +678,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030185.pdf",
    "filedAs": {
@@ -388,7 +687,9 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030185-1","sourceId":null,"owner":"joint","assetName":"MORGAN STANLEY FIN LLC MTN ZERO CPN","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2025-03-31","notificationDate":"2025-04-01","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"Matured - Redeemed by the issuer","comments":null}
+]
   },
   {
    "id": "house-20026794",
@@ -398,7 +699,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026794.pdf",
    "filedAs": {
@@ -407,7 +708,9 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026794-1","sourceId":null,"owner":"joint","assetName":"FT VEST TOTAL RETURN INCOME FUND SERIES A4 CLASS I","ticker":null,"assetType":"PS","type":"purchase","transactionDate":"2025-01-29","notificationDate":"2025-01-30","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":"US","description":"Buy Open","comments":null}
+]
   },
   {
    "id": "house-20026597",
@@ -417,7 +720,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026597.pdf",
    "filedAs": {
@@ -426,7 +729,17 @@
     "last": "Hern",
     "stateDistrict": "OK01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026597-1","sourceId":null,"owner":"joint","assetName":"AGCO Corporation Common Stock","ticker":"AGCO","assetType":"ST","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"sell to close","comments":null},
+{"id":"house-20026597-2","sourceId":null,"owner":"joint","assetName":"Citigroup MTN 9/1/2026","ticker":null,"assetType":"CS","type":"sale","transactionDate":"2024-12-03","notificationDate":"2024-12-04","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Note Called by the issuer. position closed","comments":null},
+{"id":"house-20026597-3","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"ST","type":"partial_sale","transactionDate":"2024-12-31","notificationDate":"2025-01-02","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"Rebalance position toward original allocation","comments":null},
+{"id":"house-20026597-4","sourceId":null,"owner":"joint","assetName":"DexCom, Inc. - Common Stock","ticker":"DXCM","assetType":"ST","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"sell to close","comments":null},
+{"id":"house-20026597-5","sourceId":null,"owner":"joint","assetName":"Estee Lauder Companies, Inc.","ticker":"EL","assetType":"ST","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"sell to close","comments":null},
+{"id":"house-20026597-6","sourceId":null,"owner":"joint","assetName":"Exxon Mobil Corporation Common Stock","ticker":"XOM","assetType":"ST","type":"purchase","transactionDate":"2024-12-10","notificationDate":"2024-12-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Dividend Reinvestment","comments":null},
+{"id":"house-20026597-7","sourceId":null,"owner":"joint","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"purchase","transactionDate":"2024-12-12","notificationDate":"2024-12-13","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Foundation","location":null,"description":"Dividend Reinvestment","comments":null},
+{"id":"house-20026597-8","sourceId":null,"owner":"joint","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"sell to close","comments":null},
+{"id":"house-20026597-9","sourceId":null,"owner":"joint","assetName":"Johnson & Johnson Common Stock","ticker":"JNJ","assetType":"ST","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-02","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Hern Family Revocable Trust > Brokerage Investment Account","location":null,"description":"sell to close","comments":null}
+]
   }
  ]
 }

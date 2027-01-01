@@ -50,28 +50,32 @@
           "description": "null: not extracted. []: extracted, and the filing lists none.",
           "items": { "$ref": "#/$defs/transaction" }
         },
-        "member": { "$ref": "#/$defs/member", "description": "Present only in latest.json" }
+        "transactionCount": { "type": ["integer", "null"], "description": "Only in latest.json, where transactions holds at most the first 25" },
+        "member": { "$ref": "#/$defs/member", "description": "Only in latest.json" }
       }
     },
     "transaction": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "owner", "assetName", "ticker", "assetType", "type", "transactionDate", "notificationDate", "amountMin", "amountMax", "capitalGainsOver200", "status", "account", "description"],
+      "required": ["id", "sourceId", "owner", "assetName", "ticker", "assetType", "type", "transactionDate", "notificationDate", "amountMin", "amountMax", "capitalGainsOver200", "status", "account", "location", "description", "comments"],
       "properties": {
         "id": { "type": "string", "description": "<filing id>-<row number from 1>" },
+        "sourceId": { "type": ["string", "null"], "description": "Source's own ID, given when a trade amends or deletes an earlier one" },
         "owner": { "enum": ["self", "spouse", "joint", "dependent_child"] },
         "assetName": { "type": "string" },
         "ticker": { "type": ["string", "null"] },
         "assetType": { "type": ["string", "null"], "description": "Source's code, e.g. ST (stock), CS (corporate security)" },
         "type": { "enum": ["purchase", "sale", "partial_sale", "exchange"] },
         "transactionDate": { "type": "string", "format": "date" },
-        "notificationDate": { "type": ["string", "null"], "format": "date" },
-        "amountMin": { "type": "integer", "description": "Whole dollars. Filings disclose ranges, never exact amounts." },
-        "amountMax": { "type": ["integer", "null"], "description": "null for open-ended ranges" },
+        "notificationDate": { "type": ["string", "null"], "format": "date", "description": "As filed. Filers make typos, so dates can be implausible." },
+        "amountMin": { "type": "number", "description": "Dollars. Usually the bottom of a range; equals amountMax when the filer gave an exact amount." },
+        "amountMax": { "type": ["number", "null"], "description": "null for open-ended ranges" },
         "capitalGainsOver200": { "type": ["boolean", "null"] },
         "status": { "enum": ["new", "amended", "deleted", null] },
         "account": { "type": ["string", "null"], "description": "House 'Subholding Of' line" },
-        "description": { "type": ["string", "null"] }
+        "location": { "type": ["string", "null"] },
+        "description": { "type": ["string", "null"] },
+        "comments": { "type": ["string", "null"] }
       }
     },
     "memberFile": {
@@ -91,7 +95,7 @@
         "filings": {
           "type": "array",
           "maxItems": 100,
-          "items": { "allOf": [{ "$ref": "#/$defs/filing" }, { "required": ["member"] }] }
+          "items": { "allOf": [{ "$ref": "#/$defs/filing" }, { "required": ["member", "transactionCount"] }] }
         }
       }
     }

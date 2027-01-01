@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038106-1","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"sale","transactionDate":"2026-12-11","notificationDate":"2026-12-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034851",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034851.pdf",
    "filedAs": {
@@ -46,7 +48,10 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034851-1","sourceId":null,"owner":"self","assetName":"General Dynamics Corporation Common Stock","ticker":"GD","assetType":"ST","type":"sale","transactionDate":"2026-06-10","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20034851-2","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"partial_sale","transactionDate":"2026-06-10","notificationDate":"2026-06-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034556",
@@ -56,7 +61,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034556.pdf",
    "filedAs": {
@@ -65,7 +70,13 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034556-1","sourceId":null,"owner":"self","assetName":"American Tower Corporation","ticker":"AMT","assetType":"ST","type":"sale","transactionDate":"2026-05-11","notificationDate":"2026-05-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20034556-2","sourceId":"2000152177","owner":"self","assetName":"CVS Health Corporation Common Stock","ticker":"CVS","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"amended","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20034556-3","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-07","notificationDate":"2026-05-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20034556-4","sourceId":null,"owner":"self","assetName":"Quanta Services, Inc. Common Stock","ticker":"PWR","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-07","notificationDate":"2026-05-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20034556-5","sourceId":null,"owner":"self","assetName":"Thermo Fisher Scientific Inc Common Stock","ticker":"TMO","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-07","notificationDate":"2026-05-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10077377",
@@ -94,7 +105,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-20",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034379.pdf",
    "filedAs": {
@@ -103,7 +114,9 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034379-1","sourceId":null,"owner":"self","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"ST","type":"sale","transactionDate":"2026-03-24","notificationDate":"2026-04-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"CETERA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033667",
@@ -113,7 +126,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033667.pdf",
    "filedAs": {
@@ -122,7 +135,14 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033667-1","sourceId":null,"owner":"self","assetName":"ALIBABA GROUP HOLDING LTD","ticker":"BABAF","assetType":"ST","type":"sale","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033667-2","sourceId":null,"owner":"self","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"sale","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033667-3","sourceId":null,"owner":"self","assetName":"Apollo Global Management, Inc.","ticker":"APO","assetType":"ST","type":"sale","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033667-4","sourceId":null,"owner":"self","assetName":"CVS Health Corporation Common Stock","ticker":"CVS","assetType":"ST","type":"sale","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033667-5","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033667-6","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-11-21","notificationDate":"2025-12-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033370",
@@ -132,7 +152,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033370.pdf",
    "filedAs": {
@@ -141,7 +161,10 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033370-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-10-10","notificationDate":"2025-10-14","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20033370-2","sourceId":null,"owner":"self","assetName":"Kyndryl Holdings, Inc. Common Stock","ticker":"KD","assetType":"ST","type":"sale","transactionDate":"2025-10-10","notificationDate":"2025-10-14","amountMin":224,"amountMax":224,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030179",
@@ -151,7 +174,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030179.pdf",
    "filedAs": {
@@ -160,7 +183,21 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030179-1","sourceId":null,"owner":"self","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-3","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-4","sourceId":null,"owner":"self","assetName":"American Tower Corporation","ticker":"AMT","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-5","sourceId":null,"owner":"self","assetName":"Intel Corporation - Common Stock","ticker":"INTC","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-6","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-7","sourceId":null,"owner":"self","assetName":"Kinder Morgan, Inc. Common Stock","ticker":"KMI","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-8","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-9","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-10","sourceId":null,"owner":"self","assetName":"ONEOK, Inc. Common Stock","ticker":"OKE","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-11","sourceId":null,"owner":"self","assetName":"Quanta Services, Inc. Common Stock","ticker":"PWR","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-12","sourceId":null,"owner":"self","assetName":"ServiceNow, Inc. Common Stock","ticker":"NOW","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null},
+{"id":"house-20030179-13","sourceId":null,"owner":"self","assetName":"Williams Companies, Inc.","ticker":"WMB","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-03","notificationDate":"2025-04-16","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"CETERA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029062",
@@ -170,7 +207,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029062.pdf",
    "filedAs": {
@@ -179,7 +216,10 @@
     "last": "Evans",
     "stateDistrict": "PA03"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029062-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2024-10-29","notificationDate":"2025-04-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null},
+{"id":"house-20029062-2","sourceId":null,"owner":"self","assetName":"Tesla, Inc. - Common Stock","ticker":"TSLA","assetType":"ST","type":"sale","transactionDate":"2024-10-29","notificationDate":"2025-04-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"PERSHING LLC","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

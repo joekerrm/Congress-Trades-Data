@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035635.pdf",
    "filedAs": {
@@ -27,7 +27,12 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035635-1","sourceId":null,"owner":"self","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"ST","type":"purchase","transactionDate":"2026-10-08","notificationDate":"2026-10-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Quarterly rebalance","comments":null},
+{"id":"house-20035635-2","sourceId":null,"owner":"self","assetName":"FedEx Corporation Common Stock","ticker":"FDX","assetType":"ST","type":"sale","transactionDate":"2026-10-08","notificationDate":"2026-10-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Quarterly rebalance","comments":null},
+{"id":"house-20035635-3","sourceId":null,"owner":"self","assetName":"Home Depot, Inc.","ticker":"HD","assetType":"ST","type":"sale","transactionDate":"2026-10-08","notificationDate":"2026-10-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Quarterly rebalance","comments":null},
+{"id":"house-20035635-4","sourceId":null,"owner":"self","assetName":"Williams-Sonoma, Inc. Common Stock","ticker":"WSM","assetType":"ST","type":"purchase","transactionDate":"2026-10-08","notificationDate":"2026-10-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Quarterly rebalance","comments":null}
+]
   },
   {
    "id": "house-20034977",
@@ -37,7 +42,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034977.pdf",
    "filedAs": {
@@ -46,7 +51,12 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034977-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"sale","transactionDate":"2026-07-08","notificationDate":"2026-07-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034977-2","sourceId":null,"owner":"self","assetName":"Amphenol Corporation Common Stock","ticker":"APH","assetType":"ST","type":"purchase","transactionDate":"2026-07-08","notificationDate":"2026-07-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034977-3","sourceId":null,"owner":"self","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"purchase","transactionDate":"2026-07-08","notificationDate":"2026-07-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034977-4","sourceId":null,"owner":"self","assetName":"S&P Global Inc. Common Stock","ticker":"SPGI","assetType":"ST","type":"sale","transactionDate":"2026-07-08","notificationDate":"2026-07-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of advisor-driven quarterly rebalancing","comments":null}
+]
   },
   {
    "id": "house-10075151",
@@ -75,7 +85,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf",
    "filedAs": {
@@ -84,7 +94,19 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034351-1","sourceId":null,"owner":"self","assetName":"American Express Company Common Stock","ticker":"AXP","assetType":"ST","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-2","sourceId":null,"owner":"self","assetName":"American Water Works Company, Inc. Common Stock","ticker":"AWK","assetType":"ST","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-3","sourceId":null,"owner":"self","assetName":"Broadridge Financial Solutions, Inc. Common Stock","ticker":"BR","assetType":"ST","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-4","sourceId":null,"owner":"self","assetName":"Carrier Global Corporation Common Stock","ticker":"CARR","assetType":"ST","type":"purchase","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-5","sourceId":null,"owner":"self","assetName":"Caseys General Stores, Inc. - Common Stock","ticker":"CASY","assetType":"ST","type":"purchase","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-6","sourceId":null,"owner":"joint","assetName":"CNL Healthcare Properties Inc (widely held)","ticker":null,"assetType":"OT","type":"exchange","transactionDate":"2026-03-31","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Ameriprise One Account","location":"US","description":"CNL Properties (a widely held REIT) directors executed a sale of assets and Sonida Living, a common stock- based company, purchased those assets in March. This entry should be read on this PTR in conjunction with the Sonida entry listed as an Exchange.","comments":null},
+{"id":"house-20034351-7","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"purchase","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-8","sourceId":null,"owner":"self","assetName":"Paychex, Inc. - Common Stock","ticker":"PAYX","assetType":"ST","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null},
+{"id":"house-20034351-9","sourceId":null,"owner":"joint","assetName":"Sonida Senior Living, Inc. Common Stock","ticker":"SNDA","assetType":"ST","type":"sale","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Ameriprise One Account","location":null,"description":"CNL Properties directors executed a sale of assets and Sonida Living, a common stock-based company, purchased those assets in March. I directed advisor to sell the Sonida stock in March and the proceeds from the sale were placed in Fixed Income Mutual Funds-based account I already hold. Per requirements, I will report in CY27 on my FDFY26 report which mutual funds proceeds went into.","comments":null},
+{"id":"house-20034351-10","sourceId":null,"owner":"joint","assetName":"Sonida Senior Living, Inc. Common Stock","ticker":"SNDA","assetType":"ST","type":"exchange","transactionDate":"2026-03-31","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Ameriprise One Account","location":null,"description":"CNL Properties directors executed a sale of assets and Sonida Living, a common stock-based company, purchased those assets in March. I directed advisor to sell the Sonida stock in March. See \"Sale' Transaction on this PTR","comments":null},
+{"id":"house-20034351-11","sourceId":null,"owner":"self","assetName":"Westinghouse Air Brake Technologies Corporation Common Stock","ticker":"WAB","assetType":"ST","type":"purchase","transactionDate":"2026-04-07","notificationDate":"2026-04-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Advisor-driven quarterly rebalancing","comments":null}
+]
   },
   {
    "id": "house-20033814",
@@ -94,7 +116,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033814.pdf",
    "filedAs": {
@@ -103,7 +125,14 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033814-1","sourceId":null,"owner":"self","assetName":"Darden Restaurants, Inc. Common Stock","ticker":"DRI","assetType":"ST","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of monthly portfolio rebalancing that account manager conducts","comments":null},
+{"id":"house-20033814-2","sourceId":null,"owner":"self","assetName":"Essex Property Trust, Inc. Common Stock","ticker":"ESS","assetType":"ST","type":"sale","transactionDate":"2026-01-07","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of monthly portfolio rebalancing that account manager conducts","comments":null},
+{"id":"house-20033814-3","sourceId":null,"owner":"self","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of monthly portfolio rebalancing that account manager conducts","comments":null},
+{"id":"house-20033814-4","sourceId":null,"owner":"self","assetName":"Mondelez International, Inc. - Class A Common Stock","ticker":"MDLZ","assetType":"ST","type":"sale","transactionDate":"2026-01-07","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of monthly portfolio rebalancing that account manager conducts","comments":null},
+{"id":"house-20033814-5","sourceId":null,"owner":"self","assetName":"Verisk Analytics, Inc. - Common Stock","ticker":"VRSK","assetType":"ST","type":"sale","transactionDate":"2026-01-07","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of monthly portfolio rebalancing that account manager conducts","comments":null},
+{"id":"house-20033814-6","sourceId":null,"owner":"self","assetName":"Waste Management, Inc. Common Stock","ticker":"WM","assetType":"ST","type":"purchase","transactionDate":"2026-01-07","notificationDate":"2026-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"Part of monthly portfolio rebalancing that account manager conducts","comments":null}
+]
   },
   {
    "id": "house-20032298",
@@ -113,7 +142,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032298.pdf",
    "filedAs": {
@@ -122,7 +151,14 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032298-1","sourceId":null,"owner":"self","assetName":"Abbott Laboratories Common Stock","ticker":"ABT","assetType":"ST","type":"purchase","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"part of quarterly portfolio rebalancing","comments":null},
+{"id":"house-20032298-2","sourceId":null,"owner":"self","assetName":"American Electric Power Company, Inc.","ticker":"AEP","assetType":"ST","type":"purchase","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"part of quarterly portfolio rebalancing","comments":null},
+{"id":"house-20032298-3","sourceId":null,"owner":"self","assetName":"Colgate-Palmolive Company Common Stock","ticker":"CL","assetType":"ST","type":"sale","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"part of quarterly portfolio rebalancing","comments":null},
+{"id":"house-20032298-4","sourceId":null,"owner":"self","assetName":"Old Dominion Freight Line, Inc. - Common Stock","ticker":"ODFL","assetType":"ST","type":"sale","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"part of quarterly portfolio rebalancing","comments":null},
+{"id":"house-20032298-5","sourceId":null,"owner":"self","assetName":"Walmart Inc. Common Stock","ticker":"WMT","assetType":"ST","type":"purchase","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"part of quarterly portfolio rebalancing","comments":null},
+{"id":"house-20032298-6","sourceId":null,"owner":"self","assetName":"Zoetis Inc. Class A Common Stock","ticker":"ZTS","assetType":"ST","type":"sale","transactionDate":"2025-10-06","notificationDate":"2025-10-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Richard R Larsen IRA","location":null,"description":"part of quarterly portfolio rebalancing","comments":null}
+]
   },
   {
    "id": "house-20030158",
@@ -132,7 +168,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030158.pdf",
    "filedAs": {
@@ -141,7 +177,10 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030158-1","sourceId":null,"owner":"self","assetName":"American Express Company Common Stock","ticker":"AXP","assetType":"ST","type":"purchase","transactionDate":"2025-04-09","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Part of quarterly rebalance","comments":null},
+{"id":"house-20030158-2","sourceId":null,"owner":"self","assetName":"NextEra Energy, Inc. Common Stock","ticker":"NEE","assetType":"ST","type":"sale","transactionDate":"2025-04-09","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Part of quarterly rebalancing","comments":null}
+]
   },
   {
    "id": "house-20026587",
@@ -151,7 +190,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026587.pdf",
    "filedAs": {
@@ -160,7 +199,16 @@
     "last": "Larsen",
     "stateDistrict": "WA02"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026587-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"rebalancing of portfolio","comments":null},
+{"id":"house-20026587-2","sourceId":null,"owner":"self","assetName":"Booz Allen Hamilton Holding Corporation Common Stock","ticker":"BAH","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"rebalancing of portfolio","comments":null},
+{"id":"house-20026587-3","sourceId":null,"owner":"self","assetName":"Broadridge Financial Solutions, Inc. Common Stock","ticker":"BR","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026587-4","sourceId":null,"owner":"self","assetName":"Cintas Corporation - Common Stock","ticker":"CTAS","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20026587-5","sourceId":null,"owner":"self","assetName":"Comcast Corporation - Class A Common Stock","ticker":"CMCSA","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"rebalancing of portfolio","comments":null},
+{"id":"house-20026587-6","sourceId":null,"owner":"self","assetName":"General Dynamics Corporation Common Stock","ticker":"GD","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"rebalancing of portfolio","comments":null},
+{"id":"house-20026587-7","sourceId":null,"owner":"self","assetName":"UnitedHealth Group Incorporated Common Stock","ticker":"UNH","assetType":"ST","type":"sale","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"rebalancing of portfolio","comments":null},
+{"id":"house-20026587-8","sourceId":null,"owner":"self","assetName":"Verisk Analytics, Inc. - Common Stock","ticker":"VRSK","assetType":"ST","type":"purchase","transactionDate":"2025-01-07","notificationDate":"2025-01-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

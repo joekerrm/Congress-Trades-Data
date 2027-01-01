@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033910.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Thanedar",
     "stateDistrict": "MI13"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033910-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"partial_sale","transactionDate":"2026-01-09","notificationDate":"2026-01-09","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033910-2","sourceId":null,"owner":"self","assetName":"Strategy Inc - Class A Common Stock","ticker":"MSTR","assetType":"ST","type":"sale","transactionDate":"2025-10-21","notificationDate":"2025-10-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10075203",
@@ -56,7 +59,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030869.pdf",
    "filedAs": {
@@ -65,7 +68,9 @@
     "last": "Thanedar",
     "stateDistrict": "MI13"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030869-1","sourceId":null,"owner":"self","assetName":"MicroStrategy Incorporated - Class A Common Stock","ticker":"MSTR","assetType":"ST","type":"purchase","transactionDate":"2024-07-01","notificationDate":"2024-07-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

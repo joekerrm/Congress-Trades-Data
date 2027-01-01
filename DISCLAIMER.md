@@ -7,7 +7,8 @@ Senate, or any other government body.
 
 **Accuracy.** Data is extracted automatically from public filings and may be
 incomplete, delayed or wrong. The official filing at each `sourceUrl` is
-authoritative. Filings report value ranges, not exact amounts. A disclosed
+authoritative. Filings usually report value
+ranges, not exact amounts, and can contain the filer's own mistakes. A disclosed
 transaction is not evidence of wrongdoing.
 
 **Not advice.** Nothing here is investment, legal or financial advice.

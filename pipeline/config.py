@@ -8,6 +8,9 @@ OVERRIDES_FILE = ROOT / "config" / "member_overrides.json"
 
 SCHEMA_VERSION = 1
 LATEST_LIMIT = 100
+# One filing can list thousands of trades, so latest.json carries only the first
+# few of each; the member file has them all.
+LATEST_TRANSACTIONS = 25
 
 # Set PIPELINE_USER_AGENT to add a project URL or contact if you want one.
 USER_AGENT = os.environ.get(

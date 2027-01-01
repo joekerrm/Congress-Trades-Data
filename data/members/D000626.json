@@ -37,7 +37,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034223.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Davidson",
     "stateDistrict": "OH08"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034223-1","sourceId":null,"owner":"self","assetName":"GE HealthCare Technologies Inc. - Common Stock","ticker":"GEHC","assetType":"ST","type":"sale","transactionDate":"2026-03-23","notificationDate":"2026-03-23","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Sold 75 shares at $72.22 for a total of $5,416.50.","comments":null}
+]
   }
  ]
 }

@@ -18,7 +18,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026639.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Waltz",
     "stateDistrict": "FL06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026639-1","sourceId":null,"owner":"self","assetName":"BoodleAI","ticker":null,"assetType":"PS","type":"exchange","transactionDate":"2024-12-24","notificationDate":"2024-12-27","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Simple Agreement for Future Equity. Mandatory conversion of preferred stock for common stock.","comments":null},
+{"id":"house-20026639-2","sourceId":null,"owner":"self","assetName":"BoodleAI","ticker":null,"assetType":"PS","type":"exchange","transactionDate":"2024-12-24","notificationDate":"2024-12-27","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":"US","description":"Common stock received through mandatory conversion of preferred stock.","comments":null}
+]
   }
  ]
 }

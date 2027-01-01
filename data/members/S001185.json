@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Sewell",
     "stateDistrict": "AL07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036864-1","sourceId":null,"owner":"self","assetName":"Tapestry, Inc. Common Stock","ticker":"TPR","assetType":"ST","type":"sale","transactionDate":"2026-11-05","notificationDate":"2026-11-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10082953",
@@ -75,7 +77,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034384.pdf",
    "filedAs": {
@@ -84,7 +86,10 @@
     "last": "Sewell",
     "stateDistrict": "AL07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034384-1","sourceId":null,"owner":"self","assetName":"GE HealthCare Technologies Inc. - Common Stock","ticker":"GEHC","assetType":"ST","type":"sale","transactionDate":"2026-03-25","notificationDate":"2026-03-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034384-2","sourceId":null,"owner":"self","assetName":"Tapestry, Inc. Common Stock","ticker":"TPR","assetType":"ST","type":"sale","transactionDate":"2026-03-25","notificationDate":"2026-03-26","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030235",
@@ -94,7 +99,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030235.pdf",
    "filedAs": {
@@ -103,7 +108,10 @@
     "last": "Sewell",
     "stateDistrict": "AL07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030235-1","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030235-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2025-04-10","notificationDate":"2025-04-11","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

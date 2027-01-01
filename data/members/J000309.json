@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
    "filedAs": {
@@ -27,7 +27,16 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037936-1","sourceId":null,"owner":"spouse","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"sale","transactionDate":"2026-11-30","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20037936-2","sourceId":null,"owner":"joint","assetName":"Datadog, Inc. - Class A Common Stock","ticker":"DDOG","assetType":"ST","type":"sale","transactionDate":"2026-11-17","notificationDate":"2026-12-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20037936-3","sourceId":null,"owner":"spouse","assetName":"e.l.f. Beauty, Inc. Common Stock","ticker":"ELF","assetType":"ST","type":"purchase","transactionDate":"2026-11-30","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20037936-4","sourceId":null,"owner":"joint","assetName":"Guardant Health, Inc. - Common Stock","ticker":"GH","assetType":"ST","type":"sale","transactionDate":"2026-11-17","notificationDate":"2026-12-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20037936-5","sourceId":null,"owner":"joint","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-11-02","notificationDate":"2026-12-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20037936-6","sourceId":null,"owner":"joint","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2026-11-17","notificationDate":"2026-12-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20037936-7","sourceId":null,"owner":"spouse","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2026-11-19","notificationDate":"2026-12-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20037936-8","sourceId":null,"owner":"spouse","assetName":"Williams Companies, Inc.","ticker":"WMB","assetType":"ST","type":"sale","transactionDate":"2026-11-30","notificationDate":"2026-12-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035757",
@@ -37,7 +46,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf",
    "filedAs": {
@@ -46,7 +55,12 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035757-1","sourceId":null,"owner":"joint","assetName":"BP p.l.c. Common Stock","ticker":"BP","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-01","notificationDate":"2026-11-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20035757-2","sourceId":null,"owner":"self","assetName":"Datadog, Inc. - Class A Common Stock","ticker":"DDOG","assetType":"ST","type":"purchase","transactionDate":"2026-10-22","notificationDate":"2026-11-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035757-3","sourceId":null,"owner":"spouse","assetName":"Estee Lauder Companies, Inc.","ticker":"EL","assetType":"ST","type":"purchase","transactionDate":"2026-10-12","notificationDate":"2026-11-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035757-4","sourceId":null,"owner":"spouse","assetName":"Sphere Entertainment Co. Class A Common Stock","ticker":"SPHR","assetType":"ST","type":"sale","transactionDate":"2026-10-12","notificationDate":"2026-11-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035551",
@@ -56,7 +70,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-19",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035551.pdf",
    "filedAs": {
@@ -65,7 +79,14 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035551-1","sourceId":null,"owner":"joint","assetName":"Datadog, Inc. - Class A Common Stock","ticker":"DDOG","assetType":"ST","type":"purchase","transactionDate":"2026-09-28","notificationDate":"2026-10-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20035551-2","sourceId":null,"owner":"joint","assetName":"Estee Lauder Companies, Inc.","ticker":"EL","assetType":"ST","type":"purchase","transactionDate":"2026-09-28","notificationDate":"2026-10-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20035551-3","sourceId":null,"owner":"joint","assetName":"Guardant Health, Inc. - Common Stock","ticker":"GH","assetType":"ST","type":"purchase","transactionDate":"2026-09-28","notificationDate":"2026-10-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20035551-4","sourceId":null,"owner":"spouse","assetName":"Tortoise Energy Infrastructure Corporation Common Stock","ticker":"TYG","assetType":"ST","type":"sale","transactionDate":"2026-09-04","notificationDate":"2026-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20035551-5","sourceId":null,"owner":"joint","assetName":"ViaSat, Inc. - Common Stock","ticker":"VSAT","assetType":"ST","type":"sale","transactionDate":"2026-09-28","notificationDate":"2026-10-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20035551-6","sourceId":null,"owner":"joint","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"sale","transactionDate":"2026-09-28","notificationDate":"2026-10-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035370",
@@ -75,7 +96,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-03",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035370.pdf",
    "filedAs": {
@@ -84,7 +105,9 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035370-1","sourceId":null,"owner":"joint","assetName":"ViaSat, Inc. - Common Stock","ticker":"VSAT","assetType":"ST","type":"partial_sale","transactionDate":"2026-08-28","notificationDate":"2026-09-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034908",
@@ -94,7 +117,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034908.pdf",
    "filedAs": {
@@ -103,7 +126,11 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034908-1","sourceId":null,"owner":"spouse","assetName":"Hilton Worldwide Holdings Inc. Common Stock","ticker":"HLT","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-07-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034908-2","sourceId":null,"owner":"spouse","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"sale","transactionDate":"2026-06-15","notificationDate":"2026-07-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034908-3","sourceId":null,"owner":"spouse","assetName":"Sphere Entertainment Co. Class A Common Stock","ticker":"SPHR","assetType":"ST","type":"purchase","transactionDate":"2026-06-15","notificationDate":"2026-07-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034688",
@@ -113,7 +140,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034688.pdf",
    "filedAs": {
@@ -122,7 +149,9 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034688-1","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2026-05-12","notificationDate":"2026-06-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034519",
@@ -132,7 +161,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034519.pdf",
    "filedAs": {
@@ -141,7 +170,13 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034519-1","sourceId":null,"owner":"self","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"sale","transactionDate":"2026-04-24","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley SEP IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034519-2","sourceId":null,"owner":"joint","assetName":"Simon Property Group, Inc. Common Stock","ticker":"SPG","assetType":"ST","type":"purchase","transactionDate":"2026-04-20","notificationDate":"2026-05-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034519-3","sourceId":null,"owner":"joint","assetName":"Tenet Healthcare Corporation Common Stock","ticker":"THC","assetType":"ST","type":"sale","transactionDate":"2026-04-20","notificationDate":"2026-05-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034519-4","sourceId":null,"owner":"spouse","assetName":"Tenet Healthcare Corporation Common Stock","ticker":"THC","assetType":"ST","type":"sale","transactionDate":"2026-04-15","notificationDate":"2026-05-08","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034519-5","sourceId":null,"owner":"joint","assetName":"Visa Inc.","ticker":"V","assetType":"ST","type":"sale","transactionDate":"2026-04-24","notificationDate":"2026-05-08","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10073351",
@@ -170,7 +205,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034301.pdf",
    "filedAs": {
@@ -179,7 +214,12 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034301-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-03-09","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034301-2","sourceId":null,"owner":"self","assetName":"BP p.l.c. Common Stock","ticker":"BP","assetType":"ST","type":"purchase","transactionDate":"2026-03-20","notificationDate":"2026-04-07","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034301-3","sourceId":null,"owner":"joint","assetName":"BP p.l.c. Common Stock","ticker":"BP","assetType":"ST","type":"purchase","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034301-4","sourceId":null,"owner":"joint","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"sale","transactionDate":"2026-03-19","notificationDate":"2026-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034113",
@@ -189,7 +229,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034113.pdf",
    "filedAs": {
@@ -198,7 +238,22 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034113-1","sourceId":null,"owner":"self","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2026-02-05","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-2","sourceId":null,"owner":"spouse","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2026-02-11","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-3","sourceId":null,"owner":"self","assetName":"Broadcom Corporation - Class A","ticker":"BRCM","assetType":"ST","type":"sale","transactionDate":"2026-02-04","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-4","sourceId":null,"owner":"self","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"purchase","transactionDate":"2026-02-04","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-5","sourceId":null,"owner":"spouse","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"purchase","transactionDate":"2026-02-11","notificationDate":"2026-03-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-6","sourceId":null,"owner":"joint","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"purchase","transactionDate":"2026-02-05","notificationDate":"2026-03-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034113-7","sourceId":null,"owner":"joint","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-02-17","notificationDate":"2026-03-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034113-8","sourceId":null,"owner":"self","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2026-02-17","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-9","sourceId":null,"owner":"joint","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"sale","transactionDate":"2026-02-05","notificationDate":"2026-03-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034113-10","sourceId":null,"owner":"self","assetName":"Shopify Inc. - Class A Subordinate Voting Shares","ticker":"SHOP","assetType":"ST","type":"sale","transactionDate":"2026-02-03","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-11","sourceId":null,"owner":"spouse","assetName":"Tenet Healthcare Corporation Common Stock","ticker":"THC","assetType":"ST","type":"partial_sale","transactionDate":"2026-02-11","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-12","sourceId":null,"owner":"self","assetName":"The Bank of New York Mellon Corporation Common Stock","ticker":"BK","assetType":"ST","type":"purchase","transactionDate":"2026-02-17","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034113-13","sourceId":null,"owner":"joint","assetName":"The Bank of New York Mellon Corporation Common Stock","ticker":"BK","assetType":"ST","type":"purchase","transactionDate":"2026-02-17","notificationDate":"2026-03-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20034113-14","sourceId":null,"owner":"spouse","assetName":"Welltower Inc. Common Stock","ticker":"WELL","assetType":"ST","type":"purchase","transactionDate":"2026-02-11","notificationDate":"2026-03-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033929",
@@ -208,7 +263,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033929.pdf",
    "filedAs": {
@@ -217,7 +272,18 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033929-1","sourceId":null,"owner":"joint","assetName":"Citigroup, Inc. Common Stock","ticker":"C","assetType":"ST","type":"purchase","transactionDate":"2026-01-30","notificationDate":"2026-02-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-2","sourceId":null,"owner":"joint","assetName":"Coupang, Inc. Class A Common Stock","ticker":"CPNG","assetType":"ST","type":"sale","transactionDate":"2026-01-22","notificationDate":"2026-02-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-3","sourceId":null,"owner":"joint","assetName":"GE Vernova Inc. Common Stock","ticker":"GEV","assetType":"ST","type":"purchase","transactionDate":"2026-01-30","notificationDate":"2026-02-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-4","sourceId":null,"owner":"spouse","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"ST","type":"purchase","transactionDate":"2026-01-20","notificationDate":"2026-02-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033929-5","sourceId":null,"owner":"joint","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"sale","transactionDate":"2026-01-16","notificationDate":"2026-02-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-6","sourceId":null,"owner":"spouse","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"sale","transactionDate":"2026-01-20","notificationDate":"2026-02-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033929-7","sourceId":null,"owner":"joint","assetName":"Shopify Inc. - Class A Subordinate Voting Shares","ticker":"SHOP","assetType":"ST","type":"sale","transactionDate":"2026-01-30","notificationDate":"2026-02-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-8","sourceId":null,"owner":"joint","assetName":"T-Mobile US, Inc.","ticker":"TMUS","assetType":"ST","type":"sale","transactionDate":"2026-01-13","notificationDate":"2026-02-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-9","sourceId":null,"owner":"joint","assetName":"ViaSat, Inc. - Common Stock","ticker":"VSAT","assetType":"ST","type":"purchase","transactionDate":"2026-01-22","notificationDate":"2026-02-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033929-10","sourceId":null,"owner":"joint","assetName":"Walmart Inc. - Common Stock","ticker":"WMT","assetType":"ST","type":"purchase","transactionDate":"2026-01-13","notificationDate":"2026-02-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033739",
@@ -227,7 +293,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033739.pdf",
    "filedAs": {
@@ -236,7 +302,14 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033739-1","sourceId":null,"owner":"joint","assetName":"MercadoLibre, Inc. - Common Stock","ticker":"MELI","assetType":"ST","type":"sale","transactionDate":"2025-12-10","notificationDate":"2026-01-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033739-2","sourceId":null,"owner":"joint","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"sale","transactionDate":"2025-12-08","notificationDate":"2026-01-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033739-3","sourceId":null,"owner":"joint","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"ST","type":"purchase","transactionDate":"2025-12-22","notificationDate":"2026-01-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033739-4","sourceId":null,"owner":"joint","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"sale","transactionDate":"2025-12-22","notificationDate":"2026-01-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033739-5","sourceId":null,"owner":"joint","assetName":"Shopify Inc. - Class A Subordinate Voting Shares","ticker":"SHOP","assetType":"ST","type":"purchase","transactionDate":"2025-12-08","notificationDate":"2026-01-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033739-6","sourceId":null,"owner":"joint","assetName":"Tenet Healthcare Corporation Common Stock","ticker":"THC","assetType":"ST","type":"purchase","transactionDate":"2025-12-10","notificationDate":"2026-01-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033566",
@@ -246,7 +319,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033566.pdf",
    "filedAs": {
@@ -255,7 +328,13 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033566-1","sourceId":null,"owner":"joint","assetName":"Doximity, Inc. Class A Common Stock","ticker":"DOCS","assetType":"ST","type":"sale","transactionDate":"2025-11-06","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033566-2","sourceId":null,"owner":"spouse","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"sale","transactionDate":"2025-11-11","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033566-3","sourceId":null,"owner":"joint","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-11-06","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033566-4","sourceId":null,"owner":"spouse","assetName":"State Street Corporation Common Stock","ticker":"STT","assetType":"ST","type":"purchase","transactionDate":"2025-11-11","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033566-5","sourceId":null,"owner":"spouse","assetName":"T-Mobile US, Inc.","ticker":"TMUS","assetType":"ST","type":"sale","transactionDate":"2025-11-11","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033409",
@@ -265,7 +344,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033409.pdf",
    "filedAs": {
@@ -274,7 +353,12 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033409-1","sourceId":null,"owner":"self","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"sale","transactionDate":"2025-10-08","notificationDate":"2025-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033409-2","sourceId":null,"owner":"joint","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-10-08","notificationDate":"2025-11-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20033409-3","sourceId":null,"owner":"self","assetName":"Shopify Inc. - Class A Subordinate Voting Shares","ticker":"SHOP","assetType":"ST","type":"purchase","transactionDate":"2025-10-08","notificationDate":"2025-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20033409-4","sourceId":null,"owner":"joint","assetName":"Shopify Inc. - Class A Subordinate Voting Shares","ticker":"SHOP","assetType":"ST","type":"purchase","transactionDate":"2025-10-06","notificationDate":"2025-11-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032232",
@@ -284,7 +368,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032232.pdf",
    "filedAs": {
@@ -293,7 +377,12 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032232-1","sourceId":null,"owner":"spouse","assetName":"Arm Holdings plc - American Depositary Shares","ticker":"ARM","assetType":"ST","type":"sale","transactionDate":"2025-09-02","notificationDate":"2025-10-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032232-2","sourceId":null,"owner":"spouse","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"sale","transactionDate":"2025-09-03","notificationDate":"2025-10-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032232-3","sourceId":null,"owner":"spouse","assetName":"Robinhood Markets, Inc. - Class A Common Stock","ticker":"HOOD","assetType":"ST","type":"purchase","transactionDate":"2025-09-05","notificationDate":"2025-10-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20032232-4","sourceId":null,"owner":"spouse","assetName":"Tenet Healthcare Corporation Common Stock","ticker":"THC","assetType":"ST","type":"purchase","transactionDate":"2025-09-03","notificationDate":"2025-10-06","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20031023",
@@ -303,7 +392,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031023.pdf",
    "filedAs": {
@@ -312,7 +401,11 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20031023-1","sourceId":null,"owner":"joint","assetName":"Doximity, Inc. Class A Common Stock","ticker":"DOCS","assetType":"ST","type":"purchase","transactionDate":"2025-08-25","notificationDate":"2025-09-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20031023-2","sourceId":null,"owner":"spouse","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"sale","transactionDate":"2025-08-13","notificationDate":"2025-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20031023-3","sourceId":null,"owner":"spouse","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"ST","type":"purchase","transactionDate":"2025-08-13","notificationDate":"2025-09-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030860",
@@ -322,7 +415,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030860.pdf",
    "filedAs": {
@@ -331,7 +424,41 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030860-1","sourceId":null,"owner":"spouse","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-2","sourceId":null,"owner":"spouse","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-3","sourceId":null,"owner":"spouse","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"purchase","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-4","sourceId":null,"owner":"spouse","assetName":"Arm Holdings plc - American Depositary Shares","ticker":"ARM","assetType":"ST","type":"purchase","transactionDate":"2025-07-17","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-5","sourceId":null,"owner":"spouse","assetName":"Church & Dwight Company, Inc. Common Stock","ticker":"CHD","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-6","sourceId":null,"owner":"spouse","assetName":"Church & Dwight Company, Inc. Common Stock","ticker":"CHD","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-7","sourceId":null,"owner":"spouse","assetName":"Church & Dwight Company, Inc. Common Stock","ticker":"CHD","assetType":"ST","type":"purchase","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-8","sourceId":null,"owner":"spouse","assetName":"Church & Dwight Company, Inc. Common Stock","ticker":"CHD","assetType":"ST","type":"sale","transactionDate":"2025-05-05","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-9","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2025-05-21","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-10","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-11","sourceId":null,"owner":"spouse","assetName":"Fomento Economico Mexicano S.A.B. de C.V. Common Stock","ticker":"FMX","assetType":"ST","type":"purchase","transactionDate":"2025-05-21","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-12","sourceId":null,"owner":"spouse","assetName":"Fomento Economico Mexicano S.A.B. de C.V. Common Stock","ticker":"FMX","assetType":"ST","type":"sale","transactionDate":"2025-07-17","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-13","sourceId":null,"owner":"spouse","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"sale","transactionDate":"2025-04-07","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-14","sourceId":null,"owner":"spouse","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-15","sourceId":null,"owner":"spouse","assetName":"Goldman Sachs Group, Inc.","ticker":"GS","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-16","sourceId":null,"owner":"spouse","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-05-21","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-17","sourceId":null,"owner":"spouse","assetName":"KKR & Co. Inc. Common Stock","ticker":"KKR","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-18","sourceId":null,"owner":"spouse","assetName":"KKR & Co. Inc. Common Stock","ticker":"KKR","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-19","sourceId":null,"owner":"spouse","assetName":"KKR & Co. Inc. Common Stock","ticker":"KKR","assetType":"ST","type":"sale","transactionDate":"2025-04-04","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-20","sourceId":null,"owner":"spouse","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-21","sourceId":null,"owner":"spouse","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-22","sourceId":null,"owner":"spouse","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"purchase","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-23","sourceId":null,"owner":"spouse","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-24","sourceId":null,"owner":"spouse","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-25","sourceId":null,"owner":"spouse","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-26","sourceId":null,"owner":"spouse","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-27","sourceId":null,"owner":"spouse","assetName":"Palo Alto Networks, Inc.","ticker":"PANW","assetType":"ST","type":"sale","transactionDate":"2025-03-17","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-28","sourceId":null,"owner":"spouse","assetName":"T-Mobile US, Inc.","ticker":"TMUS","assetType":"ST","type":"purchase","transactionDate":"2025-03-03","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-29","sourceId":null,"owner":"spouse","assetName":"T-Mobile US, Inc.","ticker":"TMUS","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-30","sourceId":null,"owner":"spouse","assetName":"T-Mobile US, Inc.","ticker":"TMUS","assetType":"ST","type":"purchase","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-31","sourceId":null,"owner":"spouse","assetName":"Williams Companies, Inc.","ticker":"WMB","assetType":"ST","type":"purchase","transactionDate":"2025-03-17","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-32","sourceId":null,"owner":"spouse","assetName":"Williams Companies, Inc.","ticker":"WMB","assetType":"ST","type":"purchase","transactionDate":"2025-03-24","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null},
+{"id":"house-20030860-33","sourceId":null,"owner":"spouse","assetName":"Williams Companies, Inc.","ticker":"WMB","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-23","notificationDate":"2025-08-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Rollover IRA","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030599",
@@ -341,7 +468,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030599.pdf",
    "filedAs": {
@@ -350,7 +477,10 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030599-1","sourceId":null,"owner":"joint","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"sale","transactionDate":"2025-06-03","notificationDate":"2025-07-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030599-2","sourceId":null,"owner":"joint","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-06-03","notificationDate":"2025-07-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030452",
@@ -360,7 +490,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030452.pdf",
    "filedAs": {
@@ -369,7 +499,11 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030452-1","sourceId":null,"owner":"joint","assetName":"Church & Dwight Company, Inc. Common Stock","ticker":"CHD","assetType":"ST","type":"sale","transactionDate":"2025-05-14","notificationDate":"2025-06-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030452-2","sourceId":null,"owner":"joint","assetName":"International Business Machines Corporation Common Stock","ticker":"IBM","assetType":"ST","type":"purchase","transactionDate":"2025-05-14","notificationDate":"2025-06-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030452-3","sourceId":null,"owner":"joint","assetName":"Linde plc - Ordinary Shares","ticker":"LIN","assetType":"ST","type":"sale","transactionDate":"2025-05-07","notificationDate":"2025-06-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030283",
@@ -379,7 +513,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030283.pdf",
    "filedAs": {
@@ -388,7 +522,15 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030283-1","sourceId":null,"owner":"joint","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"ST","type":"sale","transactionDate":"2025-04-21","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030283-2","sourceId":null,"owner":"joint","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"ST","type":"sale","transactionDate":"2025-04-16","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030283-3","sourceId":null,"owner":"joint","assetName":"Aramark Common Stock","ticker":"ARMK","assetType":"ST","type":"sale","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030283-4","sourceId":null,"owner":"joint","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2025-04-21","notificationDate":"2025-05-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030283-5","sourceId":null,"owner":"joint","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"sale","transactionDate":"2025-04-16","notificationDate":"2025-05-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030283-6","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"partial_sale","transactionDate":"2025-04-10","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20030283-7","sourceId":null,"owner":"joint","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"ST","type":"purchase","transactionDate":"2025-04-16","notificationDate":"2025-05-05","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029065",
@@ -398,7 +540,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029065.pdf",
    "filedAs": {
@@ -407,7 +549,12 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029065-1","sourceId":null,"owner":"joint","assetName":"ILLINOIS WESLEYAN UNIV FIN REV RE; 4.0%; Due 09/01/2041","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-28","notificationDate":"2025-04-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20029065-2","sourceId":null,"owner":"self","assetName":"McKesson Corporation Common Stock","ticker":"MCK","assetType":"ST","type":"purchase","transactionDate":"2025-03-04","notificationDate":"2025-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029065-3","sourceId":null,"owner":"self","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"ST","type":"sale","transactionDate":"2025-03-04","notificationDate":"2025-04-03","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley IRA","location":null,"description":null,"comments":null},
+{"id":"house-20029065-4","sourceId":null,"owner":"joint","assetName":"Salesforce, Inc. Common Stock","ticker":"CRM","assetType":"ST","type":"sale","transactionDate":"2025-03-11","notificationDate":"2025-04-03","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026545",
@@ -417,7 +564,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026545.pdf",
    "filedAs": {
@@ -426,7 +573,12 @@
     "last": "Jackson",
     "stateDistrict": "IL01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026545-1","sourceId":null,"owner":"joint","assetName":"General Dynamics Corporation Common Stock","ticker":"GD","assetType":"ST","type":"sale","transactionDate":"2024-12-16","notificationDate":"2025-01-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20026545-2","sourceId":null,"owner":"joint","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"ST","type":"purchase","transactionDate":"2024-12-09","notificationDate":"2025-01-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20026545-3","sourceId":null,"owner":"joint","assetName":"O'Reilly Automotive, Inc. - Common Stock","ticker":"ORLY","assetType":"ST","type":"purchase","transactionDate":"2024-12-16","notificationDate":"2025-01-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null},
+{"id":"house-20026545-4","sourceId":null,"owner":"joint","assetName":"TIM S.A. American Depositary Shares","ticker":"TIMB","assetType":"ST","type":"sale","transactionDate":"2024-12-09","notificationDate":"2025-01-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Trust Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

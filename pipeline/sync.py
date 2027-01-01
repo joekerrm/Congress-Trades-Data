@@ -29,7 +29,7 @@ def retry_unmatched(store: Store, directory: MemberDirectory) -> int:
 
 
 def apply(filings: list[RawFiling], store: Store, directory: MemberDirectory) -> dict:
-    """Write new filings and return counts for the run summary."""
+    """Save new filings and return counts. The caller must then call store.finish()."""
     counts = {"added": 0, "needsManualReview": 0, "unmatched": 0, "candidateAmendments": 0}
     counts["rematched"] = retry_unmatched(store, directory)
     grouped: dict[str, tuple[dict, list[dict]]] = {}
@@ -51,5 +51,4 @@ def apply(filings: list[RawFiling], store: Store, directory: MemberDirectory) ->
         counts["needsManualReview"] += filing["needsManualReview"]
     for profile, items in grouped.values():
         store.save_filings(profile, items)
-    store.finish()
     return counts

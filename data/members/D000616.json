@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-18",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033490.pdf",
    "filedAs": {
@@ -46,7 +46,10 @@
     "last": "DesJarlais",
     "stateDistrict": "TN04"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033490-1","sourceId":null,"owner":"self","assetName":"Pepsico, Inc.","ticker":"PEP","assetType":"ST","type":"sale","transactionDate":"2025-10-28","notificationDate":"2025-10-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033490-2","sourceId":null,"owner":"self","assetName":"United Parcel Service, Inc. Common Stock","ticker":"UPS","assetType":"ST","type":"sale","transactionDate":"2025-10-28","notificationDate":"2025-10-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

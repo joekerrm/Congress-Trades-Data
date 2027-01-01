@@ -18,7 +18,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029046.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Manning",
     "stateDistrict": "NC06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029046-1","sourceId":"2000115357","owner":"spouse","assetName":"Echo Street GoodCo Select, LP","ticker":null,"assetType":"HN","type":"sale","transactionDate":"2024-01-05","notificationDate":"2024-02-02","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"deleted","account":"The 2011 Randall R. Kaplan Living Trust","location":null,"description":"Hedge Fund. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20029046-2","sourceId":"2000115358","owner":"spouse","assetName":"Echo Street GoodCo Select, LP","ticker":null,"assetType":"HN","type":"sale","transactionDate":"2024-01-16","notificationDate":"2024-02-02","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"deleted","account":"The 2011 Randall R. Kaplan Living Trust","location":null,"description":"Hedge Fund. Fund manager letter on file with the Committee on Ethics.","comments":null}
+]
   },
   {
    "id": "house-10063235",
@@ -56,7 +59,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026638.pdf",
    "filedAs": {
@@ -65,7 +68,16 @@
     "last": "Manning",
     "stateDistrict": "NC06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026638-1","sourceId":null,"owner":"self","assetName":"Seven Bridges Emerging Markets Fund Series","ticker":null,"assetType":"HN","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-22","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Randall R. Kaplan Irrevocable GST FBO Kathy Manning & Descendants > Randall Robert Kaplan Alaska LLC","location":null,"description":"Hedge fund. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20026638-2","sourceId":null,"owner":"spouse","assetName":"Seven Bridges Emerging Markets Fund Series","ticker":null,"assetType":"HN","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-22","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"2021 Kathy E. Manning Irrevocable GST Trust FBO Randall R Kaplan & Descendants > Randall Robert Kaplan Alaska LLC","location":null,"description":null,"comments":null},
+{"id":"house-20026638-3","sourceId":null,"owner":"spouse","assetName":"Seven Bridges Long/Short Equity Fund Ltd.","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2025-01-01","notificationDate":"2025-01-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"RRK Charitable Trust U/A 11/28/00 #2","location":null,"description":"Hedge Fund. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20026638-4","sourceId":null,"owner":"self","assetName":"Seven Bridges Long/Short Equity Fund Series","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2025-01-01","notificationDate":"2025-01-22","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Randall R. Kaplan Irrevocable GST FBO Kathy Manning & Descendants > Randall Robert Kaplan Alaska LLC","location":null,"description":"Hedge fund. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20026638-5","sourceId":null,"owner":"spouse","assetName":"Seven Bridges Long/Short Equity Fund Series","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2025-01-01","notificationDate":"2025-01-22","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"2021 Kathy E. Manning Irrevocable GST Trust FBO Randall R Kaplan & Descendants > Randall Robert Kaplan Alaska LLC","location":null,"description":"Hedge Fund. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20026638-6","sourceId":null,"owner":"spouse","assetName":"Seven Bridges Multi-Strategy Fund Ltd.","ticker":null,"assetType":"HN","type":"partial_sale","transactionDate":"2024-12-31","notificationDate":"2025-01-22","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"RRK Charitable Trust U/A 11/28/00 #2","location":null,"description":"Investment Company. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20026638-7","sourceId":null,"owner":"self","assetName":"Seven Bridges Strategic Equity Fund Series","ticker":null,"assetType":"HN","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-22","amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":true,"status":"new","account":"Randall R. Kaplan Irrevocable GST FBO Kathy Manning & Descendants > Randall Robert Kaplan Alaska LLC","location":null,"description":"Hedge fund. Fund manager letter on file with the Committee on Ethics.","comments":null},
+{"id":"house-20026638-8","sourceId":null,"owner":"spouse","assetName":"Seven Bridges Strategic Equity Fund Series","ticker":null,"assetType":"HN","type":"sale","transactionDate":"2024-12-31","notificationDate":"2025-01-22","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"2021 Kathy E. Manning Irrevocable GST Trust FBO Randall R Kaplan & Descendants > Randall Robert Kaplan Alaska LLC","location":null,"description":"Hedge Fund. Fund manager letter on file with the Committee on Ethics.","comments":null}
+]
   }
  ]
 }

@@ -18,7 +18,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030388.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "Connolly",
     "stateDistrict": "VA11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030388-1","sourceId":null,"owner":"joint","assetName":"Leidos Holdings, Inc. Common Stock","ticker":"LDOS","assetType":"ST","type":"partial_sale","transactionDate":"2025-05-13","notificationDate":"2025-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"TIAA Joint","location":null,"description":null,"comments":null},
+{"id":"house-20030388-2","sourceId":null,"owner":"joint","assetName":"Science Applications International Corporation - Common Stock","ticker":"SAIC","assetType":"ST","type":"partial_sale","transactionDate":"2025-05-13","notificationDate":"2025-05-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"TIAA Joint","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026724",
@@ -37,7 +40,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026724.pdf",
    "filedAs": {
@@ -46,7 +49,11 @@
     "last": "Connolly",
     "stateDistrict": "VA11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026724-1","sourceId":null,"owner":"joint","assetName":"Dominion Energy, Inc. Common Stock","ticker":"D","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-05","notificationDate":"2025-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"TIAA Joint","location":null,"description":null,"comments":null},
+{"id":"house-20026724-2","sourceId":null,"owner":"joint","assetName":"Leidos Holdings, Inc. Common Stock","ticker":"LDOS","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-05","notificationDate":"2025-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"TIAA Joint","location":null,"description":null,"comments":null},
+{"id":"house-20026724-3","sourceId":null,"owner":"joint","assetName":"Science Applications International Corporation - Common Stock","ticker":"SAIC","assetType":"ST","type":"partial_sale","transactionDate":"2025-02-05","notificationDate":"2025-02-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"TIAA Joint","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

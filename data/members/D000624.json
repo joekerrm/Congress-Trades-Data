@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
    "filedAs": {
@@ -27,7 +27,9 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035601-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"ST","type":"sale","transactionDate":"2026-11-23","notificationDate":"2026-11-30","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035048",
@@ -37,7 +39,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-22",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035048.pdf",
    "filedAs": {
@@ -46,7 +48,9 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035048-1","sourceId":null,"owner":"self","assetName":"FHLMC 30 YR GOLD RQ0128","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-14","notificationDate":"2026-07-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC IRA","location":null,"description":"Mortgage Backed Security; Due Date 06/01/2056; Coupon 5.50% Fixed","comments":null}
+]
   },
   {
    "id": "house-20034960",
@@ -56,7 +60,7 @@
    "reportYear": 2026,
    "filingDate": "2026-07-15",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034960.pdf",
    "filedAs": {
@@ -65,7 +69,10 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034960-1","sourceId":null,"owner":"self","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONAV","assetType":"ST","type":"exchange","transactionDate":"2026-06-29","notificationDate":"2026-07-06","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Asset acquired when certain Honeywell International Inc. (HON) shares were exchanged for Honeywell Aerospace Inc. (HONAV) shares due to a spinoff.","comments":null},
+{"id":"house-20034960-2","sourceId":null,"owner":"self","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONAV","assetType":"ST","type":"exchange","transactionDate":"2026-06-29","notificationDate":"2026-07-06","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":"Asset acquired when certain Honeywell International Inc. (HON) shares were exchanged for Honeywell Aerospace Inc. (HONAV) shares due to a spinoff.","comments":null}
+]
   },
   {
    "id": "house-20034702",
@@ -75,7 +82,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034702.pdf",
    "filedAs": {
@@ -84,7 +91,9 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034702-1","sourceId":null,"owner":"self","assetName":"FEDERAL NATIONAL MORTGAGE ASSOCIATION POOL MA6054","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-05-26","notificationDate":"2026-06-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Corporate Bond; Maturity Date - 05/01/2056; Coupon Rate - 5.50% Fixed.","comments":null}
+]
   },
   {
    "id": "house-10075123",
@@ -113,7 +122,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034416.pdf",
    "filedAs": {
@@ -122,7 +131,10 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034416-1","sourceId":null,"owner":"self","assetName":"Cohen & Steers Tax-Advantaged Preferred Securities and Income Fund Common Shares of Beneficial Interest","ticker":"PTA","assetType":"ST","type":"purchase","transactionDate":"2026-04-21","notificationDate":"2026-04-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC IRA","location":null,"description":null,"comments":null},
+{"id":"house-20034416-2","sourceId":null,"owner":"joint","assetName":"MICHIGAN ST HSG DEV AUTH SINGLE FAMILY M","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-21","notificationDate":"2026-04-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Municipal Bond; Maturity Date - 12/01/2039; Coupon Rate - 4%","comments":null}
+]
   },
   {
    "id": "house-20034035",
@@ -132,7 +144,7 @@
    "reportYear": 2026,
    "filingDate": "2026-02-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034035.pdf",
    "filedAs": {
@@ -141,7 +153,9 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034035-1","sourceId":null,"owner":"self","assetName":"Waters Corporation Common Stock","ticker":"WAT","assetType":"ST","type":"exchange","transactionDate":"2026-02-10","notificationDate":"2026-02-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Asset acquired through a spin-off of Becton Dickinson (BDX).","comments":null}
+]
   },
   {
    "id": "house-20033744",
@@ -151,7 +165,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033744.pdf",
    "filedAs": {
@@ -160,7 +174,9 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033744-1","sourceId":null,"owner":"self","assetName":"VERSANT MEDIA GROUP INC CL A","ticker":"VSNT","assetType":"OT","type":"exchange","transactionDate":"2026-01-05","notificationDate":"2026-01-05","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":"US","description":"Asset was acquired through a spin-off of Comcast Corporation (CMCSA).","comments":null}
+]
   },
   {
    "id": "house-20029105",
@@ -170,7 +186,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029105.pdf",
    "filedAs": {
@@ -179,7 +195,16 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029105-1","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-24","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20029105-2","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-24","notificationDate":"2025-12-01","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20029105-3","sourceId":null,"owner":"self","assetName":"Honeywell International Inc.","ticker":"HON","assetType":"ST","type":"partial_sale","transactionDate":"2025-11-24","notificationDate":"2025-12-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20029105-4","sourceId":null,"owner":"self","assetName":"Qnity Electronics, Inc. Common Stock","ticker":"Q","assetType":"ST","type":"exchange","transactionDate":"2025-11-03","notificationDate":"2025-11-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Asset was acquired through a Dupont de Nemours, Inc. (DD) spinoff.","comments":null},
+{"id":"house-20029105-5","sourceId":null,"owner":"self","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"exchange","transactionDate":"2025-10-30","notificationDate":"2025-11-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Asset was acquired through a Honeywell International Inc. (HON) spinoff.","comments":null},
+{"id":"house-20029105-6","sourceId":null,"owner":"self","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"exchange","transactionDate":"2025-10-30","notificationDate":"2025-11-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":"Asset was acquired through a Honeywell International Inc. (HON) spinoff.","comments":null},
+{"id":"house-20029105-7","sourceId":null,"owner":"self","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"sale","transactionDate":"2025-11-24","notificationDate":"2025-12-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust","location":null,"description":null,"comments":null},
+{"id":"house-20029105-8","sourceId":null,"owner":"self","assetName":"Solstice Advanced Materials Inc. - Common Stock","ticker":"SOLS","assetType":"ST","type":"exchange","transactionDate":"2025-10-30","notificationDate":"2025-11-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC IRA","location":null,"description":"Asset was acquired through a Honeywell International Inc. (HON) spinoff.","comments":null}
+]
   },
   {
    "id": "house-20029053",
@@ -189,7 +214,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-02",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029053.pdf",
    "filedAs": {
@@ -198,7 +223,10 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029053-1","sourceId":null,"owner":"self","assetName":"GOVERNMENT NATIONAL MORTGAGE ASSOCIATION POOL MB0260","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-03-28","notificationDate":"2025-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC IRA","location":null,"description":"Corporate Bond; Maturity Date - 03/20/2055; Coupon Rate - 6% Fixed","comments":null},
+{"id":"house-20029053-2","sourceId":null,"owner":"self","assetName":"Walmart Inc. Common Stock","ticker":"WMT","assetType":"ST","type":"purchase","transactionDate":"2025-03-27","notificationDate":"2025-03-31","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026647",
@@ -208,7 +236,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026647.pdf",
    "filedAs": {
@@ -217,7 +245,10 @@
     "last": "Dingell",
     "stateDistrict": "MI06"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026647-1","sourceId":null,"owner":"self","assetName":"FEDERAL NATIONAL MORTGAGE ASSOCIATION POOL MA5471","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-01-15","notificationDate":"2025-01-22","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC Brokerage Account","location":null,"description":"Corporate Bond; maturity date - 09/01/2054; Coupon Rate - 6% Fixed","comments":null},
+{"id":"house-20026647-2","sourceId":null,"owner":"self","assetName":"Walt Disney Company","ticker":"DIS","assetType":"ST","type":"purchase","transactionDate":"2025-01-15","notificationDate":"2025-01-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley Smith Barney LLC IRA","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

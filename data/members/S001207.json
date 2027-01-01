@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027937.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Sherrill",
     "stateDistrict": "NJ11"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027937-1","sourceId":null,"owner":"joint","assetName":"UBS Group AG Registered Ordinary Shares","ticker":"UBS","assetType":"ST","type":"partial_sale","transactionDate":"2025-03-07","notificationDate":"2025-03-10","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Brokerage 90126","location":null,"description":null,"comments":null}
+]
   }
  ]
 }

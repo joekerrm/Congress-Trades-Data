@@ -56,7 +56,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031001.pdf",
    "filedAs": {
@@ -65,7 +65,10 @@
     "last": "Chu",
     "stateDistrict": "CA28"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20031001-1","sourceId":null,"owner":"spouse","assetName":"Astrana Health Inc. - Common Stock","ticker":"ASTH","assetType":"ST","type":"purchase","transactionDate":"2025-08-19","notificationDate":"2025-08-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Stock is solely owned by spouse.","comments":null},
+{"id":"house-20031001-2","sourceId":null,"owner":"spouse","assetName":"Astrana Health Inc. - Common Stock","ticker":"ASTH","assetType":"ST","type":"sale","transactionDate":"2025-08-19","notificationDate":"2025-08-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":"Stock is solely owned by spouse.","comments":null}
+]
   }
  ]
 }

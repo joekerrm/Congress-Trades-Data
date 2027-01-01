@@ -18,7 +18,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
    "filedAs": {
@@ -27,7 +27,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20038077-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-12-14","notificationDate":"2026-12-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20038077-2","sourceId":null,"owner":"joint","assetName":"Texas Mun Gas Acquisition & Supply 5.00% 01/01/2055 Gas Supply REV BDS Ser. 2024","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-12-14","notificationDate":"2026-12-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20037982",
@@ -37,7 +40,7 @@
    "reportYear": 2026,
    "filingDate": "2026-12-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
    "filedAs": {
@@ -46,7 +49,11 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20037982-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-20","notificationDate":"2026-11-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20037982-2","sourceId":null,"owner":"joint","assetName":"Charlotte NC WTR & SWR Sys Rev BDS Ser. 05.00% Due 07/01/2038","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-16","notificationDate":"2026-11-16","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20037982-3","sourceId":null,"owner":"joint","assetName":"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-11-16","notificationDate":"2026-11-16","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20036857",
@@ -56,7 +63,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-27",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
    "filedAs": {
@@ -65,7 +72,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20036857-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-11-04","notificationDate":"2026-11-04","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035779",
@@ -75,7 +84,7 @@
    "reportYear": 2026,
    "filingDate": "2026-11-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf",
    "filedAs": {
@@ -84,7 +93,14 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035779-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-28","notificationDate":"2026-10-28","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035779-2","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-30","notificationDate":"2026-10-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035779-3","sourceId":null,"owner":"joint","assetName":"Central VY Energy Auth Calif Commodity 5.00% Due Aug 1, 2034","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-19","notificationDate":"2026-10-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035779-4","sourceId":null,"owner":"joint","assetName":"San Joaquin VY Calif Clean Energy Auth 5.50% Due Jan 1, 2056","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-19","notificationDate":"2026-10-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035779-5","sourceId":null,"owner":"joint","assetName":"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-26","notificationDate":"2026-10-26","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035779-6","sourceId":null,"owner":"joint","assetName":"Wisconsin ST Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-10-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035689",
@@ -94,7 +110,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035689.pdf",
    "filedAs": {
@@ -103,7 +119,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035689-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 05.00% 12/01/2035 Proj Rev BDS Ser. 2025 F","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-14","notificationDate":"2026-10-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035689-2","sourceId":null,"owner":"joint","assetName":"Tennessee Energy Ac 5% Edr Idr Due 12/01/35","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-14","notificationDate":"2026-10-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035627",
@@ -113,7 +132,7 @@
    "reportYear": 2026,
    "filingDate": "2026-10-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035627.pdf",
    "filedAs": {
@@ -122,7 +141,12 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035627-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 05.00% 10/01/2032 Proj Rev BDS Ser. 2026 M-1","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-18","notificationDate":"2026-09-18","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035627-2","sourceId":null,"owner":"joint","assetName":"Triborough Bridge & 4% SPL Tax Due 11/15/31","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-09-18","notificationDate":"2026-09-18","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035627-3","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5% Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-24","notificationDate":"2026-09-24","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035627-4","sourceId":null,"owner":"joint","assetName":"Washington ST 5% Go Utx Due 08/01/30","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-09-18","notificationDate":"2026-09-18","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035498",
@@ -132,7 +156,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035498.pdf",
    "filedAs": {
@@ -141,7 +165,13 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035498-1","sourceId":null,"owner":"joint","assetName":"Boulder Larimer & Weld CNTYS Colo ST 05.00000% 12/15/2027 Vrain VY SCH Dist Gen Oblig","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035498-2","sourceId":null,"owner":"joint","assetName":"California CMNTY Choice Fing Auth 5.00% Due Oct 1, 2056","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-09-03","notificationDate":"2026-09-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035498-3","sourceId":null,"owner":"joint","assetName":"Central VY Energy Auth Calif Commodity 5.00% Due Aug 1, 2034","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-14","notificationDate":"2026-09-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035498-4","sourceId":null,"owner":"joint","assetName":"San Joaquin VY Calif Clean Energy Auth 5.50 % Due Jan 1, 2056","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-09-03","notificationDate":"2026-09-03","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035498-5","sourceId":null,"owner":"joint","assetName":"San Joaquin VY Calif Clean Energy Auth 5.50% Due Jan 1, 2056","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-09-14","notificationDate":"2026-09-14","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035400",
@@ -151,7 +181,7 @@
    "reportYear": 2026,
    "filingDate": "2026-09-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035400.pdf",
    "filedAs": {
@@ -160,7 +190,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035400-1","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00% Due Nov 1, 2037","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-20","notificationDate":"2026-08-20","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035274",
@@ -170,7 +202,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-21",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035274.pdf",
    "filedAs": {
@@ -179,7 +211,11 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035274-1","sourceId":null,"owner":"joint","assetName":"California CMNTY Choice Fing Auth 5.00 % Due Oct 1, 2056","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-06","notificationDate":"2026-08-06","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035274-2","sourceId":null,"owner":"joint","assetName":"Southeast Energy Auth Coop Dist Ala 5.00% Due Sep 1, 2035","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-08-06","notificationDate":"2026-08-06","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20035274-3","sourceId":null,"owner":"joint","assetName":"Washington ST 5% Go Utx Due 08/01/30","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-08-07","notificationDate":"2026-08-07","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20035175",
@@ -189,7 +225,7 @@
    "reportYear": 2026,
    "filingDate": "2026-08-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035175.pdf",
    "filedAs": {
@@ -198,7 +234,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20035175-1","sourceId":null,"owner":"joint","assetName":"Fort Bend Tex Indpt SCH Dist Variable 04.00000% 08/01/2054 Rate Unltd Tax BLDG Ref BDS Ser. 2024B","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-07-23","notificationDate":"2026-07-23","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034727",
@@ -208,7 +246,7 @@
    "reportYear": 2026,
    "filingDate": "2026-06-11",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034727.pdf",
    "filedAs": {
@@ -217,7 +255,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034727-1","sourceId":null,"owner":"joint","assetName":"Pacific Co B1 Bond - Trimble 05/29/28","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2026-05-28","notificationDate":"2026-05-28","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Real estate bond","comments":null}
+]
   },
   {
    "id": "house-20034615",
@@ -227,7 +267,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034615.pdf",
    "filedAs": {
@@ -236,7 +276,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034615-1","sourceId":null,"owner":"joint","assetName":"Black Belt Energy Gas Dist Ala Gas 5.00% Due Oct 1, 2033","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-04","notificationDate":"2026-05-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034615-2","sourceId":null,"owner":"joint","assetName":"Wise CNTY VA Indl Dev Auth Solid Waste 3.80% Due Nov 1, 2040","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-05-04","notificationDate":"2026-05-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-10076133",
@@ -265,7 +308,7 @@
    "reportYear": 2026,
    "filingDate": "2026-05-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034466.pdf",
    "filedAs": {
@@ -274,7 +317,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034466-1","sourceId":null,"owner":"joint","assetName":"Southeast Energy Auth Coop Dist Ala 5.00% Due Sep 1, 2035","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-30","notificationDate":"2026-04-30","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034400",
@@ -284,7 +329,7 @@
    "reportYear": 2026,
    "filingDate": "2026-04-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034400.pdf",
    "filedAs": {
@@ -293,7 +338,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034400-1","sourceId":null,"owner":"joint","assetName":"Maryland ST Dept TR 5% Comb Tax Due Nov 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-04-09","notificationDate":"2026-04-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20034400-2","sourceId":null,"owner":"joint","assetName":"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-04-01","notificationDate":"2026-04-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20034155",
@@ -303,7 +351,7 @@
    "reportYear": 2026,
    "filingDate": "2026-03-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034155.pdf",
    "filedAs": {
@@ -312,7 +360,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20034155-1","sourceId":null,"owner":"joint","assetName":"Southeast Energy Auth Coop Dist Ala 5.00% Due Sep 1, 2035","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-02-23","notificationDate":"2026-02-23","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033835",
@@ -322,7 +372,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-23",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033835.pdf",
    "filedAs": {
@@ -331,7 +381,23 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033835-1","sourceId":null,"owner":"joint","assetName":"Arizona Indl Dev Auth Rev BDS Lincoln 5.00% Due Nov 1, 2029","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-2","sourceId":null,"owner":"joint","assetName":"Illinois ST Sales Tax Rev JR Oblig 4.00% Due Jun 15, 2030","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-3","sourceId":null,"owner":"joint","assetName":"Maryland ST Dept TR 5%27 Comb Tax Due 11/01/27 Due Nov 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-4","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00% Due Feb 1, 2032","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-01-06","notificationDate":"2026-01-06","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-5","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00% Due Nov 1, 2037","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-01-06","notificationDate":"2026-01-06","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-6","sourceId":null,"owner":"joint","assetName":"North Dakota ST HSG Fin Agy Home MTG 1.85% Due Jan 1, 2032","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-7","sourceId":null,"owner":"joint","assetName":"Philadelphia PA SCH Dist Go BDS Ser. F 5.00% Due Sep 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-8","sourceId":null,"owner":"joint","assetName":"Southeast Energy Auth Coop Dist Ala 5.00% Due Sep 1, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-9","sourceId":null,"owner":"joint","assetName":"Spring TX Isd 4%31 Go Utx Due 08/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-10","sourceId":null,"owner":"joint","assetName":"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-11","sourceId":null,"owner":"joint","assetName":"Triborough Bridge & 4%31 SPL Tax Due 11/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-12","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-13","sourceId":null,"owner":"joint","assetName":"University Kans Hos 4%36 SYST HLTH Due 03/01/36","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-14","sourceId":null,"owner":"joint","assetName":"Washington ST MTR Veh Fuel Tax Related 5.00% Due Aug 1, 2028","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033835-15","sourceId":null,"owner":"joint","assetName":"Wisconsin ST Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-01-13","notificationDate":"2026-01-13","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033766",
@@ -341,7 +407,7 @@
    "reportYear": 2026,
    "filingDate": "2026-01-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033766.pdf",
    "filedAs": {
@@ -350,7 +416,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033766-1","sourceId":null,"owner":"joint","assetName":"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00% Due Nov 15, 2051","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-12-17","notificationDate":"2025-12-17","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033587",
@@ -360,7 +428,7 @@
    "reportYear": 2025,
    "filingDate": "2025-12-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033587.pdf",
    "filedAs": {
@@ -369,7 +437,12 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033587-1","sourceId":null,"owner":"joint","assetName":"New Jersey ST Transn TR FD Auth SYS BDS 5.00% Due Jun 15, 2035","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-11-18","notificationDate":"2025-11-18","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033587-2","sourceId":null,"owner":"joint","assetName":"Tarrant CNTY Tex Cultural Ed Facs Fin 5.00 % Due Nov 15, 2051","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-19","notificationDate":"2025-11-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033587-3","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-18","notificationDate":"2025-11-18","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033587-4","sourceId":null,"owner":"joint","assetName":"Washington ST MTR Veh Fuel Tax Related 5.00 % Due Aug 1, 2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-11-21","notificationDate":"2025-11-21","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033431",
@@ -379,7 +452,7 @@
    "reportYear": 2025,
    "filingDate": "2025-11-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033431.pdf",
    "filedAs": {
@@ -388,7 +461,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033431-1","sourceId":null,"owner":"joint","assetName":"Maryland ST Dept TR 5%27 Comb Tax Due 11/01/27","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-30","notificationDate":"2025-10-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20033431-2","sourceId":null,"owner":"joint","assetName":"Southeast Energy Auth Coop Dist Ala 5.00% Due Sep 1, 2035","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-28","notificationDate":"2025-10-28","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20033335",
@@ -398,7 +474,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-30",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033335.pdf",
    "filedAs": {
@@ -407,7 +483,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20033335-1","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-10-01","notificationDate":"2025-10-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20032245",
@@ -417,7 +495,7 @@
    "reportYear": 2025,
    "filingDate": "2025-10-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032245.pdf",
    "filedAs": {
@@ -426,7 +504,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032245-1","sourceId":null,"owner":"joint","assetName":"Pacific Co B1 Bond - San Marcos 10/4/27","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-09-30","notificationDate":"2025-09-30","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Real estate bond","comments":null}
+]
   },
   {
    "id": "house-20032102",
@@ -436,7 +516,7 @@
    "reportYear": 2025,
    "filingDate": "2025-09-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032102.pdf",
    "filedAs": {
@@ -445,7 +525,11 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20032102-1","sourceId":null,"owner":"joint","assetName":"Oklahoma City Okla Go BDS Ser. 2023 4.00 % Due Mar 1, 2035","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-09-12","notificationDate":"2025-09-12","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032102-2","sourceId":null,"owner":"joint","assetName":"Southeast Energy Auth Coop Dist Ala 5.00% Due Sep 1, 2035","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-09-12","notificationDate":"2025-09-12","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20032102-3","sourceId":null,"owner":"joint","assetName":"Tennessee Energy Ac 5%35 Edr Idr Due Dec 1, 2035","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-09-10","notificationDate":"2025-09-10","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030955",
@@ -455,7 +539,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-29",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030955.pdf",
    "filedAs": {
@@ -464,7 +548,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030955-1","sourceId":null,"owner":"joint","assetName":"New York N Y City Transitional Fin 5.00 % Due Nov 1, 2027","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-08-08","notificationDate":"2025-08-08","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030955-2","sourceId":null,"owner":"joint","assetName":"Tennessee Energy Ac 5%35 Edr Idr Due 12/01/35","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-08-08","notificationDate":"2025-08-08","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030826",
@@ -474,7 +561,7 @@
    "reportYear": 2025,
    "filingDate": "2025-08-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030826.pdf",
    "filedAs": {
@@ -483,7 +570,28 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030826-1","sourceId":null,"owner":"joint","assetName":"Arizona Indl Dev Auth Rev BDS Lincoln 5.00 % Due Nov 1, 2029","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-2","sourceId":null,"owner":"joint","assetName":"Colorado Health Fac 5%49 Hosp HLTH Due 08/01/49","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-3","sourceId":null,"owner":"joint","assetName":"Honolulu HI City & 4%32 Go Utx Due 10/01/32","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-4","sourceId":null,"owner":"joint","assetName":"Illinois ST Sales Tax Rev JR Oblig 4.00% Due Jun 15, 2030","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-5","sourceId":null,"owner":"joint","assetName":"Michigan ST HSG Dev Auth Single Family 1.25 % Due Jun 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-6","sourceId":null,"owner":"joint","assetName":"New Jersey ST Transn TR FD Auth SYS BDS 5.00% Due Jun 15, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-7","sourceId":null,"owner":"joint","assetName":"New York N Y City Transitional Fin 5.00 % Due Feb 1, 2032","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-8","sourceId":null,"owner":"joint","assetName":"New York N Y City Transitional Fin 5.00 % Due Nov 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-9","sourceId":null,"owner":"joint","assetName":"New York New Y CI 2.6%26 Mult HSG Due 05/01/26","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-10","sourceId":null,"owner":"joint","assetName":"North Dakota ST HSG Fin Agy Home MTG 1.85 % Due Jan 1, 2032","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-11","sourceId":null,"owner":"joint","assetName":"Oklahoma City Okla Go BDS Ser. 2023 4.00% Due Mar 1, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-12","sourceId":null,"owner":"joint","assetName":"Philadelphia PA SCH Dist Go BDS Ser. F 5.00 % Due Sep 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-13","sourceId":null,"owner":"joint","assetName":"Seattle WA MN LT PW 0%45 PWR Util Due 05/01/45","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-14","sourceId":null,"owner":"joint","assetName":"Spring TX Isd 4%31 Go Utx Due 08/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-15","sourceId":null,"owner":"joint","assetName":"Triborough Bridge & 4%31 SPL Tax Due 11/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-16","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-17","sourceId":null,"owner":"joint","assetName":"University Tex Univ Revs Fing SYS BDS 5.00% Due Aug 15, 2036","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-18","sourceId":null,"owner":"joint","assetName":"Washington ST MTR Veh Fuel Tax Related 5.00% Due Aug 1, 2028","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-07-31","notificationDate":"2025-07-31","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-19","sourceId":null,"owner":"joint","assetName":"Wisconsin ST Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030826-20","sourceId":null,"owner":"joint","assetName":"Wise CNTY VA Indl Dev Auth Solid Waste 3.80 % Due Nov 1, 2040","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-07-16","notificationDate":"2025-07-16","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030619",
@@ -493,7 +601,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-17",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030619.pdf",
    "filedAs": {
@@ -502,7 +610,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030619-1","sourceId":null,"owner":"joint","assetName":"Florida Dev Fin Corp Healthcare Facs Rev 4.00 % Due Nov 15, 2035","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-06-18","notificationDate":"2025-06-18","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030619-2","sourceId":null,"owner":"joint","assetName":"University Kans Hos 4%36 SYST HLTH Due 03/01/36","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-06-18","notificationDate":"2025-06-18","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030541",
@@ -512,7 +623,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-24",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030541.pdf",
    "filedAs": {
@@ -521,7 +632,27 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030541-1","sourceId":null,"owner":"joint","assetName":"Arizona Indl Dev Auth Rev BDS Lincoln 5.00% Due Nov 1, 2029","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-2","sourceId":null,"owner":"joint","assetName":"Colorado Health Fac 5%49 Hosp HLTH Due 08/01/49","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-3","sourceId":null,"owner":"joint","assetName":"Honolulu HI City & 4%32 Go Utx Due 10/01/32","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-4","sourceId":null,"owner":"joint","assetName":"Illinois ST Sales Tax Rev JR Oblig 4.00 % Due Jun 15, 2030","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-5","sourceId":null,"owner":"joint","assetName":"Michigan ST HSG Dev Auth Single Family 1.25 % Due Jun 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-6","sourceId":null,"owner":"joint","assetName":"New York New Y CI 2.6%26 Mult HSG Due 05/01/26","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-7","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00 % Due Nov 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-8","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00% Due Feb 1, 2032","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-9","sourceId":null,"owner":"joint","assetName":"North Dakota ST HSG Fin Agy Home MTG 1.85 % Due Jan 1, 2032","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-10","sourceId":null,"owner":"joint","assetName":"Ohio ST Higher Ed Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-11","sourceId":null,"owner":"joint","assetName":"Oklahoma City Okla Go BDS Ser. 2023 4.00 % Due Mar 1, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-12","sourceId":null,"owner":"joint","assetName":"Philadelphia PA SCH Dist Go BDS Ser. F 5.00 % Due Sep 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-13","sourceId":null,"owner":"joint","assetName":"Seattle WA MN LT PW 0%45 PWR Util Due 05/01/45","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-14","sourceId":null,"owner":"joint","assetName":"Spring TX Isd 4%31 Go Utx Due 08/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-15","sourceId":null,"owner":"joint","assetName":"Triborough Bridge & 4%31 SPL Tax Due 11/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-16","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-17","sourceId":null,"owner":"joint","assetName":"University Tex Univ Revs Fing SYS BDS 5.00% Due Aug 15, 2036","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-06-04","notificationDate":"2025-06-04","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-18","sourceId":null,"owner":"joint","assetName":"Wisconsin ST Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030541-19","sourceId":null,"owner":"joint","assetName":"Wise CNTY VA Indl Dev Auth Solid Waste 3.80% Due Nov 1, 2040","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-06-11","notificationDate":"2025-06-11","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030444",
@@ -531,7 +662,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030444.pdf",
    "filedAs": {
@@ -540,7 +671,11 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030444-1","sourceId":null,"owner":"joint","assetName":"Illinois ST Sales Tax Rev JR Oblig 4.00% Due Jun 15, 2030","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-27","notificationDate":"2025-05-27","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030444-2","sourceId":null,"owner":"joint","assetName":"Pacific Co B1 Bond - Martha Gardens 06/01/2027","ticker":null,"assetType":"CS","type":"purchase","transactionDate":"2025-05-29","notificationDate":"2025-05-29","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Real estate bond","comments":null},
+{"id":"house-20030444-3","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-05-22","notificationDate":"2025-05-22","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20030289",
@@ -550,7 +685,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-07",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030289.pdf",
    "filedAs": {
@@ -559,7 +694,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030289-1","sourceId":null,"owner":"joint","assetName":"UT ST Tran Auth 5%36 Excise Tax Due 06/15/36","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-04-16","notificationDate":"2025-04-16","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20030289-2","sourceId":null,"owner":"joint","assetName":"Wisconsin ST Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-04-16","notificationDate":"2025-04-16","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20029070",
@@ -569,7 +707,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-10",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029070.pdf",
    "filedAs": {
@@ -578,7 +716,30 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029070-1","sourceId":null,"owner":"joint","assetName":"Arizona Indl Dev Auth Rev BDS Lincoln 5.00% Due Nov 1, 2029","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-2","sourceId":null,"owner":"joint","assetName":"Colorado Health Fac 5% Hosp HLTH Due 08/01/49","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-3","sourceId":null,"owner":"joint","assetName":"Florida Dev Fin Corp Healthcare Facs Rev 4.00% Due Nov 15, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-4","sourceId":null,"owner":"joint","assetName":"Florida HSG Fin Corp Homeowner MTG Rev 2.15% Due Jul 1, 2029","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-5","sourceId":null,"owner":"joint","assetName":"Honolulu HI City & 4% Go Utx Due 10/01/32","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-6","sourceId":null,"owner":"joint","assetName":"Illinois ST Sales Tax Rev JR Oblig 4.00% Due Jun 15, 2030","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-7","sourceId":null,"owner":"joint","assetName":"Michigan ST HSG Dev Auth Single Family 1.25% Due Jun 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-8","sourceId":null,"owner":"joint","assetName":"New Jersey ST Transn TR FD Auth SYS BDS 5.00% Due Jun 15, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-9","sourceId":null,"owner":"joint","assetName":"New York New Y CI 2.6% Mult HSG Due 05/01/26","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-10","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00 % Due Nov 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-11","sourceId":null,"owner":"joint","assetName":"New York NY City Transitional Fin 5.00% Due Feb 1, 2032","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-12","sourceId":null,"owner":"joint","assetName":"Ohio ST Higher Ed Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-13","sourceId":null,"owner":"joint","assetName":"Oklahoma City Okla Go BDS Ser. 2023 4.00% Due Mar 1, 2035","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-14","sourceId":null,"owner":"joint","assetName":"Philadelphia PA SCH Dist Go BDS Ser. F 5.00% Due Sep 1, 2027","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-15","sourceId":null,"owner":"joint","assetName":"Sales Tax Securitization Corp 5.00% Due Jan 1, 2031","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-16","sourceId":null,"owner":"joint","assetName":"Seattle WA MN LT PW 0% PWR Util Due 05/01/45","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-17","sourceId":null,"owner":"joint","assetName":"Spring TX Isd 4% Go Utx Due 08/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-18","sourceId":null,"owner":"joint","assetName":"Tennessee HSG Dev Agy Residential Fin 2.80% Due Jan 1, 2026","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-19","sourceId":null,"owner":"joint","assetName":"Triborough Bridge & Tunl 4% SPL Tax Due 11/15/31","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-20","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5% TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-21","sourceId":null,"owner":"joint","assetName":"UT ST Tran Auth 5% Excise Tax Due 06/15/36","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029070-22","sourceId":null,"owner":"joint","assetName":"Wise CNTY VA Indl Dev Auth Solid Waste 3.80% Due Nov 1, 2040","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2025-03-19","notificationDate":"2025-03-19","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027999",
@@ -588,7 +749,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-26",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027999.pdf",
    "filedAs": {
@@ -597,7 +758,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027999-1","sourceId":null,"owner":"joint","assetName":"Ohio ST Higher Ed Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-03-12","notificationDate":"2025-03-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027807",
@@ -607,7 +770,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-25",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027807.pdf",
    "filedAs": {
@@ -616,7 +779,10 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027807-1","sourceId":null,"owner":"joint","assetName":"Austin Tex Indpt SCH Dist Unltd Tax Ref 5.00% Due Aug 1, 2028","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2025-02-12","notificationDate":"2025-02-12","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20027807-2","sourceId":null,"owner":"joint","assetName":"Ohio ST Higher Ed Go BDS Ser. 2025 A 5.00% Due May 1, 2036","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-02-12","notificationDate":"2025-02-12","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20026602",
@@ -626,7 +792,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-09",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026602.pdf",
    "filedAs": {
@@ -635,7 +801,9 @@
     "last": "DelBene",
     "stateDistrict": "WA01"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026602-1","sourceId":null,"owner":"joint","assetName":"TX Trans Commn TPK 5%42 TPK Tran Due 08/15/42","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2025-01-27","notificationDate":"2025-01-27","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

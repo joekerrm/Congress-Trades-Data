@@ -5,6 +5,7 @@ nothing new changes no files and makes no commit.
 """
 import json
 import os
+import re
 from pathlib import Path
 
 from . import config
@@ -12,6 +13,35 @@ from . import config
 
 def _filing_order(filing: dict):
     return filing["filingDate"], filing["id"]
+
+
+def _dump(payload: dict) -> str:
+    """Indented JSON, but one line per transaction: small files, readable diffs."""
+    blocks = {}
+    filings = []
+    for number, filing in enumerate(payload.get("filings", [])):
+        if filing["transactions"]:
+            marker = f"__transactions_{number}__"
+            rows = (json.dumps(t, ensure_ascii=False, separators=(",", ":"))
+                    for t in filing["transactions"])
+            blocks[marker] = "[\n" + ",\n".join(rows) + "\n]"
+            filing = {**filing, "transactions": marker}
+        filings.append(filing)
+    if blocks:
+        payload = {**payload, "filings": filings}
+    text = json.dumps(payload, ensure_ascii=False, indent=1)
+    parts = re.split(r'"(__transactions_\d+__)"', text)
+    return "".join(blocks.get(part, part) for part in parts) + "\n"
+
+
+def _latest_entry(filing: dict, member: dict) -> dict:
+    trades = filing["transactions"]
+    return {
+        **filing,
+        "transactionCount": None if trades is None else len(trades),
+        "transactions": trades and trades[: config.LATEST_TRANSACTIONS],
+        "member": member,
+    }
 
 
 class Store:
@@ -34,8 +64,7 @@ class Store:
         """Write via a temp file so an interrupted run can't leave half a file."""
         path.parent.mkdir(parents=True, exist_ok=True)
         temp = path.with_suffix(".tmp")
-        text = json.dumps(payload, ensure_ascii=False, indent=1) + "\n"
-        temp.write_text(text, encoding="utf-8", newline="\n")
+        temp.write_text(_dump(payload), encoding="utf-8", newline="\n")
         os.replace(temp, path)
 
     def is_processed(self, source: str, doc_id: str) -> bool:
@@ -60,6 +89,11 @@ class Store:
     def unmatched(self) -> list[tuple[Path, dict]]:
         return [(p, self._read(p)) for p in sorted(self.members_dir.glob("unmatched-*.json"))]
 
+    def member_records(self) -> list[dict]:
+        # Sort by name text: Path sorting ignores case on Windows but not on Linux.
+        paths = sorted(self.members_dir.glob("*.json"), key=lambda p: p.name)
+        return [self._read(p) for p in paths if p.name != "index.json"]
+
     def finish(self) -> None:
         """Rebuild latest.json and the member index, then save state last.
 
@@ -67,24 +101,21 @@ class Store:
         next run repeats it harmlessly.
         """
         index, everything = [], []
-        # Sort by name text: Path sorting ignores case on Windows but not on Linux.
-        for path in sorted(self.members_dir.glob("*.json"), key=lambda p: p.name):
-            if path.name == "index.json":
-                continue
-            record = self._read(path)
+        for record in self.member_records():
             member, filings = record["member"], record["filings"]
             index.append({
                 **member,
                 "filingCount": len(filings),
                 "latestFilingDate": filings[0]["filingDate"],
             })
-            everything += [{**filing, "member": member} for filing in filings]
-        everything.sort(key=_filing_order, reverse=True)
+            everything += [(filing, member) for filing in filings]
+        everything.sort(key=lambda pair: _filing_order(pair[0]), reverse=True)
+        latest = [_latest_entry(*pair) for pair in everything[: config.LATEST_LIMIT]]
         version = {"schemaVersion": config.SCHEMA_VERSION}
         self._write(self.members_dir / "index.json", {**version, "members": index})
         self._write(
             self.data_dir / "latest.json",
-            {**version, "filings": everything[: config.LATEST_LIMIT]},
+            {**version, "filings": latest},
         )
         self.state["processed"] = {
             source: dict(sorted(docs.items()))

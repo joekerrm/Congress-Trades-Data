@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-14",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029100.pdf",
    "filedAs": {
@@ -46,7 +46,10 @@
     "last": "Min",
     "stateDistrict": "CA47"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029100-1","sourceId":null,"owner":"self","assetName":"First Solar, Inc. - Common Stock","ticker":"FSLR","assetType":"ST","type":"sale","transactionDate":"2025-03-19","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":null,"location":null,"description":null,"comments":null},
+{"id":"house-20029100-2","sourceId":null,"owner":"self","assetName":"Zoom Technologies, Inc.","ticker":"ZOOM","assetType":"ST","type":"sale","transactionDate":"2025-03-19","notificationDate":"2025-03-31","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":null,"comments":null}
+]
   }
  ]
 }

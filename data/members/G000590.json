@@ -37,7 +37,7 @@
    "reportYear": 2025,
    "filingDate": "2025-07-16",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030579.pdf",
    "filedAs": {
@@ -46,7 +46,9 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030579-1","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-06-24","notificationDate":"2025-06-30","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":"US","description":"sale of ETF exchange traded fund","comments":null}
+]
   },
   {
    "id": "house-20030441",
@@ -56,7 +58,7 @@
    "reportYear": 2025,
    "filingDate": "2025-06-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030441.pdf",
    "filedAs": {
@@ -65,7 +67,9 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030441-1","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF, 100% Interest","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-05-28","notificationDate":"2025-06-02","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":"Clarksville, TN, US","description":"sale of ETF OUNZ","comments":null}
+]
   },
   {
    "id": "house-20030331",
@@ -75,7 +79,7 @@
    "reportYear": 2025,
    "filingDate": "2025-05-12",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030331.pdf",
    "filedAs": {
@@ -84,7 +88,9 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20030331-1","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-04-29","notificationDate":"2025-05-12","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":"US","description":"sale of OUNZ exchange traded fund","comments":null}
+]
   },
   {
    "id": "house-20029097",
@@ -94,7 +100,7 @@
    "reportYear": 2025,
    "filingDate": "2025-04-08",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029097.pdf",
    "filedAs": {
@@ -103,7 +109,9 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20029097-1","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"sale","transactionDate":"2025-04-01","notificationDate":"2025-04-07","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":"Clarksville, TN, US","description":"sold shares in OUNZ Van Eck gold trust ETF","comments":null}
+]
   },
   {
    "id": "house-20027900",
@@ -113,7 +121,7 @@
    "reportYear": 2025,
    "filingDate": "2025-03-05",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027900.pdf",
    "filedAs": {
@@ -122,7 +130,9 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027900-1","sourceId":null,"owner":"joint","assetName":"NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests","ticker":"NGL","assetType":"ST","type":"sale","transactionDate":"2025-02-28","notificationDate":"2025-03-05","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":null,"description":null,"comments":null}
+]
   },
   {
    "id": "house-20027845",
@@ -132,7 +142,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-28",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027845.pdf",
    "filedAs": {
@@ -141,7 +151,11 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20027845-1","sourceId":null,"owner":"joint","assetName":"NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests","ticker":"NGL","assetType":"ST","type":"sale","transactionDate":"2025-02-18","notificationDate":"2025-02-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":null,"description":null,"comments":null},
+{"id":"house-20027845-2","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-18","notificationDate":"2025-02-25","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Equitable Advisors Investment Account","location":"US","description":"OUNZ Van Eck Gold Trust ETF,","comments":null},
+{"id":"house-20027845-3","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-20","notificationDate":"2025-02-25","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Equitable Advisors Investment Account","location":"US","description":"OUNZ Van Eck Gold Trust ETF","comments":null}
+]
   },
   {
    "id": "house-20026701",
@@ -151,7 +165,7 @@
    "reportYear": 2025,
    "filingDate": "2025-02-06",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026701.pdf",
    "filedAs": {
@@ -160,7 +174,13 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026701-1","sourceId":null,"owner":"joint","assetName":"NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests","ticker":"NGL","assetType":"ST","type":"sale","transactionDate":"2025-01-28","notificationDate":"2025-02-03","amountMin":50001,"amountMax":100000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":null,"description":null,"comments":null},
+{"id":"house-20026701-2","sourceId":null,"owner":"joint","assetName":"NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests","ticker":"NGL","assetType":"ST","type":"sale","transactionDate":"2025-01-30","notificationDate":"2025-02-03","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":null,"description":null,"comments":null},
+{"id":"house-20026701-3","sourceId":null,"owner":"joint","assetName":"NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests","ticker":"NGL","assetType":"ST","type":"sale","transactionDate":"2025-02-03","notificationDate":"2025-02-06","amountMin":250001,"amountMax":500000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":null,"description":null,"comments":null},
+{"id":"house-20026701-4","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-01-30","notificationDate":"2025-02-06","amountMin":500001,"amountMax":1000000,"capitalGainsOver200":false,"status":"new","account":"Equitable Advisors Investment Account","location":"US","description":"Exchange traded ETF","comments":null},
+{"id":"house-20026701-5","sourceId":null,"owner":"joint","assetName":"OUNZ Van Eck Gold Trust ETF","ticker":null,"assetType":"OT","type":"purchase","transactionDate":"2025-02-03","notificationDate":"2025-02-06","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"Equitable Advisors Investment Account","location":"US","description":"Van Eck exchange traded fund gold trust","comments":null}
+]
   },
   {
    "id": "house-20026538",
@@ -170,7 +190,7 @@
    "reportYear": 2025,
    "filingDate": "2025-01-13",
    "format": "electronic",
-   "parseStatus": "pending",
+   "parseStatus": "parsed",
    "needsManualReview": false,
    "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026538.pdf",
    "filedAs": {
@@ -179,7 +199,9 @@
     "last": "Green",
     "stateDistrict": "TN07"
    },
-   "transactions": null
+   "transactions": [
+{"id":"house-20026538-1","sourceId":null,"owner":"joint","assetName":"NGL ENERGY PARTNERS LP Common Units representing Limited Partner Interests","ticker":"NGL","assetType":"ST","type":"sale","transactionDate":"2025-01-02","notificationDate":"2025-01-08","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"Equitable Advisors Investment Account","location":null,"description":null,"comments":null}
+]
   }
  ]
 }
