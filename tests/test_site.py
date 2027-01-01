@@ -2,6 +2,8 @@
 import json
 import re
 import struct
+import subprocess
+import sys
 
 from pipeline import config
 
@@ -24,3 +26,10 @@ def test_offline_list_covers_every_page():
     pages = {p.name for p in SITE.glob("*.html")}
     assert pages <= listed
     assert all('rel="manifest"' in (SITE / page).read_text("utf-8") for page in pages)
+
+
+def test_build_needs_only_the_standard_library():
+    # The deploy job installs no packages.
+    code = ("import sys, pipeline.build_site; "
+            "sys.exit(bool({'requests', 'pdfplumber', 'bs4'} & set(sys.modules)))")
+    assert subprocess.run([sys.executable, "-c", code], cwd=config.ROOT).returncode == 0

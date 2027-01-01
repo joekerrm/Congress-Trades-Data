@@ -3,7 +3,7 @@ from datetime import date
 
 import pytest
 
-from pipeline import wealth
+from pipeline import wealth, wealth_sync
 from pipeline.models import RawFiling
 from pipeline.sources import annual
 from pipeline.sources.common import ParseError
@@ -85,10 +85,10 @@ def test_sync_reads_each_report_once_and_retries_failed_downloads(tmp_path):
 
     everything = [filing("ok"), filing("down"), filing("paper", scanned=True, source="senate", year=2025),
                   filing("other", last="Stranger"), filing("old", year=2020), filing("ptr", kind="ptr")]
-    counts = wealth.sync(everything, Directory(), wealth.WealthStore(tmp_path), read)
+    counts = wealth_sync.sync(everything, Directory(), wealth.WealthStore(tmp_path), read)
     assert counts == {"annualReports": 2, "annualReportsUnread": 1}
     again = wealth.WealthStore(tmp_path)
     assert {r["id"]: r["year"] for r in again.reports.values()} == {"house-ok": 2024, "senate-paper": 2024}
     before = again.path.read_bytes()
-    wealth.sync(everything, Directory(), again, lambda filings: [(False, None)] * len(filings))
+    wealth_sync.sync(everything, Directory(), again, lambda filings: [(False, None)] * len(filings))
     assert asked == [["ok", "down"]] and again.path.read_bytes() == before

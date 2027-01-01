@@ -5,12 +5,13 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import committees, config, roster, sync, wealth
+from . import committees, config, roster, sync, wealth_sync
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
 from .sources import house, lda, senate
 from .store import Store
+from .wealth import WealthStore
 
 
 def main() -> None:
@@ -61,11 +62,11 @@ def main() -> None:
         session, config.LEGISLATOR_URLS, config.OVERRIDES_FILE, config.TIMEOUT_SECONDS
     )
     if args.wealth_only:
-        print(wealth.sync(filings, directory, wealth.WealthStore(args.data_dir)))
+        print(wealth_sync.sync(filings, directory, WealthStore(args.data_dir)))
         sys.exit(1 if failed else 0)
     counts = sync.apply(new, store, directory)
     counts |= extract_pending(store, args.retry_failed)
-    counts |= wealth.sync(filings, directory, wealth.WealthStore(args.data_dir))
+    counts |= wealth_sync.sync(filings, directory, WealthStore(args.data_dir))
     member_ids = store.refresh_profiles(directory)
     store.finish()
 
