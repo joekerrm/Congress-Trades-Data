@@ -1,0 +1,79 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000605",
+  "bioguideId": "R000605",
+  "name": "Mike Rounds",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "SD",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-d383b64d-7a33-4ac0-b049-8f04bdeeb6a0",
+   "source": "senate",
+   "docId": "d383b64d-7a33-4ac0-b049-8f04bdeeb6a0",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d383b64d-7a33-4ac0-b049-8f04bdeeb6a0/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "M. Michael",
+    "last": "Rounds",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-374c35de-6615-4f76-85b9-7f8922bdcc37",
+   "source": "senate",
+   "docId": "374c35de-6615-4f76-85b9-7f8922bdcc37",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/374c35de-6615-4f76-85b9-7f8922bdcc37/",
+   "title": "Periodic Transaction Report for 05/06/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "M. Michael",
+    "last": "Rounds",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-374c35de-6615-4f76-85b9-7f8922bdcc37-1","sourceId":null,"owner":"joint","assetName":"Aeronics, Inc.","ticker":null,"assetType":"Non-Public Stock","type":"sale","transactionDate":"2025-10-10","notificationDate":null,"amountMin":1000001,"amountMax":5000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Aeronics, Inc. (Austin, TX); Description: Equipment Manufacturing","comments":"Publicly disclosed when information became available."}
+]
+  },
+  {
+   "id": "senate-11af92d3-b8b3-41c5-913b-1c04f6df8b17",
+   "source": "senate",
+   "docId": "11af92d3-b8b3-41c5-913b-1c04f6df8b17",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/11af92d3-b8b3-41c5-913b-1c04f6df8b17/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "M. Michael",
+    "last": "Rounds",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

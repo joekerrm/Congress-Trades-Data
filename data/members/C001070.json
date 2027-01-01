@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001070",
+  "bioguideId": "C001070",
+  "name": "Robert P. Casey, Jr.",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "PA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4c89792d-dc4e-42ab-a0f6-76c7ed748815",
+   "source": "senate",
+   "docId": "4c89792d-dc4e-42ab-a0f6-76c7ed748815",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-04-30",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4c89792d-dc4e-42ab-a0f6-76c7ed748815/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Robert P",
+    "last": "Casey, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001095",
+  "bioguideId": "C001095",
+  "name": "Tom Cotton",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "AR",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4223f1f4-aeca-4d86-b7ef-47588e0e4575",
+   "source": "senate",
+   "docId": "4223f1f4-aeca-4d86-b7ef-47588e0e4575",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4223f1f4-aeca-4d86-b7ef-47588e0e4575/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tom",
+    "last": "Cotton",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-368f4a5e-f826-4f3e-9346-1e128c4aa6f5",
+   "source": "senate",
+   "docId": "368f4a5e-f826-4f3e-9346-1e128c4aa6f5",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/368f4a5e-f826-4f3e-9346-1e128c4aa6f5/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tom",
+    "last": "Cotton",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

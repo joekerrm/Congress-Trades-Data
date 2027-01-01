@@ -1,0 +1,121 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001104",
+  "bioguideId": "H001104",
+  "name": "Jon Husted",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "OH",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-721a92db-0721-4cf3-960f-428d79da26ba",
+   "source": "senate",
+   "docId": "721a92db-0721-4cf3-960f-428d79da26ba",
+   "filingType": "termination",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/721a92db-0721-4cf3-960f-428d79da26ba/",
+   "title": "Termination Report for 12/15/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jon A",
+    "last": "Husted",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-896279f7-327a-46ec-a296-80c2a95114b3",
+   "source": "senate",
+   "docId": "896279f7-327a-46ec-a296-80c2a95114b3",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/896279f7-327a-46ec-a296-80c2a95114b3/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "JON A",
+    "last": "HUSTED",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-547bd212-0d13-4546-af17-669518b8a361",
+   "source": "senate",
+   "docId": "547bd212-0d13-4546-af17-669518b8a361",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/547bd212-0d13-4546-af17-669518b8a361/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jon A",
+    "last": "Husted",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b2cccee8-9ee6-4059-913b-ad68b28b6afb",
+   "source": "senate",
+   "docId": "b2cccee8-9ee6-4059-913b-ad68b28b6afb",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b2cccee8-9ee6-4059-913b-ad68b28b6afb/",
+   "title": "Periodic Transaction Report for 06/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jon A",
+    "last": "Husted",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-b2cccee8-9ee6-4059-913b-ad68b28b6afb-1","sourceId":null,"owner":"spouse","assetName":"Series A-3 preferred stock","ticker":null,"assetType":"Non-Public Stock","type":"purchase","transactionDate":"2025-05-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Boxabl (Las Vegas, Nevada); Description: Home construction","comments":null}
+]
+  },
+  {
+   "id": "senate-6d2fcd4a-e7cd-49c4-a440-8a7de7b23de4",
+   "source": "senate",
+   "docId": "6d2fcd4a-e7cd-49c4-a440-8a7de7b23de4",
+   "filingType": "new_filer",
+   "reportYear": 2025,
+   "filingDate": "2025-05-21",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/6d2fcd4a-e7cd-49c4-a440-8a7de7b23de4/",
+   "title": "New Filer Report for 01/21/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jon A",
+    "last": "Husted",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

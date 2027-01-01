@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000463",
+  "bioguideId": "F000463",
+  "name": "Deb Fischer",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "NE",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-e94662dc-6bb3-4f4b-ae14-a019f41ed612",
+   "source": "senate",
+   "docId": "e94662dc-6bb3-4f4b-ae14-a019f41ed612",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e94662dc-6bb3-4f4b-ae14-a019f41ed612/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Debra S",
+    "last": "Fischer",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-d141d368-0226-4e4a-b7d4-26327b7105b4",
+   "source": "senate",
+   "docId": "d141d368-0226-4e4a-b7d4-26327b7105b4",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d141d368-0226-4e4a-b7d4-26327b7105b4/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Debra S",
+    "last": "Fischer",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

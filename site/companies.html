@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com">
+  <title>Companies | KnowInfluence</title>
+  <meta name="description" content="Public records on money and Congress: stock trades and financial disclosures reported by members of Congress, linked to the official filings.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="companies">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="index.html"><span>Know</span><span>Influence</span></a>
+    <nav aria-label="Site">
+      <a href="index.html">Recent</a>
+      <a href="members.html">Members</a>
+      <a href="companies.html">Companies</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Companies</h1>
+    <p class="intro">See which members of Congress reported trading a stock, bond or fund.</p>
+    <noscript><p class="notice">This page needs JavaScript to load the filings.</p></noscript>
+    <form class="filters" id="filters">
+      <label>Company or ticker <input type="search" name="q" autocomplete="off"></label>
+    </form>
+    <p class="muted" id="count" aria-live="polite"></p>
+    <div id="app"><p class="muted">Loading…</p></div>
+  </main>
+  <footer class="colophon">
+    <p>Independent and non-commercial. Not affiliated with Congress or any government body. Extracted automatically and may contain errors, so check the official filing. Not investment advice. <a href="about.html#limits">Legal limits on using this data</a></p>
+  </footer>
+</body>
+</html>

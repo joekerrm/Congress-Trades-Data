@@ -1,0 +1,527 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000479",
+  "bioguideId": "F000479",
+  "name": "John Fetterman",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "PA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-0541be4f-4f96-4d84-8d6f-d349f218bb2a",
+   "source": "senate",
+   "docId": "0541be4f-4f96-4d84-8d6f-d349f218bb2a",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0541be4f-4f96-4d84-8d6f-d349f218bb2a/",
+   "title": "Periodic Transaction Report for 10/07/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-0541be4f-4f96-4d84-8d6f-d349f218bb2a-2","sourceId":null,"owner":"dependent_child","assetName":"DELL INTL LLC/EMC CORP","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-09-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.6% Matures: 2033-09-15","comments":null},
+{"id":"senate-0541be4f-4f96-4d84-8d6f-d349f218bb2a-1","sourceId":null,"owner":"dependent_child","assetName":"DELL INTL LLC/EMC CORP","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-09-15","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.6% Matures: 2033-09-15","comments":null}
+]
+  },
+  {
+   "id": "senate-a0431e36-2161-4e97-b99a-74a966d7193a",
+   "source": "senate",
+   "docId": "a0431e36-2161-4e97-b99a-74a966d7193a",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-09",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/a0431e36-2161-4e97-b99a-74a966d7193a/",
+   "title": "Periodic Transaction Report for 09/10/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-a0431e36-2161-4e97-b99a-74a966d7193a-1","sourceId":null,"owner":"dependent_child","assetName":"TRANSCANADA PIPELINES LTD SER 2026-A","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-08-18","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.125% Matures: 2056-10-17","comments":null}
+]
+  },
+  {
+   "id": "senate-c993b04b-6773-47e2-9b61-ab5dfe9e68b1",
+   "source": "senate",
+   "docId": "c993b04b-6773-47e2-9b61-ab5dfe9e68b1",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c993b04b-6773-47e2-9b61-ab5dfe9e68b1/",
+   "title": "Periodic Transaction Report for 08/10/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-c993b04b-6773-47e2-9b61-ab5dfe9e68b1-3","sourceId":null,"owner":"dependent_child","assetName":"Freeport McMoran","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-07-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 9.5% Matures: 2031-06-01","comments":null},
+{"id":"senate-c993b04b-6773-47e2-9b61-ab5dfe9e68b1-2","sourceId":null,"owner":"dependent_child","assetName":"Hasbro Inc Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-07-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.55% Matures: 2026-11-19","comments":null},
+{"id":"senate-c993b04b-6773-47e2-9b61-ab5dfe9e68b1-1","sourceId":null,"owner":"dependent_child","assetName":"Venus Tex Independent Sch Dist","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-07-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2055-08-15","comments":null}
+]
+  },
+  {
+   "id": "senate-a5fdbba4-9c67-4002-b931-1cd910ce590d",
+   "source": "senate",
+   "docId": "a5fdbba4-9c67-4002-b931-1cd910ce590d",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-09",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/a5fdbba4-9c67-4002-b931-1cd910ce590d/",
+   "title": "Periodic Transaction Report for 07/09/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-a5fdbba4-9c67-4002-b931-1cd910ce590d-3","sourceId":null,"owner":"dependent_child","assetName":"Cheniere Energy Partners L P Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.5% Matures: 2029-10-01","comments":null},
+{"id":"senate-a5fdbba4-9c67-4002-b931-1cd910ce590d-2","sourceId":null,"owner":"dependent_child","assetName":"NISOURCE INC NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-06-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.95% Matures: 2054-11-30","comments":null},
+{"id":"senate-a5fdbba4-9c67-4002-b931-1cd910ce590d-1","sourceId":null,"owner":"dependent_child","assetName":"EVERSOURCE ENERGY SER A NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-06-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.1% Matures: 2056-08-15","comments":null}
+]
+  },
+  {
+   "id": "senate-4b69867f-0376-4526-93f2-cd556b1155c9",
+   "source": "senate",
+   "docId": "4b69867f-0376-4526-93f2-cd556b1155c9",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-12",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/4b69867f-0376-4526-93f2-cd556b1155c9/",
+   "title": "Periodic Transaction Report for 06/12/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-4b69867f-0376-4526-93f2-cd556b1155c9-1","sourceId":null,"owner":"dependent_child","assetName":"EXPEDIA GROUP INC NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-05-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.5% Matures: 2036-04-15","comments":null}
+]
+  },
+  {
+   "id": "senate-98b63289-518f-44d6-b51c-4efc59acde85",
+   "source": "senate",
+   "docId": "98b63289-518f-44d6-b51c-4efc59acde85",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/98b63289-518f-44d6-b51c-4efc59acde85/",
+   "title": "Periodic Transaction Report for 05/15/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-98b63289-518f-44d6-b51c-4efc59acde85-1","sourceId":null,"owner":"dependent_child","assetName":"FIRST CTZNS BANCSHARES INC N C","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-04-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.76428% Matures: 2030-03-15","comments":"Full call on 6/15/2025; Transaction inadvertently omitted from 5/15/2025 PTR due to an administrative error. Transactions in this account are not directed or requested by the filer, filer's spouse, or filer's dependent child."}
+]
+  },
+  {
+   "id": "senate-8eed05ea-ec2d-4ef5-b458-d410fd76b40e",
+   "source": "senate",
+   "docId": "8eed05ea-ec2d-4ef5-b458-d410fd76b40e",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8eed05ea-ec2d-4ef5-b458-d410fd76b40e/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-50e54b67-b398-470e-8baf-e09e3be81d86",
+   "source": "senate",
+   "docId": "50e54b67-b398-470e-8baf-e09e3be81d86",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/50e54b67-b398-470e-8baf-e09e3be81d86/",
+   "title": "Periodic Transaction Report for 07/15/2025 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-50e54b67-b398-470e-8baf-e09e3be81d86-2","sourceId":null,"owner":"dependent_child","assetName":"BAKER HUGHES HLDGS LLC","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-04-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.486% Matures: 2030-05-01","comments":null},
+{"id":"senate-50e54b67-b398-470e-8baf-e09e3be81d86-1","sourceId":null,"owner":"dependent_child","assetName":"JPMORGAN CHASE & CO","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-06-17","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Preferred Stock: 3.65%"}
+]
+  },
+  {
+   "id": "senate-f34c4d7a-29ba-48fb-beea-d94c1368cc99",
+   "source": "senate",
+   "docId": "f34c4d7a-29ba-48fb-beea-d94c1368cc99",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f34c4d7a-29ba-48fb-beea-d94c1368cc99/",
+   "title": "Periodic Transaction Report for 05/06/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f34c4d7a-29ba-48fb-beea-d94c1368cc99-3","sourceId":null,"owner":"dependent_child","assetName":"BLACKSTONE SECD LENDING FD NOTE","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-04-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.35% Matures: 2038-04-13","comments":null},
+{"id":"senate-f34c4d7a-29ba-48fb-beea-d94c1368cc99-2","sourceId":null,"owner":"dependent_child","assetName":"Nationwide Finl Svcs Inc Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-04-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.75% Matures: 2087-05-15","comments":null},
+{"id":"senate-f34c4d7a-29ba-48fb-beea-d94c1368cc99-1","sourceId":null,"owner":"dependent_child","assetName":"ATHENE HOLDING LTD BOND","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-04-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.875% Matures: 2055-06-28","comments":null}
+]
+  },
+  {
+   "id": "senate-8d93e30a-19a8-43a9-93d8-e95d629b1039",
+   "source": "senate",
+   "docId": "8d93e30a-19a8-43a9-93d8-e95d629b1039",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8d93e30a-19a8-43a9-93d8-e95d629b1039/",
+   "title": "Periodic Transaction Report for 04/03/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-9","sourceId":null,"owner":"dependent_child","assetName":"AT&T Inc.","ticker":"T","assetType":"Stock","type":"sale","transactionDate":"2026-03-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-8","sourceId":null,"owner":"dependent_child","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"Stock","type":"purchase","transactionDate":"2026-03-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-7","sourceId":null,"owner":"dependent_child","assetName":"Erie Indemnity Company - Class A Common Stock","ticker":"ERIE","assetType":"Stock","type":"purchase","transactionDate":"2026-03-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-6","sourceId":null,"owner":"dependent_child","assetName":"Concentrix Corp Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-03-11","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.85% Matures: 2033-08-02","comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-5","sourceId":null,"owner":"dependent_child","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"Stock","type":"purchase","transactionDate":"2026-03-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-4","sourceId":null,"owner":"dependent_child","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"Stock","type":"purchase","transactionDate":"2026-03-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-3","sourceId":null,"owner":"dependent_child","assetName":"Erie Indemnity Company - Class A Common Stock","ticker":"ERIE","assetType":"Stock","type":"purchase","transactionDate":"2026-03-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-2","sourceId":null,"owner":"dependent_child","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2026-03-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8d93e30a-19a8-43a9-93d8-e95d629b1039-1","sourceId":null,"owner":"dependent_child","assetName":"Amazon.com, Inc. - Common Stock","ticker":"AMZN","assetType":"Stock","type":"purchase","transactionDate":"2026-03-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-f7a22ac4-87ea-46e3-9303-c84d8b1ed6e0",
+   "source": "senate",
+   "docId": "f7a22ac4-87ea-46e3-9303-c84d8b1ed6e0",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-05",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f7a22ac4-87ea-46e3-9303-c84d8b1ed6e0/",
+   "title": "Periodic Transaction Report for 03/05/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f7a22ac4-87ea-46e3-9303-c84d8b1ed6e0-3","sourceId":null,"owner":"dependent_child","assetName":"PARAMOUNT GLOBAL BOND","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-02-18","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.875% Matures: 04/30/2036","comments":null},
+{"id":"senate-f7a22ac4-87ea-46e3-9303-c84d8b1ed6e0-2","sourceId":null,"owner":"dependent_child","assetName":"Celanese US Hldgs LLC Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-02-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 7.33% Matures: 07/15/2029","comments":"Original variable interest rate 6.33%"},
+{"id":"senate-f7a22ac4-87ea-46e3-9303-c84d8b1ed6e0-1","sourceId":null,"owner":"dependent_child","assetName":"V F CORP NOTE CALL MAKE WHOLE","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-02-03","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 2.95% Matures: 04/23/2030","comments":null}
+]
+  },
+  {
+   "id": "senate-3e408f48-f710-420d-ba46-d2269c689a8a",
+   "source": "senate",
+   "docId": "3e408f48-f710-420d-ba46-d2269c689a8a",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3e408f48-f710-420d-ba46-d2269c689a8a/",
+   "title": "Periodic Transaction Report for 01/06/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-3e408f48-f710-420d-ba46-d2269c689a8a-1","sourceId":null,"owner":"dependent_child","assetName":"Steel Dynamics Inc Ser B Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-12-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/15/2026","comments":null}
+]
+  },
+  {
+   "id": "senate-f18410ed-0a48-4ed1-ace6-a8b90cf88b7f",
+   "source": "senate",
+   "docId": "f18410ed-0a48-4ed1-ace6-a8b90cf88b7f",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-12",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f18410ed-0a48-4ed1-ace6-a8b90cf88b7f/",
+   "title": "Periodic Transaction Report for 12/12/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f18410ed-0a48-4ed1-ace6-a8b90cf88b7f-1","sourceId":null,"owner":"dependent_child","assetName":"GXO LOGISTICS INCORPORATED","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-11-18","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.25% Matures: 05/06/2029","comments":null}
+]
+  },
+  {
+   "id": "senate-638bfeba-3c29-426a-94f5-a962bf58ee8a",
+   "source": "senate",
+   "docId": "638bfeba-3c29-426a-94f5-a962bf58ee8a",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/638bfeba-3c29-426a-94f5-a962bf58ee8a/",
+   "title": "Periodic Transaction Report for 10/07/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-638bfeba-3c29-426a-94f5-a962bf58ee8a-3","sourceId":null,"owner":"dependent_child","assetName":"ELEVANCE HEALTH INC NOTE","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-09-19","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.9% Matures: 02/08/2026","comments":null},
+{"id":"senate-638bfeba-3c29-426a-94f5-a962bf58ee8a-2","sourceId":null,"owner":"dependent_child","assetName":"ARES CAPITAL CORP NOTE","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 2.15% Matures: 07/15/2026","comments":null},
+{"id":"senate-638bfeba-3c29-426a-94f5-a962bf58ee8a-1","sourceId":null,"owner":"dependent_child","assetName":"ARES CAPITAL CORP NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-09-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.8% Matures: 03/08/2032","comments":null}
+]
+  },
+  {
+   "id": "senate-d55832ea-b5e3-4e39-8587-5005dc48f3d6",
+   "source": "senate",
+   "docId": "d55832ea-b5e3-4e39-8587-5005dc48f3d6",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d55832ea-b5e3-4e39-8587-5005dc48f3d6/",
+   "title": "Periodic Transaction Report for 09/04/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d55832ea-b5e3-4e39-8587-5005dc48f3d6-3","sourceId":null,"owner":"dependent_child","assetName":"Leidos Inc Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-08-26","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.75% Matures: 03/15/2033","comments":null},
+{"id":"senate-d55832ea-b5e3-4e39-8587-5005dc48f3d6-2","sourceId":null,"owner":"dependent_child","assetName":"Dell Inc Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-08-26","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.5% Matures: 04/15/2038","comments":null},
+{"id":"senate-d55832ea-b5e3-4e39-8587-5005dc48f3d6-1","sourceId":null,"owner":"dependent_child","assetName":"VENUS TEX INDPT SCH DIST","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-08-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 08/15/2055","comments":null}
+]
+  },
+  {
+   "id": "senate-d899796b-3221-4c1c-a28a-265fe99303c3",
+   "source": "senate",
+   "docId": "d899796b-3221-4c1c-a28a-265fe99303c3",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d899796b-3221-4c1c-a28a-265fe99303c3/",
+   "title": "Periodic Transaction Report for 07/15/2025",
+   "supersededBy": "senate-50e54b67-b398-470e-8baf-e09e3be81d86",
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d899796b-3221-4c1c-a28a-265fe99303c3-2","sourceId":null,"owner":"dependent_child","assetName":"BAKER HUGHES HLDGS LLC","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-06-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.486% Matures: 05/01/2030","comments":null},
+{"id":"senate-d899796b-3221-4c1c-a28a-265fe99303c3-1","sourceId":null,"owner":"dependent_child","assetName":"JPMORGAN CHASE & CO","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-06-17","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Preferred Stock: 3.65%"}
+]
+  },
+  {
+   "id": "senate-bb28c116-64b8-4088-a93d-8ba9965930ae",
+   "source": "senate",
+   "docId": "bb28c116-64b8-4088-a93d-8ba9965930ae",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-09",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/bb28c116-64b8-4088-a93d-8ba9965930ae/",
+   "title": "Periodic Transaction Report for 06/09/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-bb28c116-64b8-4088-a93d-8ba9965930ae-2","sourceId":null,"owner":"dependent_child","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2025-05-15","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-bb28c116-64b8-4088-a93d-8ba9965930ae-1","sourceId":null,"owner":"dependent_child","assetName":"HASBRO INC NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-05-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.55% Matures: 11/19/2026","comments":null}
+]
+  },
+  {
+   "id": "senate-9ef89267-7a26-4195-8e77-fece18ed09a7",
+   "source": "senate",
+   "docId": "9ef89267-7a26-4195-8e77-fece18ed09a7",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/9ef89267-7a26-4195-8e77-fece18ed09a7/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-92a96483-fc17-4654-93e4-19bc866a9218",
+   "source": "senate",
+   "docId": "92a96483-fc17-4654-93e4-19bc866a9218",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/92a96483-fc17-4654-93e4-19bc866a9218/",
+   "title": "Periodic Transaction Report for 05/15/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-92a96483-fc17-4654-93e4-19bc866a9218-4","sourceId":null,"owner":"dependent_child","assetName":"Nokia Corp Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-04-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.625% Matures: 05/15/2039","comments":null},
+{"id":"senate-92a96483-fc17-4654-93e4-19bc866a9218-3","sourceId":null,"owner":"dependent_child","assetName":"Viatris Inc Ser B Note","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-04-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.85% Matures: 06/22/2040","comments":null},
+{"id":"senate-92a96483-fc17-4654-93e4-19bc866a9218-2","sourceId":null,"owner":"dependent_child","assetName":"Kinder Morgan Inc","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-04-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.55% Matures: 06/01/2045","comments":null},
+{"id":"senate-92a96483-fc17-4654-93e4-19bc866a9218-1","sourceId":null,"owner":"dependent_child","assetName":"Florida Pwr & Lt Co Bond","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-04-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.8% Matures: 12/15/2042","comments":null}
+]
+  },
+  {
+   "id": "senate-d445c200-69d3-4a59-a5a8-4252ef807649",
+   "source": "senate",
+   "docId": "d445c200-69d3-4a59-a5a8-4252ef807649",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-12",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d445c200-69d3-4a59-a5a8-4252ef807649/",
+   "title": "Periodic Transaction Report for 03/12/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d445c200-69d3-4a59-a5a8-4252ef807649-3","sourceId":null,"owner":"dependent_child","assetName":"National Fin Auth N H Fed Lease","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-02-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.25% Matures: 04/01/2028","comments":null},
+{"id":"senate-d445c200-69d3-4a59-a5a8-4252ef807649-2","sourceId":null,"owner":"dependent_child","assetName":"TRANSCANADA TRUST SER 2016-A","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-02-18","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.875% Matures: 08/15/2076","comments":null},
+{"id":"senate-d445c200-69d3-4a59-a5a8-4252ef807649-1","sourceId":null,"owner":"dependent_child","assetName":"ARES CAPITAL CORP NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-02-18","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 2.15% Matures: 07/15/2026","comments":null}
+]
+  },
+  {
+   "id": "senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a",
+   "source": "senate",
+   "docId": "5600cc30-f2c9-4d6b-b681-baae1c70a40a",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5600cc30-f2c9-4d6b-b681-baae1c70a40a/",
+   "title": "Periodic Transaction Report for 02/07/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Fetterman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a-6","sourceId":null,"owner":"dependent_child","assetName":"ENSTAR FINANCE LLC NOTE","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2025-01-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.5% Matures: 01/15/2042","comments":null},
+{"id":"senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a-5","sourceId":null,"owner":"dependent_child","assetName":"PARAMOUNT GLOBAL BOND","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-01-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.875% Matures: 04/30/2036","comments":null},
+{"id":"senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a-4","sourceId":null,"owner":"dependent_child","assetName":"SEMPRA NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-01-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.125% Matures: 04/01/2052","comments":null},
+{"id":"senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a-3","sourceId":null,"owner":"dependent_child","assetName":"ELEVANCE HEALTH INC NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-01-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.9% Matures: 02/08/2026","comments":null},
+{"id":"senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a-2","sourceId":null,"owner":"dependent_child","assetName":"CELANESE US HLDGS LLC NOTE","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-01-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 6.33% Matures: 07/15/2029","comments":null},
+{"id":"senate-5600cc30-f2c9-4d6b-b681-baae1c70a40a-1","sourceId":null,"owner":"dependent_child","assetName":"BANK NEW YORK MELLON CORP BOND","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2025-01-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.75% Matures: 12/20/2026","comments":null}
+]
+  }
+ ]
+}

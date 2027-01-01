@@ -1,0 +1,148 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H000601",
+  "bioguideId": "H000601",
+  "name": "Bill Hagerty",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "TN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4563d3b7-75ca-437a-addc-9b057a83129e",
+   "source": "senate",
+   "docId": "4563d3b7-75ca-437a-addc-9b057a83129e",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4563d3b7-75ca-437a-addc-9b057a83129e/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William F",
+    "last": "Hagerty, IV",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-12848a78-c94a-4813-9051-5b3063c718a9",
+   "source": "senate",
+   "docId": "12848a78-c94a-4813-9051-5b3063c718a9",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/12848a78-c94a-4813-9051-5b3063c718a9/",
+   "title": "Periodic Transaction Report for 03/02/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William F",
+    "last": "Hagerty, IV",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-12848a78-c94a-4813-9051-5b3063c718a9-1","sourceId":null,"owner":"self","assetName":"Hall Ward Energy Fund II, LP","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-01-29","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Hall Ward Energy Fund II, LP (Oklahoma City, OK); Description: Limited Partnership with the purpose of investing in non-operating working interests in oil and gas wells.","comments":null}
+]
+  },
+  {
+   "id": "senate-f3dc67af-1a91-4d58-a98f-f5adec91ecd7",
+   "source": "senate",
+   "docId": "f3dc67af-1a91-4d58-a98f-f5adec91ecd7",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-23",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f3dc67af-1a91-4d58-a98f-f5adec91ecd7/",
+   "title": "Periodic Transaction Report for 02/23/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William F",
+    "last": "Hagerty, IV",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f3dc67af-1a91-4d58-a98f-f5adec91ecd7-1","sourceId":null,"owner":"self","assetName":"Contour Venture Partners V, LP","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-01-23","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Contour Venture Partners V, LP (Princeton, NJ); Description: Limited partnership for the purpose of making early stage equity investments.","comments":null}
+]
+  },
+  {
+   "id": "senate-f60cfac8-0389-4a5e-8619-095312492adc",
+   "source": "senate",
+   "docId": "f60cfac8-0389-4a5e-8619-095312492adc",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f60cfac8-0389-4a5e-8619-095312492adc/",
+   "title": "Periodic Transaction Report for 08/11/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William F",
+    "last": "Hagerty, IV",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f60cfac8-0389-4a5e-8619-095312492adc-1","sourceId":null,"owner":"self","assetName":"Equitrans Midstream Corp (Exchanged) Eqt Corp (Received)","ticker":null,"assetType":"Stock","type":"exchange","transactionDate":"2024-07-22","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"While no immediate PTR required, provided to clearly denote basis for the renamed asset on the 2024 annual report that was previously named ETRN."}
+]
+  },
+  {
+   "id": "senate-36009def-6b4a-4333-a164-75c3b2302752",
+   "source": "senate",
+   "docId": "36009def-6b4a-4333-a164-75c3b2302752",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/36009def-6b4a-4333-a164-75c3b2302752/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William F",
+    "last": "Hagerty, IV",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-f09fb0fe-7f70-434e-88c7-a43e96ee08a7",
+   "source": "senate",
+   "docId": "f09fb0fe-7f70-434e-88c7-a43e96ee08a7",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-22",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f09fb0fe-7f70-434e-88c7-a43e96ee08a7/",
+   "title": "Periodic Transaction Report for 01/22/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William F",
+    "last": "Hagerty, IV",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f09fb0fe-7f70-434e-88c7-a43e96ee08a7-1","sourceId":null,"owner":"self","assetName":"Aspen Insurance Holdings Ltd [Ahl/Pc]","ticker":"AHL-C","assetType":"Stock","type":"sale","transactionDate":"2025-01-02","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Asset sold by Roundstone Ventures LLC"}
+]
+  }
+ ]
+}

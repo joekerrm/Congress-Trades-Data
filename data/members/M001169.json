@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001169",
+  "bioguideId": "M001169",
+  "name": "Christopher Murphy",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "CT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-949767a9-31e4-4409-af97-1ca77758b958",
+   "source": "senate",
+   "docId": "949767a9-31e4-4409-af97-1ca77758b958",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/949767a9-31e4-4409-af97-1ca77758b958/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Christopher",
+    "last": "Murphy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-bd72c4bb-3ebc-41c1-9d03-7fc2818f4342",
+   "source": "senate",
+   "docId": "bd72c4bb-3ebc-41c1-9d03-7fc2818f4342",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/bd72c4bb-3ebc-41c1-9d03-7fc2818f4342/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Christopher",
+    "last": "Murphy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001203",
+  "bioguideId": "S001203",
+  "name": "Tina Smith",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-3f315067-5f69-42b3-b32d-063ce735957b",
+   "source": "senate",
+   "docId": "3f315067-5f69-42b3-b32d-063ce735957b",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-10",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3f315067-5f69-42b3-b32d-063ce735957b/",
+   "title": "Periodic Transaction Report for 05/10/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-3f315067-5f69-42b3-b32d-063ce735957b-4","sourceId":null,"owner":"spouse","assetName":"Insulet Corporation - Common Stock","ticker":"PODD","assetType":"Stock","type":"sale","transactionDate":"2026-05-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3f315067-5f69-42b3-b32d-063ce735957b-3","sourceId":null,"owner":"spouse","assetName":"DexCom, Inc. - Common Stock","ticker":"DXCM","assetType":"Stock","type":"sale","transactionDate":"2026-05-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3f315067-5f69-42b3-b32d-063ce735957b-2","sourceId":null,"owner":"spouse","assetName":"Insulet Corporation - Common Stock","ticker":"PODD","assetType":"Stock","type":"partial_sale","transactionDate":"2026-04-29","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3f315067-5f69-42b3-b32d-063ce735957b-1","sourceId":null,"owner":"spouse","assetName":"DexCom, Inc. - Common Stock","ticker":"DXCM","assetType":"Stock","type":"partial_sale","transactionDate":"2026-04-29","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-04fa0049-312f-4789-bdd1-1c8fa59a599f",
+   "source": "senate",
+   "docId": "04fa0049-312f-4789-bdd1-1c8fa59a599f",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/04fa0049-312f-4789-bdd1-1c8fa59a599f/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-5a00d807-84f1-409b-9cb0-566e59553e38",
+   "source": "senate",
+   "docId": "5a00d807-84f1-409b-9cb0-566e59553e38",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5a00d807-84f1-409b-9cb0-566e59553e38/",
+   "title": "Periodic Transaction Report for 04/02/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5a00d807-84f1-409b-9cb0-566e59553e38-2","sourceId":null,"owner":"spouse","assetName":"3M Company Common Stock","ticker":"MMM","assetType":"Stock","type":"sale","transactionDate":"2026-03-31","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5a00d807-84f1-409b-9cb0-566e59553e38-1","sourceId":null,"owner":"spouse","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"Stock","type":"sale","transactionDate":"2026-03-31","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-a8f2bab8-0feb-49cf-b80f-9826cb4a7a4c",
+   "source": "senate",
+   "docId": "a8f2bab8-0feb-49cf-b80f-9826cb4a7a4c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/a8f2bab8-0feb-49cf-b80f-9826cb4a7a4c/",
+   "title": "Periodic Transaction Report for 01/30/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-a8f2bab8-0feb-49cf-b80f-9826cb4a7a4c-2","sourceId":null,"owner":"spouse","assetName":"Berkshire Hathaway Cl B","ticker":"BRK.B","assetType":"Stock","type":"partial_sale","transactionDate":"2026-01-27","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-a8f2bab8-0feb-49cf-b80f-9826cb4a7a4c-1","sourceId":null,"owner":"spouse","assetName":"MRSH - Marsh & McLennan Companies, Inc. Common Stock","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2026-01-27","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Ticker symbol change on 1/14/26; previously reported as MMC"}
+]
+  },
+  {
+   "id": "senate-82093483-e915-4a5d-bb4b-e40431d79f99",
+   "source": "senate",
+   "docId": "82093483-e915-4a5d-bb4b-e40431d79f99",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-26",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/82093483-e915-4a5d-bb4b-e40431d79f99/",
+   "title": "Periodic Transaction Report for 11/26/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-82093483-e915-4a5d-bb4b-e40431d79f99-1","sourceId":null,"owner":"spouse","assetName":"Huntington Bancshares Incorporated - Common Stock","ticker":"HBAN","assetType":"Stock","type":"sale","transactionDate":"2025-11-21","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-2ebdc6b4-99ab-4386-a182-854495c34248",
+   "source": "senate",
+   "docId": "2ebdc6b4-99ab-4386-a182-854495c34248",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-09",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2ebdc6b4-99ab-4386-a182-854495c34248/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-ec33423d-b244-4bc3-a96f-da77436cda11",
+   "source": "senate",
+   "docId": "ec33423d-b244-4bc3-a96f-da77436cda11",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-19",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/ec33423d-b244-4bc3-a96f-da77436cda11/",
+   "title": "Periodic Transaction Report for 03/19/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tina",
+    "last": "Smith",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-ec33423d-b244-4bc3-a96f-da77436cda11-2","sourceId":null,"owner":"spouse","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"Stock","type":"sale","transactionDate":"2025-02-11","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-ec33423d-b244-4bc3-a96f-da77436cda11-1","sourceId":null,"owner":"spouse","assetName":"General Mills, Inc. Common Stock","ticker":"GIS","assetType":"Stock","type":"sale","transactionDate":"2025-02-11","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  }
+ ]
+}

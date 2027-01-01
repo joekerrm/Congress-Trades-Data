@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000584",
+  "bioguideId": "R000584",
+  "name": "James E. Risch",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "ID",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-8f5e80ee-e796-4a25-9bf4-b6ed4917c220",
+   "source": "senate",
+   "docId": "8f5e80ee-e796-4a25-9bf4-b6ed4917c220",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8f5e80ee-e796-4a25-9bf4-b6ed4917c220/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James E",
+    "last": "Risch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-df7d01d2-e052-48dc-8e73-d2127bb0b2be",
+   "source": "senate",
+   "docId": "df7d01d2-e052-48dc-8e73-d2127bb0b2be",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/df7d01d2-e052-48dc-8e73-d2127bb0b2be/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James E",
+    "last": "Risch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

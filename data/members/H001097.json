@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001097",
+  "bioguideId": "H001097",
+  "name": "George S. Helmy",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NJ",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-1a66a08b-ebaf-4100-bbee-001f40659f26",
+   "source": "senate",
+   "docId": "1a66a08b-ebaf-4100-bbee-001f40659f26",
+   "filingType": "termination",
+   "reportYear": 2024,
+   "filingDate": "2025-01-24",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/1a66a08b-ebaf-4100-bbee-001f40659f26/",
+   "title": "Termination Report for 12/08/2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "George S",
+    "last": "Helmy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

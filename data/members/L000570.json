@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000570",
+  "bioguideId": "L000570",
+  "name": "Ben Ray Luján",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NM",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-b01afbdb-eee1-46c6-a62a-0cb8fac53e05",
+   "source": "senate",
+   "docId": "b01afbdb-eee1-46c6-a62a-0cb8fac53e05",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b01afbdb-eee1-46c6-a62a-0cb8fac53e05/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ben Ray",
+    "last": "Lujan",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e9ec1cb6-4198-42c6-98f3-dfb0ff2b92b3",
+   "source": "senate",
+   "docId": "e9ec1cb6-4198-42c6-98f3-dfb0ff2b92b3",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/e9ec1cb6-4198-42c6-98f3-dfb0ff2b92b3/",
+   "title": "Annual Report",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "BEN RAY",
+    "last": "LUJAN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-ea329f19-2a6d-4d5e-bbf5-cc969465a7dd",
+   "source": "senate",
+   "docId": "ea329f19-2a6d-4d5e-bbf5-cc969465a7dd",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2025-01-29",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/ea329f19-2a6d-4d5e-bbf5-cc969465a7dd/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "BEN RAY",
+    "last": "LUJAN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

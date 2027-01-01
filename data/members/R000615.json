@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000615",
+  "bioguideId": "R000615",
+  "name": "Mitt Romney",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "UT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-a7f37529-b60d-46a4-8557-bd9e61f7e774",
+   "source": "senate",
+   "docId": "a7f37529-b60d-46a4-8557-bd9e61f7e774",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-04-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a7f37529-b60d-46a4-8557-bd9e61f7e774/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "W. Mitt",
+    "last": "Romney",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

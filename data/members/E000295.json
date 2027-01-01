@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000295",
+  "bioguideId": "E000295",
+  "name": "Joni Ernst",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "IA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4498b05c-5009-4f94-9c9d-021f32390dbd",
+   "source": "senate",
+   "docId": "4498b05c-5009-4f94-9c9d-021f32390dbd",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4498b05c-5009-4f94-9c9d-021f32390dbd/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Joni K",
+    "last": "Ernst",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-512f89d1-aaa9-4850-bd2b-29622809776e",
+   "source": "senate",
+   "docId": "512f89d1-aaa9-4850-bd2b-29622809776e",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/512f89d1-aaa9-4850-bd2b-29622809776e/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Joni K",
+    "last": "Ernst",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

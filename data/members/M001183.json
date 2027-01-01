@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001183",
+  "bioguideId": "M001183",
+  "name": "Joe Manchin, III",
+  "party": "Independent",
+  "chamber": "senate",
+  "state": "WV",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-fe92765e-dce0-466f-8d8f-df32c1968f02",
+   "source": "senate",
+   "docId": "fe92765e-dce0-466f-8d8f-df32c1968f02",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-30",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fe92765e-dce0-466f-8d8f-df32c1968f02/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Joseph",
+    "last": "Manchin, III",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

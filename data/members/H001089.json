@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001089",
+  "bioguideId": "H001089",
+  "name": "Josh Hawley",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "MO",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-7c410f7d-e3c3-4d9d-a0ed-fb4b59159fc5",
+   "source": "senate",
+   "docId": "7c410f7d-e3c3-4d9d-a0ed-fb4b59159fc5",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7c410f7d-e3c3-4d9d-a0ed-fb4b59159fc5/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Joshua D",
+    "last": "Hawley",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-53ce291b-801b-4ace-a441-cc1d88c86069",
+   "source": "senate",
+   "docId": "53ce291b-801b-4ace-a441-cc1d88c86069",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/53ce291b-801b-4ace-a441-cc1d88c86069/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Joshua D",
+    "last": "Hawley",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

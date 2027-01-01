@@ -1,0 +1,161 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000377",
+  "bioguideId": "K000377",
+  "name": "Mark Kelly",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "AZ",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-69b3f81a-d2a7-4a63-a16b-2034060c4c8d",
+   "source": "senate",
+   "docId": "69b3f81a-d2a7-4a63-a16b-2034060c4c8d",
+   "filingType": "blind_trust",
+   "reportYear": 2026,
+   "filingDate": "2026-12-17",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/69b3f81a-d2a7-4a63-a16b-2034060c4c8d/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARK E",
+    "last": "KELLY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-70dbb1b8-a9b3-4a93-970a-70d9199d2f35",
+   "source": "senate",
+   "docId": "70dbb1b8-a9b3-4a93-970a-70d9199d2f35",
+   "filingType": "blind_trust",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/70dbb1b8-a9b3-4a93-970a-70d9199d2f35/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARK E",
+    "last": "KELLY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-4a55a772-88d7-4816-aec9-99360f8e241f",
+   "source": "senate",
+   "docId": "4a55a772-88d7-4816-aec9-99360f8e241f",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4a55a772-88d7-4816-aec9-99360f8e241f/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Mark E",
+    "last": "Kelly",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-d44f1b72-5ba8-4d2a-ae6d-e7b1d0c82731",
+   "source": "senate",
+   "docId": "d44f1b72-5ba8-4d2a-ae6d-e7b1d0c82731",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-12-30",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/d44f1b72-5ba8-4d2a-ae6d-e7b1d0c82731/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARK E",
+    "last": "KELLY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-2da825a1-2ed1-433c-8f03-9be3895d8a6f",
+   "source": "senate",
+   "docId": "2da825a1-2ed1-433c-8f03-9be3895d8a6f",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-10-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/2da825a1-2ed1-433c-8f03-9be3895d8a6f/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARK E",
+    "last": "KELLY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-1f1b3071-0ebe-45da-bf6e-ec48ffdea81f",
+   "source": "senate",
+   "docId": "1f1b3071-0ebe-45da-bf6e-ec48ffdea81f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/1f1b3071-0ebe-45da-bf6e-ec48ffdea81f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Mark E",
+    "last": "Kelly",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-52e96227-cc11-416d-9125-e02e16eace17",
+   "source": "senate",
+   "docId": "52e96227-cc11-416d-9125-e02e16eace17",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-07-16",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/52e96227-cc11-416d-9125-e02e16eace17/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARK E",
+    "last": "KELLY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

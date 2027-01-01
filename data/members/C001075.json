@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001075",
+  "bioguideId": "C001075",
+  "name": "Bill Cassidy",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "LA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-87cbe5f2-ea6d-470a-982b-684f92116e8f",
+   "source": "senate",
+   "docId": "87cbe5f2-ea6d-470a-982b-684f92116e8f",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/87cbe5f2-ea6d-470a-982b-684f92116e8f/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William",
+    "last": "Cassidy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e010e69c-156c-41bd-b966-08248add369d",
+   "source": "senate",
+   "docId": "e010e69c-156c-41bd-b966-08248add369d",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e010e69c-156c-41bd-b966-08248add369d/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "William",
+    "last": "Cassidy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

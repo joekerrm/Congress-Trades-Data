@@ -1,0 +1,148 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001035",
+  "bioguideId": "C001035",
+  "name": "Susan M. Collins",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "ME",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-2cf70262-d7c1-42e3-b171-a9a81976d919",
+   "source": "senate",
+   "docId": "2cf70262-d7c1-42e3-b171-a9a81976d919",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2cf70262-d7c1-42e3-b171-a9a81976d919/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Susan M",
+    "last": "Collins",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e5e9e7aa-ffd0-4414-8d2e-1cb7592b9797",
+   "source": "senate",
+   "docId": "e5e9e7aa-ffd0-4414-8d2e-1cb7592b9797",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-08",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e5e9e7aa-ffd0-4414-8d2e-1cb7592b9797/",
+   "title": "Periodic Transaction Report for 04/08/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Susan M",
+    "last": "Collins",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-e5e9e7aa-ffd0-4414-8d2e-1cb7592b9797-1","sourceId":null,"owner":"spouse","assetName":"Cumberland Cnty ME 230525LY1","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-03-24","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.000% Matures: 2035-04-01","comments":null}
+]
+  },
+  {
+   "id": "senate-f6e2adb6-d995-4d21-ad04-5325892a0bf9",
+   "source": "senate",
+   "docId": "f6e2adb6-d995-4d21-ad04-5325892a0bf9",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-25",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f6e2adb6-d995-4d21-ad04-5325892a0bf9/",
+   "title": "Periodic Transaction Report for 03/25/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Susan M",
+    "last": "Collins",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f6e2adb6-d995-4d21-ad04-5325892a0bf9-1","sourceId":null,"owner":"spouse","assetName":"Pfizer Inc 717081FE8","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-02-03","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.500% Matures: 2032-11-15","comments":null}
+]
+  },
+  {
+   "id": "senate-ab93dc59-4217-40a6-bee8-ba19deae027a",
+   "source": "senate",
+   "docId": "ab93dc59-4217-40a6-bee8-ba19deae027a",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/ab93dc59-4217-40a6-bee8-ba19deae027a/",
+   "title": "Periodic Transaction Report for 02/14/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Susan M",
+    "last": "Collins",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-ab93dc59-4217-40a6-bee8-ba19deae027a-1","sourceId":null,"owner":"spouse","assetName":"ME St Health & Higher Ed 56042RG22","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-01-06","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 2.500% Matures: 7/1/2029","comments":null}
+]
+  },
+  {
+   "id": "senate-f29e80d0-cff1-4a0b-a856-635fb71b816a",
+   "source": "senate",
+   "docId": "f29e80d0-cff1-4a0b-a856-635fb71b816a",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-11",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f29e80d0-cff1-4a0b-a856-635fb71b816a/",
+   "title": "Periodic Transaction Report for 10/12/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Susan M",
+    "last": "Collins",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f29e80d0-cff1-4a0b-a856-635fb71b816a-1","sourceId":null,"owner":"spouse","assetName":"ME St Muni Bond Bank 56045RJ75","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-09-30","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.000% Matures: 11/01/2033","comments":null}
+]
+  },
+  {
+   "id": "senate-3dfde21c-e97b-43ff-99ed-150fb29dfcdc",
+   "source": "senate",
+   "docId": "3dfde21c-e97b-43ff-99ed-150fb29dfcdc",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/3dfde21c-e97b-43ff-99ed-150fb29dfcdc/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Susan M",
+    "last": "Collins",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

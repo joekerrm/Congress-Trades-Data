@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001191",
+  "bioguideId": "S001191",
+  "name": "Kyrsten Sinema",
+  "party": "Independent",
+  "chamber": "senate",
+  "state": "AZ",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-f89f1241-d4f2-4b21-b1ee-51b77be39174",
+   "source": "senate",
+   "docId": "f89f1241-d4f2-4b21-b1ee-51b77be39174",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/f89f1241-d4f2-4b21-b1ee-51b77be39174/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Kyrsten",
+    "last": "Sinema",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001098",
+  "bioguideId": "C001098",
+  "name": "Ted Cruz",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "TX",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-f0f7eba0-ca09-4b80-a97b-64b6dafb835e",
+   "source": "senate",
+   "docId": "f0f7eba0-ca09-4b80-a97b-64b6dafb835e",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-20",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/",
+   "title": "Periodic Transaction Report for 11/20/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rafael E",
+    "last": "Cruz",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f0f7eba0-ca09-4b80-a97b-64b6dafb835e-1","sourceId":null,"owner":"spouse","assetName":"Goldman Sachs Group, Inc. (The) Common Stock","ticker":"GS","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-11","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-cf2a1a88-62f5-41ae-95ed-48a341687be7",
+   "source": "senate",
+   "docId": "cf2a1a88-62f5-41ae-95ed-48a341687be7",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/cf2a1a88-62f5-41ae-95ed-48a341687be7/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rafael E",
+    "last": "Cruz",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-4290febc-6042-4538-a193-08a9f941647c",
+   "source": "senate",
+   "docId": "4290febc-6042-4538-a193-08a9f941647c",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-12",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/4290febc-6042-4538-a193-08a9f941647c/",
+   "title": "Periodic Transaction Report for 11/12/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rafael E",
+    "last": "Cruz",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-4290febc-6042-4538-a193-08a9f941647c-1","sourceId":null,"owner":"spouse","assetName":"Goldman Sachs Group","ticker":"GS","assetType":"Stock","type":"partial_sale","transactionDate":"2025-11-11","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-8b455ae7-a24e-462a-95b8-78f7067c0d22",
+   "source": "senate",
+   "docId": "8b455ae7-a24e-462a-95b8-78f7067c0d22",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8b455ae7-a24e-462a-95b8-78f7067c0d22/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rafael E",
+    "last": "Cruz",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

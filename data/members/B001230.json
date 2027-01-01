@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001230",
+  "bioguideId": "B001230",
+  "name": "Tammy Baldwin",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "WI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-26e96ef6-eee0-41ec-a500-9dcd734e92c1",
+   "source": "senate",
+   "docId": "26e96ef6-eee0-41ec-a500-9dcd734e92c1",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/26e96ef6-eee0-41ec-a500-9dcd734e92c1/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tammy",
+    "last": "Baldwin",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e1d51691-0931-46b8-a518-c4fc261653f9",
+   "source": "senate",
+   "docId": "e1d51691-0931-46b8-a518-c4fc261653f9",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e1d51691-0931-46b8-a518-c4fc261653f9/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Tammy",
+    "last": "Baldwin",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

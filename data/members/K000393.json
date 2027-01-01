@@ -1,0 +1,142 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000393",
+  "bioguideId": "K000393",
+  "name": "John Kennedy",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "LA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-3a3d8d8d-4626-4e95-b543-c0c55652bdaa",
+   "source": "senate",
+   "docId": "3a3d8d8d-4626-4e95-b543-c0c55652bdaa",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-08-26",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/3a3d8d8d-4626-4e95-b543-c0c55652bdaa/",
+   "title": "Annual Report for CY 2025 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John N",
+    "last": "Kennedy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-03ab6c35-18af-4410-a363-b3bdf3810a3a",
+   "source": "senate",
+   "docId": "03ab6c35-18af-4410-a363-b3bdf3810a3a",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/03ab6c35-18af-4410-a363-b3bdf3810a3a/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John N",
+    "last": "Kennedy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-28a081b6-68fd-4bae-a44b-0a5462dd04a0",
+   "source": "senate",
+   "docId": "28a081b6-68fd-4bae-a44b-0a5462dd04a0",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/28a081b6-68fd-4bae-a44b-0a5462dd04a0/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John N",
+    "last": "Kennedy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-94863fb5-21cc-4585-a124-c0ea92ef5f1b",
+   "source": "senate",
+   "docId": "94863fb5-21cc-4585-a124-c0ea92ef5f1b",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-08",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94863fb5-21cc-4585-a124-c0ea92ef5f1b/",
+   "title": "Periodic Transaction Report for 05/08/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John N",
+    "last": "Kennedy",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-94863fb5-21cc-4585-a124-c0ea92ef5f1b-1","sourceId":null,"owner":"self","assetName":"Annaly Capital Management Inc","ticker":"NLY","assetType":"Other","type":"purchase","transactionDate":"2025-04-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Annaly Capital Management Inc. (New York, New York); Description: Mortgage Real Estate Investment Trust","comments":null}
+]
+  },
+  {
+   "id": "senate-6b48b183-635b-4983-95b6-4063b76d2182",
+   "source": "senate",
+   "docId": "6b48b183-635b-4983-95b6-4063b76d2182",
+   "filingType": "amendment",
+   "reportYear": 2022,
+   "filingDate": "2025-02-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/6b48b183-635b-4983-95b6-4063b76d2182/",
+   "title": "Annual Report for CY 2022 (Amendment 2)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John N",
+    "last": "Kennedy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-51b0c60c-9906-4d91-bf2d-b6348217a0c3",
+   "source": "senate",
+   "docId": "51b0c60c-9906-4d91-bf2d-b6348217a0c3",
+   "filingType": "amendment",
+   "reportYear": 2023,
+   "filingDate": "2025-02-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/51b0c60c-9906-4d91-bf2d-b6348217a0c3/",
+   "title": "Annual Report for CY 2023 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John N",
+    "last": "Kennedy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000563",
+  "bioguideId": "D000563",
+  "name": "Richard J. Durbin",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "IL",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-8f61bf83-7edd-40ec-abb1-32af51e396d9",
+   "source": "senate",
+   "docId": "8f61bf83-7edd-40ec-abb1-32af51e396d9",
+   "filingType": "annual",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/8f61bf83-7edd-40ec-abb1-32af51e396d9/",
+   "title": "Annual Report",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "RICHARD J",
+    "last": "DURBIN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8a94ab75-32a1-4d4e-9642-bdb54e0c912f",
+   "source": "senate",
+   "docId": "8a94ab75-32a1-4d4e-9642-bdb54e0c912f",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2025-07-31",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/8a94ab75-32a1-4d4e-9642-bdb54e0c912f/",
+   "title": "Annual Report",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "RICHARD J",
+    "last": "DURBIN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

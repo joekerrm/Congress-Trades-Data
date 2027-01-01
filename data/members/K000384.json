@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000384",
+  "bioguideId": "K000384",
+  "name": "Tim Kaine",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "VA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-22da35f5-7eee-41af-9ca6-d6ac830f98cc",
+   "source": "senate",
+   "docId": "22da35f5-7eee-41af-9ca6-d6ac830f98cc",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/22da35f5-7eee-41af-9ca6-d6ac830f98cc/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy M",
+    "last": "Kaine",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-0acdf6ca-e13d-4e0c-9028-93c43ec97131",
+   "source": "senate",
+   "docId": "0acdf6ca-e13d-4e0c-9028-93c43ec97131",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/0acdf6ca-e13d-4e0c-9028-93c43ec97131/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy M",
+    "last": "Kaine",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001150",
+  "bioguideId": "S001150",
+  "name": "Adam B. Schiff",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "CA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-0ced71f1-1a11-48aa-87da-f6ed733836b8",
+   "source": "senate",
+   "docId": "0ced71f1-1a11-48aa-87da-f6ed733836b8",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/0ced71f1-1a11-48aa-87da-f6ed733836b8/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Adam B",
+    "last": "Schiff",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e8371653-d5d0-4150-abca-15cb5e6f1b2c",
+   "source": "senate",
+   "docId": "e8371653-d5d0-4150-abca-15cb5e6f1b2c",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e8371653-d5d0-4150-abca-15cb5e6f1b2c/",
+   "title": "Periodic Transaction Report for 09/30/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Adam B",
+    "last": "Schiff",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-e8371653-d5d0-4150-abca-15cb5e6f1b2c-1","sourceId":null,"owner":"spouse","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2025-09-22","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-c5cbd8d8-c494-4c7c-b487-15adebdfe3c9",
+   "source": "senate",
+   "docId": "c5cbd8d8-c494-4c7c-b487-15adebdfe3c9",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/c5cbd8d8-c494-4c7c-b487-15adebdfe3c9/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Adam B",
+    "last": "Schiff",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

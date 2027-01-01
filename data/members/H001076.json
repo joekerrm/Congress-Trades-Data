@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001076",
+  "bioguideId": "H001076",
+  "name": "Margaret Wood Hassan",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NH",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-f30d98b7-0388-4ca8-af27-ea738e5a2a8f",
+   "source": "senate",
+   "docId": "f30d98b7-0388-4ca8-af27-ea738e5a2a8f",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/f30d98b7-0388-4ca8-af27-ea738e5a2a8f/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Maggie",
+    "last": "Hassan",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-dd671ffe-fc9d-439f-a595-552e781de3fd",
+   "source": "senate",
+   "docId": "dd671ffe-fc9d-439f-a595-552e781de3fd",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/dd671ffe-fc9d-439f-a595-552e781de3fd/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Maggie",
+    "last": "Hassan",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

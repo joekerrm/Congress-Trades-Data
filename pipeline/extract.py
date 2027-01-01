@@ -1,4 +1,4 @@
-"""Download pending PTRs and fill in their transactions."""
+"""Download pending PTRs from either chamber and fill in their transactions."""
 import logging
 import os
 from concurrent.futures import ProcessPoolExecutor
@@ -7,7 +7,8 @@ import requests
 
 from . import config
 from .client import make_session
-from .sources.house_ptr import parse_ptr
+from .sources import house_ptr, senate
+from .sources.common import SourceError
 from .store import Store
 
 log = logging.getLogger(__name__)
@@ -15,31 +16,59 @@ log = logging.getLogger(__name__)
 MAX_WORKERS = 4  # also caps simultaneous requests to the House site
 
 
-def extract(filing: dict) -> tuple[str, list[dict] | None, str | None]:
+def _parse(parser, content, filing: dict) -> tuple[str, list[dict] | None, str | None]:
+    try:
+        return "parsed", parser(content, filing["docId"]), None
+    except Exception as exc:  # one broken report must not stop the others
+        return "manual_review", None, f"{type(exc).__name__}: {exc}"
+
+
+def _extract_house(filing: dict) -> tuple[str, list[dict] | None, str | None]:
     """Return (outcome, transactions, reason). Runs in a worker process."""
     try:
         response = make_session().get(filing["sourceUrl"], timeout=config.TIMEOUT_SECONDS)
         response.raise_for_status()
     except requests.RequestException as exc:
         return "download_failed", None, str(exc)
+    return _parse(house_ptr.parse_ptr, response.content, filing)
+
+
+def _extract_senate(filings: list[dict]) -> list[tuple]:
+    """One at a time, because all requests share the session that agreed to the terms."""
+    session = make_session()
     try:
-        return "parsed", parse_ptr(response.content, filing["docId"]), None
-    except Exception as exc:  # a broken PDF must not stop the other filings
-        return "manual_review", None, f"{type(exc).__name__}: {exc}"
+        senate.accept_agreement(session, config.TIMEOUT_SECONDS)
+    except (requests.RequestException, SourceError) as exc:
+        return [("download_failed", None, str(exc))] * len(filings)
+    results = []
+    for filing in filings:
+        try:
+            html = senate.fetch_report(session, filing["sourceUrl"], config.TIMEOUT_SECONDS)
+        except (requests.RequestException, SourceError) as exc:
+            results.append(("download_failed", None, str(exc)))
+            continue
+        results.append(_parse(senate.parse_ptr, html, filing))
+    return results
 
 
 def _wanted(filing: dict, retry_failed: bool) -> bool:
-    if filing["source"] != "house" or filing["filingType"] != "ptr":
+    if filing["filingType"] != "ptr":
         return False
     failed_before = filing["parseStatus"] == "manual_review" and filing["format"] == "electronic"
     return filing["parseStatus"] == "pending" or (retry_failed and failed_before)
 
 
-def _extract_all(filings: list[dict]):
-    if len(filings) < 2:
-        return [extract(f) for f in filings]
-    with ProcessPoolExecutor(min(MAX_WORKERS, os.cpu_count() or 1)) as pool:
-        return list(pool.map(extract, filings))
+def _extract_all(filings: list[dict]) -> list[tuple]:
+    """Results in the same order as the filings."""
+    house = [f for f in filings if f["source"] == "house"]
+    senators = [f for f in filings if f["source"] == "senate"]
+    results = dict(zip((f["id"] for f in senators), _extract_senate(senators) if senators else []))
+    if len(house) < 2:
+        results |= {f["id"]: _extract_house(f) for f in house}
+    else:
+        with ProcessPoolExecutor(min(MAX_WORKERS, os.cpu_count() or 1)) as pool:
+            results |= zip((f["id"] for f in house), pool.map(_extract_house, house))
+    return [results[f["id"]] for f in filings]
 
 
 def extract_pending(store: Store, retry_failed: bool = False, run=_extract_all) -> dict:

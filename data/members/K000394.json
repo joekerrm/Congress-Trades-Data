@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000394",
+  "bioguideId": "K000394",
+  "name": "Andy Kim",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NJ",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-fedaaab8-5ad6-4a1b-9113-f151768e779e",
+   "source": "senate",
+   "docId": "fedaaab8-5ad6-4a1b-9113-f151768e779e",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fedaaab8-5ad6-4a1b-9113-f151768e779e/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Andy",
+    "last": "Kim",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-2ea9c6e1-ec2d-4f6c-96ca-e9d9f4b906f9",
+   "source": "senate",
+   "docId": "2ea9c6e1-ec2d-4f6c-96ca-e9d9f4b906f9",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2ea9c6e1-ec2d-4f6c-96ca-e9d9f4b906f9/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Andy",
+    "last": "Kim",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

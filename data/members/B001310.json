@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001310",
+  "bioguideId": "B001310",
+  "name": "Mike Braun",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "IN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-9b927d9d-94f8-475f-89d4-6d0af38629db",
+   "source": "senate",
+   "docId": "9b927d9d-94f8-475f-89d4-6d0af38629db",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/9b927d9d-94f8-475f-89d4-6d0af38629db/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Mike",
+    "last": "Braun",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000386",
+  "bioguideId": "G000386",
+  "name": "Chuck Grassley",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "IA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-c7bb278f-2755-4b94-8d01-1fe5b5c6849f",
+   "source": "senate",
+   "docId": "c7bb278f-2755-4b94-8d01-1fe5b5c6849f",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/c7bb278f-2755-4b94-8d01-1fe5b5c6849f/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Charles E",
+    "last": "Grassley",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b466530c-0aae-4013-a055-8a517731a565",
+   "source": "senate",
+   "docId": "b466530c-0aae-4013-a055-8a517731a565",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b466530c-0aae-4013-a055-8a517731a565/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Charles E",
+    "last": "Grassley",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

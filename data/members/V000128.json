@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000128",
+  "bioguideId": "V000128",
+  "name": "Chris Van Hollen",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MD",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-6ed20a5a-0c96-427f-a6cc-a91fae626c30",
+   "source": "senate",
+   "docId": "6ed20a5a-0c96-427f-a6cc-a91fae626c30",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/6ed20a5a-0c96-427f-a6cc-a91fae626c30/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Chris",
+    "last": "Van Hollen",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-875a1b37-8209-4276-8451-b8c1d8ee1a83",
+   "source": "senate",
+   "docId": "875a1b37-8209-4276-8451-b8c1d8ee1a83",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/875a1b37-8209-4276-8451-b8c1d8ee1a83/",
+   "title": "Annual Report",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "CHRIS",
+    "last": "VAN HOLLEN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

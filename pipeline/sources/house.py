@@ -17,6 +17,7 @@ from datetime import date, datetime
 from xml.etree import ElementTree
 
 from ..models import RawFiling
+from .common import SourceError
 
 log = logging.getLogger(__name__)
 
@@ -35,10 +36,6 @@ FILING_TYPES = {
 # Deliberately excluded: C candidate report, D campaign notice, E termination
 # exemption, G gift waiver request, W candidate withdrawal, X extension request.
 IGNORED_TYPES = frozenset("CDEGWX")
-
-
-class SourceError(RuntimeError):
-    """The source returned something we must not treat as 'no new filings'."""
 
 
 def index_url(year: int) -> str:

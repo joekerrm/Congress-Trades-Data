@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000033",
+  "bioguideId": "S000033",
+  "name": "Bernard Sanders",
+  "party": "Independent",
+  "chamber": "senate",
+  "state": "VT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-81060eb2-fc35-4a8c-857d-3220cf411b9b",
+   "source": "senate",
+   "docId": "81060eb2-fc35-4a8c-857d-3220cf411b9b",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/81060eb2-fc35-4a8c-857d-3220cf411b9b/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernard",
+    "last": "Sanders",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-73212fa2-e326-4793-8020-1d126e59054c",
+   "source": "senate",
+   "docId": "73212fa2-e326-4793-8020-1d126e59054c",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/73212fa2-e326-4793-8020-1d126e59054c/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernard",
+    "last": "Sanders",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

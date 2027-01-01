@@ -1,0 +1,98 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001153",
+  "bioguideId": "M001153",
+  "name": "Lisa Murkowski",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "AK",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-282dcb63-e978-48e9-b94c-7233a99b40d3",
+   "source": "senate",
+   "docId": "282dcb63-e978-48e9-b94c-7233a99b40d3",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/282dcb63-e978-48e9-b94c-7233a99b40d3/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Lisa A",
+    "last": "Murkowski",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-f1be3dae-515a-4c1d-94e6-629c6143b50a",
+   "source": "senate",
+   "docId": "f1be3dae-515a-4c1d-94e6-629c6143b50a",
+   "filingType": "amendment",
+   "reportYear": 2022,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/f1be3dae-515a-4c1d-94e6-629c6143b50a/",
+   "title": "Annual Report for CY 2022 (Amendment 3)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Lisa A",
+    "last": "Murkowski",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-c50e8cdb-0508-4de8-a220-f9938aa23d42",
+   "source": "senate",
+   "docId": "c50e8cdb-0508-4de8-a220-f9938aa23d42",
+   "filingType": "amendment",
+   "reportYear": 2023,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/c50e8cdb-0508-4de8-a220-f9938aa23d42/",
+   "title": "Annual Report for CY 2023 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Lisa A",
+    "last": "Murkowski",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-9f529316-1356-46f4-9616-d6b97b22842d",
+   "source": "senate",
+   "docId": "9f529316-1356-46f4-9616-d6b97b22842d",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/9f529316-1356-46f4-9616-d6b97b22842d/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Lisa A",
+    "last": "Murkowski",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

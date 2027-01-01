@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C000127",
+  "bioguideId": "C000127",
+  "name": "Maria Cantwell",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "WA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-6c428e1e-58f3-4ef3-9ede-2b279f2752a7",
+   "source": "senate",
+   "docId": "6c428e1e-58f3-4ef3-9ede-2b279f2752a7",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-05-18",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/6c428e1e-58f3-4ef3-9ede-2b279f2752a7/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARIA",
+    "last": "CANTWELL",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-46954eab-05b2-4f62-a794-5308f5331aa8",
+   "source": "senate",
+   "docId": "46954eab-05b2-4f62-a794-5308f5331aa8",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/46954eab-05b2-4f62-a794-5308f5331aa8/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Maria",
+    "last": "Cantwell",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-7c685221-f760-4704-9387-874d9e7aab6e",
+   "source": "senate",
+   "docId": "7c685221-f760-4704-9387-874d9e7aab6e",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7c685221-f760-4704-9387-874d9e7aab6e/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Maria",
+    "last": "Cantwell",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

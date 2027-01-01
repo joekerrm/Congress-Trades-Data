@@ -15,9 +15,10 @@ review: a missing trade is better than a wrong one.
 """
 import io
 import re
-from datetime import datetime
 
 import pdfplumber
+
+from .common import ParseError, parse_amount, parse_date
 
 HEADER = ["ID", "Owner", "Asset", "Transaction", "Date", "Notification", "Amount", "Cap."]
 TABLE_END = "* For the complete list of asset type"
@@ -34,29 +35,6 @@ LABELS = {
     "C": "comments",
 }
 LABEL = re.compile(r"^([A-Z])\0+(?: ([A-Z])\0+)?:\s*")
-MONEY = r"\$([\d,]+(?:\.\d\d)?)"
-
-
-class ParseError(ValueError):
-    """The PDF does not look the way this parser expects."""
-
-
-def parse_amount(text: str) -> tuple[float, float | None]:
-    """Return (min, max). Equal for an exact amount; max is None if open-ended."""
-    def number(raw: str):
-        value = float(raw.replace(",", ""))
-        return int(value) if value.is_integer() else value
-
-    if match := re.fullmatch(rf"{MONEY} - {MONEY}", text):
-        low, high = number(match[1]), number(match[2])
-        if low >= high:
-            raise ParseError(f"amount range is reversed: {text!r}")
-        return low, high
-    if match := re.fullmatch(rf"(?:Spouse/DC )?Over {MONEY}", text):
-        return number(match[1]), None
-    if match := re.fullmatch(MONEY, text):
-        return number(match[1]), number(match[1])
-    raise ParseError(f"unknown amount: {text!r}")
 
 
 def parse_asset(text: str) -> tuple[str, str | None, str | None]:
@@ -69,13 +47,6 @@ def parse_asset(text: str) -> tuple[str, str | None, str | None]:
     if not text:
         raise ParseError("empty asset name")
     return text, ticker, asset_type
-
-
-def parse_date(text: str) -> str:
-    try:
-        return datetime.strptime(text, "%m/%d/%Y").date().isoformat()
-    except ValueError as exc:
-        raise ParseError(f"bad date: {text!r}") from exc
 
 
 def _lines(page) -> list[list[dict]]:

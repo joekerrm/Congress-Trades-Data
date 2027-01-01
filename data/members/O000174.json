@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000174",
+  "bioguideId": "O000174",
+  "name": "Jon Ossoff",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "GA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-9af964b6-5eba-41e6-87fb-d6651c5b90b0",
+   "source": "senate",
+   "docId": "9af964b6-5eba-41e6-87fb-d6651c5b90b0",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/9af964b6-5eba-41e6-87fb-d6651c5b90b0/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Thomas J",
+    "last": "Ossoff",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8e39e175-4a0b-4170-8981-294ba4e943d3",
+   "source": "senate",
+   "docId": "8e39e175-4a0b-4170-8981-294ba4e943d3",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8e39e175-4a0b-4170-8981-294ba4e943d3/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Thomas J",
+    "last": "Ossoff",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

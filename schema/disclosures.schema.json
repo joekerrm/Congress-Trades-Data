@@ -13,7 +13,7 @@
         "name": { "type": "string" },
         "party": { "type": ["string", "null"] },
         "chamber": { "enum": ["house", "senate"], "description": "Chamber of the member's most recent term" },
-        "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "state": { "type": ["string", "null"], "pattern": "^[A-Z]{2}$", "description": "null only for an unmatched Senate filer" },
         "district": { "type": ["integer", "null"], "description": "0 is at-large; null for senators" }
       }
     },
@@ -34,6 +34,8 @@
         },
         "needsManualReview": { "type": "boolean" },
         "sourceUrl": { "type": "string", "pattern": "^https://(disclosures-clerk\\.house|efdsearch\\.senate)\\.gov/" },
+        "title": { "type": ["string", "null"], "description": "The source's own title (Senate only)" },
+        "supersededBy": { "type": ["string", "null"], "description": "ID of the amended report that restates this one. Skip this filing's trades to avoid double counting." },
         "filedAs": {
           "type": "object",
           "description": "Filer exactly as the source lists them",
@@ -42,7 +44,7 @@
             "prefix": { "type": "string" },
             "first": { "type": "string" },
             "last": { "type": "string" },
-            "stateDistrict": { "type": "string" }
+            "stateDistrict": { "type": ["string", "null"], "description": "null for the Senate" }
           }
         },
         "transactions": {
@@ -64,14 +66,14 @@
         "owner": { "enum": ["self", "spouse", "joint", "dependent_child"] },
         "assetName": { "type": "string" },
         "ticker": { "type": ["string", "null"] },
-        "assetType": { "type": ["string", "null"], "description": "Source's code, e.g. ST (stock), CS (corporate security)" },
+        "assetType": { "type": ["string", "null"], "description": "Source's code, e.g. ST (House) or Stock (Senate)" },
         "type": { "enum": ["purchase", "sale", "partial_sale", "exchange"] },
         "transactionDate": { "type": "string", "format": "date" },
         "notificationDate": { "type": ["string", "null"], "format": "date", "description": "As filed. Filers make typos, so dates can be implausible." },
         "amountMin": { "type": "number", "description": "Dollars. Usually the bottom of a range; equals amountMax when the filer gave an exact amount." },
         "amountMax": { "type": ["number", "null"], "description": "null for open-ended ranges" },
         "capitalGainsOver200": { "type": ["boolean", "null"] },
-        "status": { "enum": ["new", "amended", "deleted", null] },
+        "status": { "enum": ["new", "amended", "deleted", null], "description": "House only. The Senate amends whole reports; see supersededBy." },
         "account": { "type": ["string", "null"], "description": "House 'Subholding Of' line" },
         "location": { "type": ["string", "null"] },
         "description": { "type": ["string", "null"] },

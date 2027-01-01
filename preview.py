@@ -1,21 +1,13 @@
-"""Preview the website on this computer: python preview.py, then open the link."""
+"""Build the website and view it on this computer: python preview.py"""
+from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+from pipeline import build_site
+
 PORT = 8765
 
 
 class Handler(SimpleHTTPRequestHandler):
-    """Serve site/ as the web root, with data/ beside it, as it will be online."""
-
-    def translate_path(self, path):
-        if path.startswith("/data/"):
-            self.directory = str(ROOT)
-        else:
-            self.directory = str(ROOT / "site")
-        return super().translate_path(path)
-
     def end_headers(self):
         self.send_header("Cache-Control", "no-store")
         super().end_headers()
@@ -26,5 +18,6 @@ class Server(ThreadingHTTPServer):
 
 
 if __name__ == "__main__":
+    build_site.build()
     print(f"Preview: http://localhost:{PORT}/  (Ctrl+C to stop)")
-    Server(("127.0.0.1", PORT), Handler).serve_forever()
+    Server(("127.0.0.1", PORT), partial(Handler, directory=str(build_site.OUTPUT))).serve_forever()

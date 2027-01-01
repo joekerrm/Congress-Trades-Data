@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000618",
+  "bioguideId": "R000618",
+  "name": "Pete Ricketts",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "NE",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-a8d4d3ca-b222-4c06-ae91-8b3b73686894",
+   "source": "senate",
+   "docId": "a8d4d3ca-b222-4c06-ae91-8b3b73686894",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a8d4d3ca-b222-4c06-ae91-8b3b73686894/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John P",
+    "last": "Ricketts",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b2bc8e9f-f9be-4b61-9cd9-320d9036d42f",
+   "source": "senate",
+   "docId": "b2bc8e9f-f9be-4b61-9cd9-320d9036d42f",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-02-19",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/b2bc8e9f-f9be-4b61-9cd9-320d9036d42f/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "JOHN P",
+    "last": "RICKETTS",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-355ca0f6-a3d6-4d82-bb2f-d35283c4404d",
+   "source": "senate",
+   "docId": "355ca0f6-a3d6-4d82-bb2f-d35283c4404d",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/355ca0f6-a3d6-4d82-bb2f-d35283c4404d/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John P",
+    "last": "Ricketts",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

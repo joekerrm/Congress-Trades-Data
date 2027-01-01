@@ -1,0 +1,38 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000595",
+  "bioguideId": "R000595",
+  "name": "Marco Rubio",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "FL",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-6488d95a-18fe-4753-8b42-094a070935e6",
+   "source": "senate",
+   "docId": "6488d95a-18fe-4753-8b42-094a070935e6",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/6488d95a-18fe-4753-8b42-094a070935e6/",
+   "title": "Periodic Transaction Report for 02/06/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Marco",
+    "last": "Rubio",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-6488d95a-18fe-4753-8b42-094a070935e6-2","sourceId":null,"owner":"self","assetName":"Cisco Systems Inc","ticker":"CSCO","assetType":"Stock","type":"sale","transactionDate":"2025-01-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-6488d95a-18fe-4753-8b42-094a070935e6-1","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"Stock","type":"sale","transactionDate":"2025-01-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  }
+ ]
+}

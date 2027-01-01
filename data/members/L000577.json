@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000577",
+  "bioguideId": "L000577",
+  "name": "Mike Lee",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "UT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-7074d4bc-00c3-4eda-b81c-0ad33acf62fa",
+   "source": "senate",
+   "docId": "7074d4bc-00c3-4eda-b81c-0ad33acf62fa",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7074d4bc-00c3-4eda-b81c-0ad33acf62fa/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Michael S",
+    "last": "Lee",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-0c2c5afa-cd3c-4b09-bd67-f2bd5410ce25",
+   "source": "senate",
+   "docId": "0c2c5afa-cd3c-4b09-bd67-f2bd5410ce25",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/0c2c5afa-cd3c-4b09-bd67-f2bd5410ce25/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Michael S",
+    "last": "Lee",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

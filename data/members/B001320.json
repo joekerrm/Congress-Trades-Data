@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001320",
+  "bioguideId": "B001320",
+  "name": "Laphonza R. Butler",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "CA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-a9fe4037-83c2-4f27-988b-ac31c4ee2f65",
+   "source": "senate",
+   "docId": "a9fe4037-83c2-4f27-988b-ac31c4ee2f65",
+   "filingType": "termination",
+   "reportYear": 2024,
+   "filingDate": "2025-01-16",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a9fe4037-83c2-4f27-988b-ac31c4ee2f65/",
+   "title": "Termination Report for 12/08/2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Laphonza R",
+    "last": "Butler",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

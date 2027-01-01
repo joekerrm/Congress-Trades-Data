@@ -1,0 +1,182 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000800",
+  "bioguideId": "W000800",
+  "name": "Peter Welch",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "VT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-2971d9fe-9308-4c7a-96c5-80d55606ad69",
+   "source": "senate",
+   "docId": "2971d9fe-9308-4c7a-96c5-80d55606ad69",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2971d9fe-9308-4c7a-96c5-80d55606ad69/",
+   "title": "Annual Report for CY 2025 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Peter",
+    "last": "Welch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-c539cce6-ea32-46d5-819c-95f8802045e0",
+   "source": "senate",
+   "docId": "c539cce6-ea32-46d5-819c-95f8802045e0",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-04-28",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/c539cce6-ea32-46d5-819c-95f8802045e0/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "PETER",
+    "last": "WELCH",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8b99ebb2-80fa-402a-b4cf-db7ec88b333b",
+   "source": "senate",
+   "docId": "8b99ebb2-80fa-402a-b4cf-db7ec88b333b",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8b99ebb2-80fa-402a-b4cf-db7ec88b333b/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Peter",
+    "last": "Welch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e9a68d3f-8e5f-4005-ace8-cb8025d3c467",
+   "source": "senate",
+   "docId": "e9a68d3f-8e5f-4005-ace8-cb8025d3c467",
+   "filingType": "amendment",
+   "reportYear": 2022,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e9a68d3f-8e5f-4005-ace8-cb8025d3c467/",
+   "title": "Annual Report for CY 2022 (Amendment 2)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Peter",
+    "last": "Welch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b94ca749-99c1-4f56-b19f-3e6d9ef364d0",
+   "source": "senate",
+   "docId": "b94ca749-99c1-4f56-b19f-3e6d9ef364d0",
+   "filingType": "amendment",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b94ca749-99c1-4f56-b19f-3e6d9ef364d0/",
+   "title": "Annual Report for CY 2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Peter",
+    "last": "Welch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-6daab1e2-4a89-4b6b-8ea8-4a810031330b",
+   "source": "senate",
+   "docId": "6daab1e2-4a89-4b6b-8ea8-4a810031330b",
+   "filingType": "amendment",
+   "reportYear": 2023,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/6daab1e2-4a89-4b6b-8ea8-4a810031330b/",
+   "title": "Annual Report for CY 2023 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Peter",
+    "last": "Welch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-ed06f34b-1c67-4b53-b6d8-d10e0157b3b4",
+   "source": "senate",
+   "docId": "ed06f34b-1c67-4b53-b6d8-d10e0157b3b4",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/ed06f34b-1c67-4b53-b6d8-d10e0157b3b4/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "PETER",
+    "last": "WELCH",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-674866ed-cc5a-4165-8c6f-3fa5a519b201",
+   "source": "senate",
+   "docId": "674866ed-cc5a-4165-8c6f-3fa5a519b201",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/674866ed-cc5a-4165-8c6f-3fa5a519b201/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Peter",
+    "last": "Welch",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

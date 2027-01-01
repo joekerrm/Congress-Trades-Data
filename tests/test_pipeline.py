@@ -114,7 +114,7 @@ def test_fetch_index_unzips_and_rejects_html():
 ])
 def test_member_matching(last, first, district, filed, kind, prefix, expected):
     filed_as = {"prefix": prefix, "first": first, "last": last, "stateDistrict": district}
-    match = MemberDirectory(PEOPLE).match_house(filed_as, filed, kind)
+    match = MemberDirectory(PEOPLE).match("house", filed_as, filed, kind)
     assert (match and match["id"]) == expected
 
 

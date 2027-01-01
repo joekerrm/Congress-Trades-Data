@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000574",
+  "bioguideId": "G000574",
+  "name": "Ruben Gallego",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "AZ",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-05bf2b1a-732f-4cc7-87a3-1ecae9c1034b",
+   "source": "senate",
+   "docId": "05bf2b1a-732f-4cc7-87a3-1ecae9c1034b",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/05bf2b1a-732f-4cc7-87a3-1ecae9c1034b/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ruben",
+    "last": "Gallego",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-31fa8808-03f6-43fa-b119-99fd52135898",
+   "source": "senate",
+   "docId": "31fa8808-03f6-43fa-b119-99fd52135898",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/31fa8808-03f6-43fa-b119-99fd52135898/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ruben",
+    "last": "Gallego",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

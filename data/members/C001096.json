@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001096",
+  "bioguideId": "C001096",
+  "name": "Kevin Cramer",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "ND",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-c7a06cfe-bf3f-4692-928a-f7507f42a539",
+   "source": "senate",
+   "docId": "c7a06cfe-bf3f-4692-928a-f7507f42a539",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-03-19",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/c7a06cfe-bf3f-4692-928a-f7507f42a539/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Kevin J",
+    "last": "Cramer",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-91d94411-dd88-48e8-acc9-e386407a728f",
+   "source": "senate",
+   "docId": "91d94411-dd88-48e8-acc9-e386407a728f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-03-19",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/91d94411-dd88-48e8-acc9-e386407a728f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Kevin J",
+    "last": "Cramer",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

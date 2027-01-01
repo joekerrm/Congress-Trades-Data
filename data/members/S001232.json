@@ -1,0 +1,170 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001232",
+  "bioguideId": "S001232",
+  "name": "Tim Sheehy",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "MT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-79f071aa-f042-4d52-b525-8ebc5808d09c",
+   "source": "senate",
+   "docId": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+   "title": "Periodic Transaction Report for 12/04/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy P",
+    "last": "Sheehy",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-79f071aa-f042-4d52-b525-8ebc5808d09c-2","sourceId":null,"owner":"self","assetName":"ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical","ticker":null,"assetType":"Non-Public Stock","type":"purchase","transactionDate":"2026-06-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Select Medical (Mechanicsburg, PA); Description: Healthcare Facilities","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."},
+{"id":"senate-79f071aa-f042-4d52-b525-8ebc5808d09c-1","sourceId":null,"owner":"self","assetName":"ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC","ticker":null,"assetType":"Non-Public Stock","type":"sale","transactionDate":"2026-10-20","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Primary Care Parent II, LLC (Louisville, KY); Description: Joint Venture Healthcare Provider","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."}
+]
+  },
+  {
+   "id": "senate-e15641c6-d632-4b7a-82d1-45c242b1515a",
+   "source": "senate",
+   "docId": "e15641c6-d632-4b7a-82d1-45c242b1515a",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e15641c6-d632-4b7a-82d1-45c242b1515a/",
+   "title": "Periodic Transaction Report for 08/14/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy P",
+    "last": "Sheehy",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-e15641c6-d632-4b7a-82d1-45c242b1515a-5","sourceId":null,"owner":"self","assetName":"Ansett Aerospace Holdings LLC - Regaero Holdings Pty Ltd","ticker":null,"assetType":"Non-Public Stock","type":"sale","transactionDate":"2025-06-28","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Regaero Holdings Pty Ltd (Melbourne, Australia); Description: Aviation Training Facilities","comments":"Asset of, and sale made at the direction of, Ansett Aerospace Holdings LLC. It is unclear whether filer's indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."},
+{"id":"senate-e15641c6-d632-4b7a-82d1-45c242b1515a-4","sourceId":null,"owner":"self","assetName":"Max Ventures New World Opportunities Fund LP - Sana Labs AB","ticker":null,"assetType":"Non-Public Stock","type":"sale","transactionDate":"2025-11-04","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Sana Labs AB (Stockholm, Sweden); Description: Education/Training","comments":"Asset of, and sale made at the direction of, Max Ventures New World Opportunities Fund LP. It is unclear whether filer's indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."},
+{"id":"senate-e15641c6-d632-4b7a-82d1-45c242b1515a-3","sourceId":null,"owner":"self","assetName":"WCAS XIV Co-Investors LLC - Grant Street Group","ticker":null,"assetType":"Non-Public Stock","type":"purchase","transactionDate":"2025-11-03","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Grant Street Group (Pittsburgh, PA); Description: Software Company","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer's indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."},
+{"id":"senate-e15641c6-d632-4b7a-82d1-45c242b1515a-2","sourceId":null,"owner":"self","assetName":"WCAS XIV Co-Investors LLC - AIA Contract Documents","ticker":null,"assetType":"Non-Public Stock","type":"purchase","transactionDate":"2025-07-08","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: AIA Contract Documents (Washington, DC); Description: Construction Contract Software","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer's indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."},
+{"id":"senate-e15641c6-d632-4b7a-82d1-45c242b1515a-1","sourceId":null,"owner":"self","assetName":"WCAS XIV Co-Investors LLC - Constitution Surgery Alliance","ticker":null,"assetType":"Non-Public Stock","type":"purchase","transactionDate":"2025-06-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Constitution Surgery Alliance (Avon, CT); Description: Healthcare Company","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer's indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."}
+]
+  },
+  {
+   "id": "senate-27930567-6b16-4a88-ab6f-f372303a7224",
+   "source": "senate",
+   "docId": "27930567-6b16-4a88-ab6f-f372303a7224",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/27930567-6b16-4a88-ab6f-f372303a7224/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy P",
+    "last": "Sheehy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-93588dce-f9a7-4bfe-944c-e65b057a6f48",
+   "source": "senate",
+   "docId": "93588dce-f9a7-4bfe-944c-e65b057a6f48",
+   "filingType": "amendment",
+   "reportYear": 2024,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/93588dce-f9a7-4bfe-944c-e65b057a6f48/",
+   "title": "Annual Report for CY 2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy P",
+    "last": "Sheehy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-de0b1ffb-c579-4721-871f-7a69c8c55d39",
+   "source": "senate",
+   "docId": "de0b1ffb-c579-4721-871f-7a69c8c55d39",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/de0b1ffb-c579-4721-871f-7a69c8c55d39/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy P",
+    "last": "Sheehy",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b2c56ff1-2bd4-40e2-a941-ebb0697db583",
+   "source": "senate",
+   "docId": "b2c56ff1-2bd4-40e2-a941-ebb0697db583",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-05-28",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/b2c56ff1-2bd4-40e2-a941-ebb0697db583/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "TIMOTHY P",
+    "last": "SHEEHY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-a6a657ab-d46e-4cc7-af7b-58575ac350bf",
+   "source": "senate",
+   "docId": "a6a657ab-d46e-4cc7-af7b-58575ac350bf",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-05-28",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/a6a657ab-d46e-4cc7-af7b-58575ac350bf/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "TIMOTHY P",
+    "last": "SHEEHY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

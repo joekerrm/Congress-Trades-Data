@@ -1,0 +1,309 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M000355",
+  "bioguideId": "M000355",
+  "name": "Mitch McConnell",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "KY",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "source": "senate",
+   "docId": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+   "title": "Periodic Transaction Report for 12/15/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8025fb1f-7af2-4781-8bfc-4e6baa319996-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2026-12-01","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-028aef33-dc0d-44a1-992f-aa35ee42685b",
+   "source": "senate",
+   "docId": "028aef33-dc0d-44a1-992f-aa35ee42685b",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-21",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/028aef33-dc0d-44a1-992f-aa35ee42685b/",
+   "title": "Periodic Transaction Report for 09/21/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-028aef33-dc0d-44a1-992f-aa35ee42685b-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2026-09-01","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend reinvestment"}
+]
+  },
+  {
+   "id": "senate-80fb9c88-7489-4c2f-9ea5-ce22b682b998",
+   "source": "senate",
+   "docId": "80fb9c88-7489-4c2f-9ea5-ce22b682b998",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/80fb9c88-7489-4c2f-9ea5-ce22b682b998/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-36b2e868-6789-43e3-91eb-ebe85aad5699",
+   "source": "senate",
+   "docId": "36b2e868-6789-43e3-91eb-ebe85aad5699",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/36b2e868-6789-43e3-91eb-ebe85aad5699/",
+   "title": "Periodic Transaction Report for 06/30/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-36b2e868-6789-43e3-91eb-ebe85aad5699-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2026-06-01","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-8ee57a8c-076d-4e8b-bf04-061edaf0724e",
+   "source": "senate",
+   "docId": "8ee57a8c-076d-4e8b-bf04-061edaf0724e",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-19",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8ee57a8c-076d-4e8b-bf04-061edaf0724e/",
+   "title": "Periodic Transaction Report for 03/19/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8ee57a8c-076d-4e8b-bf04-061edaf0724e-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2026-03-01","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc",
+   "source": "senate",
+   "docId": "a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc/",
+   "title": "Periodic Transaction Report for 01/13/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-a71d2e2b-337a-4d0f-bf2f-a4c9a0c1f6dc-1","sourceId":null,"owner":"spouse","assetName":"Luminar Technologies Inc","ticker":"LAZR","assetType":"Stock","type":"partial_sale","transactionDate":"2025-12-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-30986bcb-c94b-406a-8c4c-2927590e1d22",
+   "source": "senate",
+   "docId": "30986bcb-c94b-406a-8c4c-2927590e1d22",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/30986bcb-c94b-406a-8c4c-2927590e1d22/",
+   "title": "Periodic Transaction Report for 12/19/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-30986bcb-c94b-406a-8c4c-2927590e1d22-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2025-12-01","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-bf5feb82-a589-4318-a3ba-5905269d580a",
+   "source": "senate",
+   "docId": "bf5feb82-a589-4318-a3ba-5905269d580a",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-12",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/bf5feb82-a589-4318-a3ba-5905269d580a/",
+   "title": "Periodic Transaction Report for 09/12/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-bf5feb82-a589-4318-a3ba-5905269d580a-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2025-09-01","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-fcd0cf80-47bd-4148-aa42-81d97935f89a",
+   "source": "senate",
+   "docId": "fcd0cf80-47bd-4148-aa42-81d97935f89a",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fcd0cf80-47bd-4148-aa42-81d97935f89a/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-321917b2-65f8-4370-9dc8-bf462aab5a9b",
+   "source": "senate",
+   "docId": "321917b2-65f8-4370-9dc8-bf462aab5a9b",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/321917b2-65f8-4370-9dc8-bf462aab5a9b/",
+   "title": "Periodic Transaction Report for 07/07/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-321917b2-65f8-4370-9dc8-bf462aab5a9b-1","sourceId":null,"owner":"spouse","assetName":"Luminar Technologies Inc","ticker":"LAZR","assetType":"Stock","type":"partial_sale","transactionDate":"2025-06-26","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-d1af8002-3bf0-4188-aca4-87007c729893",
+   "source": "senate",
+   "docId": "d1af8002-3bf0-4188-aca4-87007c729893",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-19",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d1af8002-3bf0-4188-aca4-87007c729893/",
+   "title": "Periodic Transaction Report for 06/19/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d1af8002-3bf0-4188-aca4-87007c729893-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2025-06-01","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-07155f69-e46a-49db-8341-66a2fab74c3c",
+   "source": "senate",
+   "docId": "07155f69-e46a-49db-8341-66a2fab74c3c",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-12",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/07155f69-e46a-49db-8341-66a2fab74c3c/",
+   "title": "Periodic Transaction Report for 03/12/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-07155f69-e46a-49db-8341-66a2fab74c3c-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2025-03-03","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  },
+  {
+   "id": "senate-de5dbd67-5370-432c-a943-a267f16ef49d",
+   "source": "senate",
+   "docId": "de5dbd67-5370-432c-a943-a267f16ef49d",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/de5dbd67-5370-432c-a943-a267f16ef49d/",
+   "title": "Periodic Transaction Report for 01/04/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-de5dbd67-5370-432c-a943-a267f16ef49d-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2024-12-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+]
+  }
+ ]
+}

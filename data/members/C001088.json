@@ -1,0 +1,79 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001088",
+  "bioguideId": "C001088",
+  "name": "Christopher A. Coons",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "DE",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-5a76ceb6-2d1d-4430-8a17-6512bcb402be",
+   "source": "senate",
+   "docId": "5a76ceb6-2d1d-4430-8a17-6512bcb402be",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-28",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5a76ceb6-2d1d-4430-8a17-6512bcb402be/",
+   "title": "Periodic Transaction Report for 08/28/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Christopher A",
+    "last": "Coons",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5a76ceb6-2d1d-4430-8a17-6512bcb402be-1","sourceId":null,"owner":"spouse","assetName":"W.L. Gore & Associates, Inc.","ticker":null,"assetType":"Non-Public Stock","type":"partial_sale","transactionDate":"2026-08-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: W.L. Gore & Associates, Inc. (Newark, Delaware); Description: Advanced materials manufacturing","comments":null}
+]
+  },
+  {
+   "id": "senate-1a0ba218-aebd-4e7c-a4b8-faa7b157a48a",
+   "source": "senate",
+   "docId": "1a0ba218-aebd-4e7c-a4b8-faa7b157a48a",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/1a0ba218-aebd-4e7c-a4b8-faa7b157a48a/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Christopher A",
+    "last": "Coons",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-d3762084-e080-4f01-89d5-90aa0974334f",
+   "source": "senate",
+   "docId": "d3762084-e080-4f01-89d5-90aa0974334f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d3762084-e080-4f01-89d5-90aa0974334f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Christopher A",
+    "last": "Coons",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

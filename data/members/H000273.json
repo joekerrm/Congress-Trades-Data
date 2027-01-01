@@ -1,0 +1,326 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H000273",
+  "bioguideId": "H000273",
+  "name": "John W. Hickenlooper",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "CO",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-1d75cb4e-2c07-44bc-b985-ef13e1142388",
+   "source": "senate",
+   "docId": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-29",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+   "title": "Periodic Transaction Report for 11/29/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-1d75cb4e-2c07-44bc-b985-ef13e1142388-3","sourceId":null,"owner":"spouse","assetName":"Liberty Media Corporation - Series C Common Stock","ticker":"FWONK","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-09","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-1d75cb4e-2c07-44bc-b985-ef13e1142388-2","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-04","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Underlying asset of Fidelity Brokerage Account"},
+{"id":"senate-1d75cb4e-2c07-44bc-b985-ef13e1142388-1","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"Stock","type":"sale","transactionDate":"2026-10-29","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Underyling asset of UBS Brokerage Account"}
+]
+  },
+  {
+   "id": "senate-d5b10a7a-5b87-4bac-b9d5-169ef0498fe9",
+   "source": "senate",
+   "docId": "d5b10a7a-5b87-4bac-b9d5-169ef0498fe9",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d5b10a7a-5b87-4bac-b9d5-169ef0498fe9/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8036348f-2470-41f7-be97-d822d0b17e7c",
+   "source": "senate",
+   "docId": "8036348f-2470-41f7-be97-d822d0b17e7c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8036348f-2470-41f7-be97-d822d0b17e7c/",
+   "title": "Periodic Transaction Report for 05/05/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8036348f-2470-41f7-be97-d822d0b17e7c-3","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Stock","ticker":"LBRDK","assetType":"Stock","type":"sale","transactionDate":"2025-05-19","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Sale of exercised stock option; strike price $77.68; expires 12/13/2030. This was a cashless sale that occurred on the same day the shares were exercised. The sale was part of the same 5/19/25 exercise transaction that was reported on the PTR filed on 6/13/25."},
+{"id":"senate-8036348f-2470-41f7-be97-d822d0b17e7c-2","sourceId":null,"owner":"dependent_child","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"Stock","type":"sale","transactionDate":"2025-06-03","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8036348f-2470-41f7-be97-d822d0b17e7c-1","sourceId":null,"owner":"dependent_child","assetName":"Palantir Technologies Inc. - Class A Common Stock","ticker":"PLTR","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-31980453-e298-4f21-9134-5d0b1a0e6491",
+   "source": "senate",
+   "docId": "31980453-e298-4f21-9134-5d0b1a0e6491",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/31980453-e298-4f21-9134-5d0b1a0e6491/",
+   "title": "Periodic Transaction Report for 03/04/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-31980453-e298-4f21-9134-5d0b1a0e6491-1","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"Stock","type":"partial_sale","transactionDate":"2026-02-05","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-83722654-25b1-499e-8ad5-4a1349d993a6",
+   "source": "senate",
+   "docId": "83722654-25b1-499e-8ad5-4a1349d993a6",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/83722654-25b1-499e-8ad5-4a1349d993a6/",
+   "title": "Periodic Transaction Report for 02/06/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-83722654-25b1-499e-8ad5-4a1349d993a6-4","sourceId":null,"owner":"self","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"Stock","type":"partial_sale","transactionDate":"2026-01-14","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-83722654-25b1-499e-8ad5-4a1349d993a6-3","sourceId":null,"owner":"self","assetName":"TJX Companies, Inc. (The) Common Stock","ticker":"TJX","assetType":"Stock","type":"partial_sale","transactionDate":"2026-01-14","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-83722654-25b1-499e-8ad5-4a1349d993a6-2","sourceId":null,"owner":"self","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"Stock","type":"purchase","transactionDate":"2026-01-14","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-83722654-25b1-499e-8ad5-4a1349d993a6-1","sourceId":null,"owner":"self","assetName":"Uber Technologies, Inc. Common Stock","ticker":"UBER","assetType":"Stock","type":"purchase","transactionDate":"2026-01-14","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-abe1d99a-f229-49cd-af07-301511ecf0d1",
+   "source": "senate",
+   "docId": "abe1d99a-f229-49cd-af07-301511ecf0d1",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/abe1d99a-f229-49cd-af07-301511ecf0d1/",
+   "title": "Periodic Transaction Report for 01/06/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-abe1d99a-f229-49cd-af07-301511ecf0d1-2","sourceId":null,"owner":"spouse","assetName":"Liberty Media Formula One Sr C","ticker":"FWONK","assetType":"Stock","type":"partial_sale","transactionDate":"2025-12-10","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-abe1d99a-f229-49cd-af07-301511ecf0d1-1","sourceId":null,"owner":"spouse","assetName":"Liberty Media Formula One Sr C","ticker":"FWONK","assetType":"Stock","type":"partial_sale","transactionDate":"2025-12-10","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-8a808088-5410-434a-a082-cf86637ba3d7",
+   "source": "senate",
+   "docId": "8a808088-5410-434a-a082-cf86637ba3d7",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8a808088-5410-434a-a082-cf86637ba3d7/",
+   "title": "Periodic Transaction Report for 10/06/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8a808088-5410-434a-a082-cf86637ba3d7-3","sourceId":null,"owner":"self","assetName":"Intuit Inc. - Common Stock","ticker":"INTU","assetType":"Stock","type":"purchase","transactionDate":"2025-09-02","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8a808088-5410-434a-a082-cf86637ba3d7-2","sourceId":null,"owner":"self","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"Stock","type":"sale","transactionDate":"2025-09-02","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-8a808088-5410-434a-a082-cf86637ba3d7-1","sourceId":null,"owner":"self","assetName":"Palo Alto Networks, Inc. Common Stock","ticker":"PANW","assetType":"Stock","type":"purchase","transactionDate":"2025-09-02","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-8bbbda05-9155-43c0-a273-352b87c5273f",
+   "source": "senate",
+   "docId": "8bbbda05-9155-43c0-a273-352b87c5273f",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8bbbda05-9155-43c0-a273-352b87c5273f/",
+   "title": "Periodic Transaction Report for 07/07/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8bbbda05-9155-43c0-a273-352b87c5273f-1","sourceId":null,"owner":"spouse","assetName":"Chipotle Mexican Grill","ticker":"CMG","assetType":"Stock","type":"partial_sale","transactionDate":"2025-06-12","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-36d82d69-0816-44bb-9d4d-5ce3cb68872b",
+   "source": "senate",
+   "docId": "36d82d69-0816-44bb-9d4d-5ce3cb68872b",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/36d82d69-0816-44bb-9d4d-5ce3cb68872b/",
+   "title": "Periodic Transaction Report for 06/13/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-36d82d69-0816-44bb-9d4d-5ce3cb68872b-1","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Sto","ticker":"LBRDK","assetType":"Stock","type":"purchase","transactionDate":"2025-05-19","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Exercised stock options; Strike price $77.68; Expires 12/13/2030"}
+]
+  },
+  {
+   "id": "senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18",
+   "source": "senate",
+   "docId": "f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-26",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18/",
+   "title": "Periodic Transaction Report for 05/27/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-8","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Sto","ticker":"LBRDK","assetType":"Stock","type":"sale","transactionDate":"2025-05-09","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Sale of exercised stock option; Strike price $77.68; Expires 12/13/2030"},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-7","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Sto","ticker":"LBRDK","assetType":"Stock","type":"purchase","transactionDate":"2025-05-09","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Exercised stock option; Strike price $77.68; Expires 12/13/2030"},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-6","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Sto","ticker":"LBRDK","assetType":"Stock","type":"sale","transactionDate":"2025-05-09","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Sale of exercised stock option; Strike price $76.45; Expires 12/11/2030"},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-5","sourceId":null,"owner":"spouse","assetName":"Liberty Broadband Corporation - Class C Common Sto","ticker":"LBRDK","assetType":"Stock","type":"purchase","transactionDate":"2025-05-09","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Exercised stock option; Strike price $76.45; Expires 12/11/2030"},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-4","sourceId":null,"owner":"spouse","assetName":"Liberty Media Formula One Sr C","ticker":"FWONK","assetType":"Stock","type":"partial_sale","transactionDate":"2025-05-09","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-3","sourceId":null,"owner":"spouse","assetName":"Liberty Media Formula One Sr C","ticker":"FWONK","assetType":"Stock","type":"sale","transactionDate":"2025-05-09","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Sale of exercised stock option; Strike price $62.90; Expires 12/08/2030"},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-2","sourceId":null,"owner":"spouse","assetName":"Liberty Media Formula One Sr C","ticker":"FWONK","assetType":"Stock","type":"purchase","transactionDate":"2025-05-09","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Exercised stock option; Strike price $62.90; Expires 12/08/2030"},
+{"id":"senate-f4eeafe8-a4a5-4d85-bf3b-04ad0b4aca18-1","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-25","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-2d8ab18f-612f-4dfd-92f7-87740b0cc9ec",
+   "source": "senate",
+   "docId": "2d8ab18f-612f-4dfd-92f7-87740b0cc9ec",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2d8ab18f-612f-4dfd-92f7-87740b0cc9ec/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-0ce898d6-4a82-4d78-a5b8-74df5b307720",
+   "source": "senate",
+   "docId": "0ce898d6-4a82-4d78-a5b8-74df5b307720",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0ce898d6-4a82-4d78-a5b8-74df5b307720/",
+   "title": "Periodic Transaction Report for 05/15/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-0ce898d6-4a82-4d78-a5b8-74df5b307720-1","sourceId":null,"owner":"self","assetName":"SDZNY - Sandoz Group AG","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2024-01-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-7ad9acc6-7b6d-4bc3-b753-e2ad4af8278d",
+   "source": "senate",
+   "docId": "7ad9acc6-7b6d-4bc3-b753-e2ad4af8278d",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-21",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/7ad9acc6-7b6d-4bc3-b753-e2ad4af8278d/",
+   "title": "Periodic Transaction Report for 04/21/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-7ad9acc6-7b6d-4bc3-b753-e2ad4af8278d-1","sourceId":null,"owner":"spouse","assetName":"Liberty Media Formula One Sr C","ticker":"FWONK","assetType":"Stock","type":"partial_sale","transactionDate":"2025-03-18","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  }
+ ]
+}

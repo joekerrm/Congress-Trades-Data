@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000293",
+  "bioguideId": "J000293",
+  "name": "Ron Johnson",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "WI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-7edd491e-0ee4-46cb-acb2-6c9d06b89803",
+   "source": "senate",
+   "docId": "7edd491e-0ee4-46cb-acb2-6c9d06b89803",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7edd491e-0ee4-46cb-acb2-6c9d06b89803/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron",
+    "last": "Johnson",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-be1cbc9f-7e98-4e7d-9f90-a060498d5449",
+   "source": "senate",
+   "docId": "be1cbc9f-7e98-4e7d-9f90-a060498d5449",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/be1cbc9f-7e98-4e7d-9f90-a060498d5449/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron",
+    "last": "Johnson",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

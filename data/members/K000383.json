@@ -1,0 +1,203 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000383",
+  "bioguideId": "K000383",
+  "name": "Angus S. King, Jr.",
+  "party": "Independent",
+  "chamber": "senate",
+  "state": "ME",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-e67c6e56-c81e-4e74-b960-849a460165e2",
+   "source": "senate",
+   "docId": "e67c6e56-c81e-4e74-b960-849a460165e2",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-14",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e67c6e56-c81e-4e74-b960-849a460165e2/",
+   "title": "Periodic Transaction Report for 09/14/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-e67c6e56-c81e-4e74-b960-849a460165e2-1","sourceId":null,"owner":"spouse","assetName":"EA - Electronic Arts Inc","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2026-08-05","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-a077d6df-36f1-4ebf-b7b1-b5568c88a4ec",
+   "source": "senate",
+   "docId": "a077d6df-36f1-4ebf-b7b1-b5568c88a4ec",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a077d6df-36f1-4ebf-b7b1-b5568c88a4ec/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b",
+   "source": "senate",
+   "docId": "09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-24",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b/",
+   "title": "Periodic Transaction Report for 03/24/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-9","sourceId":null,"owner":"spouse","assetName":"Uber Technologies, Inc. Common Stock","ticker":"UBER","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-8","sourceId":null,"owner":"spouse","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-7","sourceId":null,"owner":"spouse","assetName":"On Holding AG Class A Ordinary Shares","ticker":"ONON","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-6","sourceId":null,"owner":"spouse","assetName":"Netflix, Inc. - Common Stock","ticker":"NFLX","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-5","sourceId":null,"owner":"spouse","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-4","sourceId":null,"owner":"spouse","assetName":"Meta Platforms, Inc. - Class A Common Stock","ticker":"META","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-3","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-2","sourceId":null,"owner":"spouse","assetName":"Blackstone Inc. Common Stock","ticker":"BX","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-09b9c1ed-1d73-4f17-b6f8-7b2d92021c5b-1","sourceId":null,"owner":"spouse","assetName":"Autodesk, Inc. - Common Stock","ticker":"ADSK","assetType":"Stock","type":"sale","transactionDate":"2026-02-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-d7cae837-f73c-4eb1-b9fb-e510f53d65de",
+   "source": "senate",
+   "docId": "d7cae837-f73c-4eb1-b9fb-e510f53d65de",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-26",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d7cae837-f73c-4eb1-b9fb-e510f53d65de/",
+   "title": "Periodic Transaction Report for 01/26/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d7cae837-f73c-4eb1-b9fb-e510f53d65de-3","sourceId":null,"owner":"spouse","assetName":"Honeywell International Inc","ticker":"HON","assetType":"Stock","type":"purchase","transactionDate":"2025-12-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d7cae837-f73c-4eb1-b9fb-e510f53d65de-2","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company","ticker":"LLY","assetType":"Stock","type":"purchase","transactionDate":"2025-12-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d7cae837-f73c-4eb1-b9fb-e510f53d65de-1","sourceId":null,"owner":"spouse","assetName":"Comcast Corp A","ticker":"CMCSA","assetType":"Stock","type":"sale","transactionDate":"2025-12-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-218c16a3-d408-4cc0-aa89-08730d05dfc3",
+   "source": "senate",
+   "docId": "218c16a3-d408-4cc0-aa89-08730d05dfc3",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-18",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/218c16a3-d408-4cc0-aa89-08730d05dfc3/",
+   "title": "Periodic Transaction Report for 08/18/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-25","sourceId":null,"owner":"spouse","assetName":"Vertiv Holdings, LLC Class A Common Stock","ticker":"VRT","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-24","sourceId":null,"owner":"spouse","assetName":"Uber Technologies Inc","ticker":"UBER","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-23","sourceId":null,"owner":"spouse","assetName":"Thermo Fisher Scientific Inc","ticker":"TMO","assetType":"Stock","type":"sale","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-22","sourceId":null,"owner":"spouse","assetName":"Quanta Services, Inc. Common Stock","ticker":"PWR","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-21","sourceId":null,"owner":"spouse","assetName":"PayPal Holdings, Inc. - Common Stock","ticker":"PYPL","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-20","sourceId":null,"owner":"spouse","assetName":"On Holding AG Class A Ordinary Shares","ticker":"ONON","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-19","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-18","sourceId":null,"owner":"spouse","assetName":"Netflix Inc","ticker":"NFLX","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-17","sourceId":null,"owner":"spouse","assetName":"Microsoft Corp","ticker":"MSFT","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-16","sourceId":null,"owner":"spouse","assetName":"Meta Platforms Inc","ticker":"META","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-15","sourceId":null,"owner":"spouse","assetName":"Marvell Technology Inc","ticker":"MRVL","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-14","sourceId":null,"owner":"spouse","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-13","sourceId":null,"owner":"spouse","assetName":"Kirby Corp","ticker":"KEX","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-12","sourceId":null,"owner":"spouse","assetName":"JP Morgan Chase & Company","ticker":"JPM","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-11","sourceId":null,"owner":"spouse","assetName":"Exxon Mobil Corp","ticker":"XOM","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-10","sourceId":null,"owner":"spouse","assetName":"Blackstone Inc","ticker":"BX","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-9","sourceId":null,"owner":"spouse","assetName":"Bank of America Corp","ticker":"BAC","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-8","sourceId":null,"owner":"spouse","assetName":"Autodesk Inc","ticker":"ADSK","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-7","sourceId":null,"owner":"spouse","assetName":"Arista Networks Inc","ticker":"ANET","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-6","sourceId":null,"owner":"spouse","assetName":"Applied Materials, Inc. - Common Stock","ticker":"AMAT","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-5","sourceId":null,"owner":"spouse","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-4","sourceId":null,"owner":"spouse","assetName":"Advanced Micro Devices, Inc. - Common Stock","ticker":"AMD","assetType":"Stock","type":"purchase","transactionDate":"2025-07-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-3","sourceId":null,"owner":"spouse","assetName":"MAINE ST TURNPIKE AUTH RE REV BOND","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-07-14","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.00 Matures: 07/01/2031","comments":"PRE-REFUNDED / CALLED"},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-2","sourceId":null,"owner":"spouse","assetName":"MAINE ST TURNPIKE AUTH SP BOND","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-07-14","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.00 Matures: 07/01/2026","comments":"PRE-REFUNDED/CALLED"},
+{"id":"senate-218c16a3-d408-4cc0-aa89-08730d05dfc3-1","sourceId":null,"owner":"spouse","assetName":"Unitedhealth Group Inc","ticker":"UNH","assetType":"Stock","type":"sale","transactionDate":"2025-07-15","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-caf15459-897f-4f5d-9c4a-0a8e49b702ec",
+   "source": "senate",
+   "docId": "caf15459-897f-4f5d-9c4a-0a8e49b702ec",
+   "filingType": "amendment",
+   "reportYear": 2023,
+   "filingDate": "2025-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/caf15459-897f-4f5d-9c4a-0a8e49b702ec/",
+   "title": "Annual Report for CY 2023 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-31f21bd8-5300-441c-b6e5-a2fe0661cc57",
+   "source": "senate",
+   "docId": "31f21bd8-5300-441c-b6e5-a2fe0661cc57",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/31f21bd8-5300-441c-b6e5-a2fe0661cc57/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Angus S",
+    "last": "King, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

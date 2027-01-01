@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000555",
+  "bioguideId": "G000555",
+  "name": "Kirsten E. Gillibrand",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NY",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-2beb582f-859a-4e8c-98fb-b0887f52a494",
+   "source": "senate",
+   "docId": "2beb582f-859a-4e8c-98fb-b0887f52a494",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2beb582f-859a-4e8c-98fb-b0887f52a494/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Kirsten E",
+    "last": "Gillibrand",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-1458b0e4-3292-47e1-ad25-90fdc21e83a0",
+   "source": "senate",
+   "docId": "1458b0e4-3292-47e1-ad25-90fdc21e83a0",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-04-23",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/1458b0e4-3292-47e1-ad25-90fdc21e83a0/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Kirsten E",
+    "last": "Gillibrand",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

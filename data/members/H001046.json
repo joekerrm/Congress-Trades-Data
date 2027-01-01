@@ -1,0 +1,98 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001046",
+  "bioguideId": "H001046",
+  "name": "Martin Heinrich",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NM",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-f2914d75-d108-4c63-a21c-f45d9215f01a",
+   "source": "senate",
+   "docId": "f2914d75-d108-4c63-a21c-f45d9215f01a",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/f2914d75-d108-4c63-a21c-f45d9215f01a/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Martin",
+    "last": "Heinrich",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-fb24f5ac-4da1-4977-9090-fcad80783c46",
+   "source": "senate",
+   "docId": "fb24f5ac-4da1-4977-9090-fcad80783c46",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fb24f5ac-4da1-4977-9090-fcad80783c46/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Martin",
+    "last": "Heinrich",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-c6f8a29d-c6b0-499a-aa77-008d913436a6",
+   "source": "senate",
+   "docId": "c6f8a29d-c6b0-499a-aa77-008d913436a6",
+   "filingType": "amendment",
+   "reportYear": 2022,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/c6f8a29d-c6b0-499a-aa77-008d913436a6/",
+   "title": "Annual Report for CY 2022 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Martin",
+    "last": "Heinrich",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-322f8a38-8455-4a4f-998d-b9ce2eea60c8",
+   "source": "senate",
+   "docId": "322f8a38-8455-4a4f-998d-b9ce2eea60c8",
+   "filingType": "amendment",
+   "reportYear": 2023,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/322f8a38-8455-4a4f-998d-b9ce2eea60c8/",
+   "title": "Annual Report for CY 2023 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Martin",
+    "last": "Heinrich",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

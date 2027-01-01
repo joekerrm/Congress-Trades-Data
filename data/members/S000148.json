@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000148",
+  "bioguideId": "S000148",
+  "name": "Charles E. Schumer",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NY",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-6fea64b8-6c11-41ee-b5a1-61dae7d03775",
+   "source": "senate",
+   "docId": "6fea64b8-6c11-41ee-b5a1-61dae7d03775",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/6fea64b8-6c11-41ee-b5a1-61dae7d03775/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Charles E",
+    "last": "Schumer",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-bba80a2f-2cff-4c01-a60e-416b8b44c8cd",
+   "source": "senate",
+   "docId": "bba80a2f-2cff-4c01-a60e-416b8b44c8cd",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/bba80a2f-2cff-4c01-a60e-416b8b44c8cd/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Charles E",
+    "last": "Schumer",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

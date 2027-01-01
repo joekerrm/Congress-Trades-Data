@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001303",
+  "bioguideId": "B001303",
+  "name": "Lisa Blunt Rochester",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "DE",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-a1efffdb-c810-48e4-ac20-08c77313fc71",
+   "source": "senate",
+   "docId": "a1efffdb-c810-48e4-ac20-08c77313fc71",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a1efffdb-c810-48e4-ac20-08c77313fc71/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Lisa",
+    "last": "Blunt Rochester",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8b27a178-5d21-4754-9f85-ff6471d75dea",
+   "source": "senate",
+   "docId": "8b27a178-5d21-4754-9f85-ff6471d75dea",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8b27a178-5d21-4754-9f85-ff6471d75dea/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Lisa",
+    "last": "Blunt Rochester",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

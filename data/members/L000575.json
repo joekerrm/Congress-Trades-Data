@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000575",
+  "bioguideId": "L000575",
+  "name": "James Lankford",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "OK",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-803e6ea9-d1e0-48d3-bfa2-2c64b802387c",
+   "source": "senate",
+   "docId": "803e6ea9-d1e0-48d3-bfa2-2c64b802387c",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/803e6ea9-d1e0-48d3-bfa2-2c64b802387c/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James P",
+    "last": "Lankford",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-46c769a4-050d-4298-b95a-41284ad787e5",
+   "source": "senate",
+   "docId": "46c769a4-050d-4298-b95a-41284ad787e5",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/46c769a4-050d-4298-b95a-41284ad787e5/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James P",
+    "last": "Lankford",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

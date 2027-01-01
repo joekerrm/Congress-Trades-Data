@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001061",
+  "bioguideId": "H001061",
+  "name": "John Hoeven",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "ND",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-5017f261-566c-4890-bd83-90ad12d39faf",
+   "source": "senate",
+   "docId": "5017f261-566c-4890-bd83-90ad12d39faf",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/5017f261-566c-4890-bd83-90ad12d39faf/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Hoeven",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e9ae89fc-42b9-4dd3-a3ce-5a37aea0bb34",
+   "source": "senate",
+   "docId": "e9ae89fc-42b9-4dd3-a3ce-5a37aea0bb34",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e9ae89fc-42b9-4dd3-a3ce-5a37aea0bb34/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Hoeven",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "Y000064",
+  "bioguideId": "Y000064",
+  "name": "Todd Young",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "IN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-9bbf2f7c-29b1-40a3-9731-81d7ccc10da9",
+   "source": "senate",
+   "docId": "9bbf2f7c-29b1-40a3-9731-81d7ccc10da9",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-17",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/9bbf2f7c-29b1-40a3-9731-81d7ccc10da9/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Todd",
+    "last": "Young",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-fb5f7acf-ca54-4557-87cf-33d7bacb6bfa",
+   "source": "senate",
+   "docId": "fb5f7acf-ca54-4557-87cf-33d7bacb6bfa",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fb5f7acf-ca54-4557-87cf-33d7bacb6bfa/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Todd",
+    "last": "Young",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

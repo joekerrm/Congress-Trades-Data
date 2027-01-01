@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "unmatched-senate-graham-darline",
+  "bioguideId": null,
+  "name": "Darline Graham",
+  "party": null,
+  "chamber": "senate",
+  "state": null,
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-3f5f8a40-87d9-4e6c-ba86-7f65faa0dd47",
+   "source": "senate",
+   "docId": "3f5f8a40-87d9-4e6c-ba86-7f65faa0dd47",
+   "filingType": "new_filer",
+   "reportYear": 2026,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/3f5f8a40-87d9-4e6c-ba86-7f65faa0dd47/",
+   "title": "New Filer Report for 07/14/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Darline",
+    "last": "Graham",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

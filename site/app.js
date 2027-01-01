@@ -14,6 +14,18 @@ const FILINGS = {
   termination: "Final report on leaving office", new_filer: "New member report",
   blind_trust: "Blind trust notice",
 };
+const STATES = {
+  AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado",
+  CT: "Connecticut", DE: "Delaware", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois",
+  IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland",
+  MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana",
+  NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico", NY: "New York",
+  NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania",
+  RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah",
+  VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming",
+  DC: "District of Columbia", PR: "Puerto Rico", GU: "Guam", VI: "Virgin Islands", AS: "American Samoa",
+  MP: "Northern Mariana Islands",
+};
 const app = document.getElementById("app");
 
 function el(tag, attrs = {}, ...children) {
@@ -38,6 +50,8 @@ const showDate = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US
 const money = (n) => "$" + n.toLocaleString("en-US",
   { minimumFractionDigits: Number.isInteger(n) ? 0 : 2 });
 const plural = (n, word) => `${n.toLocaleString("en-US")} ${word}${n === 1 ? "" : "s"}`;
+// For searching: "Barragán" is found by "barragan".
+const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim().toLowerCase();
 const memberUrl = (m) => `member.html?id=${encodeURIComponent(m.id)}`;
 
 function amount(t) {
@@ -46,10 +60,12 @@ function amount(t) {
 }
 
 function seat(m) {
-  const place = m.chamber === "senate" ? `${m.state}, now in the Senate`
-    : m.district ? `${m.state}-${m.district}` : m.state;
-  return [m.party, place].filter(Boolean).join(", ");
+  const place = m.chamber === "senate" ? ["Senate", m.state] : [m.district ? `${m.state}-${m.district}` : m.state];
+  return [m.party, ...place].filter(Boolean).join(", ");
 }
+
+// Must give the same key as company_key() in pipeline/companies.py.
+const companyUrl = (ticker) => `company.html?id=${encodeURIComponent(ticker.replace(/[^A-Z0-9]+/g, "."))}`;
 
 function officialLink(filing, text) {
   return el("a", { href: filing.sourceUrl.startsWith("https://") ? filing.sourceUrl : null,
@@ -59,31 +75,71 @@ function officialLink(filing, text) {
 // A trade cannot happen after it was filed, and the law requiring these reports dates from 2012.
 const oddDate = (iso, filing) => iso > filing.filingDate || iso < "2012-01-01";
 
-function tradeRow(t, filing, showFiled) {
+// Columns: the member is shown on company pages, the filing date wherever reports are mixed.
+function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
   const [label, style] = TYPES[t.type];
   const days = Math.round((new Date(filing.filingDate) - new Date(t.transactionDate)) / 864e5);
-  const odd = oddDate(t.transactionDate, filing);
-  const cell = (name, ...content) => el("td", { "data-label": name }, el("div", {}, ...content));
-  return el("tr", {},
-    cell("Asset", t.assetName, t.ticker ? ` (${t.ticker})` : "",
-      t.status === "new" ? null : el("small", { class: "flag" },
-        t.status === "amended" ? "Amends an earlier entry" : "Deletes an earlier entry"),
-      t.description ? el("small", {}, t.description) : null,
-      t.comments ? el("small", {}, t.comments) : null),
+  const cell = (name, ...content) => el("td", { "data-label": name },
+    el("div", {}, ...content.filter((c) => c !== null)));
+  const notes = [
+    t.status === "amended" ? el("small", { class: "flag" }, "Amends an earlier entry") : null,
+    t.status === "deleted" ? el("small", { class: "flag" }, "Deletes an earlier entry") : null,
+    t.description ? el("small", {}, t.description) : null,
+    t.comments ? el("small", {}, t.comments) : null,
+  ];
+  const first = showMember
+    ? cell("Member", el("a", { href: memberUrl(member) }, member.name), el("small", {}, seat(member)),
+      el("small", {}, t.assetName), ...notes)
+    : cell("Asset", t.assetName, ...(t.ticker ? [" (", el("a", { href: companyUrl(t.ticker) }, t.ticker), ")"] : []), ...notes);
+  return el("tr", {}, first,
     cell("Type", el("span", { class: style }, label)),
     cell("Owner", OWNERS[t.owner]),
     cell("Amount", amount(t)),
     cell("Traded", el("span", { class: "nowrap" }, showDate(t.transactionDate)),
-      odd ? el("small", { class: "flag" }, "Date as filed, looks wrong")
+      oddDate(t.transactionDate, filing) ? el("small", { class: "flag" }, "Date as filed, looks wrong")
         : el("small", {}, `${plural(days, "day")} before filing`)),
     showFiled ? cell("Filed", officialLink(filing, showDate(filing.filingDate))) : null);
 }
 
-function tradeTable(rows, showFiled) {
-  const heads = ["Asset", "Type", "Owner", "Amount", "Traded", ...(showFiled ? ["Filed"] : [])];
+function tradeTable(rows, showMember, showFiled) {
+  const heads = [showMember ? "Member" : "Asset", "Type", "Owner", "Amount", "Traded", ...(showFiled ? ["Filed"] : [])];
   return el("table", {},
     el("thead", {}, el("tr", {}, ...heads.map((h) => el("th", { scope: "col" }, h)))),
-    el("tbody", {}, ...rows.map(([t, filing]) => tradeRow(t, filing, showFiled))));
+    el("tbody", {}, ...rows.map((row) => tradeRow(row, showMember, showFiled))));
+}
+
+// A searchable, sortable list of trades. rows: [{ trade, filing, member }], newest filed first.
+function tradeList(rows, showMember) {
+  const query = el("input", { type: "search", autocomplete: "off" });
+  const type = el("select", {}, el("option", { value: "" }, "All"),
+    ...Object.entries(TYPES).map(([value, [label]]) => el("option", { value }, label)));
+  const order = el("select", {}, el("option", { value: "filed" }, "Newest filed"),
+    el("option", { value: "traded" }, "Newest traded"), el("option", { value: "amount" }, "Largest amount"));
+  const count = el("p", { class: "muted", "aria-live": "polite" });
+  const results = el("div");
+  let shown = PAGE_SIZE;
+  const draw = () => {
+    const words = plain(query.value).split(/\s+/);
+    const found = rows.filter(({ trade: t, member }) => {
+      const text = plain(showMember ? `${member.name} ${member.state} ${STATES[member.state]} ${member.party}` : `${t.assetName} ${t.ticker || ""}`);
+      return (!type.value || t.type === type.value) && words.every((w) => text.includes(w));
+    });
+    if (order.value === "traded") found.sort((a, b) => b.trade.transactionDate.localeCompare(a.trade.transactionDate));
+    if (order.value === "amount") found.sort((a, b) => b.trade.amountMin - a.trade.amountMin);
+    count.textContent = plural(found.length, "trade");
+    results.replaceChildren(found.length ? tradeTable(found.slice(0, shown), showMember, true) : "");
+    if (found.length > shown) {
+      results.append(el("button", { type: "button", class: "more",
+        onclick: () => { shown += PAGE_SIZE; draw(); } }, `Show more (${(found.length - shown).toLocaleString("en-US")} left)`));
+    }
+  };
+  for (const input of [query, type, order]) {
+    input.addEventListener("input", () => { shown = PAGE_SIZE; draw(); });
+  }
+  draw();
+  return [el("div", { class: "filters" },
+    el("label", {}, showMember ? "Member, state or party" : "Company or ticker", query),
+    el("label", {}, "Type", type), el("label", {}, "Order", order)), count, results];
 }
 
 function filingCard(filing) {
@@ -91,14 +147,14 @@ function filingCard(filing) {
   const card = el("article", { class: "filing" },
     el("h2", {}, el("a", { href: memberUrl(member) }, member.name), " ", el("small", {}, seat(member))),
     el("p", { class: "meta" }, `Filed ${showDate(filing.filingDate)}. `,
-      trades ? `${plural(total, "trade")}. ` : "", officialLink(filing, "Official report (PDF)")));
+      trades ? `${plural(total, "trade")}. ` : "", officialLink(filing, filing.source === "house" ? "Official report (PDF)" : "Official report (Senate)")));
   if (!trades) {
     card.append(el("p", {}, filing.needsManualReview
       ? "The trades in this report could not be read automatically. Open the official report to see them."
       : "The trades in this report have not been read yet."));
     return card;
   }
-  const draw = (count) => tradeTable(trades.slice(0, count).map((t) => [t, filing]), false);
+  const draw = (count) => tradeTable(trades.slice(0, count).map((trade) => ({ trade, filing, member })), false, false);
   let table = draw(PREVIEW_ROWS);
   card.append(table);
   const rest = () => total > trades.length
@@ -117,7 +173,7 @@ function filingCard(filing) {
 
 async function recentPage() {
   const { filings } = await load("latest.json");
-  const reports = filings.filter((f) => f.filingType === "ptr");
+  const reports = filings.filter((f) => f.filingType === "ptr" && !f.supersededBy);
   app.replaceChildren(...(reports.length ? reports.map(filingCard)
     : [el("p", {}, "No recent trade reports. ", el("a", { href: "members.html" }, "Browse by member"), ".")]));
 }
@@ -128,15 +184,15 @@ async function membersPage() {
   members.sort((a, b) => surname(a).localeCompare(surname(b)) || a.name.localeCompare(b.name));
   const form = document.getElementById("filters");
   for (const key of ["state", "party"]) {
-    const values = [...new Set(members.map((m) => m[key]).filter(Boolean))].sort();
-    form.elements[key].append(...values.map((v) => el("option", { value: v }, v)));
+    const values = [...new Set(members.map((m) => m[key]).filter(Boolean))]
+      .sort((a, b) => (STATES[a] || a).localeCompare(STATES[b] || b));
+    form.elements[key].append(...values.map((v) => el("option", { value: v }, STATES[v] || v)));
   }
-  const plain = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const draw = () => {
     const words = plain(form.elements.q.value).split(/\s+/);
-    const { state, party } = form.elements;
+    const { chamber, state, party } = form.elements;
     const found = members.filter((m) => words.every((w) => plain(m.name).includes(w))
-      && (!state.value || m.state === state.value) && (!party.value || m.party === party.value));
+      && (!chamber.value || m.chamber === chamber.value) && (!state.value || m.state === state.value) && (!party.value || m.party === party.value));
     document.getElementById("count").textContent = plural(found.length, "member");
     app.replaceChildren(el("ul", { class: "members" }, ...found.map((m) => el("li", {},
       el("a", { href: memberUrl(m) }, m.name),
@@ -153,33 +209,9 @@ async function memberPage() {
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
   const { member, filings } = await load(`members/${id}.json`);
   document.title = `${member.name} | KnowInfluence`;
-  const trades = filings.flatMap((f) => (f.transactions || []).map((t) => [t, f]));
+  const trades = filings.filter((f) => !f.supersededBy)
+    .flatMap((filing) => (filing.transactions || []).map((trade) => ({ trade, filing, member })));
   const unread = filings.filter((f) => f.filingType === "ptr" && !f.transactions).length;
-
-  const query = el("input", { type: "search", autocomplete: "off" });
-  const type = el("select", {}, el("option", { value: "" }, "All"),
-    ...Object.entries(TYPES).map(([value, [label]]) => el("option", { value }, label)));
-  const order = el("select", {}, el("option", { value: "filed" }, "Newest filed"),
-    el("option", { value: "traded" }, "Newest traded"), el("option", { value: "amount" }, "Largest amount"));
-  const count = el("p", { class: "muted", "aria-live": "polite" });
-  const results = el("div");
-  let shown = PAGE_SIZE;
-  const draw = () => {
-    const text = query.value.trim().toLowerCase();
-    const found = trades.filter(([t]) => (!type.value || t.type === type.value)
-      && `${t.assetName} ${t.ticker || ""}`.toLowerCase().includes(text));
-    if (order.value === "traded") found.sort(([a], [b]) => b.transactionDate.localeCompare(a.transactionDate));
-    if (order.value === "amount") found.sort(([a], [b]) => b.amountMin - a.amountMin);
-    count.textContent = plural(found.length, "trade");
-    results.replaceChildren(found.length ? tradeTable(found.slice(0, shown), true) : "");
-    if (found.length > shown) {
-      results.append(el("button", { type: "button", class: "more",
-        onclick: () => { shown += PAGE_SIZE; draw(); } }, `Show more (${(found.length - shown).toLocaleString("en-US")} left)`));
-    }
-  };
-  for (const input of [query, type, order]) {
-    input.addEventListener("input", () => { shown = PAGE_SIZE; draw(); });
-  }
 
   app.replaceChildren(
     el("h1", {}, member.name), el("p", { class: "intro" }, seat(member)),
@@ -188,25 +220,71 @@ async function memberPage() {
     unread ? el("p", { class: "notice" },
       `The list below is incomplete. ${plural(unread, "trade report")} could not be read automatically, usually because of scanning. Open ${unread === 1 ? "it" : "them"} under All filings.`) : "",
     el("h2", {}, "Trades"),
-    ...(trades.length ? [el("div", { class: "filters" }, el("label", {}, "Company or ticker", query),
-      el("label", {}, "Type", type), el("label", {}, "Order", order)), count, results]
+    ...(trades.length ? tradeList(trades, false)
       : [el("p", {}, "No trades have been read from this member’s filings since 2025.")]),
     el("h2", {}, "All filings"),
     el("ul", { class: "members" }, ...filings.map((f) => el("li", {},
       officialLink(f, FILINGS[f.filingType] || "Filing"),
       el("small", {}, `Filed ${showDate(f.filingDate)}`
         + (f.transactions ? `, ${plural(f.transactions.length, "trade")}`
-          : f.format === "scanned" ? ", scanned" : ""))))));
-  if (trades.length) draw();
+          : f.format === "scanned" ? ", scanned" : "")
+        + (f.supersededBy ? ". Replaced by a later amendment" : ""))))));
+}
+
+const MAX_COMPANIES = 100;
+
+async function companiesPage() {
+  const { companies } = await load("companies/index.json");
+  companies.sort((a, b) => b.members - a.members || b.trades - a.trades || a.name.localeCompare(b.name));
+  const form = document.getElementById("filters");
+  const draw = () => {
+    const text = plain(form.elements.q.value);
+    const words = text.split(/\s+/);
+    const isTicker = (c) => c.ticker !== null && c.ticker.toLowerCase() === text;
+    const found = companies.filter((c) => words.every((w) => plain(`${c.name} ${c.ticker || ""}`).includes(w)));
+    found.sort((a, b) => isTicker(b) - isTicker(a)); // an exact ticker comes first
+    document.getElementById("count").textContent = !text
+      ? `Traded by the most members. Search to see all ${companies.length.toLocaleString("en-US")}.`
+      : found.length > MAX_COMPANIES ? `${found.length.toLocaleString("en-US")} matches, showing the first ${MAX_COMPANIES}`
+        : plural(found.length, "match").replace("matchs", "matches");
+    app.replaceChildren(el("ul", { class: "members" }, ...found.slice(0, MAX_COMPANIES).map((c) => el("li", {},
+      el("a", { href: `company.html?id=${encodeURIComponent(c.id)}` }, c.name, c.ticker ? ` (${c.ticker})` : ""),
+      el("small", {}, `${plural(c.trades, "trade")} by ${plural(c.members, "member")}`)))));
+  };
+  form.addEventListener("input", draw);
+  form.addEventListener("submit", (event) => event.preventDefault());
+  draw();
+}
+
+async function companyPage() {
+  const id = new URLSearchParams(location.search).get("id") || "";
+  // Must pick the same file as shard_name() in pipeline/companies.py.
+  const first = id.replace(/^n-/, "").charAt(0).toLowerCase();
+  if (!/^[a-z0-9]$/.test(first)) throw new Error("bad company id");
+  const shard = await load(`companies/${/[a-z]/.test(first) ? first : "0"}.json`);
+  if (!Object.hasOwn(shard.companies, id)) throw new Error("unknown company");
+  const { name, ticker, transactions } = shard.companies[id];
+  const rows = transactions.map((trade) => ({ trade,
+    filing: shard.filings[trade.filingId], member: shard.members[trade.memberId] }));
+  const people = new Set(transactions.map((t) => t.memberId)).size;
+  document.title = `${ticker || name} | KnowInfluence`;
+  app.replaceChildren(
+    el("h1", {}, ticker ? `${name} (${ticker})` : name),
+    el("p", { class: "intro" }, `${plural(people, "member")} reported ${plural(rows.length, "trade")} in filings since 2025.`),
+    el("p", { class: "muted" }, "Trades in scanned reports are not included."
+      + (ticker ? " Bonds and funds may be listed separately by name." : "")),
+    ...tradeList(rows, true));
 }
 
 const page = document.body.dataset.page;
-document.querySelector(`nav a[href="${{ recent: "index", member: "members" }[page] || page}.html"]`)
+document.querySelector(`nav a[href="${{ recent: "index", member: "members", company: "companies" }[page] || page}.html"]`)
   ?.setAttribute("aria-current", "page");
-const start = { recent: recentPage, members: membersPage, member: memberPage }[page];
+const start = { recent: recentPage, members: membersPage, member: memberPage,
+  companies: companiesPage, company: companyPage }[page];
 start?.().catch((error) => {
   console.error(error);
-  app.replaceChildren(el("p", { class: "notice" }, page === "member"
-    ? "This member’s filings could not be loaded. Check the link, or search on the Members page."
-    : "The filings could not be loaded. Please reload the page."));
+  app.replaceChildren(el("p", { class: "notice" }, {
+    member: "This member’s filings could not be loaded. Check the link, or search on the Members page.",
+    company: "No trades were found for this link. Try searching on the Companies page.",
+  }[page] || "The filings could not be loaded. Please reload the page."));
 });

@@ -1,0 +1,102 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000312",
+  "bioguideId": "J000312",
+  "name": "James C. Justice",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "WV",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-0a93a20c-2a0f-4979-80ca-cc2f61297527",
+   "source": "senate",
+   "docId": "0a93a20c-2a0f-4979-80ca-cc2f61297527",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-28",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0a93a20c-2a0f-4979-80ca-cc2f61297527/",
+   "title": "Periodic Transaction Report for 09/28/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James Conley",
+    "last": "Justice, II",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-0a93a20c-2a0f-4979-80ca-cc2f61297527-1","sourceId":null,"owner":"self","assetName":"Greenbrier Hotel Corporation and Affiliates","ticker":null,"assetType":"Non-Public Stock","type":"partial_sale","transactionDate":"2026-08-14","notificationDate":null,"amountMin":50000000,"amountMax":null,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Greenbrier Hotel Corporation and Affiliates (White Sulphur Springs, WV); Description: Hospitality","comments":null}
+]
+  },
+  {
+   "id": "senate-5a069df5-928e-4ce3-b505-e0b2312823c8",
+   "source": "senate",
+   "docId": "5a069df5-928e-4ce3-b505-e0b2312823c8",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-09-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/5a069df5-928e-4ce3-b505-e0b2312823c8/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James Conley",
+    "last": "Justice, II",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8ee74188-75a9-4289-b6bd-5ccb94fd6b18",
+   "source": "senate",
+   "docId": "8ee74188-75a9-4289-b6bd-5ccb94fd6b18",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-10",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8ee74188-75a9-4289-b6bd-5ccb94fd6b18/",
+   "title": "Periodic Transaction Report for 10/10/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James Conley",
+    "last": "Justice, II",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8ee74188-75a9-4289-b6bd-5ccb94fd6b18-1","sourceId":null,"owner":"self","assetName":"Peoples Bancorp Inc. - Common Stock","ticker":"PEBO","assetType":"Stock","type":"sale","transactionDate":"2025-08-28","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-d1dbc013-fc0a-4ab4-b3fc-b6bfd4ce7a40",
+   "source": "senate",
+   "docId": "d1dbc013-fc0a-4ab4-b3fc-b6bfd4ce7a40",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-07-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d1dbc013-fc0a-4ab4-b3fc-b6bfd4ce7a40/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James Conley",
+    "last": "Justice, II",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

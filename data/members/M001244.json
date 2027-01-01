@@ -1,0 +1,201 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001244",
+  "bioguideId": "M001244",
+  "name": "Ashley Moody",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "FL",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-7ca4d0a0-27f8-44f1-b393-f61d2d62df02",
+   "source": "senate",
+   "docId": "7ca4d0a0-27f8-44f1-b393-f61d2d62df02",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7ca4d0a0-27f8-44f1-b393-f61d2d62df02/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ashley",
+    "last": "Moody",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-2a8e3a84-ea4e-41c8-8653-1dc74abeade9",
+   "source": "senate",
+   "docId": "2a8e3a84-ea4e-41c8-8653-1dc74abeade9",
+   "filingType": "new_filer",
+   "reportYear": 2025,
+   "filingDate": "2025-05-21",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2a8e3a84-ea4e-41c8-8653-1dc74abeade9/",
+   "title": "New Filer Report for 01/21/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ashley",
+    "last": "Moody",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-bc4381fc-d714-45da-be6f-1fa87f2212ba",
+   "source": "senate",
+   "docId": "bc4381fc-d714-45da-be6f-1fa87f2212ba",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/bc4381fc-d714-45da-be6f-1fa87f2212ba/",
+   "title": "Periodic Transaction Report for 05/14/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ashley",
+    "last": "Moody",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-bc4381fc-d714-45da-be6f-1fa87f2212ba-4","sourceId":null,"owner":"self","assetName":"ET","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-04-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-bc4381fc-d714-45da-be6f-1fa87f2212ba-3","sourceId":null,"owner":"self","assetName":"JPM","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-04-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-bc4381fc-d714-45da-be6f-1fa87f2212ba-2","sourceId":null,"owner":"self","assetName":"ARCC","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-04-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-bc4381fc-d714-45da-be6f-1fa87f2212ba-1","sourceId":null,"owner":"self","assetName":"HWM","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-04-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9",
+   "source": "senate",
+   "docId": "19100e4c-0acb-45fb-9eb3-34ec9460d5e9",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-20",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/19100e4c-0acb-45fb-9eb3-34ec9460d5e9/",
+   "title": "Periodic Transaction Report for 04/20/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ashley",
+    "last": "Moody",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-9","sourceId":null,"owner":"self","assetName":"SMCI PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-03-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-8","sourceId":null,"owner":"self","assetName":"NVDA","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-03-21","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-7","sourceId":null,"owner":"self","assetName":"NVDA","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-03-20","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-6","sourceId":null,"owner":"self","assetName":"SMCI","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2025-03-24","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-5","sourceId":null,"owner":"self","assetName":"SMCI CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-03-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-4","sourceId":null,"owner":"self","assetName":"SMCI CALL","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2025-03-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-3","sourceId":null,"owner":"self","assetName":"SMCI CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-03-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-2","sourceId":null,"owner":"self","assetName":"NVDA CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-03-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-19100e4c-0acb-45fb-9eb3-34ec9460d5e9-1","sourceId":null,"owner":"self","assetName":"SMCI","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-03-25","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-376521e5-ad5e-44ec-8bd4-63847da2e049",
+   "source": "senate",
+   "docId": "376521e5-ad5e-44ec-8bd4-63847da2e049",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-22",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/376521e5-ad5e-44ec-8bd4-63847da2e049/",
+   "title": "Periodic Transaction Report for 03/23/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ashley",
+    "last": "Moody",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-24","sourceId":null,"owner":"self","assetName":"LLY","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-03-06","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-23","sourceId":null,"owner":"self","assetName":"CRWD PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-22","sourceId":null,"owner":"self","assetName":"CCL PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-21","sourceId":null,"owner":"self","assetName":"OKTA PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-20","sourceId":null,"owner":"self","assetName":"AMD","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-02-24","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-19","sourceId":null,"owner":"self","assetName":"SMCI","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-18","sourceId":null,"owner":"self","assetName":"SMCI","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-17","sourceId":null,"owner":"self","assetName":"HWM","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-16","sourceId":null,"owner":"self","assetName":"AMAT CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-15","sourceId":null,"owner":"self","assetName":"ASML CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-14","sourceId":null,"owner":"self","assetName":"CRSP CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-13","sourceId":null,"owner":"self","assetName":"ARDX CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-12","sourceId":null,"owner":"self","assetName":"NCLH CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-11","sourceId":null,"owner":"self","assetName":"NCLH CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-10","sourceId":null,"owner":"self","assetName":"QQQ M CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-9","sourceId":null,"owner":"self","assetName":"SYM CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-8","sourceId":null,"owner":"self","assetName":"SYM CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-7","sourceId":null,"owner":"self","assetName":"TFC CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-6","sourceId":null,"owner":"self","assetName":"WYNN CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-5","sourceId":null,"owner":"self","assetName":"GENI","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-02-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-4","sourceId":null,"owner":"self","assetName":"ASML","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-02-24","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-3","sourceId":null,"owner":"self","assetName":"KPTI","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-20","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-2","sourceId":null,"owner":"self","assetName":"DM","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-20","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-376521e5-ad5e-44ec-8bd4-63847da2e049-1","sourceId":null,"owner":"self","assetName":"ADCT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-02-20","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-5e2160d6-9770-4c7b-b65e-9b7794043d25",
+   "source": "senate",
+   "docId": "5e2160d6-9770-4c7b-b65e-9b7794043d25",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-21",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5e2160d6-9770-4c7b-b65e-9b7794043d25/",
+   "title": "Periodic Transaction Report for 02/22/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ashley",
+    "last": "Moody",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-20","sourceId":null,"owner":"self","assetName":"NVDA PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-19","sourceId":null,"owner":"self","assetName":"AMAT PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-18","sourceId":null,"owner":"self","assetName":"AMAT","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-01-27","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-17","sourceId":null,"owner":"self","assetName":"NCLH CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-16","sourceId":null,"owner":"self","assetName":"AMAT CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-15","sourceId":null,"owner":"self","assetName":"AMAT","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-01-21","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-14","sourceId":null,"owner":"self","assetName":"SMCI PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-13","sourceId":null,"owner":"self","assetName":"NVDA PUT","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-12","sourceId":null,"owner":"self","assetName":"DELL CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-11","sourceId":null,"owner":"self","assetName":"AMAT CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-10","sourceId":null,"owner":"self","assetName":"AMD CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-9","sourceId":null,"owner":"self","assetName":"CCL CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-8","sourceId":null,"owner":"self","assetName":"MU CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-7","sourceId":null,"owner":"self","assetName":"SMCI CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-6","sourceId":null,"owner":"self","assetName":"SMCI CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-5","sourceId":null,"owner":"self","assetName":"HWM CALL","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-01-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-4","sourceId":null,"owner":"self","assetName":"Micron Technology","ticker":"MU","assetType":"Stock","type":"purchase","transactionDate":"2025-01-22","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-3","sourceId":null,"owner":"self","assetName":"Applied Materials","ticker":"AMAT","assetType":"Stock","type":"purchase","transactionDate":"2025-01-22","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-2","sourceId":null,"owner":"self","assetName":"Howmet Aerospace Inc","ticker":"HWM","assetType":"Stock","type":"purchase","transactionDate":"2025-01-22","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5e2160d6-9770-4c7b-b65e-9b7794043d25-1","sourceId":null,"owner":"self","assetName":"Okta Inc Cl A","ticker":"OKTA","assetType":"Stock","type":"sale","transactionDate":"2025-01-21","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  }
+ ]
+}

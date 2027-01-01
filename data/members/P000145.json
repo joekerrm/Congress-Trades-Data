@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000145",
+  "bioguideId": "P000145",
+  "name": "Alex Padilla",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "CA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-806e424b-fa67-4612-8452-5a0e571a0e95",
+   "source": "senate",
+   "docId": "806e424b-fa67-4612-8452-5a0e571a0e95",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/806e424b-fa67-4612-8452-5a0e571a0e95/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Alex",
+    "last": "Padilla",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b48ae9be-e759-4af8-9f5a-a87abaae91a3",
+   "source": "senate",
+   "docId": "b48ae9be-e759-4af8-9f5a-a87abaae91a3",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b48ae9be-e759-4af8-9f5a-a87abaae91a3/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Alex",
+    "last": "Padilla",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

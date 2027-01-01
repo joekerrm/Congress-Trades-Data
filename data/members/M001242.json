@@ -1,0 +1,197 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001242",
+  "bioguideId": "M001242",
+  "name": "Bernie Moreno",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "OH",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-75237a37-18ed-4aa8-946e-7953b9e038af",
+   "source": "senate",
+   "docId": "75237a37-18ed-4aa8-946e-7953b9e038af",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/75237a37-18ed-4aa8-946e-7953b9e038af/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55",
+   "source": "senate",
+   "docId": "bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-24",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55/",
+   "title": "Periodic Transaction Report for 07/24/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55-2","sourceId":null,"owner":"self","assetName":"BofA Finance LLC Trigger Autocallable Contingent Yield Notes","ticker":null,"assetType":"Other","type":"sale","transactionDate":"2026-06-24","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Bank of America Corporation (Charlotte, NC); Description: Equity Index-Linked Note","comments":"Linked to the Least Performing of the Invesco QQQ TrustSM, Series 1 and the iShares Russell 2000 Value ETF"},
+{"id":"senate-bccf83ce-dd72-4ab6-8564-b3bbb1d2ee55-1","sourceId":null,"owner":"self","assetName":"Canadian Imperial Bank of Commerce Trigger Autocallable Contingent Yield Notes","ticker":null,"assetType":"Other","type":"sale","transactionDate":"2026-06-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Canadian Imperial Bank of Commerce (Toronto, Ontario); Description: Equity Index-Linked Note","comments":"Linked to the Least Performing of the S&P 500 Index and the EURO STOXX 50 Index"}
+]
+  },
+  {
+   "id": "senate-86810b3e-3dee-4e8e-9b47-6d3822385b7d",
+   "source": "senate",
+   "docId": "86810b3e-3dee-4e8e-9b47-6d3822385b7d",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-22",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/86810b3e-3dee-4e8e-9b47-6d3822385b7d/",
+   "title": "Periodic Transaction Report for 05/22/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-86810b3e-3dee-4e8e-9b47-6d3822385b7d-1","sourceId":null,"owner":"self","assetName":"eToro Group Ltd. - Class A Common Shares","ticker":"ETOR","assetType":"Stock","type":"sale","transactionDate":"2026-05-06","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-de8efd52-6618-4e4f-bd3d-d3e32cccaa0c",
+   "source": "senate",
+   "docId": "de8efd52-6618-4e4f-bd3d-d3e32cccaa0c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-09",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/de8efd52-6618-4e4f-bd3d-d3e32cccaa0c/",
+   "title": "Periodic Transaction Report for 01/09/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-de8efd52-6618-4e4f-bd3d-d3e32cccaa0c-2","sourceId":null,"owner":"self","assetName":"BofA Finance LLC Trigger Autocallable Contingent Yield Notes","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2025-12-19","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Bank of America Corporation (Charlotte, NC); Description: Equity Index-Linked Note","comments":"Linked to the Least Performing of the Invesco QQQ TrustSM, Series 1 and the iShares Russell 2000 Value ETF"},
+{"id":"senate-de8efd52-6618-4e4f-bd3d-d3e32cccaa0c-1","sourceId":null,"owner":"self","assetName":"Canadian Imperial Bank of Commerce Trigger Autocallable Contingent Yield Notes","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2025-12-17","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Canadian Imperial Bank of Commerce (Toronto, Ontario); Description: Equity Index-Linked Note","comments":"Linked to the Least Performing of the S&P 500 Index and the EURO STOXX 50 Index"}
+]
+  },
+  {
+   "id": "senate-42ed7699-61fc-4a73-813d-4ae47af91e61",
+   "source": "senate",
+   "docId": "42ed7699-61fc-4a73-813d-4ae47af91e61",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/42ed7699-61fc-4a73-813d-4ae47af91e61/",
+   "title": "Periodic Transaction Report for 11/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-42ed7699-61fc-4a73-813d-4ae47af91e61-2","sourceId":null,"owner":"self","assetName":"Bitcoin","ticker":null,"assetType":"Cryptocurrency","type":"sale","transactionDate":"2025-10-31","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Exchange/Platform : eToro","comments":null},
+{"id":"senate-42ed7699-61fc-4a73-813d-4ae47af91e61-1","sourceId":null,"owner":"self","assetName":"GS Finance Corp. Trigger Autocallable Contingent Yield Note","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2025-10-22","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: GS Finance Corp. (New York, NY); Description: Equity Index-Linked Note","comments":"linked to the lesser performing of the SPX or RTY."}
+]
+  },
+  {
+   "id": "senate-7654c291-4eb6-4e71-8622-4974ee3c132e",
+   "source": "senate",
+   "docId": "7654c291-4eb6-4e71-8622-4974ee3c132e",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7654c291-4eb6-4e71-8622-4974ee3c132e/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-2bc0e244-3dad-4723-a878-c62957b5d63a",
+   "source": "senate",
+   "docId": "2bc0e244-3dad-4723-a878-c62957b5d63a",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/2bc0e244-3dad-4723-a878-c62957b5d63a/",
+   "title": "Periodic Transaction Report for 04/30/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-2bc0e244-3dad-4723-a878-c62957b5d63a-1","sourceId":null,"owner":"self","assetName":"Mobile Infrastructure Corp","ticker":"BEEP","assetType":"Stock","type":"sale","transactionDate":"2025-03-17","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Shares received by Hyperbole Investments, LLC via a stock distribution and promptly sold."}
+]
+  },
+  {
+   "id": "senate-4481aa87-75c5-4c72-a204-431b74c56c4e",
+   "source": "senate",
+   "docId": "4481aa87-75c5-4c72-a204-431b74c56c4e",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-24",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/4481aa87-75c5-4c72-a204-431b74c56c4e/",
+   "title": "Periodic Transaction Report for 04/24/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Bernie",
+    "last": "Moreno",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-4481aa87-75c5-4c72-a204-431b74c56c4e-1","sourceId":null,"owner":"self","assetName":"JP Morgan Chase Financial Company LLC Trigger Autocallable Contingent Yield Notes","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2025-04-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: JP Morgan Chase Financial Company LLC (New York, NY); Description: Structured Note","comments":"Linked to the lesser performing of the Russell 2000 Index and the Euro Stoxx 50 Index Due April 6, 2028; Contingent Coupon Rate 9.00% per annum."}
+]
+  }
+ ]
+}

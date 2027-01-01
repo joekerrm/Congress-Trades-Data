@@ -2,6 +2,63 @@
  "schemaVersion": 1,
  "filings": [
   {
+   "id": "senate-3018731b-fdd3-4f8a-9646-62d4a653b979",
+   "source": "senate",
+   "docId": "3018731b-fdd3-4f8a-9646-62d4a653b979",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
+   "title": "Periodic Transaction Report for 12/30/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Richard",
+    "last": "Blumenthal",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-41","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-40","sourceId":null,"owner":"spouse","assetName":"Radcliff Spoons II (Feeder) LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-04","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Radcliff Spoons II (Feeder) LLC (New York, NY); Description: Private Equity","comments":"Underlying asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-39","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Hedge Holdings LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-38","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Summa I LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-37","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of LarryMae Partners LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-36","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-35","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-34","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Other One LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-33","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-32","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-07","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-31","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Hedge Holdings LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-30","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Hedge Holdings LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-29","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Hedge Holdings LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-28","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Summa I LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-27","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Summa I LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-26","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of LarryMae Partners LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-25","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of LarryMae Partners LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-24","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of LarryMae Partners LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-23","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-22","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-21","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-20","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Other One LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-19","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Other One LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-18","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"},
+{"id":"senate-3018731b-fdd3-4f8a-9646-62d4a653b979-17","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-12-04","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"}
+],
+   "transactionCount": 41,
+   "member": {
+    "id": "B001277",
+    "bioguideId": "B001277",
+    "name": "Richard Blumenthal",
+    "party": "Democrat",
+    "chamber": "senate",
+    "state": "CT",
+    "district": null
+   }
+  },
+  {
    "id": "house-20038123",
    "source": "house",
    "docId": "20038123",
@@ -124,6 +181,181 @@
     "chamber": "house",
     "state": "PA",
     "district": 3
+   }
+  },
+  {
+   "id": "senate-faa857d3-c22a-44c7-ad42-79020a0f256c",
+   "source": "senate",
+   "docId": "faa857d3-c22a-44c7-ad42-79020a0f256c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/faa857d3-c22a-44c7-ad42-79020a0f256c/",
+   "title": "Periodic Transaction Report for 12/22/2026 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Boozman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-15","sourceId":null,"owner":"joint","assetName":"Tradr 2X Long SPY Monthly ETF","ticker":"SPYM","assetType":"Stock","type":"purchase","transactionDate":"2026-11-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-14","sourceId":null,"owner":"joint","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-19","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-13","sourceId":null,"owner":"joint","assetName":"Tortoise North American Pipeline Fund","ticker":"TPYP","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-12","sourceId":null,"owner":"joint","assetName":"iShares CMBS ETF","ticker":"CMBS","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-11","sourceId":null,"owner":"joint","assetName":"NEW WORLD FUND INC - Class R-6","ticker":"RNWGX","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-10","sourceId":null,"owner":"joint","assetName":"Goldman Sachs Access Investment Grade Corporate Bond ETF","ticker":"GIGB","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-9","sourceId":null,"owner":"joint","assetName":"Janus Henderson Mortgage-Backed Securities ETF","ticker":"JMBS","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-8","sourceId":null,"owner":"joint","assetName":"Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF","ticker":"GEM","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-7","sourceId":null,"owner":"joint","assetName":"iShares BB Rated Corporate Bond ETF","ticker":"HYBB","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-6","sourceId":null,"owner":"joint","assetName":"CVS Health Corporation Common Stock","ticker":"CVS","assetType":"Stock","type":"purchase","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-5","sourceId":null,"owner":"joint","assetName":"Sysco Holdings Corporation Common Stock","ticker":"SYY","assetType":"Stock","type":"purchase","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-4","sourceId":null,"owner":"joint","assetName":"Capital One Financial Corporation Common Stock","ticker":"COF","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-3","sourceId":null,"owner":"joint","assetName":"Generac Holdlings Inc. Common Stock","ticker":"GNRC","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-2","sourceId":null,"owner":"joint","assetName":"Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share","ticker":"BABA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-faa857d3-c22a-44c7-ad42-79020a0f256c-1","sourceId":null,"owner":"joint","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 15,
+   "member": {
+    "id": "B001236",
+    "bioguideId": "B001236",
+    "name": "John Boozman",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "AR",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f",
+   "source": "senate",
+   "docId": "9285785f-5c74-4160-b9cb-6a3d8d364f9f",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/9285785f-5c74-4160-b9cb-6a3d8d364f9f/",
+   "title": "Periodic Transaction Report for 12/22/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Boozman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-18","sourceId":null,"owner":"joint","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"Stock","type":"sale","transactionDate":"2026-11-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-17","sourceId":null,"owner":"joint","assetName":"Eaton Corporation, PLC Ordinary Shares","ticker":"ETN","assetType":"Stock","type":"sale","transactionDate":"2026-11-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-16","sourceId":null,"owner":"joint","assetName":"Devon Energy Corporation Common Stock","ticker":"DVN","assetType":"Stock","type":"sale","transactionDate":"2026-11-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-15","sourceId":null,"owner":"joint","assetName":"Motorola Solutions, Inc. Common Stock","ticker":"MSI","assetType":"Stock","type":"sale","transactionDate":"2026-11-19","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-14","sourceId":null,"owner":"joint","assetName":"Vanguard Developed Markets Index Fund - ETF Shares","ticker":"VEA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-13","sourceId":null,"owner":"joint","assetName":"Tradr 2X Long SPY Monthly ETF","ticker":"SPYM","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-12","sourceId":null,"owner":"joint","assetName":"iShares Core S&P 500 ETF","ticker":"IVV","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-11","sourceId":null,"owner":"joint","assetName":"Dean Mid Cap Value Fund","ticker":"DALCX","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-10","sourceId":null,"owner":"joint","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-9","sourceId":null,"owner":"joint","assetName":"State Street SPDR S&P MIDCAP 400 ETF Trust","ticker":"MDY","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-8","sourceId":null,"owner":"joint","assetName":"iShares MSCI EAFE ETF","ticker":"EFA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-7","sourceId":null,"owner":"joint","assetName":"iShares Russell 2000 ETF","ticker":"IWM","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-6","sourceId":null,"owner":"joint","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-5","sourceId":null,"owner":"joint","assetName":"iShares Core S&P 500 ETF","ticker":"IVV","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-4","sourceId":null,"owner":"joint","assetName":"Costco Wholesale Corporation - Common Stock","ticker":"COST","assetType":"Stock","type":"sale","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-3","sourceId":null,"owner":"joint","assetName":"AbbVie Inc. Common Stock","ticker":"ABBV","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-2","sourceId":null,"owner":"joint","assetName":"Mastercard Incorporated Common Stock","ticker":"MA","assetType":"Stock","type":"sale","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-9285785f-5c74-4160-b9cb-6a3d8d364f9f-1","sourceId":null,"owner":"joint","assetName":"Ecolab Inc. Common Stock","ticker":"ECL","assetType":"Stock","type":"sale","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 18,
+   "member": {
+    "id": "B001236",
+    "bioguideId": "B001236",
+    "name": "John Boozman",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "AR",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-721a92db-0721-4cf3-960f-428d79da26ba",
+   "source": "senate",
+   "docId": "721a92db-0721-4cf3-960f-428d79da26ba",
+   "filingType": "termination",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/721a92db-0721-4cf3-960f-428d79da26ba/",
+   "title": "Termination Report for 12/15/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jon A",
+    "last": "Husted",
+    "stateDistrict": null
+   },
+   "transactions": null,
+   "transactionCount": null,
+   "member": {
+    "id": "H001104",
+    "bioguideId": "H001104",
+    "name": "Jon Husted",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "OH",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80",
+   "source": "senate",
+   "docId": "50c9381a-112f-41da-85d0-3ec7d3e1ef80",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/50c9381a-112f-41da-85d0-3ec7d3e1ef80/",
+   "title": "Periodic Transaction Report for 12/22/2026",
+   "supersededBy": "senate-faa857d3-c22a-44c7-ad42-79020a0f256c",
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Boozman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-15","sourceId":null,"owner":"joint","assetName":"Tradr 2X Long SPY Monthly ETF","ticker":"SPYM","assetType":"Stock","type":"purchase","transactionDate":"2026-11-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-14","sourceId":null,"owner":"joint","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-19","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-13","sourceId":null,"owner":"joint","assetName":"TPYP - Tortoise North American Pipeline Fund","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-12","sourceId":null,"owner":"joint","assetName":"iShares CMBS ETF","ticker":"CMBS","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-11","sourceId":null,"owner":"joint","assetName":"NEW WORLD FUND INC - Class R-6","ticker":"RNWGX","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-10","sourceId":null,"owner":"joint","assetName":"Goldman Sachs Access Investment Grade Corporate Bond ETF","ticker":"GIGB","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-9","sourceId":null,"owner":"joint","assetName":"Janus Henderson Mortgage-Backed Securities ETF","ticker":"JMBS","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-8","sourceId":null,"owner":"joint","assetName":"Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF","ticker":"GEM","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-7","sourceId":null,"owner":"joint","assetName":"iShares BB Rated Corporate Bond ETF","ticker":"HYBB","assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-6","sourceId":null,"owner":"joint","assetName":"CVS Health Corporation Common Stock","ticker":"CVS","assetType":"Stock","type":"purchase","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-5","sourceId":null,"owner":"joint","assetName":"Sysco Holdings Corporation Common Stock","ticker":"SYY","assetType":"Stock","type":"purchase","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-4","sourceId":null,"owner":"joint","assetName":"Capital One Financial Corporation Common Stock","ticker":"COF","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-3","sourceId":null,"owner":"joint","assetName":"Generac Holdlings Inc. Common Stock","ticker":"GNRC","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-2","sourceId":null,"owner":"joint","assetName":"Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share","ticker":"BABA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-50c9381a-112f-41da-85d0-3ec7d3e1ef80-1","sourceId":null,"owner":"joint","assetName":"Alphabet Inc. - Class A Common Stock","ticker":"GOOGL","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 15,
+   "member": {
+    "id": "B001236",
+    "bioguideId": "B001236",
+    "name": "John Boozman",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "AR",
+    "district": null
    }
   },
   {
@@ -410,6 +642,37 @@
    }
   },
   {
+   "id": "senate-69b3f81a-d2a7-4a63-a16b-2034060c4c8d",
+   "source": "senate",
+   "docId": "69b3f81a-d2a7-4a63-a16b-2034060c4c8d",
+   "filingType": "blind_trust",
+   "reportYear": 2026,
+   "filingDate": "2026-12-17",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/69b3f81a-d2a7-4a63-a16b-2034060c4c8d/",
+   "title": "Blind Trust",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "MARK E",
+    "last": "KELLY",
+    "stateDistrict": null
+   },
+   "transactions": null,
+   "transactionCount": null,
+   "member": {
+    "id": "K000377",
+    "bioguideId": "K000377",
+    "name": "Mark Kelly",
+    "party": "Democrat",
+    "chamber": "senate",
+    "state": "AZ",
+    "district": null
+   }
+  },
+  {
    "id": "house-9116438",
    "source": "house",
    "docId": "9116438",
@@ -633,6 +896,72 @@
     "chamber": "house",
     "state": "NY",
     "district": 6
+   }
+  },
+  {
+   "id": "senate-8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "source": "senate",
+   "docId": "8025fb1f-7af2-4781-8bfc-4e6baa319996",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8025fb1f-7af2-4781-8bfc-4e6baa319996/",
+   "title": "Periodic Transaction Report for 12/15/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "A. Mitchell",
+    "last": "McConnell, Jr.",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8025fb1f-7af2-4781-8bfc-4e6baa319996-1","sourceId":null,"owner":"spouse","assetName":"Wells Fargo & Company Common Stock","ticker":"WFC","assetType":"Stock","type":"purchase","transactionDate":"2026-12-01","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Dividend Reinvestment"}
+],
+   "transactionCount": 1,
+   "member": {
+    "id": "M000355",
+    "bioguideId": "M000355",
+    "name": "Mitch McConnell",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "KY",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+   "source": "senate",
+   "docId": "2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b/",
+   "title": "Periodic Transaction Report for 12/15/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Alan",
+    "last": "Armstrong",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-2dd4668b-3e6c-4dd1-b6bf-0e75e89cfe4b-1","sourceId":null,"owner":"joint","assetName":"Florida State Transportation Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-25","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2035-07-01","comments":null}
+],
+   "transactionCount": 1,
+   "member": {
+    "id": "A000383",
+    "bioguideId": "A000383",
+    "name": "Alan Armstrong",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "OK",
+    "district": null
    }
   },
   {
@@ -1164,6 +1493,45 @@
    }
   },
   {
+   "id": "senate-5bd12135-e879-4644-b658-8b2732c1ea80",
+   "source": "senate",
+   "docId": "5bd12135-e879-4644-b658-8b2732c1ea80",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-09",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+   "title": "Periodic Transaction Report for 12/09/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-7","sourceId":null,"owner":"spouse","assetName":"King County Washington Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-13","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2043-01-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-6","sourceId":null,"owner":"self","assetName":"Texas Water Dev Brd Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2031-10-15","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-5","sourceId":null,"owner":"self","assetName":"Charleston SC Waterworks & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2049-01-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-4","sourceId":null,"owner":"self","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-3","sourceId":null,"owner":"spouse","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-2","sourceId":null,"owner":"self","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-1","sourceId":null,"owner":"spouse","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null}
+],
+   "transactionCount": 7,
+   "member": {
+    "id": "S001217",
+    "bioguideId": "S001217",
+    "name": "Rick Scott",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "FL",
+    "district": null
+   }
+  },
+  {
    "id": "house-20037975",
    "source": "house",
    "docId": "20037975",
@@ -1280,6 +1648,41 @@
    }
   },
   {
+   "id": "senate-66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
+   "source": "senate",
+   "docId": "66d86a8b-53af-49e8-b99d-95da7b3bdbe6",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/66d86a8b-53af-49e8-b99d-95da7b3bdbe6/",
+   "title": "Periodic Transaction Report for 12/07/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Thomas H",
+    "last": "Tuberville",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-66d86a8b-53af-49e8-b99d-95da7b3bdbe6-3","sourceId":null,"owner":"self","assetName":"AAPL - Apple Inc. - Common Stock","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-66d86a8b-53af-49e8-b99d-95da7b3bdbe6-2","sourceId":null,"owner":"self","assetName":"GOOGL - Alphabet Inc. - Class A Common Stock","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-66d86a8b-53af-49e8-b99d-95da7b3bdbe6-1","sourceId":null,"owner":"joint","assetName":"ORCL - Oracle Corporation Common Stock","ticker":null,"assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 3,
+   "member": {
+    "id": "T000278",
+    "bioguideId": "T000278",
+    "name": "Tommy Tuberville",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "AL",
+    "district": null
+   }
+  },
+  {
    "id": "house-20037987",
    "source": "house",
    "docId": "20037987",
@@ -1341,6 +1744,40 @@
     "chamber": "house",
     "state": "NY",
     "district": 10
+   }
+  },
+  {
+   "id": "senate-79f071aa-f042-4d52-b525-8ebc5808d09c",
+   "source": "senate",
+   "docId": "79f071aa-f042-4d52-b525-8ebc5808d09c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/79f071aa-f042-4d52-b525-8ebc5808d09c/",
+   "title": "Periodic Transaction Report for 12/04/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Timothy P",
+    "last": "Sheehy",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-79f071aa-f042-4d52-b525-8ebc5808d09c-2","sourceId":null,"owner":"self","assetName":"ElementCompany LLC – WCAS XIV Co-Investors LLC – Select Medical","ticker":null,"assetType":"Non-Public Stock","type":"purchase","transactionDate":"2026-06-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Select Medical (Mechanicsburg, PA); Description: Healthcare Facilities","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."},
+{"id":"senate-79f071aa-f042-4d52-b525-8ebc5808d09c-1","sourceId":null,"owner":"self","assetName":"ElementCompany LLC – WCAS XIV Co-Investors LLC – Primary Care Parent II, LLC","ticker":null,"assetType":"Non-Public Stock","type":"sale","transactionDate":"2026-10-20","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Primary Care Parent II, LLC (Louisville, KY); Description: Joint Venture Healthcare Provider","comments":"Asset of, and investment made at the direction of, WCAS XIV Co-Investors LLC subsidiary. It is unclear whether filer’s indirect interest through multiple layers of ownership requires reporting the transaction. Filer is reporting in the interest of public disclosure."}
+],
+   "transactionCount": 2,
+   "member": {
+    "id": "S001232",
+    "bioguideId": "S001232",
+    "name": "Tim Sheehy",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "MT",
+    "district": null
    }
   },
   {
@@ -1725,6 +2162,47 @@
    }
   },
   {
+   "id": "senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+   "source": "senate",
+   "docId": "2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1/",
+   "title": "Periodic Transaction Report for 12/03/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "David H",
+    "last": "McCormick",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-9","sourceId":null,"owner":"spouse","assetName":"PENNSYLVANIA ST GO","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-16","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5% Matures: 2031-09-01","comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-8","sourceId":null,"owner":"spouse","assetName":"GS Managed Structured Note Strategy S&P 500 Linked Note","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-7","sourceId":null,"owner":"spouse","assetName":"GS Managed Structured Note Strategy S&P 500 Linked Note","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-11-09","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-6","sourceId":null,"owner":"spouse","assetName":"GS Managed Structured Note Strategy S&P 500 Linked Note","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-5","sourceId":null,"owner":"spouse","assetName":"GS Managed Structured Note Strategy S&P 500 Linked Note","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-11-04","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-4","sourceId":null,"owner":"spouse","assetName":"SPRINGFIELD TWP SCH DIST PA GO","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-02","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5% Matures: 2030-11-15","comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-3","sourceId":null,"owner":"spouse","assetName":"NORTHAMPTON CNTY PA GEN PURP A REV","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-02","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5% Matures: 2034-11-15","comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-2","sourceId":null,"owner":"spouse","assetName":"CORPUS CHRISTI TEX UTIL SYS REV","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-02","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5% Matures: 2029-07-15","comments":null},
+{"id":"senate-2c6aa6e3-1d8d-4ac5-a68a-f9b181eec9f1-1","sourceId":null,"owner":"spouse","assetName":"ALVIN TEX INDPT SCH DIST GO","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-02","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5% Matures: 2035-02-15","comments":null}
+],
+   "transactionCount": 9,
+   "member": {
+    "id": "M001243",
+    "bioguideId": "M001243",
+    "name": "David McCormick",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "PA",
+    "district": null
+   }
+  },
+  {
    "id": "house-20035601",
    "source": "house",
    "docId": "20035601",
@@ -1869,6 +2347,41 @@
    }
   },
   {
+   "id": "senate-1d75cb4e-2c07-44bc-b985-ef13e1142388",
+   "source": "senate",
+   "docId": "1d75cb4e-2c07-44bc-b985-ef13e1142388",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-29",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1d75cb4e-2c07-44bc-b985-ef13e1142388/",
+   "title": "Periodic Transaction Report for 11/29/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John W",
+    "last": "Hickenlooper",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-1d75cb4e-2c07-44bc-b985-ef13e1142388-3","sourceId":null,"owner":"spouse","assetName":"Liberty Media Corporation - Series C Common Stock","ticker":"FWONK","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-09","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-1d75cb4e-2c07-44bc-b985-ef13e1142388-2","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-04","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Underlying asset of Fidelity Brokerage Account"},
+{"id":"senate-1d75cb4e-2c07-44bc-b985-ef13e1142388-1","sourceId":null,"owner":"spouse","assetName":"SiriusXM Holdings Inc. - Common Stock","ticker":"SIRI","assetType":"Stock","type":"sale","transactionDate":"2026-10-29","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Underyling asset of UBS Brokerage Account"}
+],
+   "transactionCount": 3,
+   "member": {
+    "id": "H000273",
+    "bioguideId": "H000273",
+    "name": "John W. Hickenlooper",
+    "party": "Democrat",
+    "chamber": "senate",
+    "state": "CO",
+    "district": null
+   }
+  },
+  {
    "id": "house-20037919",
    "source": "house",
    "docId": "20037919",
@@ -1930,6 +2443,98 @@
     "chamber": "house",
     "state": "WA",
     "district": 1
+   }
+  },
+  {
+   "id": "senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+   "source": "senate",
+   "docId": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-25",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+   "title": "Periodic Transaction Report for 11/25/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rand",
+    "last": "Paul",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84-1","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 3,
+   "member": {
+    "id": "P000603",
+    "bioguideId": "P000603",
+    "name": "Rand Paul",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "KY",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-9d3510cc-b11b-4777-a8a8-f0a58e886290",
+   "source": "senate",
+   "docId": "9d3510cc-b11b-4777-a8a8-f0a58e886290",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/9d3510cc-b11b-4777-a8a8-f0a58e886290/",
+   "title": "Periodic Transaction Report for 11/24/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Richard",
+    "last": "Blumenthal",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-33","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Summa I LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-32","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of LarryMae Partners LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-31","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-30","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"partial_sale","transactionDate":"2026-11-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-29","sourceId":null,"owner":"spouse","assetName":"Starling Oncology, Inc. - Common Stock","ticker":"STLN","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-28","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Hedge Holdings LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-27","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of LarryMae Partners LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-26","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-25","sourceId":null,"owner":"spouse","assetName":"MH Built to Last LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Built to Last LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-24","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Hedge Holdings LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-23","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Summa I LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-22","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of LarryMae Partners LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-21","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Other One LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-20","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-19","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-18","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-17","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-16","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Hedge Holdings LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-15","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Summa I LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-14","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of LarryMae Partners LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-13","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of Other One LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-12","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-11","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying asset of 3M's Partners LLC, owned through Peter L. Malkin Family 9 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-10","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 2000 LLC"},
+{"id":"senate-9d3510cc-b11b-4777-a8a8-f0a58e886290-9","sourceId":null,"owner":"spouse","assetName":"MH Four Winds LLC","ticker":null,"assetType":"Other","type":"purchase","transactionDate":"2026-10-23","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: MH Four Winds LLC (New York, NY); Description: Partnership","comments":"Underlying Asset of Peter L. Malkin Family 9 LLC"}
+],
+   "transactionCount": 33,
+   "member": {
+    "id": "B001277",
+    "bioguideId": "B001277",
+    "name": "Richard Blumenthal",
+    "party": "Democrat",
+    "chamber": "senate",
+    "state": "CT",
+    "district": null
    }
   },
   {
@@ -2250,6 +2855,94 @@
    }
   },
   {
+   "id": "senate-f0f7eba0-ca09-4b80-a97b-64b6dafb835e",
+   "source": "senate",
+   "docId": "f0f7eba0-ca09-4b80-a97b-64b6dafb835e",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-20",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f0f7eba0-ca09-4b80-a97b-64b6dafb835e/",
+   "title": "Periodic Transaction Report for 11/20/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rafael E",
+    "last": "Cruz",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f0f7eba0-ca09-4b80-a97b-64b6dafb835e-1","sourceId":null,"owner":"spouse","assetName":"Goldman Sachs Group, Inc. (The) Common Stock","ticker":"GS","assetType":"Stock","type":"partial_sale","transactionDate":"2026-11-11","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 1,
+   "member": {
+    "id": "C001098",
+    "bioguideId": "C001098",
+    "name": "Ted Cruz",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "TX",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-8f97b859-75e2-4739-8392-d375744aea97",
+   "source": "senate",
+   "docId": "8f97b859-75e2-4739-8392-d375744aea97",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-20",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/8f97b859-75e2-4739-8392-d375744aea97/",
+   "title": "Periodic Transaction Report for 11/20/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Alan",
+    "last": "Armstrong",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-23","sourceId":null,"owner":"joint","assetName":"Alabama Toll Rd Brdg & Tunl Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2032-10-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-22","sourceId":null,"owner":"joint","assetName":"Illinois St General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2029-05-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-21","sourceId":null,"owner":"joint","assetName":"Illinois St General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2031-02-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-20","sourceId":null,"owner":"joint","assetName":"Indiana St Fin Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-26","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2035-11-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-19","sourceId":null,"owner":"joint","assetName":"Idaho St Tax Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-22","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2027-06-30","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-18","sourceId":null,"owner":"joint","assetName":"Barbers Hill TX Independent Sch Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-21","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2027-02-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-17","sourceId":null,"owner":"joint","assetName":"Texas Transn Commn General Obligation Mobility Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-16","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2039-10-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-16","sourceId":null,"owner":"joint","assetName":"New Jersey Economic Dev Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-15","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2032-06-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-15","sourceId":null,"owner":"joint","assetName":"Harris Cnty Tex Cultural Ed Facs Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-14","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2033-12-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-14","sourceId":null,"owner":"joint","assetName":"Texas Wtr Dev Brd Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-14","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2033-10-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-13","sourceId":null,"owner":"joint","assetName":"Colorado Health Facs Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-14","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2029-11-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-12","sourceId":null,"owner":"joint","assetName":"Illinois St General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-13","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2029-03-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-11","sourceId":null,"owner":"joint","assetName":"Ohio St Wtr Dev Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-08","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2040-12-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-10","sourceId":null,"owner":"joint","assetName":"Connecticut St General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2038-01-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-9","sourceId":null,"owner":"joint","assetName":"Connecticut St General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-07","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2039-10-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-8","sourceId":null,"owner":"joint","assetName":"New Jersey St Transntr Fd Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-07","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2041-06-15","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-7","sourceId":null,"owner":"joint","assetName":"Philadelphia PA General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2027-10-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-6","sourceId":null,"owner":"joint","assetName":"Philadelphia PA General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-07","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2036-10-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-5","sourceId":null,"owner":"joint","assetName":"WBD","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2026-10-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Non-discretionary transaction to Filer as part of Paramount acquisition of WBD"},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-4","sourceId":null,"owner":"joint","assetName":"Missouri St Hwys & Trans Commn St Rd Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-06","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2030-05-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-3","sourceId":null,"owner":"joint","assetName":"North Tex Twy Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-06","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2031-01-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-2","sourceId":null,"owner":"joint","assetName":"Huntsville Ala Health Care Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-06","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2035-06-01","comments":null},
+{"id":"senate-8f97b859-75e2-4739-8392-d375744aea97-1","sourceId":null,"owner":"joint","assetName":"Grand Prairie Tex Indpt Sch Dist Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-10-06","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2031-02-15","comments":null}
+],
+   "transactionCount": 23,
+   "member": {
+    "id": "A000383",
+    "bioguideId": "A000383",
+    "name": "Alan Armstrong",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "OK",
+    "district": null
+   }
+  },
+  {
    "id": "house-20036883",
    "source": "house",
    "docId": "20036883",
@@ -2441,6 +3134,74 @@
     "chamber": "house",
     "state": "TN",
     "district": 9
+   }
+  },
+  {
+   "id": "senate-21941188-c04d-4713-8e6f-d954918e93fd",
+   "source": "senate",
+   "docId": "21941188-c04d-4713-8e6f-d954918e93fd",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-17",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/21941188-c04d-4713-8e6f-d954918e93fd/",
+   "title": "Periodic Transaction Report for 11/17/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Boozman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-21941188-c04d-4713-8e6f-d954918e93fd-2","sourceId":null,"owner":"joint","assetName":"iShares CMBS ETF","ticker":"CMBS","assetType":"Stock","type":"partial_sale","transactionDate":"2026-10-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-21941188-c04d-4713-8e6f-d954918e93fd-1","sourceId":null,"owner":"joint","assetName":"iShares 10-20 Year Treasury Bond ETF","ticker":"TLH","assetType":"Stock","type":"partial_sale","transactionDate":"2026-10-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 2,
+   "member": {
+    "id": "B001236",
+    "bioguideId": "B001236",
+    "name": "John Boozman",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "AR",
+    "district": null
+   }
+  },
+  {
+   "id": "senate-06b7b716-bdc0-4c47-a4aa-96624e1e702c",
+   "source": "senate",
+   "docId": "06b7b716-bdc0-4c47-a4aa-96624e1e702c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-17",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/06b7b716-bdc0-4c47-a4aa-96624e1e702c/",
+   "title": "Periodic Transaction Report for 11/17/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Boozman",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-06b7b716-bdc0-4c47-a4aa-96624e1e702c-2","sourceId":null,"owner":"joint","assetName":"iShares BB Rated Corporate Bond ETF","ticker":"HYBB","assetType":"Stock","type":"purchase","transactionDate":"2026-10-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-06b7b716-bdc0-4c47-a4aa-96624e1e702c-1","sourceId":null,"owner":"joint","assetName":"iShares MBS ETF","ticker":"MBB","assetType":"Stock","type":"purchase","transactionDate":"2026-10-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+],
+   "transactionCount": 2,
+   "member": {
+    "id": "B001236",
+    "bioguideId": "B001236",
+    "name": "John Boozman",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "AR",
+    "district": null
    }
   },
   {
@@ -2792,620 +3553,6 @@
     "chamber": "house",
     "state": "TX",
     "district": 32
-   }
-  },
-  {
-   "id": "house-20035788",
-   "source": "house",
-   "docId": "20035788",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-10",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Gilbert",
-    "last": "Cisneros",
-    "stateDistrict": "CA31"
-   },
-   "transactions": [
-{"id":"house-20035788-1","sourceId":null,"owner":"self","assetName":"Alexandria Real Estate Equities, Inc. Common Stock","ticker":"ARE","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-2","sourceId":null,"owner":"self","assetName":"Alliant Energy Corporation","ticker":"LNT","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-3","sourceId":null,"owner":"self","assetName":"Applovin Corporation - Class A Common Stock","ticker":"APP","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-14","notificationDate":"2026-11-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":true,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-4","sourceId":null,"owner":"self","assetName":"Applovin Corporation - Class A Common Stock","ticker":"APP","assetType":"ST","type":"sale","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-5","sourceId":null,"owner":"self","assetName":"argenx SE - American Depositary Shares","ticker":"ARGX","assetType":"ST","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-6","sourceId":null,"owner":"self","assetName":"argenx SE - American Depositary Shares","ticker":"ARGX","assetType":"ST","type":"purchase","transactionDate":"2026-10-14","notificationDate":"2026-11-09","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-7","sourceId":null,"owner":"self","assetName":"argenx SE - American Depositary Shares","ticker":"ARGX","assetType":"ST","type":"purchase","transactionDate":"2026-10-27","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-8","sourceId":null,"owner":"self","assetName":"Bank Nova Scotia Halifax Pfd 3 Ordinary Shares","ticker":"BNS","assetType":"ST","type":"purchase","transactionDate":"2026-10-09","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":"Ticker BNS CN","comments":null},
-{"id":"house-20035788-9","sourceId":null,"owner":"self","assetName":"BNP PARIBAS ORD","ticker":"BNPQF","assetType":"ST","type":"sale","transactionDate":"2026-10-13","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":"Ticker BNP FP","comments":null},
-{"id":"house-20035788-10","sourceId":null,"owner":"self","assetName":"BridgeBio Pharma, Inc. - Common Stock","ticker":"BBIO","assetType":"ST","type":"purchase","transactionDate":"2026-10-27","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-11","sourceId":null,"owner":"self","assetName":"BridgeBio Pharma, Inc. - Common Stock","ticker":"BBIO","assetType":"ST","type":"purchase","transactionDate":"2026-11-02","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-12","sourceId":null,"owner":"self","assetName":"California Community Choice Financing Authority Rev Bonds","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-19","notificationDate":"2026-11-09","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America - municipal securities","location":null,"description":null,"comments":null},
-{"id":"house-20035788-13","sourceId":null,"owner":"self","assetName":"California Health Facilities Financing Authority Rev Bonds","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-09","amountMin":250001,"amountMax":500000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America - municipal securities","location":null,"description":null,"comments":null},
-{"id":"house-20035788-14","sourceId":null,"owner":"self","assetName":"CF Industries Holdings, Inc. Common Stock","ticker":"CF","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-15","sourceId":null,"owner":"self","assetName":"Chipotle Mexican Grill, Inc. Common Stock","ticker":"CMG","assetType":"ST","type":"sale","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-16","sourceId":null,"owner":"self","assetName":"Ciena Corporation","ticker":"CIEN","assetType":"ST","type":"sale","transactionDate":"2026-10-21","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-17","sourceId":null,"owner":"self","assetName":"Cincinnati Financial Corporation - Common Stock","ticker":"CINF","assetType":"ST","type":"sale","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-18","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-19","sourceId":null,"owner":"self","assetName":"CMS Energy Corporation Common Stock","ticker":"CMS","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-20","sourceId":null,"owner":"self","assetName":"Comcast Corporation - Class A Common Stock","ticker":"CMCSA","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-21","sourceId":null,"owner":"self","assetName":"Corteva, Inc. Common Stock","ticker":"CTVA","assetType":"ST","type":"partial_sale","transactionDate":"2026-10-14","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-22","sourceId":null,"owner":"self","assetName":"Edison International Common Stock","ticker":"EIX","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-23","sourceId":null,"owner":"self","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null},
-{"id":"house-20035788-24","sourceId":null,"owner":"self","assetName":"ENGIE SA ORD","ticker":"ENGQF","assetType":"ST","type":"sale","transactionDate":"2026-10-13","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":"Ticker ENGI FP","comments":null},
-{"id":"house-20035788-25","sourceId":null,"owner":"self","assetName":"Fidelity National Information Services, Inc. Common Stock","ticker":"FIS","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-11-09","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"150 Main Street Trust > Bank of America","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 65,
-   "member": {
-    "id": "C001123",
-    "bioguideId": "C001123",
-    "name": "Gilbert Ray Cisneros, Jr.",
-    "party": "Democrat",
-    "chamber": "house",
-    "state": "CA",
-    "district": 31
-   }
-  },
-  {
-   "id": "house-20035014",
-   "source": "house",
-   "docId": "20035014",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-09",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Thomas",
-    "last": "Suozzi",
-    "stateDistrict": "NY03"
-   },
-   "transactions": [
-{"id":"house-20035014-1","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-13","notificationDate":"2026-11-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null},
-{"id":"house-20035014-2","sourceId":null,"owner":"self","assetName":"US Treasury Bill","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-15","notificationDate":"2026-11-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Thomas Suozzi IRA FBO Thomas Suozzi","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 2,
-   "member": {
-    "id": "S001201",
-    "bioguideId": "S001201",
-    "name": "Thomas R. Suozzi",
-    "party": "Democrat",
-    "chamber": "house",
-    "state": "NY",
-    "district": 3
-   }
-  },
-  {
-   "id": "house-20024921",
-   "source": "house",
-   "docId": "20024921",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-09",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "David",
-    "last": "Kustoff",
-    "stateDistrict": "TN08"
-   },
-   "transactions": [
-{"id":"house-20024921-1","sourceId":null,"owner":"joint","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-10-07","notificationDate":"2026-10-12","amountMin":1001,"amountMax":15000,"capitalGainsOver200":true,"status":"new","account":"Fidelity Retail Account","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "K000392",
-    "bioguideId": "K000392",
-    "name": "David Kustoff",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "TN",
-    "district": 8
-   }
-  },
-  {
-   "id": "house-20035780",
-   "source": "house",
-   "docId": "20035780",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-06",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Nancy",
-    "last": "Pelosi",
-    "stateDistrict": "CA11"
-   },
-   "transactions": [
-{"id":"house-20035780-1","sourceId":null,"owner":"spouse","assetName":"Warner Bros. Discovery, Inc. - Series A Common Stock","ticker":"WBD","assetType":"ST","type":"sale","transactionDate":"2026-10-07","notificationDate":"2026-10-07","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Cash proceeds from Warner Bros Discovery merger with Paramount Skydance.","comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "P000197",
-    "bioguideId": "P000197",
-    "name": "Nancy Pelosi",
-    "party": "Democrat",
-    "chamber": "house",
-    "state": "CA",
-    "district": 11
-   }
-  },
-  {
-   "id": "house-20035775",
-   "source": "house",
-   "docId": "20035775",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-06",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035775.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "John J Mr",
-    "last": "McGuire",
-    "stateDistrict": "VA05"
-   },
-   "transactions": [
-{"id":"house-20035775-1","sourceId":null,"owner":"spouse","assetName":"Western Digital Corporation - Common Stock","ticker":"WDC","assetType":"ST","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SEP IRA","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "M001239",
-    "bioguideId": "M001239",
-    "name": "John J. McGuire III",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "VA",
-    "district": 5
-   }
-  },
-  {
-   "id": "house-9116401",
-   "source": "house",
-   "docId": "9116401",
-   "filingType": "amendment",
-   "reportYear": 2025,
-   "filingDate": "2026-11-05",
-   "format": "scanned",
-   "parseStatus": "manual_review",
-   "needsManualReview": true,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116401.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Keith Alan",
-    "last": "Self",
-    "stateDistrict": "TX03"
-   },
-   "transactions": null,
-   "transactionCount": null,
-   "member": {
-    "id": "S001224",
-    "bioguideId": "S001224",
-    "name": "Keith Self",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "TX",
-    "district": 3
-   }
-  },
-  {
-   "id": "house-9116399",
-   "source": "house",
-   "docId": "9116399",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-05",
-   "format": "scanned",
-   "parseStatus": "manual_review",
-   "needsManualReview": true,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Rohit",
-    "last": "Khanna",
-    "stateDistrict": "CA17"
-   },
-   "transactions": null,
-   "transactionCount": null,
-   "member": {
-    "id": "K000389",
-    "bioguideId": "K000389",
-    "name": "Ro Khanna",
-    "party": "Democrat",
-    "chamber": "house",
-    "state": "CA",
-    "district": 17
-   }
-  },
-  {
-   "id": "house-20035778",
-   "source": "house",
-   "docId": "20035778",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-05",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Maria Elvira",
-    "last": "Salazar",
-    "stateDistrict": "FL27"
-   },
-   "transactions": [
-{"id":"house-20035778-1","sourceId":null,"owner":"self","assetName":"Cisco Systems, Inc. - Common Stock","ticker":"CSCO","assetType":"ST","type":"sale","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
-{"id":"house-20035778-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null},
-{"id":"house-20035778-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
-{"id":"house-20035778-4","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS Brokerage Account","location":null,"description":null,"comments":null},
-{"id":"house-20035778-5","sourceId":null,"owner":"self","assetName":"Procter & Gamble Company","ticker":"PG","assetType":"ST","type":"purchase","transactionDate":"2026-10-23","notificationDate":"2026-11-01","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"UBS IRA Account","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 5,
-   "member": {
-    "id": "S000168",
-    "bioguideId": "S000168",
-    "name": "Maria Elvira Salazar",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "FL",
-    "district": 27
-   }
-  },
-  {
-   "id": "house-20035770",
-   "source": "house",
-   "docId": "20035770",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-05",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Josh",
-    "last": "Gottheimer",
-    "stateDistrict": "NJ05"
-   },
-   "transactions": [
-{"id":"house-20035770-1","sourceId":null,"owner":"joint","assetName":"Applied Materials, Inc. - Common Stock","ticker":"AMAT","assetType":"ST","type":"purchase","transactionDate":"2026-10-26","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Select UMA Account # 1","location":null,"description":null,"comments":null},
-{"id":"house-20035770-2","sourceId":null,"owner":"joint","assetName":"Benchmark Electronics, Inc. Common Stock","ticker":"BHE","assetType":"ST","type":"purchase","transactionDate":"2026-10-12","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Select UMA Account # 1","location":null,"description":null,"comments":null},
-{"id":"house-20035770-3","sourceId":null,"owner":"joint","assetName":"PT Telekomunikasi Indonesia, Tbk","ticker":"TLK","assetType":"ST","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-11-04","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Morgan Stanley - Select UMA Account # 1","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 3,
-   "member": {
-    "id": "G000583",
-    "bioguideId": "G000583",
-    "name": "Josh Gottheimer",
-    "party": "Democrat",
-    "chamber": "house",
-    "state": "NJ",
-    "district": 5
-   }
-  },
-  {
-   "id": "house-20035662",
-   "source": "house",
-   "docId": "20035662",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-05",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Daniel",
-    "last": "Meuser",
-    "stateDistrict": "PA09"
-   },
-   "transactions": [
-{"id":"house-20035662-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-25","notificationDate":"2026-10-14","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Schwab Brokerage Account","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "M001204",
-    "bioguideId": "M001204",
-    "name": "Daniel Meuser",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "PA",
-    "district": 9
-   }
-  },
-  {
-   "id": "house-10083162",
-   "source": "house",
-   "docId": "10083162",
-   "filingType": "amendment",
-   "reportYear": 2025,
-   "filingDate": "2026-11-05",
-   "format": "electronic",
-   "parseStatus": "link_only",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083162.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Peter Allen",
-    "last": "Stauber",
-    "stateDistrict": "MN08"
-   },
-   "transactions": null,
-   "transactionCount": null,
-   "member": {
-    "id": "S001212",
-    "bioguideId": "S001212",
-    "name": "Pete Stauber",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "MN",
-    "district": 8
-   }
-  },
-  {
-   "id": "house-20035765",
-   "source": "house",
-   "docId": "20035765",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-04",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035765.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Mike",
-    "last": "Kelly",
-    "stateDistrict": "PA16"
-   },
-   "transactions": [
-{"id":"house-20035765-1","sourceId":null,"owner":"spouse","assetName":"Fairfax Cnty VA Ser A Go","ticker":null,"assetType":"GS","type":"sale","transactionDate":"2026-10-15","notificationDate":"2026-11-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Victoria Kelly Trust ICA","location":null,"description":null,"comments":null},
-{"id":"house-20035765-2","sourceId":null,"owner":"spouse","assetName":"North Carolina Hsg Fin Agy Hom S","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-11-04","amountMin":50001,"amountMax":100000,"capitalGainsOver200":false,"status":"new","account":"Victoria Kelly Trust ICA","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 2,
-   "member": {
-    "id": "K000376",
-    "bioguideId": "K000376",
-    "name": "Mike Kelly",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "PA",
-    "district": 16
-   }
-  },
-  {
-   "id": "house-10083187",
-   "source": "house",
-   "docId": "10083187",
-   "filingType": "amendment",
-   "reportYear": 2025,
-   "filingDate": "2026-11-04",
-   "format": "electronic",
-   "parseStatus": "link_only",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083187.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Young",
-    "last": "Kim",
-    "stateDistrict": "CA40"
-   },
-   "transactions": null,
-   "transactionCount": null,
-   "member": {
-    "id": "K000397",
-    "bioguideId": "K000397",
-    "name": "Young Kim",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "CA",
-    "district": 40
-   }
-  },
-  {
-   "id": "house-20035763",
-   "source": "house",
-   "docId": "20035763",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-03",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Robert E.",
-    "last": "Latta",
-    "stateDistrict": "OH05"
-   },
-   "transactions": [
-{"id":"house-20035763-1","sourceId":null,"owner":"spouse","assetName":"Farmers & Merchants Bancorp, Inc.","ticker":"FMAO","assetType":"ST","type":"purchase","transactionDate":"2026-10-20","notificationDate":"2026-10-20","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":null,"location":null,"description":"Dividend reinvestment","comments":"Dividend reinvestment"}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "L000566",
-    "bioguideId": "L000566",
-    "name": "Robert E. Latta",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "OH",
-    "district": 5
-   }
-  },
-  {
-   "id": "house-10083153",
-   "source": "house",
-   "docId": "10083153",
-   "filingType": "amendment",
-   "reportYear": 2025,
-   "filingDate": "2026-11-03",
-   "format": "electronic",
-   "parseStatus": "link_only",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083153.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Austin",
-    "last": "Scott",
-    "stateDistrict": "GA08"
-   },
-   "transactions": null,
-   "transactionCount": null,
-   "member": {
-    "id": "S001189",
-    "bioguideId": "S001189",
-    "name": "Austin Scott",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "GA",
-    "district": 8
-   }
-  },
-  {
-   "id": "house-20035751",
-   "source": "house",
-   "docId": "20035751",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-02",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035751.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Ann",
-    "last": "Wagner",
-    "stateDistrict": "MO02"
-   },
-   "transactions": [
-{"id":"house-20035751-1","sourceId":null,"owner":"joint","assetName":"American Expr Natl Bank CD","ticker":null,"assetType":"GS","type":"partial_sale","transactionDate":"2026-10-20","notificationDate":"2026-10-21","amountMin":100001,"amountMax":250000,"capitalGainsOver200":false,"status":"new","account":"Fidelity Trust","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "W000812",
-    "bioguideId": "W000812",
-    "name": "Ann Wagner",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "MO",
-    "district": 2
-   }
-  },
-  {
-   "id": "house-20035743",
-   "source": "house",
-   "docId": "20035743",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-01",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Donald Sternoff",
-    "last": "Beyer",
-    "stateDistrict": "VA08"
-   },
-   "transactions": [
-{"id":"house-20035743-1","sourceId":null,"owner":"joint","assetName":"California CMNTY VAR 11/01/54","ticker":null,"assetType":"GS","type":"purchase","transactionDate":"2026-10-07","notificationDate":"2026-11-01","amountMin":15001,"amountMax":50000,"capitalGainsOver200":false,"status":"new","account":"Stocks, Bonds, & Mutual Funds","location":null,"description":"30,000 units of California CMNTY VAR 11/01/54","comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "B001292",
-    "bioguideId": "B001292",
-    "name": "Donald S. Beyer, Jr.",
-    "party": "Democrat",
-    "chamber": "house",
-    "state": "VA",
-    "district": 8
-   }
-  },
-  {
-   "id": "house-20035484",
-   "source": "house",
-   "docId": "20035484",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-11-01",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "John J Mr",
-    "last": "McGuire",
-    "stateDistrict": "VA05"
-   },
-   "transactions": [
-{"id":"house-20035484-1","sourceId":null,"owner":"spouse","assetName":"Broadcom Inc. - Common Stock","ticker":"AVGO","assetType":"ST","type":"partial_sale","transactionDate":"2026-09-24","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SEP IRA","location":null,"description":null,"comments":null},
-{"id":"house-20035484-2","sourceId":null,"owner":"spouse","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"ST","type":"purchase","transactionDate":"2026-09-24","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SEP IRA","location":null,"description":null,"comments":null},
-{"id":"house-20035484-3","sourceId":null,"owner":"spouse","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"ST","type":"purchase","transactionDate":"2026-09-25","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SEP IRA","location":null,"description":null,"comments":null},
-{"id":"house-20035484-4","sourceId":null,"owner":"spouse","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"ST","type":"purchase","transactionDate":"2026-10-01","notificationDate":"2026-10-02","amountMin":1001,"amountMax":15000,"capitalGainsOver200":false,"status":"new","account":"Merrill Lynch SEP IRA","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 4,
-   "member": {
-    "id": "M001239",
-    "bioguideId": "M001239",
-    "name": "John J. McGuire III",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "VA",
-    "district": 5
-   }
-  },
-  {
-   "id": "house-20035734",
-   "source": "house",
-   "docId": "20035734",
-   "filingType": "ptr",
-   "reportYear": 2026,
-   "filingDate": "2026-10-30",
-   "format": "electronic",
-   "parseStatus": "parsed",
-   "needsManualReview": false,
-   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035734.pdf",
-   "filedAs": {
-    "prefix": "Hon.",
-    "first": "Carol Devine",
-    "last": "Miller",
-    "stateDistrict": "WV01"
-   },
-   "transactions": [
-{"id":"house-20035734-1","sourceId":null,"owner":"spouse","assetName":"Honeywell Aerospace Inc. - Common Stock","ticker":"HONA","assetType":"ST","type":"sale","transactionDate":"2026-09-29","notificationDate":"2026-10-29","amountMin":710.52,"amountMax":710.52,"capitalGainsOver200":true,"status":"new","account":"United Bank Brokerage Account","location":null,"description":null,"comments":null}
-],
-   "transactionCount": 1,
-   "member": {
-    "id": "M001205",
-    "bioguideId": "M001205",
-    "name": "Carol D. Miller",
-    "party": "Republican",
-    "chamber": "house",
-    "state": "WV",
-    "district": 1
    }
   }
  ]

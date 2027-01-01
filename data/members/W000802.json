@@ -1,0 +1,494 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000802",
+  "bioguideId": "W000802",
+  "name": "Sheldon Whitehouse",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "RI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c",
+   "source": "senate",
+   "docId": "02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c/",
+   "title": "Periodic Transaction Report for 11/02/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c-2","sourceId":null,"owner":"spouse","assetName":"Microsoft Corporation - Common Stock","ticker":"MSFT","assetType":"Stock","type":"partial_sale","transactionDate":"2026-10-15","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-02b5fe88-e8e1-4ef3-b6b5-6a46b420fb3c-1","sourceId":null,"owner":"spouse","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"Stock","type":"sale","transactionDate":"2026-10-15","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-6bf3b6f7-9e1b-499a-bd5a-990292ce2e72",
+   "source": "senate",
+   "docId": "6bf3b6f7-9e1b-499a-bd5a-990292ce2e72",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/6bf3b6f7-9e1b-499a-bd5a-990292ce2e72/",
+   "title": "Periodic Transaction Report for 10/01/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-6bf3b6f7-9e1b-499a-bd5a-990292ce2e72-5","sourceId":null,"owner":"spouse","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"Stock","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-6bf3b6f7-9e1b-499a-bd5a-990292ce2e72-4","sourceId":null,"owner":"spouse","assetName":"Analog Devices, Inc. - Common Stock","ticker":"ADI","assetType":"Stock","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-6bf3b6f7-9e1b-499a-bd5a-990292ce2e72-3","sourceId":null,"owner":"spouse","assetName":"Visa Inc.","ticker":"V","assetType":"Stock","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-6bf3b6f7-9e1b-499a-bd5a-990292ce2e72-2","sourceId":null,"owner":"self","assetName":"Visa Inc.","ticker":"V","assetType":"Stock","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-6bf3b6f7-9e1b-499a-bd5a-990292ce2e72-1","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"Stock","type":"partial_sale","transactionDate":"2026-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-f8d003c0-ca1e-4c39-9d66-632d220180e1",
+   "source": "senate",
+   "docId": "f8d003c0-ca1e-4c39-9d66-632d220180e1",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f8d003c0-ca1e-4c39-9d66-632d220180e1/",
+   "title": "Periodic Transaction Report for 09/02/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f8d003c0-ca1e-4c39-9d66-632d220180e1-5","sourceId":null,"owner":"self","assetName":"SDZNY- Sandoz Group AG ADR","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2026-08-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-f8d003c0-ca1e-4c39-9d66-632d220180e1-4","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-08-13","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-f8d003c0-ca1e-4c39-9d66-632d220180e1-3","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-08-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-f8d003c0-ca1e-4c39-9d66-632d220180e1-2","sourceId":null,"owner":"spouse","assetName":"Lam Research Corporation - Common Stock","ticker":"LRCX","assetType":"Stock","type":"partial_sale","transactionDate":"2026-08-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-f8d003c0-ca1e-4c39-9d66-632d220180e1-1","sourceId":null,"owner":"spouse","assetName":"Amgen Inc. - Common Stock","ticker":"AMGN","assetType":"Stock","type":"partial_sale","transactionDate":"2026-08-12","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-6c73943b-bc2e-46d8-8a6b-2e77768a24c8",
+   "source": "senate",
+   "docId": "6c73943b-bc2e-46d8-8a6b-2e77768a24c8",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/6c73943b-bc2e-46d8-8a6b-2e77768a24c8/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-96db6e64-f7c3-4483-b0aa-af10ba2bdbbd",
+   "source": "senate",
+   "docId": "96db6e64-f7c3-4483-b0aa-af10ba2bdbbd",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/96db6e64-f7c3-4483-b0aa-af10ba2bdbbd/",
+   "title": "Periodic Transaction Report for 08/03/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-96db6e64-f7c3-4483-b0aa-af10ba2bdbbd-1","sourceId":null,"owner":"self","assetName":"Lowe's Companies, Inc. Common Stock","ticker":"LOW","assetType":"Stock","type":"partial_sale","transactionDate":"2026-07-20","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6",
+   "source": "senate",
+   "docId": "5d9b1b8e-2ae1-442b-860c-e79b8a701dc6",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5d9b1b8e-2ae1-442b-860c-e79b8a701dc6/",
+   "title": "Periodic Transaction Report for 07/08/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6-6","sourceId":null,"owner":"self","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2026-06-24","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6-5","sourceId":null,"owner":"spouse","assetName":"Apple Inc. - Common Stock","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2026-06-24","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6-4","sourceId":null,"owner":"self","assetName":"Crown Castle Inc. Common Stock","ticker":"CCI","assetType":"Stock","type":"sale","transactionDate":"2026-06-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-06-30","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6-2","sourceId":null,"owner":"self","assetName":"Coherent Corp. Common Stock","ticker":"COHR","assetType":"Stock","type":"purchase","transactionDate":"2026-06-25","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5d9b1b8e-2ae1-442b-860c-e79b8a701dc6-1","sourceId":null,"owner":"self","assetName":"Micron Technology, Inc. - Common Stock","ticker":"MU","assetType":"Stock","type":"purchase","transactionDate":"2026-06-25","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-4aa0094d-d9da-4a05-aa13-6d9f5d376105",
+   "source": "senate",
+   "docId": "4aa0094d-d9da-4a05-aa13-6d9f5d376105",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/4aa0094d-d9da-4a05-aa13-6d9f5d376105/",
+   "title": "Periodic Transaction Report for 06/02/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-4aa0094d-d9da-4a05-aa13-6d9f5d376105-3","sourceId":null,"owner":"self","assetName":"Oracle Corporation Common Stock","ticker":"ORCL","assetType":"Stock","type":"partial_sale","transactionDate":"2026-05-07","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-4aa0094d-d9da-4a05-aa13-6d9f5d376105-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-05-08","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-4aa0094d-d9da-4a05-aa13-6d9f5d376105-1","sourceId":null,"owner":"spouse","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-05-08","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-747b4aac-bbc9-4636-bf0f-95b0454e39d9",
+   "source": "senate",
+   "docId": "747b4aac-bbc9-4636-bf0f-95b0454e39d9",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/747b4aac-bbc9-4636-bf0f-95b0454e39d9/",
+   "title": "Periodic Transaction Report for 05/04/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-747b4aac-bbc9-4636-bf0f-95b0454e39d9-1","sourceId":null,"owner":"self","assetName":"JP Morgan Chase & Co. Common Stock","ticker":"JPM","assetType":"Stock","type":"partial_sale","transactionDate":"2026-04-13","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-853d0789-28db-4789-9654-a73cff7740d7",
+   "source": "senate",
+   "docId": "853d0789-28db-4789-9654-a73cff7740d7",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-08",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/853d0789-28db-4789-9654-a73cff7740d7/",
+   "title": "Periodic Transaction Report for 04/08/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-853d0789-28db-4789-9654-a73cff7740d7-1","sourceId":null,"owner":"spouse","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"Stock","type":"sale","transactionDate":"2026-03-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-4ce4bf43-4f25-4cc0-b084-4ab230a1b080",
+   "source": "senate",
+   "docId": "4ce4bf43-4f25-4cc0-b084-4ab230a1b080",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-06",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/4ce4bf43-4f25-4cc0-b084-4ab230a1b080/",
+   "title": "Periodic Transaction Report for 03/06/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-4ce4bf43-4f25-4cc0-b084-4ab230a1b080-5","sourceId":null,"owner":"self","assetName":"Home Depot, Inc. (The) Common Stock","ticker":"HD","assetType":"Stock","type":"sale","transactionDate":"2026-02-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-4ce4bf43-4f25-4cc0-b084-4ab230a1b080-4","sourceId":null,"owner":"self","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"Stock","type":"partial_sale","transactionDate":"2026-02-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-4ce4bf43-4f25-4cc0-b084-4ab230a1b080-3","sourceId":null,"owner":"spouse","assetName":"Verizon Communications Inc. Common Stock","ticker":"VZ","assetType":"Stock","type":"sale","transactionDate":"2026-02-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-4ce4bf43-4f25-4cc0-b084-4ab230a1b080-2","sourceId":null,"owner":"spouse","assetName":"Mastercard Incorporated Common Stock","ticker":"MA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-02-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-4ce4bf43-4f25-4cc0-b084-4ab230a1b080-1","sourceId":null,"owner":"spouse","assetName":"PepsiCo, Inc. - Common Stock","ticker":"PEP","assetType":"Stock","type":"partial_sale","transactionDate":"2026-02-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e",
+   "source": "senate",
+   "docId": "d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e/",
+   "title": "Periodic Transaction Report for 02/04/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e-6","sourceId":null,"owner":"self","assetName":"Starbucks Corp","ticker":"SBUX","assetType":"Stock","type":"sale","transactionDate":"2026-01-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e-5","sourceId":null,"owner":"self","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-01-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e-4","sourceId":null,"owner":"self","assetName":"Home Depot","ticker":"HD","assetType":"Stock","type":"partial_sale","transactionDate":"2026-01-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e-3","sourceId":null,"owner":"spouse","assetName":"Starbucks Corp","ticker":"SBUX","assetType":"Stock","type":"sale","transactionDate":"2026-01-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e-2","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2026-01-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-d8dd8a6c-08c7-4432-8e62-5cd0ee9c4a8e-1","sourceId":null,"owner":"spouse","assetName":"McDonald's Corp","ticker":"MCD","assetType":"Stock","type":"sale","transactionDate":"2026-01-09","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-00818cb5-a732-46ec-82f8-38dd6247072a",
+   "source": "senate",
+   "docId": "00818cb5-a732-46ec-82f8-38dd6247072a",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-01",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/00818cb5-a732-46ec-82f8-38dd6247072a/",
+   "title": "Periodic Transaction Report for 12/01/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-00818cb5-a732-46ec-82f8-38dd6247072a-3","sourceId":null,"owner":"self","assetName":"Guardant Health Inc","ticker":"GH","assetType":"Stock","type":"purchase","transactionDate":"2025-11-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-00818cb5-a732-46ec-82f8-38dd6247072a-2","sourceId":null,"owner":"self","assetName":"Coca-Cola Company","ticker":"KO","assetType":"Stock","type":"purchase","transactionDate":"2025-11-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-00818cb5-a732-46ec-82f8-38dd6247072a-1","sourceId":null,"owner":"self","assetName":"Hershey Foods Corp","ticker":"HSY","assetType":"Stock","type":"purchase","transactionDate":"2025-11-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-51a44263-fbff-415d-81fb-abf32d197db9",
+   "source": "senate",
+   "docId": "51a44263-fbff-415d-81fb-abf32d197db9",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/51a44263-fbff-415d-81fb-abf32d197db9/",
+   "title": "Periodic Transaction Report for 11/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-51a44263-fbff-415d-81fb-abf32d197db9-2","sourceId":null,"owner":"spouse","assetName":"Progressive Corp","ticker":"PGR","assetType":"Stock","type":"sale","transactionDate":"2025-10-27","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-51a44263-fbff-415d-81fb-abf32d197db9-1","sourceId":null,"owner":"self","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2025-10-20","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d",
+   "source": "senate",
+   "docId": "12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d/",
+   "title": "Periodic Transaction Report for 10/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-8","sourceId":null,"owner":"self","assetName":"Unitedhealth Group Inc","ticker":"UNH","assetType":"Stock","type":"sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-7","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc","ticker":"VZ","assetType":"Stock","type":"sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-6","sourceId":null,"owner":"self","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-5","sourceId":null,"owner":"self","assetName":"Honeywell International Inc","ticker":"HON","assetType":"Stock","type":"sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-4","sourceId":null,"owner":"self","assetName":"RI INFRASTRUCTURE BK SAFE DRINKIN","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.0% Matures: 10/01/2032","comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-3","sourceId":null,"owner":"self","assetName":"Amgen Inc","ticker":"AMGN","assetType":"Stock","type":"sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-2","sourceId":null,"owner":"self","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-12bfb6c8-5dbf-4f2a-994b-c936a0a0a91d-1","sourceId":null,"owner":"self","assetName":"Microsoft Corp","ticker":"MSFT","assetType":"Stock","type":"partial_sale","transactionDate":"2025-09-04","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-59112b4e-976a-4c7a-92e5-112ab45d2bf8",
+   "source": "senate",
+   "docId": "59112b4e-976a-4c7a-92e5-112ab45d2bf8",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/59112b4e-976a-4c7a-92e5-112ab45d2bf8/",
+   "title": "Periodic Transaction Report for 09/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-59112b4e-976a-4c7a-92e5-112ab45d2bf8-4","sourceId":null,"owner":"spouse","assetName":"Unitedhealth Group Inc","ticker":"UNH","assetType":"Stock","type":"sale","transactionDate":"2025-08-28","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-59112b4e-976a-4c7a-92e5-112ab45d2bf8-3","sourceId":null,"owner":"spouse","assetName":"Lam Research Corp","ticker":"LRCX","assetType":"Stock","type":"partial_sale","transactionDate":"2025-08-28","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-59112b4e-976a-4c7a-92e5-112ab45d2bf8-2","sourceId":null,"owner":"spouse","assetName":"Kenvue Inc","ticker":"KVUE","assetType":"Stock","type":"sale","transactionDate":"2025-08-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-59112b4e-976a-4c7a-92e5-112ab45d2bf8-1","sourceId":null,"owner":"self","assetName":"Danaher Corp","ticker":"DHR","assetType":"Stock","type":"sale","transactionDate":"2025-08-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-fc85ab38-07e9-452d-8416-91636fd3f7ee",
+   "source": "senate",
+   "docId": "fc85ab38-07e9-452d-8416-91636fd3f7ee",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fc85ab38-07e9-452d-8416-91636fd3f7ee/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-bb3ca8de-099e-4df2-a950-f64afdb5dc73",
+   "source": "senate",
+   "docId": "bb3ca8de-099e-4df2-a950-f64afdb5dc73",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/bb3ca8de-099e-4df2-a950-f64afdb5dc73/",
+   "title": "Periodic Transaction Report for 08/04/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-bb3ca8de-099e-4df2-a950-f64afdb5dc73-2","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2025-07-07","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-bb3ca8de-099e-4df2-a950-f64afdb5dc73-1","sourceId":null,"owner":"self","assetName":"Analog Devices","ticker":"ADI","assetType":"Stock","type":"sale","transactionDate":"2025-07-03","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
+   "source": "senate",
+   "docId": "3d05b76c-8d7a-4ff0-8d76-b66e8770018d",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/3d05b76c-8d7a-4ff0-8d76-b66e8770018d/",
+   "title": "Periodic Transaction Report for 05/13/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-7","sourceId":null,"owner":"spouse","assetName":"Honeywell International Inc","ticker":"HON","assetType":"Stock","type":"sale","transactionDate":"2025-04-03","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-6","sourceId":null,"owner":"spouse","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-11","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-5","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-14","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-4","sourceId":null,"owner":"self","assetName":"Starbucks Corp","ticker":"SBUX","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-11","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-3","sourceId":null,"owner":"self","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-14","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-2","sourceId":null,"owner":"self","assetName":"Starbucks Corp","ticker":"SBUX","assetType":"Stock","type":"partial_sale","transactionDate":"2025-04-14","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-3d05b76c-8d7a-4ff0-8d76-b66e8770018d-1","sourceId":null,"owner":"self","assetName":"Estee Lauder Companies","ticker":"EL","assetType":"Stock","type":"sale","transactionDate":"2025-04-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-70c80513-d89a-4382-afa6-d80f6c1fcbf1",
+   "source": "senate",
+   "docId": "70c80513-d89a-4382-afa6-d80f6c1fcbf1",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-08",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/70c80513-d89a-4382-afa6-d80f6c1fcbf1/",
+   "title": "Periodic Transaction Report for 01/08/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Sheldon",
+    "last": "Whitehouse",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-70c80513-d89a-4382-afa6-d80f6c1fcbf1-3","sourceId":null,"owner":"self","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2025-01-06","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-70c80513-d89a-4382-afa6-d80f6c1fcbf1-2","sourceId":null,"owner":"self","assetName":"Lam Research Corp","ticker":"LRCX","assetType":"Stock","type":"sale","transactionDate":"2024-12-19","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-70c80513-d89a-4382-afa6-d80f6c1fcbf1-1","sourceId":null,"owner":"self","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2024-12-19","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  }
+ ]
+}

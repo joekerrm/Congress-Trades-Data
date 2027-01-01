@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001176",
+  "bioguideId": "M001176",
+  "name": "Jeff Merkley",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "OR",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-2679d51a-6ff8-4d8d-aecd-61cd3c3656a8",
+   "source": "senate",
+   "docId": "2679d51a-6ff8-4d8d-aecd-61cd3c3656a8",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-21",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2679d51a-6ff8-4d8d-aecd-61cd3c3656a8/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jeffrey A",
+    "last": "Merkley",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-f7a47b83-d0d1-4057-a001-c705cff6319f",
+   "source": "senate",
+   "docId": "f7a47b83-d0d1-4057-a001-c705cff6319f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/f7a47b83-d0d1-4057-a001-c705cff6319f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jeffrey A",
+    "last": "Merkley",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

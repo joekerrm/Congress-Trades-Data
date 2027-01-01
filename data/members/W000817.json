@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000817",
+  "bioguideId": "W000817",
+  "name": "Elizabeth Warren",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-5ba78cce-ea42-4909-93e4-d6c2585ffb26",
+   "source": "senate",
+   "docId": "5ba78cce-ea42-4909-93e4-d6c2585ffb26",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/5ba78cce-ea42-4909-93e4-d6c2585ffb26/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Elizabeth",
+    "last": "Warren",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-05ae2e45-5f7f-4ba8-aa91-09d1d69d5fc0",
+   "source": "senate",
+   "docId": "05ae2e45-5f7f-4ba8-aa91-09d1d69d5fc0",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-05-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/05ae2e45-5f7f-4ba8-aa91-09d1d69d5fc0/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "ELIZABETH",
+    "last": "WARREN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-fd6288d2-f24d-4a46-ae29-96de9f53978e",
+   "source": "senate",
+   "docId": "fd6288d2-f24d-4a46-ae29-96de9f53978e",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-04-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fd6288d2-f24d-4a46-ae29-96de9f53978e/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Elizabeth",
+    "last": "Warren",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

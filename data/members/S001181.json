@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001181",
+  "bioguideId": "S001181",
+  "name": "Jeanne Shaheen",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NH",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-61bb8328-a6ca-4995-8677-453290aef6c4",
+   "source": "senate",
+   "docId": "61bb8328-a6ca-4995-8677-453290aef6c4",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/61bb8328-a6ca-4995-8677-453290aef6c4/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jeanne",
+    "last": "Shaheen",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e8c30bfd-f0cc-4681-be74-cac5f5e8577f",
+   "source": "senate",
+   "docId": "e8c30bfd-f0cc-4681-be74-cac5f5e8577f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e8c30bfd-f0cc-4681-be74-cac5f5e8577f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jeanne",
+    "last": "Shaheen",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

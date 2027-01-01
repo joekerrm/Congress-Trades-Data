@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001114",
+  "bioguideId": "C001114",
+  "name": "John R. Curtis",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "UT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-dbac9cff-e9f0-461a-8b23-8c0280e09639",
+   "source": "senate",
+   "docId": "dbac9cff-e9f0-461a-8b23-8c0280e09639",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/dbac9cff-e9f0-461a-8b23-8c0280e09639/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John R",
+    "last": "Curtis",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-96d0794e-fb53-495f-9137-fff88d0885e6",
+   "source": "senate",
+   "docId": "96d0794e-fb53-495f-9137-fff88d0885e6",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/96d0794e-fb53-495f-9137-fff88d0885e6/",
+   "title": "Periodic Transaction Report for 06/30/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John R",
+    "last": "Curtis",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-25","sourceId":null,"owner":"joint","assetName":"UBS AG LONDON BRH TRIGGER CONTIN CYN","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-06-02","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 10% Matures: 2029-05-17","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-24","sourceId":null,"owner":"joint","assetName":"JPMORGAN CHASE FINL CO CONTIN INT","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-06-02","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 9.85% Matures: 2029-05-17","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-23","sourceId":null,"owner":"joint","assetName":"CITIGROUP GLBL MKTS HLDG CONTIN EQTY SECS","ticker":null,"assetType":"Corporate Bond","type":"purchase","transactionDate":"2026-06-02","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 11% Matures: 2029-05-17","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-22","sourceId":null,"owner":"joint","assetName":"WEST CENTRAL IN SCH BLDG AD VALOREM PPTY","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2039-07-15","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-21","sourceId":null,"owner":"joint","assetName":"UTAH CNTY UT TRANSN SALES TAX RFDG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2038-12-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-20","sourceId":null,"owner":"joint","assetName":"TEXAS WTR DEV BRD ST REVLVG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2034-08-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-19","sourceId":null,"owner":"joint","assetName":"SULLIVAN CNTY PA SCH DIST","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.0% Matures: 2028-04-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-18","sourceId":null,"owner":"joint","assetName":"SOUTH CAROLINA TRANSN INFRA BK REV RFDG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2033-10-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-17","sourceId":null,"owner":"joint","assetName":"SKAGIT CNTY WA CONS SCH DIST 320 MT VERNON","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2032-12-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-16","sourceId":null,"owner":"joint","assetName":"SANGAMON LOGAN MENARD CNTYS IL CMNTY SCH DIST","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2034-12-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-15","sourceId":null,"owner":"joint","assetName":"ROMEOVILLE IL B/E CPN","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2038-12-30","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-14","sourceId":null,"owner":"joint","assetName":"PENN IN HIGH SCH BLDG CORP 1ST MTG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2034-07-15","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-13","sourceId":null,"owner":"joint","assetName":"ONSLOW CNTY NC LTD OBLIG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2035-10-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-12","sourceId":null,"owner":"joint","assetName":"OLATHE KS IMPT RFDG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.0% Matures: 2032-10-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-11","sourceId":null,"owner":"joint","assetName":"MISSISSIPPI ST SER","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2036-10-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-10","sourceId":null,"owner":"joint","assetName":"METROPOLITAN TRANSN AUTH NY REV RFDG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2034-11-15","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-9","sourceId":null,"owner":"joint","assetName":"INDIANA ST FIN AUTH WSTWTR UTIL REV 1ST LIEN RFDG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2036-10-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-8","sourceId":null,"owner":"joint","assetName":"HENNEPIN CNTY MN SALES TAX REV","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2039-12-15","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-7","sourceId":null,"owner":"joint","assetName":"HENDERSON CNTY NC LTD OBLIG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2034-06-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-6","sourceId":null,"owner":"spouse","assetName":"GEORGIA ST SER","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2034-07-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-5","sourceId":null,"owner":"joint","assetName":"EASTERN HOWARD IN 3RD MILLENIUM SCH BLDG 1ST MTG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2033-07-15","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-4","sourceId":null,"owner":"joint","assetName":"COLO NESCO CMNTY SCH DIST","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 3.0% Matures: 2031-06-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-3","sourceId":null,"owner":"joint","assetName":"COLORADO ST CTF PARTN RURAL SER","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2037-12-15","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-2","sourceId":null,"owner":"joint","assetName":"CALIFORNIA ST VARIOUS PURP RFDG","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2037-03-01","comments":null},
+{"id":"senate-96d0794e-fb53-495f-9137-fff88d0885e6-1","sourceId":null,"owner":"joint","assetName":"CALIFORNIA ST UNIV REV STWIDE SER","ticker":null,"assetType":"Corporate Bond","type":"sale","transactionDate":"2026-06-02","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2035-11-01","comments":null}
+]
+  },
+  {
+   "id": "senate-55e88d82-9349-4089-9a2b-51b80b3f3431",
+   "source": "senate",
+   "docId": "55e88d82-9349-4089-9a2b-51b80b3f3431",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/55e88d82-9349-4089-9a2b-51b80b3f3431/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John R",
+    "last": "Curtis",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-000e724b-fb9a-4922-9011-ca8925a047f3",
+   "source": "senate",
+   "docId": "000e724b-fb9a-4922-9011-ca8925a047f3",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/000e724b-fb9a-4922-9011-ca8925a047f3/",
+   "title": "Periodic Transaction Report for 08/13/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John R",
+    "last": "Curtis",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-000e724b-fb9a-4922-9011-ca8925a047f3-3","sourceId":null,"owner":"joint","assetName":"ANDREWS TX INDPT SCH DIST BLDG PSF GTD B/E CPN","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-12-11","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 02/15/2025","comments":null},
+{"id":"senate-000e724b-fb9a-4922-9011-ca8925a047f3-2","sourceId":null,"owner":"joint","assetName":"PRINCE GEORGES CNTY MD GO CONS PUB IMPT BDS 2014A","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-09-03","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 09/01/2032","comments":null},
+{"id":"senate-000e724b-fb9a-4922-9011-ca8925a047f3-1","sourceId":null,"owner":"joint","assetName":"OSHKOSH WIS AREASCH DIST GO PROM NTS 2022","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-05-13","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 2.625% Matures: 03/01/2027","comments":null}
+]
+  }
+ ]
+}

@@ -1,0 +1,403 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001217",
+  "bioguideId": "S001217",
+  "name": "Rick Scott",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "FL",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-5bd12135-e879-4644-b658-8b2732c1ea80",
+   "source": "senate",
+   "docId": "5bd12135-e879-4644-b658-8b2732c1ea80",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-09",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+   "title": "Periodic Transaction Report for 12/09/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-7","sourceId":null,"owner":"spouse","assetName":"King County Washington Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-13","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2043-01-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-6","sourceId":null,"owner":"self","assetName":"Texas Water Dev Brd Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-11-10","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2031-10-15","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-5","sourceId":null,"owner":"self","assetName":"Charleston SC Waterworks & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-10","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2049-01-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-4","sourceId":null,"owner":"self","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-3","sourceId":null,"owner":"spouse","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-2","sourceId":null,"owner":"self","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null},
+{"id":"senate-5bd12135-e879-4644-b658-8b2732c1ea80-1","sourceId":null,"owner":"spouse","assetName":"Metropolitan Atlanta Rapid Transit Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-11-12","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 2051-07-01","comments":null}
+]
+  },
+  {
+   "id": "senate-f0a05c3b-66e0-4287-a388-454e2b4c823d",
+   "source": "senate",
+   "docId": "f0a05c3b-66e0-4287-a388-454e2b4c823d",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f0a05c3b-66e0-4287-a388-454e2b4c823d/",
+   "title": "Periodic Transaction Report for 03/03/2025 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f0a05c3b-66e0-4287-a388-454e2b4c823d-6","sourceId":null,"owner":"self","assetName":"Central Texas Regional Mobility Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-02-07","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2040-01-01","comments":null},
+{"id":"senate-f0a05c3b-66e0-4287-a388-454e2b4c823d-5","sourceId":null,"owner":"self","assetName":"Port of Seattle Washington Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-02-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 05/01/2026","comments":null},
+{"id":"senate-f0a05c3b-66e0-4287-a388-454e2b4c823d-4","sourceId":null,"owner":"spouse","assetName":"Port of Seattle Washington Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-02-07","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 05/01/2026","comments":null},
+{"id":"senate-f0a05c3b-66e0-4287-a388-454e2b4c823d-3","sourceId":null,"owner":"self","assetName":"Charlotte NC Water & Sewer Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2054","comments":null},
+{"id":"senate-f0a05c3b-66e0-4287-a388-454e2b4c823d-2","sourceId":null,"owner":"self","assetName":"Charlotte NC Water & Sewer Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2054","comments":null},
+{"id":"senate-f0a05c3b-66e0-4287-a388-454e2b4c823d-1","sourceId":null,"owner":"spouse","assetName":"Charlotte NC Water & Sewer Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2054","comments":null}
+]
+  },
+  {
+   "id": "senate-cd708d06-e253-444b-aebd-9fd547156da9",
+   "source": "senate",
+   "docId": "cd708d06-e253-444b-aebd-9fd547156da9",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/cd708d06-e253-444b-aebd-9fd547156da9/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-d20def77-73a7-44e0-8be0-b9b05492deed",
+   "source": "senate",
+   "docId": "d20def77-73a7-44e0-8be0-b9b05492deed",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/d20def77-73a7-44e0-8be0-b9b05492deed/",
+   "title": "Periodic Transaction Report for 08/03/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-12","sourceId":null,"owner":"self","assetName":"Chicago Illinois Met Water Reclamation District Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-07-13","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2030-12-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-11","sourceId":null,"owner":"spouse","assetName":"Ohio State Water Dev Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"partial_sale","transactionDate":"2026-07-13","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2046-06-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-10","sourceId":null,"owner":"self","assetName":"New Jersey St Educational Facs Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-07-13","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2035-07-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-9","sourceId":null,"owner":"self","assetName":"Port Portland Oregon Airport Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-07-13","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2030-07-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-8","sourceId":null,"owner":"spouse","assetName":"California State Public Works Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-07-13","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2030-10-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-7","sourceId":null,"owner":"spouse","assetName":"King County Washington Sch Dist G.O. Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2026-07-13","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 2036-12-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-6","sourceId":null,"owner":"self","assetName":"Atlanta GA Airport Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-07-13","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2054-07-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-5","sourceId":null,"owner":"spouse","assetName":"Atlanta GA Airport Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-07-13","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2054-07-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-4","sourceId":null,"owner":"self","assetName":"Jea Florida Wtr & Swr Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-07-08","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2051-10-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-3","sourceId":null,"owner":"spouse","assetName":"Jea Florida Wtr & Swr Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-07-08","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2051-10-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-2","sourceId":null,"owner":"self","assetName":"Jea Florida Wtr & Swr Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-07-08","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2051-10-01","comments":null},
+{"id":"senate-d20def77-73a7-44e0-8be0-b9b05492deed-1","sourceId":null,"owner":"spouse","assetName":"Jea Florida Wtr & Swr Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2026-07-08","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 2051-10-01","comments":null}
+]
+  },
+  {
+   "id": "senate-c6456d94-2e65-4740-87e8-15f307c7e596",
+   "source": "senate",
+   "docId": "c6456d94-2e65-4740-87e8-15f307c7e596",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-30",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c6456d94-2e65-4740-87e8-15f307c7e596/",
+   "title": "Periodic Transaction Report for 10/30/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-c6456d94-2e65-4740-87e8-15f307c7e596-1","sourceId":null,"owner":"spouse","assetName":"North Texas Tollway Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-10-02","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 01/01/2040","comments":null}
+]
+  },
+  {
+   "id": "senate-7b7c3053-b221-4d35-8538-a25c751f302c",
+   "source": "senate",
+   "docId": "7b7c3053-b221-4d35-8538-a25c751f302c",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-18",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/7b7c3053-b221-4d35-8538-a25c751f302c/",
+   "title": "Periodic Transaction Report for 09/19/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-7b7c3053-b221-4d35-8538-a25c751f302c-3","sourceId":null,"owner":"self","assetName":"Chicago IL Met Water Reclamation District General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-09-09","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/01/2039","comments":null},
+{"id":"senate-7b7c3053-b221-4d35-8538-a25c751f302c-2","sourceId":null,"owner":"spouse","assetName":"Dallas Fort Worth TX Intl Airport Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-09-11","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/01/2029","comments":null},
+{"id":"senate-7b7c3053-b221-4d35-8538-a25c751f302c-1","sourceId":null,"owner":"self","assetName":"Washington County Oregon Sch Dist General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-08-21","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 06/15/2052","comments":null}
+]
+  },
+  {
+   "id": "senate-f1058108-7055-4891-9a74-98eb4b670d65",
+   "source": "senate",
+   "docId": "f1058108-7055-4891-9a74-98eb4b670d65",
+   "filingType": "ptr",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f1058108-7055-4891-9a74-98eb4b670d65/",
+   "title": "Periodic Transaction Report for 03/15/2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-17","sourceId":null,"owner":"self","assetName":"Port Authority of NY & NJ Bonds 218 Series","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-03-05","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/01/2032","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-16","sourceId":null,"owner":"self","assetName":"New York State Urban Development Corp Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-03-05","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/15/2037","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-15","sourceId":null,"owner":"self","assetName":"El Paso Texas Water & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-03-04","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/01/2046","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-14","sourceId":null,"owner":"spouse","assetName":"El Paso Texas Water & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-03-04","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/01/2046","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-13","sourceId":null,"owner":"self","assetName":"El Paso Texas Water & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-03-04","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/01/2046","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-12","sourceId":null,"owner":"spouse","assetName":"El Paso Texas Water & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-03-04","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/01/2046","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-11","sourceId":null,"owner":"self","assetName":"King County Washington Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 0.875% Matures: 01/01/2042","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-10","sourceId":null,"owner":"self","assetName":"Port Authority of NY & NJ Bonds 218 Series","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/01/2030","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-9","sourceId":null,"owner":"spouse","assetName":"Port Authority of NY & NJ Bonds 218 Series","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/01/2030","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-8","sourceId":null,"owner":"spouse","assetName":"Port Authority of NY & NJ Bonds 218 Series","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/01/2030","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-7","sourceId":null,"owner":"spouse","assetName":"Ysleta Texas Independent School District Ref Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 08/15/2031","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-6","sourceId":null,"owner":"self","assetName":"Ysleta Texas Independent School District Ref Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 08/15/2031","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-5","sourceId":null,"owner":"spouse","assetName":"California General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"partial_sale","transactionDate":"2024-02-15","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 04/01/2049","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-4","sourceId":null,"owner":"self","assetName":"Pennsylvania Higher Education Facs Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-02-14","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 08/15/2049","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-3","sourceId":null,"owner":"self","assetName":"Pennsylvania Higher Education Facs Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-02-14","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 08/15/2049","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-2","sourceId":null,"owner":"spouse","assetName":"Pennsylvania Higher Education Facs Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-02-14","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 08/15/2049","comments":null},
+{"id":"senate-f1058108-7055-4891-9a74-98eb4b670d65-1","sourceId":null,"owner":"spouse","assetName":"Pennsylvania Higher Education Facs Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-02-14","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 08/15/2049","comments":null}
+]
+  },
+  {
+   "id": "senate-85199603-1615-424e-ba12-801a5d8dd0f4",
+   "source": "senate",
+   "docId": "85199603-1615-424e-ba12-801a5d8dd0f4",
+   "filingType": "ptr",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/85199603-1615-424e-ba12-801a5d8dd0f4/",
+   "title": "Periodic Transaction Report for 07/06/2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-85199603-1615-424e-ba12-801a5d8dd0f4-5","sourceId":null,"owner":"spouse","assetName":"New York St Dorm Auth Sales Tax Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"partial_sale","transactionDate":"2024-06-06","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/15/2036","comments":null},
+{"id":"senate-85199603-1615-424e-ba12-801a5d8dd0f4-4","sourceId":null,"owner":"spouse","assetName":"Martin County Florida Health Facilities Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-06-06","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/15/2045","comments":null},
+{"id":"senate-85199603-1615-424e-ba12-801a5d8dd0f4-3","sourceId":null,"owner":"self","assetName":"Will County IL General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-06-06","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/15/2041","comments":null},
+{"id":"senate-85199603-1615-424e-ba12-801a5d8dd0f4-2","sourceId":null,"owner":"self","assetName":"Will County IL General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-06-06","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/15/2041","comments":null},
+{"id":"senate-85199603-1615-424e-ba12-801a5d8dd0f4-1","sourceId":null,"owner":"spouse","assetName":"Will County IL General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-06-06","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/15/2041","comments":null}
+]
+  },
+  {
+   "id": "senate-83d12cdb-288d-4937-91d3-31bbabbd3edb",
+   "source": "senate",
+   "docId": "83d12cdb-288d-4937-91d3-31bbabbd3edb",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/83d12cdb-288d-4937-91d3-31bbabbd3edb/",
+   "title": "Periodic Transaction Report for 08/13/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-83d12cdb-288d-4937-91d3-31bbabbd3edb-1","sourceId":null,"owner":"self","assetName":"Utah Transp Auth Sales Tax Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-07-17","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/15/2041","comments":null}
+]
+  },
+  {
+   "id": "senate-394a3895-fad5-4242-92f2-3f01ad964358",
+   "source": "senate",
+   "docId": "394a3895-fad5-4242-92f2-3f01ad964358",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/394a3895-fad5-4242-92f2-3f01ad964358/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0",
+   "source": "senate",
+   "docId": "1d6d6efd-3e8b-4702-b437-20dd08c9bce0",
+   "filingType": "ptr",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/1d6d6efd-3e8b-4702-b437-20dd08c9bce0/",
+   "title": "Periodic Transaction Report for 12/20/2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-9","sourceId":null,"owner":"self","assetName":"Chicago Illinois Met Water Reclamation District Bond","ticker":null,"assetType":"Municipal Security","type":"partial_sale","transactionDate":"2024-12-04","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/01/2030","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-8","sourceId":null,"owner":"self","assetName":"South Carolina ST Ports Authority Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-12-04","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2038","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-7","sourceId":null,"owner":"self","assetName":"Tampa Fla Wtr & Wastewater Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-12-04","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 10/01/2050","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-6","sourceId":null,"owner":"self","assetName":"Tampa Fla Wtr & Wastewater Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-12-04","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 10/01/2050","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-5","sourceId":null,"owner":"spouse","assetName":"Tampa Fla Wtr & Wastewater Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-12-04","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 10/01/2050","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-4","sourceId":null,"owner":"spouse","assetName":"El Paso Texas Water & Sewer Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-11-21","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 03/01/2046","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-3","sourceId":null,"owner":"spouse","assetName":"Arizona Board of Regents University of Arizona Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-11-21","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 06/01/2041","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-2","sourceId":null,"owner":"spouse","assetName":"Alabama Highway Finance Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-11-21","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 09/01/2026","comments":null},
+{"id":"senate-1d6d6efd-3e8b-4702-b437-20dd08c9bce0-1","sourceId":null,"owner":"spouse","assetName":"King County Washington Sch Dist G.O. Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-11-21","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 4.0% Matures: 12/01/2036","comments":null}
+]
+  },
+  {
+   "id": "senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae",
+   "source": "senate",
+   "docId": "03e0a1db-2fe8-409f-ae3e-61ab61e14cae",
+   "filingType": "ptr",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/03e0a1db-2fe8-409f-ae3e-61ab61e14cae/",
+   "title": "Periodic Transaction Report for 05/10/2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-13","sourceId":null,"owner":"self","assetName":"Houston Texas Utility Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-24","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 11/15/2049","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-12","sourceId":null,"owner":"spouse","assetName":"Houston Texas Utility Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-24","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 11/15/2049","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-11","sourceId":null,"owner":"self","assetName":"Houston Texas Utility Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-24","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 11/15/2049","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-10","sourceId":null,"owner":"spouse","assetName":"Houston Texas Utility Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-24","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.25% Matures: 11/15/2049","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-9","sourceId":null,"owner":"self","assetName":"New York City Transitional Finance Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-04-10","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 02/01/2041","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-8","sourceId":null,"owner":"self","assetName":"New York City Transitional Finance Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-04-10","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 02/01/2041","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-7","sourceId":null,"owner":"spouse","assetName":"New York City Transitional Finance Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-04-10","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 02/01/2041","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-6","sourceId":null,"owner":"spouse","assetName":"Will County IL General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2024-04-10","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/15/2041","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-5","sourceId":null,"owner":"spouse","assetName":"Will County IL General Obligation Bond","ticker":null,"assetType":"Municipal Security","type":"partial_sale","transactionDate":"2024-04-10","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 11/15/2041","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-4","sourceId":null,"owner":"self","assetName":"Main Str Nat Gas Inc Georgia Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-10","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/01/2054","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-3","sourceId":null,"owner":"spouse","assetName":"Main Str Nat Gas Inc Georgia Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-10","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/01/2054","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-2","sourceId":null,"owner":"self","assetName":"Main Str Nat Gas Inc Georgia Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-10","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/01/2054","comments":null},
+{"id":"senate-03e0a1db-2fe8-409f-ae3e-61ab61e14cae-1","sourceId":null,"owner":"spouse","assetName":"Main Str Nat Gas Inc Georgia Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2024-04-10","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 12/01/2054","comments":null}
+]
+  },
+  {
+   "id": "senate-c07a01ce-c10e-4a5a-8ee9-ec9e1f366153",
+   "source": "senate",
+   "docId": "c07a01ce-c10e-4a5a-8ee9-ec9e1f366153",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-01",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/c07a01ce-c10e-4a5a-8ee9-ec9e1f366153/",
+   "title": "Periodic Transaction Report for 07/01/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-c07a01ce-c10e-4a5a-8ee9-ec9e1f366153-3","sourceId":null,"owner":"self","assetName":"Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-06-04","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 04/01/2041","comments":null},
+{"id":"senate-c07a01ce-c10e-4a5a-8ee9-ec9e1f366153-2","sourceId":null,"owner":"self","assetName":"Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-06-04","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 04/01/2041","comments":null},
+{"id":"senate-c07a01ce-c10e-4a5a-8ee9-ec9e1f366153-1","sourceId":null,"owner":"spouse","assetName":"Oklahoma St Wtr Res Brd Revolving Fund Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-06-04","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 04/01/2041","comments":null}
+]
+  },
+  {
+   "id": "senate-379b806a-8e3a-40ff-b363-bd95b247bc38",
+   "source": "senate",
+   "docId": "379b806a-8e3a-40ff-b363-bd95b247bc38",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-03",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/379b806a-8e3a-40ff-b363-bd95b247bc38/",
+   "title": "Periodic Transaction Report for 03/03/2025",
+   "supersededBy": "senate-f0a05c3b-66e0-4287-a388-454e2b4c823d",
+   "filedAs": {
+    "prefix": "",
+    "first": "Rick",
+    "last": "Scott",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-379b806a-8e3a-40ff-b363-bd95b247bc38-6","sourceId":null,"owner":"self","assetName":"Central Texas Regional Mobility Auth Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 01/01/2040","comments":null},
+{"id":"senate-379b806a-8e3a-40ff-b363-bd95b247bc38-5","sourceId":null,"owner":"self","assetName":"Port of Seattle Washington Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-02-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 05/01/2026","comments":null},
+{"id":"senate-379b806a-8e3a-40ff-b363-bd95b247bc38-4","sourceId":null,"owner":"spouse","assetName":"Port of Seattle Washington Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"sale","transactionDate":"2025-02-07","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 05/01/2026","comments":null},
+{"id":"senate-379b806a-8e3a-40ff-b363-bd95b247bc38-3","sourceId":null,"owner":"self","assetName":"Charlotte NC Water & Sewer Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2054","comments":null},
+{"id":"senate-379b806a-8e3a-40ff-b363-bd95b247bc38-2","sourceId":null,"owner":"self","assetName":"Charlotte NC Water & Sewer Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":500001,"amountMax":1000000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2054","comments":null},
+{"id":"senate-379b806a-8e3a-40ff-b363-bd95b247bc38-1","sourceId":null,"owner":"spouse","assetName":"Charlotte NC Water & Sewer Sys Revenue Bond","ticker":null,"assetType":"Municipal Security","type":"purchase","transactionDate":"2025-02-07","notificationDate":null,"amountMin":250001,"amountMax":500000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Rate/Coupon: 5.0% Matures: 07/01/2054","comments":null}
+]
+  }
+ ]
+}

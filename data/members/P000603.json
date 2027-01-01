@@ -1,0 +1,81 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000603",
+  "bioguideId": "P000603",
+  "name": "Rand Paul",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "KY",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+   "source": "senate",
+   "docId": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-25",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+   "title": "Periodic Transaction Report for 11/25/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rand",
+    "last": "Paul",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84-3","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84-2","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-99dc7269-2f99-4c8b-8d0c-a3a91328af84-1","sourceId":null,"owner":"self","assetName":"NVIDIA Corporation - Common Stock","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2026-11-09","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-8c6992f9-73e3-474a-9ac3-a1a172b44a25",
+   "source": "senate",
+   "docId": "8c6992f9-73e3-474a-9ac3-a1a172b44a25",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8c6992f9-73e3-474a-9ac3-a1a172b44a25/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rand",
+    "last": "Paul",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-41174a3d-8d1e-458f-9f6b-f7d6ee174095",
+   "source": "senate",
+   "docId": "41174a3d-8d1e-458f-9f6b-f7d6ee174095",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/41174a3d-8d1e-458f-9f6b-f7d6ee174095/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Rand",
+    "last": "Paul",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

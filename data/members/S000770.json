@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000770",
+  "bioguideId": "S000770",
+  "name": "Debbie Stabenow",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-83e13800-faa2-40e2-8c66-4ab81f112a1e",
+   "source": "senate",
+   "docId": "83e13800-faa2-40e2-8c66-4ab81f112a1e",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/83e13800-faa2-40e2-8c66-4ab81f112a1e/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Debbie",
+    "last": "Stabenow",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

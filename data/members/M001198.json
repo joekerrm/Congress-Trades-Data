@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001198",
+  "bioguideId": "M001198",
+  "name": "Roger Marshall",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "KS",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-c37745f9-109f-4f5d-a4aa-74b91f48c824",
+   "source": "senate",
+   "docId": "c37745f9-109f-4f5d-a4aa-74b91f48c824",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/c37745f9-109f-4f5d-a4aa-74b91f48c824/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Roger W",
+    "last": "Marshall",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-545ec43a-eb9a-4f8c-973a-4e580d38b274",
+   "source": "senate",
+   "docId": "545ec43a-eb9a-4f8c-973a-4e580d38b274",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/545ec43a-eb9a-4f8c-973a-4e580d38b274/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Roger W",
+    "last": "Marshall",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

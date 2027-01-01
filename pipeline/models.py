@@ -17,7 +17,8 @@ class RawFiling:
     prefix: str
     first: str
     last: str
-    state_district: str  # e.g. "GA12"; "00" is at-large
+    state_district: str | None  # e.g. "GA12"; "00" is at-large; None for the Senate
+    title: str | None = None  # the source's own title, if it gives one
 
     @property
     def parse_status(self) -> str:
@@ -38,6 +39,8 @@ class RawFiling:
             "parseStatus": self.parse_status,
             "needsManualReview": self.is_scanned,
             "sourceUrl": self.source_url,
+            "title": self.title,
+            "supersededBy": None,
             "filedAs": {
                 "prefix": self.prefix,
                 "first": self.first,

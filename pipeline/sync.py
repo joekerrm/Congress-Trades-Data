@@ -18,8 +18,8 @@ def retry_unmatched(store: Store, directory: MemberDirectory) -> int:
     moved = 0
     for path, record in store.unmatched():
         filing = record["filings"][0]  # every filing here has the same filer
-        profile = directory.match_house(
-            filing["filedAs"], date.fromisoformat(filing["filingDate"]), filing["filingType"]
+        profile = directory.match(
+            filing["source"], filing["filedAs"], date.fromisoformat(filing["filingDate"]), filing["filingType"]
         )
         if profile:
             store.save_filings(profile, record["filings"])
@@ -35,14 +35,15 @@ def apply(filings: list[RawFiling], store: Store, directory: MemberDirectory) ->
     grouped: dict[str, tuple[dict, list[dict]]] = {}
     for raw in filings:
         filing = raw.to_json()
-        profile = directory.match_house(filing["filedAs"], raw.filing_date, raw.filing_type)
+        profile = directory.match(
+            raw.source, filing["filedAs"], raw.filing_date, raw.filing_type)
         if profile is None:
-            if raw.filing_type == "amendment":
+            if raw.source == "house" and raw.filing_type == "amendment":
                 # Nearly always a candidate. Left out of state so it is rechecked.
                 counts["candidateAmendments"] += 1
                 log.debug("Skipped amendment %s: %s", raw.doc_id, filing["filedAs"])
                 continue
-            profile = unmatched_profile(filing["filedAs"])
+            profile = unmatched_profile(filing["filedAs"], raw.source)
             counts["unmatched"] += 1
             log.warning("No member match for %s: %s", raw.doc_id, filing["filedAs"])
         grouped.setdefault(profile["id"], (profile, []))[1].append(filing)

@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000622",
+  "bioguideId": "D000622",
+  "name": "Tammy Duckworth",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "IL",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-fc8b7a35-f151-4c45-af9c-6888ecd9bcc4",
+   "source": "senate",
+   "docId": "fc8b7a35-f151-4c45-af9c-6888ecd9bcc4",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fc8b7a35-f151-4c45-af9c-6888ecd9bcc4/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ladda Tammy",
+    "last": "Duckworth",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e53d2f9d-57e5-431a-b89f-c6d9004208f0",
+   "source": "senate",
+   "docId": "e53d2f9d-57e5-431a-b89f-c6d9004208f0",
+   "filingType": "amendment",
+   "reportYear": 2024,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e53d2f9d-57e5-431a-b89f-c6d9004208f0/",
+   "title": "Annual Report for CY 2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ladda Tammy",
+    "last": "Duckworth",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-04a80b6d-cfca-4892-8926-b6ef44fdcf29",
+   "source": "senate",
+   "docId": "04a80b6d-cfca-4892-8926-b6ef44fdcf29",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-07-31",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/04a80b6d-cfca-4892-8926-b6ef44fdcf29/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ladda Tammy",
+    "last": "Duckworth",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

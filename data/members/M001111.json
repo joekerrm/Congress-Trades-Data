@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001111",
+  "bioguideId": "M001111",
+  "name": "Patty Murray",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "WA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-419e904f-1f31-4f8d-9b66-a05a769bb523",
+   "source": "senate",
+   "docId": "419e904f-1f31-4f8d-9b66-a05a769bb523",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-24",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/419e904f-1f31-4f8d-9b66-a05a769bb523/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Patty",
+    "last": "Murray",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-eb3d7622-7ab4-4a01-af38-a2bac2c3930f",
+   "source": "senate",
+   "docId": "eb3d7622-7ab4-4a01-af38-a2bac2c3930f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-04-23",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/eb3d7622-7ab4-4a01-af38-a2bac2c3930f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Patty",
+    "last": "Murray",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

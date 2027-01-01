@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001305",
+  "bioguideId": "B001305",
+  "name": "Ted Budd",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "NC",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-191f9640-6a2c-4534-a395-567467035bef",
+   "source": "senate",
+   "docId": "191f9640-6a2c-4534-a395-567467035bef",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/191f9640-6a2c-4534-a395-567467035bef/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "THEODORE P",
+    "last": "BUDD",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-81dc00fe-0704-465b-8a07-5648b4711d24",
+   "source": "senate",
+   "docId": "81dc00fe-0704-465b-8a07-5648b4711d24",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/81dc00fe-0704-465b-8a07-5648b4711d24/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "THEODORE P",
+    "last": "BUDD",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

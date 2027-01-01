@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001113",
+  "bioguideId": "C001113",
+  "name": "Catherine Cortez Masto",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NV",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-aa714890-8d13-43b1-b78a-ce17103a8e4d",
+   "source": "senate",
+   "docId": "aa714890-8d13-43b1-b78a-ce17103a8e4d",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/aa714890-8d13-43b1-b78a-ce17103a8e4d/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Catherine",
+    "last": "Cortez Masto",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-ecd06831-656a-4e2e-b673-380541d173c0",
+   "source": "senate",
+   "docId": "ecd06831-656a-4e2e-b673-380541d173c0",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/ecd06831-656a-4e2e-b673-380541d173c0/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Catherine",
+    "last": "Cortez Masto",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

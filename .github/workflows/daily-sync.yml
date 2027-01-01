@@ -31,13 +31,16 @@ jobs:
       - run: pip install -r requirements-dev.txt
 
       - name: Test
+        id: test
         run: python -m pytest -q
 
       - name: Sync
         run: python -m pipeline
 
+      # Runs even if Sync failed: one chamber may be down while the other worked.
       - name: Commit changed data
         id: commit
+        if: ${{ !cancelled() && steps.test.outcome == 'success' }}
         run: |
           git add data
           if git diff --cached --quiet; then
@@ -53,7 +56,7 @@ jobs:
 
   deploy:
     needs: sync
-    if: needs.sync.outputs.changed == 'true'
+    if: ${{ !cancelled() && needs.sync.outputs.changed == 'true' }}
     permissions:
       contents: read
     uses: ./.github/workflows/deploy.yml

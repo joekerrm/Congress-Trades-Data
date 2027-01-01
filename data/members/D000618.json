@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000618",
+  "bioguideId": "D000618",
+  "name": "Steve Daines",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "MT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-97f579ad-e413-4e93-9ed3-7866a7a324d9",
+   "source": "senate",
+   "docId": "97f579ad-e413-4e93-9ed3-7866a7a324d9",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-30",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/97f579ad-e413-4e93-9ed3-7866a7a324d9/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Steve",
+    "last": "Daines",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-64bcf990-688c-41ce-9300-d7452f78e583",
+   "source": "senate",
+   "docId": "64bcf990-688c-41ce-9300-d7452f78e583",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/64bcf990-688c-41ce-9300-d7452f78e583/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Steve",
+    "last": "Daines",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

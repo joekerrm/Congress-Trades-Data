@@ -6,3 +6,4 @@ __pycache__/
 # Raw source documents are never stored in this repo; we link to the official copy.
 *.pdf
 *.zip
+_site/

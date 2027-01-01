@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000608",
+  "bioguideId": "R000608",
+  "name": "Jacky Rosen",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "NV",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-ec5ae954-7967-45bf-8778-e7aa49a05c93",
+   "source": "senate",
+   "docId": "ec5ae954-7967-45bf-8778-e7aa49a05c93",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/ec5ae954-7967-45bf-8778-e7aa49a05c93/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jacklyn S",
+    "last": "Rosen",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-2577a5e3-3487-4855-9bb0-2ba64f7c98f7",
+   "source": "senate",
+   "docId": "2577a5e3-3487-4855-9bb0-2ba64f7c98f7",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/2577a5e3-3487-4855-9bb0-2ba64f7c98f7/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jacklyn S",
+    "last": "Rosen",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

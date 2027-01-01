@@ -13,7 +13,7 @@ def make_session() -> requests.Session:
         total=4,
         backoff_factor=2,
         status_forcelist=(429, 500, 502, 503, 504),
-        allowed_methods=("GET",),
+        allowed_methods=("GET", "POST"),  # our only POSTs are repeatable Senate queries
     )
     session.mount("https://", HTTPAdapter(max_retries=retry))
     return session

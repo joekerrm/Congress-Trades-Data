@@ -20,15 +20,17 @@
     <nav aria-label="Site">
       <a href="index.html">Recent</a>
       <a href="members.html">Members</a>
+      <a href="companies.html">Companies</a>
       <a href="about.html">About</a>
     </nav>
   </header>
   <main id="main">
     <h1>Members</h1>
-    <p class="intro">House members, and some who have since left the House, with filings from 2025 on.</p>
+    <p class="intro">Members of the House and Senate, and some who have since left, with filings from 2025 on.</p>
     <noscript><p class="notice">This page needs JavaScript to load the filings.</p></noscript>
     <form class="filters" id="filters">
       <label>Name <input type="search" name="q" autocomplete="off"></label>
+      <label>Chamber <select name="chamber"><option value="">Both</option><option value="house">House</option><option value="senate">Senate</option></select></label>
       <label>State <select name="state"><option value="">All</option></select></label>
       <label>Party <select name="party"><option value="">All</option></select></label>
     </form>

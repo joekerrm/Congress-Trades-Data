@@ -8,7 +8,7 @@ name: Deploy website
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "pipeline/build_site.py", "pipeline/companies.py", ".github/workflows/deploy.yml"]
   workflow_dispatch:
   workflow_call: # from daily-sync.yml, because its own commits trigger nothing
 
@@ -32,10 +32,7 @@ jobs:
           ref: main # not the triggering commit, which predates the daily data
 
       - name: Assemble the site
-        run: |
-          mkdir -p _site/data
-          cp -r site/. _site/
-          cp -r data/latest.json data/members _site/data/
+        run: python3 -m pipeline.build_site
 
       - name: Upload to DreamHost
         env:

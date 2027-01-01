@@ -1,6 +1,7 @@
 """Command line entry point: python -m pipeline [--dry-run]"""
 import argparse
 import logging
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -8,7 +9,7 @@ from . import config, sync
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
-from .sources import house
+from .sources import house, senate
 from .store import Store
 
 
@@ -17,7 +18,7 @@ def main() -> None:
     parser.add_argument("--dry-run", action="store_true", help="list new filings, write nothing")
     parser.add_argument("--data-dir", type=Path, default=config.DATA_DIR)
     parser.add_argument("--year", type=int, action="append",
-                        help="index year to read; repeatable (default: last year and this year)")
+                        help="year of filings to read; repeatable (default: last year and this year)")
     parser.add_argument("--retry-failed", action="store_true",
                         help="try again on electronic PTRs that could not be parsed")
     parser.add_argument("-v", "--verbose", action="store_true")
@@ -31,14 +32,26 @@ def main() -> None:
     store = Store(args.data_dir)
     today = datetime.now(timezone.utc).date()
 
-    filings = house.fetch_filings(session, today, config.TIMEOUT_SECONDS, args.year)
+    filings, failed = [], []
+    for name, fetch in (
+        ("House", lambda: house.fetch_filings(session, today, config.TIMEOUT_SECONDS, args.year)),
+        ("Senate", lambda: senate.fetch_filings(session, today, config.TIMEOUT_SECONDS, args.year)),
+    ):
+        try:
+            found = fetch()
+        except Exception:  # one chamber's outage must not hold up the other
+            logging.exception("%s filings could not be read", name)
+            failed.append(name)
+        else:
+            logging.info("%s: %d in-scope filings", name, len(found))
+            filings += found
     new = sync.new_filings(filings, store)
     if args.dry_run:
         for f in new:
-            print(f.filing_date, f.filing_type, f.state_district, f"{f.last}, {f.first}",
+            print(f.filing_date, f.source, f.filing_type, f.state_district or "", f"{f.last}, {f.first}",
                   f.source_url, "[scanned]" if f.is_scanned else "")
         print(f"{len(new)} not in state (includes candidate amendments a real run skips)")
-        return
+        sys.exit(1 if failed else 0)
 
     directory = MemberDirectory.download(
         session, config.LEGISLATOR_URLS, config.OVERRIDES_FILE, config.TIMEOUT_SECONDS
@@ -47,6 +60,8 @@ def main() -> None:
     counts |= extract_pending(store, args.retry_failed)
     store.finish()
     print("Done: " + ", ".join(f"{key}={value}" for key, value in counts.items()))
+    if failed:  # everything else is saved; fail so that GitHub sends an email
+        sys.exit(f"Incomplete: could not read {' and '.join(failed)}")
 
 
 if __name__ == "__main__":

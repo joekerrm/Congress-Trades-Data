@@ -8,7 +8,8 @@ from pipeline import extract as extraction
 from pipeline import sync
 from pipeline.members import MemberDirectory
 from pipeline.sources import house, house_ptr
-from pipeline.sources.house_ptr import ParseError, parse_amount, parse_asset
+from pipeline.sources.common import ParseError, parse_amount
+from pipeline.sources.house_ptr import parse_asset
 from pipeline.store import Store
 from tests.test_pipeline import PEOPLE, index, row, validate
 

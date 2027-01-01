@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001056",
+  "bioguideId": "C001056",
+  "name": "John Cornyn",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "TX",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4eb7b58b-17db-4883-86d0-5f39cc623c00",
+   "source": "senate",
+   "docId": "4eb7b58b-17db-4883-86d0-5f39cc623c00",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4eb7b58b-17db-4883-86d0-5f39cc623c00/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Cornyn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-24280fe2-a3f8-485c-bdce-f5991d22c1cb",
+   "source": "senate",
+   "docId": "24280fe2-a3f8-485c-bdce-f5991d22c1cb",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/24280fe2-a3f8-485c-bdce-f5991d22c1cb/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John",
+    "last": "Cornyn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

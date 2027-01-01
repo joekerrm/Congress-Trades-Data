@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000464",
+  "bioguideId": "T000464",
+  "name": "Jon Tester",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MT",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-bc98d025-4087-4226-8b36-8027a4f6aa55",
+   "source": "senate",
+   "docId": "bc98d025-4087-4226-8b36-8027a4f6aa55",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-04-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/bc98d025-4087-4226-8b36-8027a4f6aa55/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Raymond J",
+    "last": "Tester",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

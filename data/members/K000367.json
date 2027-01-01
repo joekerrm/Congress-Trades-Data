@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000367",
+  "bioguideId": "K000367",
+  "name": "Amy Klobuchar",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-7a00461b-7b24-40b3-88da-3c15b9a40835",
+   "source": "senate",
+   "docId": "7a00461b-7b24-40b3-88da-3c15b9a40835",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7a00461b-7b24-40b3-88da-3c15b9a40835/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Amy J",
+    "last": "Klobuchar",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e6e8b03d-3357-4864-ad96-1b321114cb9c",
+   "source": "senate",
+   "docId": "e6e8b03d-3357-4864-ad96-1b321114cb9c",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e6e8b03d-3357-4864-ad96-1b321114cb9c/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Amy J",
+    "last": "Klobuchar",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

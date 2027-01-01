@@ -123,6 +123,28 @@
    "latestFilingDate": "2026-08-13"
   },
   {
+   "id": "A000382",
+   "bioguideId": "A000382",
+   "name": "Angela D. Alsobrooks",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MD",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "A000383",
+   "bioguideId": "A000383",
+   "name": "Alan Armstrong",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "OK",
+   "district": null,
+   "filingCount": 6,
+   "latestFilingDate": "2026-12-15"
+  },
+  {
    "id": "B000490",
    "bioguideId": "B000490",
    "name": "Sanford D. Bishop, Jr.",
@@ -178,6 +200,17 @@
    "latestFilingDate": "2026-09-24"
   },
   {
+   "id": "B000944",
+   "bioguideId": "B000944",
+   "name": "Sherrod Brown",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "OH",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-02-03"
+  },
+  {
    "id": "B001224",
    "bioguideId": "B001224",
    "name": "Cori Bush",
@@ -187,6 +220,39 @@
    "district": 1,
    "filingCount": 1,
    "latestFilingDate": "2026-04-27"
+  },
+  {
+   "id": "B001230",
+   "bioguideId": "B001230",
+   "name": "Tammy Baldwin",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "WI",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-11"
+  },
+  {
+   "id": "B001236",
+   "bioguideId": "B001236",
+   "name": "John Boozman",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "AR",
+   "district": null,
+   "filingCount": 59,
+   "latestFilingDate": "2026-12-22"
+  },
+  {
+   "id": "B001243",
+   "bioguideId": "B001243",
+   "name": "Marsha Blackburn",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "TN",
+   "district": null,
+   "filingCount": 5,
+   "latestFilingDate": "2026-09-17"
   },
   {
    "id": "B001248",
@@ -222,6 +288,28 @@
    "latestFilingDate": "2026-05-14"
   },
   {
+   "id": "B001261",
+   "bioguideId": "B001261",
+   "name": "John Barrasso",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "WY",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-04"
+  },
+  {
+   "id": "B001267",
+   "bioguideId": "B001267",
+   "name": "Michael F. Bennet",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CO",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
    "id": "B001275",
    "bioguideId": "B001275",
    "name": "Larry Bucshon",
@@ -231,6 +319,17 @@
    "district": 8,
    "filingCount": 1,
    "latestFilingDate": "2025-02-28"
+  },
+  {
+   "id": "B001277",
+   "bioguideId": "B001277",
+   "name": "Richard Blumenthal",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CT",
+   "district": null,
+   "filingCount": 38,
+   "latestFilingDate": "2026-12-30"
   },
   {
    "id": "B001278",
@@ -288,6 +387,17 @@
    "latestFilingDate": "2026-08-12"
   },
   {
+   "id": "B001288",
+   "bioguideId": "B001288",
+   "name": "Cory A. Booker",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NJ",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-09-09"
+  },
+  {
    "id": "B001291",
    "bioguideId": "B001291",
    "name": "Brian Babin",
@@ -343,6 +453,17 @@
    "latestFilingDate": "2026-09-09"
   },
   {
+   "id": "B001299",
+   "bioguideId": "B001299",
+   "name": "Jim Banks",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "IN",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-08-04"
+  },
+  {
    "id": "B001300",
    "bioguideId": "B001300",
    "name": "Nanette Diaz Barragán",
@@ -376,6 +497,28 @@
    "latestFilingDate": "2026-05-13"
   },
   {
+   "id": "B001303",
+   "bioguideId": "B001303",
+   "name": "Lisa Blunt Rochester",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "DE",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
+   "id": "B001305",
+   "bioguideId": "B001305",
+   "name": "Ted Budd",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "NC",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-07"
+  },
+  {
    "id": "B001306",
    "bioguideId": "B001306",
    "name": "Troy Balderson",
@@ -407,6 +550,17 @@
    "district": 2,
    "filingCount": 1,
    "latestFilingDate": "2026-08-12"
+  },
+  {
+   "id": "B001310",
+   "bioguideId": "B001310",
+   "name": "Mike Braun",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "IN",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-01-22"
   },
   {
    "id": "B001311",
@@ -484,6 +638,28 @@
    "district": 0,
    "filingCount": 1,
    "latestFilingDate": "2026-04-30"
+  },
+  {
+   "id": "B001319",
+   "bioguideId": "B001319",
+   "name": "Katie Boyd Britt",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "AL",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "B001320",
+   "bioguideId": "B001320",
+   "name": "Laphonza R. Butler",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CA",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-01-16"
   },
   {
    "id": "B001321",
@@ -574,6 +750,39 @@
    "latestFilingDate": "2026-05-04"
   },
   {
+   "id": "C000127",
+   "bioguideId": "C000127",
+   "name": "Maria Cantwell",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "WA",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-18"
+  },
+  {
+   "id": "C000141",
+   "bioguideId": "C000141",
+   "name": "Benjamin L. Cardin",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MD",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-01-14"
+  },
+  {
+   "id": "C000174",
+   "bioguideId": "C000174",
+   "name": "Thomas R. Carper",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "DE",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2025-01-16"
+  },
+  {
    "id": "C000537",
    "bioguideId": "C000537",
    "name": "James E. Clyburn",
@@ -582,6 +791,28 @@
    "state": "SC",
    "district": 6,
    "filingCount": 1,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
+   "id": "C000880",
+   "bioguideId": "C000880",
+   "name": "Mike Crapo",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "ID",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-12"
+  },
+  {
+   "id": "C001035",
+   "bioguideId": "C001035",
+   "name": "Susan M. Collins",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "ME",
+   "district": null,
+   "filingCount": 6,
    "latestFilingDate": "2026-05-15"
   },
   {
@@ -594,6 +825,17 @@
    "district": 3,
    "filingCount": 1,
    "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "C001047",
+   "bioguideId": "C001047",
+   "name": "Shelley Moore Capito",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "WV",
+   "district": null,
+   "filingCount": 23,
+   "latestFilingDate": "2026-11-04"
   },
   {
    "id": "C001051",
@@ -638,6 +880,17 @@
    "district": 1,
    "filingCount": 7,
    "latestFilingDate": "2026-11-21"
+  },
+  {
+   "id": "C001056",
+   "bioguideId": "C001056",
+   "name": "John Cornyn",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "TX",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-13"
   },
   {
    "id": "C001059",
@@ -717,6 +970,17 @@
    "latestFilingDate": "2026-05-14"
   },
   {
+   "id": "C001070",
+   "bioguideId": "C001070",
+   "name": "Robert P. Casey, Jr.",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "PA",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-04-30"
+  },
+  {
    "id": "C001072",
    "bioguideId": "C001072",
    "name": "André Carson",
@@ -726,6 +990,17 @@
    "district": 7,
    "filingCount": 1,
    "latestFilingDate": "2026-05-12"
+  },
+  {
+   "id": "C001075",
+   "bioguideId": "C001075",
+   "name": "Bill Cassidy",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "LA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-07-15"
   },
   {
    "id": "C001078",
@@ -761,6 +1036,17 @@
    "latestFilingDate": "2026-04-06"
   },
   {
+   "id": "C001088",
+   "bioguideId": "C001088",
+   "name": "Christopher A. Coons",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "DE",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-08-28"
+  },
+  {
    "id": "C001090",
    "bioguideId": "C001090",
    "name": "Matt Cartwright",
@@ -783,6 +1069,28 @@
    "latestFilingDate": "2026-08-12"
   },
   {
+   "id": "C001095",
+   "bioguideId": "C001095",
+   "name": "Tom Cotton",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "AR",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-07-18"
+  },
+  {
+   "id": "C001096",
+   "bioguideId": "C001096",
+   "name": "Kevin Cramer",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "ND",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-03-19"
+  },
+  {
    "id": "C001097",
    "bioguideId": "C001097",
    "name": "Tony Cárdenas",
@@ -792,6 +1100,17 @@
    "district": 29,
    "filingCount": 1,
    "latestFilingDate": "2025-01-31"
+  },
+  {
+   "id": "C001098",
+   "bioguideId": "C001098",
+   "name": "Ted Cruz",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "TX",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-11-20"
   },
   {
    "id": "C001101",
@@ -847,6 +1166,28 @@
    "district": 24,
    "filingCount": 1,
    "latestFilingDate": "2026-07-23"
+  },
+  {
+   "id": "C001113",
+   "bioguideId": "C001113",
+   "name": "Catherine Cortez Masto",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NV",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-12"
+  },
+  {
+   "id": "C001114",
+   "bioguideId": "C001114",
+   "name": "John R. Curtis",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "UT",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-07-14"
   },
   {
    "id": "C001115",
@@ -1124,6 +1465,17 @@
    "latestFilingDate": "2026-08-05"
   },
   {
+   "id": "D000563",
+   "bioguideId": "D000563",
+   "name": "Richard J. Durbin",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "IL",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-12"
+  },
+  {
    "id": "D000594",
    "bioguideId": "D000594",
    "name": "Monica De La Cruz",
@@ -1177,6 +1529,28 @@
    "district": 1,
    "filingCount": 33,
    "latestFilingDate": "2026-12-28"
+  },
+  {
+   "id": "D000618",
+   "bioguideId": "D000618",
+   "name": "Steve Daines",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "MT",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-04-30"
+  },
+  {
+   "id": "D000622",
+   "bioguideId": "D000622",
+   "name": "Tammy Duckworth",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "IL",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-08-13"
   },
   {
    "id": "D000623",
@@ -1333,6 +1707,17 @@
    "latestFilingDate": "2026-04-29"
   },
   {
+   "id": "E000295",
+   "bioguideId": "E000295",
+   "name": "Joni Ernst",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "IA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
    "id": "E000296",
    "bioguideId": "E000296",
    "name": "Dwight Evans",
@@ -1476,6 +1861,17 @@
    "latestFilingDate": "2026-05-12"
   },
   {
+   "id": "F000463",
+   "bioguideId": "F000463",
+   "name": "Deb Fischer",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "NE",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-14"
+  },
+  {
    "id": "F000465",
    "bioguideId": "F000465",
    "name": "A. Drew Ferguson IV",
@@ -1608,6 +2004,17 @@
    "latestFilingDate": "2026-08-13"
   },
   {
+   "id": "F000479",
+   "bioguideId": "F000479",
+   "name": "John Fetterman",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "PA",
+   "district": null,
+   "filingCount": 21,
+   "latestFilingDate": "2026-10-07"
+  },
+  {
    "id": "F000480",
    "bioguideId": "F000480",
    "name": "Vince Fong",
@@ -1685,6 +2092,28 @@
    "latestFilingDate": "2025-01-08"
   },
   {
+   "id": "G000359",
+   "bioguideId": "G000359",
+   "name": "Lindsey Graham",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "SC",
+   "district": null,
+   "filingCount": 6,
+   "latestFilingDate": "2026-05-13"
+  },
+  {
+   "id": "G000386",
+   "bioguideId": "G000386",
+   "name": "Chuck Grassley",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "IA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-14"
+  },
+  {
    "id": "G000546",
    "bioguideId": "G000546",
    "name": "Sam Graves",
@@ -1705,6 +2134,17 @@
    "district": 9,
    "filingCount": 1,
    "latestFilingDate": "2026-05-15"
+  },
+  {
+   "id": "G000555",
+   "bioguideId": "G000555",
+   "name": "Kirsten E. Gillibrand",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-11"
   },
   {
    "id": "G000558",
@@ -1749,6 +2189,17 @@
    "district": 9,
    "filingCount": 2,
    "latestFilingDate": "2026-08-05"
+  },
+  {
+   "id": "G000574",
+   "bioguideId": "G000574",
+   "name": "Ruben Gallego",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "AZ",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
   },
   {
    "id": "G000576",
@@ -2048,6 +2499,28 @@
    "latestFilingDate": "2026-09-05"
   },
   {
+   "id": "H000273",
+   "bioguideId": "H000273",
+   "name": "John W. Hickenlooper",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CO",
+   "district": null,
+   "filingCount": 13,
+   "latestFilingDate": "2026-11-29"
+  },
+  {
+   "id": "H000601",
+   "bioguideId": "H000601",
+   "name": "Bill Hagerty",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "TN",
+   "district": null,
+   "filingCount": 6,
+   "latestFilingDate": "2026-08-12"
+  },
+  {
    "id": "H000874",
    "bioguideId": "H000874",
    "name": "Steny H. Hoyer",
@@ -2057,6 +2530,28 @@
    "district": 5,
    "filingCount": 1,
    "latestFilingDate": "2026-08-11"
+  },
+  {
+   "id": "H001042",
+   "bioguideId": "H001042",
+   "name": "Mazie K. Hirono",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "HI",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-07-28"
+  },
+  {
+   "id": "H001046",
+   "bioguideId": "H001046",
+   "name": "Martin Heinrich",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NM",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-05-14"
   },
   {
    "id": "H001047",
@@ -2090,6 +2585,17 @@
    "district": 4,
    "filingCount": 1,
    "latestFilingDate": "2026-08-12"
+  },
+  {
+   "id": "H001061",
+   "bioguideId": "H001061",
+   "name": "John Hoeven",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "ND",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
   },
   {
    "id": "H001066",
@@ -2136,6 +2642,17 @@
    "latestFilingDate": "2026-11-13"
   },
   {
+   "id": "H001076",
+   "bioguideId": "H001076",
+   "name": "Margaret Wood Hassan",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NH",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
    "id": "H001077",
    "bioguideId": "H001077",
    "name": "Clay Higgins",
@@ -2145,6 +2662,17 @@
    "district": 3,
    "filingCount": 1,
    "latestFilingDate": "2026-05-06"
+  },
+  {
+   "id": "H001079",
+   "bioguideId": "H001079",
+   "name": "Cindy Hyde-Smith",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "MS",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-07-30"
   },
   {
    "id": "H001081",
@@ -2189,6 +2717,17 @@
    "district": 1,
    "filingCount": 25,
    "latestFilingDate": "2026-12-14"
+  },
+  {
+   "id": "H001089",
+   "bioguideId": "H001089",
+   "name": "Josh Hawley",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "MO",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
   },
   {
    "id": "H001090",
@@ -2257,6 +2796,17 @@
    "latestFilingDate": "2026-12-03"
   },
   {
+   "id": "H001097",
+   "bioguideId": "H001097",
+   "name": "George S. Helmy",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NJ",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-01-24"
+  },
+  {
    "id": "H001098",
    "bioguideId": "H001098",
    "name": "Abraham J. Hamadeh",
@@ -2323,6 +2873,17 @@
    "latestFilingDate": "2026-08-12"
   },
   {
+   "id": "H001104",
+   "bioguideId": "H001104",
+   "name": "Jon Husted",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "OH",
+   "district": null,
+   "filingCount": 5,
+   "latestFilingDate": "2026-12-22"
+  },
+  {
    "id": "I000056",
    "bioguideId": "I000056",
    "name": "Darrell Issa",
@@ -2365,6 +2926,17 @@
    "district": 4,
    "filingCount": 2,
    "latestFilingDate": "2026-05-11"
+  },
+  {
+   "id": "J000293",
+   "bioguideId": "J000293",
+   "name": "Ron Johnson",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "WI",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-14"
   },
   {
    "id": "J000294",
@@ -2510,6 +3082,17 @@
    "latestFilingDate": "2026-08-13"
   },
   {
+   "id": "J000312",
+   "bioguideId": "J000312",
+   "name": "James C. Justice",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "WV",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-09-28"
+  },
+  {
    "id": "K000009",
    "bioguideId": "K000009",
    "name": "Marcy Kaptur",
@@ -2519,6 +3102,17 @@
    "district": 9,
    "filingCount": 1,
    "latestFilingDate": "2026-05-14"
+  },
+  {
+   "id": "K000367",
+   "bioguideId": "K000367",
+   "name": "Amy Klobuchar",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MN",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
   },
   {
    "id": "K000375",
@@ -2541,6 +3135,17 @@
    "district": 16,
    "filingCount": 21,
    "latestFilingDate": "2026-12-04"
+  },
+  {
+   "id": "K000377",
+   "bioguideId": "K000377",
+   "name": "Mark Kelly",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "AZ",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-12-17"
   },
   {
    "id": "K000380",
@@ -2574,6 +3179,28 @@
    "district": 2,
    "filingCount": 1,
    "latestFilingDate": "2025-05-22"
+  },
+  {
+   "id": "K000383",
+   "bioguideId": "K000383",
+   "name": "Angus S. King, Jr.",
+   "party": "Independent",
+   "chamber": "senate",
+   "state": "ME",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-09-14"
+  },
+  {
+   "id": "K000384",
+   "bioguideId": "K000384",
+   "name": "Tim Kaine",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "VA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-14"
   },
   {
    "id": "K000385",
@@ -2629,6 +3256,28 @@
    "district": 8,
    "filingCount": 3,
    "latestFilingDate": "2026-12-16"
+  },
+  {
+   "id": "K000393",
+   "bioguideId": "K000393",
+   "name": "John Kennedy",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "LA",
+   "district": null,
+   "filingCount": 6,
+   "latestFilingDate": "2026-08-26"
+  },
+  {
+   "id": "K000394",
+   "bioguideId": "K000394",
+   "name": "Andy Kim",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NJ",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-06"
   },
   {
    "id": "K000397",
@@ -2851,6 +3500,50 @@
    "latestFilingDate": "2025-01-16"
   },
   {
+   "id": "L000570",
+   "bioguideId": "L000570",
+   "name": "Ben Ray Luján",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NM",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-11"
+  },
+  {
+   "id": "L000571",
+   "bioguideId": "L000571",
+   "name": "Cynthia M. Lummis",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "WY",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "L000575",
+   "bioguideId": "L000575",
+   "name": "James Lankford",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "OK",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-12"
+  },
+  {
+   "id": "L000577",
+   "bioguideId": "L000577",
+   "name": "Mike Lee",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "UT",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
    "id": "L000582",
    "bioguideId": "L000582",
    "name": "Ted Lieu",
@@ -3049,6 +3742,17 @@
    "latestFilingDate": "2026-12-03"
   },
   {
+   "id": "M000133",
+   "bioguideId": "M000133",
+   "name": "Edward J. Markey",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
    "id": "M000194",
    "bioguideId": "M000194",
    "name": "Nancy Mace",
@@ -3082,6 +3786,17 @@
    "latestFilingDate": "2026-12-14"
   },
   {
+   "id": "M000355",
+   "bioguideId": "M000355",
+   "name": "Mitch McConnell",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "KY",
+   "district": null,
+   "filingCount": 13,
+   "latestFilingDate": "2026-12-15"
+  },
+  {
    "id": "M000687",
    "bioguideId": "M000687",
    "name": "Kweisi Mfume",
@@ -3102,6 +3817,28 @@
    "district": 1,
    "filingCount": 2,
    "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "M000934",
+   "bioguideId": "M000934",
+   "name": "Jerry Moran",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "KS",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-07-21"
+  },
+  {
+   "id": "M001111",
+   "bioguideId": "M001111",
+   "name": "Patty Murray",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "WA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-04-24"
   },
   {
    "id": "M001135",
@@ -3146,6 +3883,17 @@
    "district": 4,
    "filingCount": 2,
    "latestFilingDate": "2026-06-25"
+  },
+  {
+   "id": "M001153",
+   "bioguideId": "M001153",
+   "name": "Lisa Murkowski",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "AK",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-05-15"
   },
   {
    "id": "M001156",
@@ -3203,6 +3951,28 @@
    "latestFilingDate": "2026-12-15"
   },
   {
+   "id": "M001169",
+   "bioguideId": "M001169",
+   "name": "Christopher Murphy",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CT",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-10"
+  },
+  {
+   "id": "M001176",
+   "bioguideId": "M001176",
+   "name": "Jeff Merkley",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "OR",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-04-21"
+  },
+  {
    "id": "M001177",
    "bioguideId": "M001177",
    "name": "Tom McClintock",
@@ -3212,6 +3982,17 @@
    "district": 5,
    "filingCount": 1,
    "latestFilingDate": "2026-05-14"
+  },
+  {
+   "id": "M001183",
+   "bioguideId": "M001183",
+   "name": "Joe Manchin, III",
+   "party": "Independent",
+   "chamber": "senate",
+   "state": "WV",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-01-30"
   },
   {
    "id": "M001184",
@@ -3234,6 +4015,17 @@
    "district": 6,
    "filingCount": 2,
    "latestFilingDate": "2026-12-16"
+  },
+  {
+   "id": "M001190",
+   "bioguideId": "M001190",
+   "name": "Markwayne Mullin",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "OK",
+   "district": null,
+   "filingCount": 29,
+   "latestFilingDate": "2026-03-10"
   },
   {
    "id": "M001194",
@@ -3267,6 +4059,17 @@
    "district": 6,
    "filingCount": 2,
    "latestFilingDate": "2026-06-25"
+  },
+  {
+   "id": "M001198",
+   "bioguideId": "M001198",
+   "name": "Roger Marshall",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "KS",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-11"
   },
   {
    "id": "M001199",
@@ -3676,6 +4479,39 @@
    "latestFilingDate": "2026-08-13"
   },
   {
+   "id": "M001242",
+   "bioguideId": "M001242",
+   "name": "Bernie Moreno",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "OH",
+   "district": null,
+   "filingCount": 8,
+   "latestFilingDate": "2026-08-11"
+  },
+  {
+   "id": "M001243",
+   "bioguideId": "M001243",
+   "name": "David McCormick",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "PA",
+   "district": null,
+   "filingCount": 28,
+   "latestFilingDate": "2026-12-02"
+  },
+  {
+   "id": "M001244",
+   "bioguideId": "M001244",
+   "name": "Ashley Moody",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "FL",
+   "district": null,
+   "filingCount": 6,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
    "id": "M001245",
    "bioguideId": "M001245",
    "name": "Christian D. Menefee",
@@ -3852,6 +4688,17 @@
    "latestFilingDate": "2026-05-13"
   },
   {
+   "id": "O000174",
+   "bioguideId": "O000174",
+   "name": "Jon Ossoff",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "GA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
    "id": "O000175",
    "bioguideId": "O000175",
    "name": "Andrew Ogles",
@@ -3907,6 +4754,17 @@
    "latestFilingDate": "2026-09-14"
   },
   {
+   "id": "P000145",
+   "bioguideId": "P000145",
+   "name": "Alex Padilla",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CA",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
    "id": "P000197",
    "bioguideId": "P000197",
    "name": "Nancy Pelosi",
@@ -3916,6 +4774,17 @@
    "district": 11,
    "filingCount": 10,
    "latestFilingDate": "2026-12-11"
+  },
+  {
+   "id": "P000595",
+   "bioguideId": "P000595",
+   "name": "Gary C. Peters",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MI",
+   "district": null,
+   "filingCount": 10,
+   "latestFilingDate": "2026-08-07"
   },
   {
    "id": "P000597",
@@ -3938,6 +4807,17 @@
    "district": 8,
    "filingCount": 1,
    "latestFilingDate": "2025-01-21"
+  },
+  {
+   "id": "P000603",
+   "bioguideId": "P000603",
+   "name": "Rand Paul",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "KY",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-11-25"
   },
   {
    "id": "P000605",
@@ -4127,6 +5007,17 @@
    "latestFilingDate": "2025-01-30"
   },
   {
+   "id": "R000122",
+   "bioguideId": "R000122",
+   "name": "Jack Reed",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "RI",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
    "id": "R000305",
    "bioguideId": "R000305",
    "name": "Deborah K. Ross",
@@ -4182,6 +5073,28 @@
    "latestFilingDate": "2026-08-13"
   },
   {
+   "id": "R000584",
+   "bioguideId": "R000584",
+   "name": "James E. Risch",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "ID",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "R000595",
+   "bioguideId": "R000595",
+   "name": "Marco Rubio",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "FL",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-02-06"
+  },
+  {
    "id": "R000599",
    "bioguideId": "R000599",
    "name": "Raul Ruiz",
@@ -4215,6 +5128,17 @@
    "latestFilingDate": "2026-08-06"
   },
   {
+   "id": "R000605",
+   "bioguideId": "R000605",
+   "name": "Mike Rounds",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "SD",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-07"
+  },
+  {
    "id": "R000606",
    "bioguideId": "R000606",
    "name": "Jamie Raskin",
@@ -4224,6 +5148,17 @@
    "district": 8,
    "filingCount": 3,
    "latestFilingDate": "2026-06-16"
+  },
+  {
+   "id": "R000608",
+   "bioguideId": "R000608",
+   "name": "Jacky Rosen",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NV",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
   },
   {
    "id": "R000609",
@@ -4270,6 +5205,17 @@
    "latestFilingDate": "2026-06-10"
   },
   {
+   "id": "R000615",
+   "bioguideId": "R000615",
+   "name": "Mitt Romney",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "UT",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-04-08"
+  },
+  {
    "id": "R000617",
    "bioguideId": "R000617",
    "name": "Delia C. Ramirez",
@@ -4279,6 +5225,17 @@
    "district": 3,
    "filingCount": 1,
    "latestFilingDate": "2026-07-22"
+  },
+  {
+   "id": "R000618",
+   "bioguideId": "R000618",
+   "name": "Pete Ricketts",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "NE",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-15"
   },
   {
    "id": "R000619",
@@ -4323,6 +5280,28 @@
    "district": 19,
    "filingCount": 1,
    "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "S000033",
+   "bioguideId": "S000033",
+   "name": "Bernard Sanders",
+   "party": "Independent",
+   "chamber": "senate",
+   "state": "VT",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "S000148",
+   "bioguideId": "S000148",
+   "name": "Charles E. Schumer",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NY",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-14"
   },
   {
    "id": "S000168",
@@ -4391,6 +5370,17 @@
    "latestFilingDate": "2026-05-13"
   },
   {
+   "id": "S000770",
+   "bioguideId": "S000770",
+   "name": "Debbie Stabenow",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MI",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-02-03"
+  },
+  {
    "id": "S000929",
    "bioguideId": "S000929",
    "name": "Victoria Spartz",
@@ -4433,6 +5423,17 @@
    "district": 2,
    "filingCount": 1,
    "latestFilingDate": "2026-04-14"
+  },
+  {
+   "id": "S001150",
+   "bioguideId": "S001150",
+   "name": "Adam B. Schiff",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "CA",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-13"
   },
   {
    "id": "S001156",
@@ -4501,6 +5502,17 @@
    "latestFilingDate": "2025-03-27"
   },
   {
+   "id": "S001181",
+   "bioguideId": "S001181",
+   "name": "Jeanne Shaheen",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "NH",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-13"
+  },
+  {
    "id": "S001183",
    "bioguideId": "S001183",
    "name": "David Schweikert",
@@ -4510,6 +5522,17 @@
    "district": 1,
    "filingCount": 1,
    "latestFilingDate": "2026-08-13"
+  },
+  {
+   "id": "S001184",
+   "bioguideId": "S001184",
+   "name": "Tim Scott",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "SC",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-10-06"
   },
   {
    "id": "S001185",
@@ -4556,6 +5579,28 @@
    "latestFilingDate": "2026-08-12"
   },
   {
+   "id": "S001191",
+   "bioguideId": "S001191",
+   "name": "Kyrsten Sinema",
+   "party": "Independent",
+   "chamber": "senate",
+   "state": "AZ",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-01-03"
+  },
+  {
+   "id": "S001194",
+   "bioguideId": "S001194",
+   "name": "Brian Schatz",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "HI",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-07-31"
+  },
+  {
    "id": "S001195",
    "bioguideId": "S001195",
    "name": "Jason Smith",
@@ -4576,6 +5621,17 @@
    "district": 21,
    "filingCount": 1,
    "latestFilingDate": "2026-08-04"
+  },
+  {
+   "id": "S001198",
+   "bioguideId": "S001198",
+   "name": "Dan Sullivan",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "AK",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-12"
   },
   {
    "id": "S001199",
@@ -4611,6 +5667,17 @@
    "latestFilingDate": "2026-12-03"
   },
   {
+   "id": "S001203",
+   "bioguideId": "S001203",
+   "name": "Tina Smith",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MN",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-05-10"
+  },
+  {
    "id": "S001205",
    "bioguideId": "S001205",
    "name": "Mary Gay Scanlon",
@@ -4631,6 +5698,17 @@
    "district": 11,
    "filingCount": 2,
    "latestFilingDate": "2026-01-02"
+  },
+  {
+   "id": "S001208",
+   "bioguideId": "S001208",
+   "name": "Elissa Slotkin",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MI",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-07-30"
   },
   {
    "id": "S001209",
@@ -4710,6 +5788,17 @@
    "latestFilingDate": "2026-05-15"
   },
   {
+   "id": "S001217",
+   "bioguideId": "S001217",
+   "name": "Rick Scott",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "FL",
+   "district": null,
+   "filingCount": 14,
+   "latestFilingDate": "2026-12-09"
+  },
+  {
    "id": "S001218",
    "bioguideId": "S001218",
    "name": "Melanie A. Stansbury",
@@ -4787,6 +5876,17 @@
    "latestFilingDate": "2026-05-07"
   },
   {
+   "id": "S001227",
+   "bioguideId": "S001227",
+   "name": "Eric Schmitt",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "MO",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-08-06"
+  },
+  {
    "id": "S001228",
    "bioguideId": "S001228",
    "name": "Derek Schmidt",
@@ -4831,6 +5931,17 @@
    "latestFilingDate": "2026-08-12"
   },
   {
+   "id": "S001232",
+   "bioguideId": "S001232",
+   "name": "Tim Sheehy",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "MT",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-12-04"
+  },
+  {
    "id": "T000165",
    "bioguideId": "T000165",
    "name": "Thomas P. Tiffany",
@@ -4853,6 +5964,28 @@
    "latestFilingDate": "2026-05-15"
   },
   {
+   "id": "T000250",
+   "bioguideId": "T000250",
+   "name": "John Thune",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "SD",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-13"
+  },
+  {
+   "id": "T000278",
+   "bioguideId": "T000278",
+   "name": "Tommy Tuberville",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "AL",
+   "district": null,
+   "filingCount": 18,
+   "latestFilingDate": "2026-12-07"
+  },
+  {
    "id": "T000460",
    "bioguideId": "T000460",
    "name": "Mike Thompson",
@@ -4873,6 +6006,17 @@
    "district": 10,
    "filingCount": 1,
    "latestFilingDate": "2026-05-15"
+  },
+  {
+   "id": "T000464",
+   "bioguideId": "T000464",
+   "name": "Jon Tester",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MT",
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2025-04-22"
   },
   {
    "id": "T000467",
@@ -4928,6 +6072,17 @@
    "district": 35,
    "filingCount": 1,
    "latestFilingDate": "2026-05-15"
+  },
+  {
+   "id": "T000476",
+   "bioguideId": "T000476",
+   "name": "Thom Tillis",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "NC",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-08-12"
   },
   {
    "id": "T000478",
@@ -5062,6 +6217,17 @@
    "latestFilingDate": "2026-05-12"
   },
   {
+   "id": "V000128",
+   "bioguideId": "V000128",
+   "name": "Chris Van Hollen",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MD",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-05-15"
+  },
+  {
    "id": "V000129",
    "bioguideId": "V000129",
    "name": "David G. Valadao",
@@ -5172,6 +6338,28 @@
    "latestFilingDate": "2026-08-13"
   },
   {
+   "id": "W000437",
+   "bioguideId": "W000437",
+   "name": "Roger F. Wicker",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "MS",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-06-04"
+  },
+  {
+   "id": "W000779",
+   "bioguideId": "W000779",
+   "name": "Ron Wyden",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "OR",
+   "district": null,
+   "filingCount": 7,
+   "latestFilingDate": "2026-08-10"
+  },
+  {
    "id": "W000788",
    "bioguideId": "W000788",
    "name": "Nikema Williams",
@@ -5181,6 +6369,17 @@
    "district": 5,
    "filingCount": 1,
    "latestFilingDate": "2026-08-12"
+  },
+  {
+   "id": "W000790",
+   "bioguideId": "W000790",
+   "name": "Raphael G. Warnock",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "GA",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-08-13"
   },
   {
    "id": "W000795",
@@ -5216,6 +6415,28 @@
    "latestFilingDate": "2026-06-03"
   },
   {
+   "id": "W000800",
+   "bioguideId": "W000800",
+   "name": "Peter Welch",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "VT",
+   "district": null,
+   "filingCount": 8,
+   "latestFilingDate": "2026-05-05"
+  },
+  {
+   "id": "W000802",
+   "bioguideId": "W000802",
+   "name": "Sheldon Whitehouse",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "RI",
+   "district": null,
+   "filingCount": 19,
+   "latestFilingDate": "2026-11-02"
+  },
+  {
    "id": "W000804",
    "bioguideId": "W000804",
    "name": "Robert J. Wittman",
@@ -5225,6 +6446,17 @@
    "district": 1,
    "filingCount": 2,
    "latestFilingDate": "2026-08-12"
+  },
+  {
+   "id": "W000805",
+   "bioguideId": "W000805",
+   "name": "Mark R. Warner",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "VA",
+   "district": null,
+   "filingCount": 4,
+   "latestFilingDate": "2026-08-14"
   },
   {
    "id": "W000806",
@@ -5302,6 +6534,17 @@
    "district": 25,
    "filingCount": 3,
    "latestFilingDate": "2026-08-11"
+  },
+  {
+   "id": "W000817",
+   "bioguideId": "W000817",
+   "name": "Elizabeth Warren",
+   "party": "Democrat",
+   "chamber": "senate",
+   "state": "MA",
+   "district": null,
+   "filingCount": 3,
+   "latestFilingDate": "2026-05-13"
   },
   {
    "id": "W000821",
@@ -5414,6 +6657,17 @@
    "latestFilingDate": "2026-11-18"
   },
   {
+   "id": "Y000064",
+   "bioguideId": "Y000064",
+   "name": "Todd Young",
+   "party": "Republican",
+   "chamber": "senate",
+   "state": "IN",
+   "district": null,
+   "filingCount": 2,
+   "latestFilingDate": "2026-06-17"
+  },
+  {
    "id": "Y000067",
    "bioguideId": "Y000067",
    "name": "Rudy Yakym III",
@@ -5445,6 +6699,17 @@
    "district": 2,
    "filingCount": 1,
    "latestFilingDate": "2025-09-18"
+  },
+  {
+   "id": "unmatched-senate-graham-darline",
+   "bioguideId": null,
+   "name": "Darline Graham",
+   "party": null,
+   "chamber": "senate",
+   "state": null,
+   "district": null,
+   "filingCount": 1,
+   "latestFilingDate": "2026-08-07"
   }
  ]
 }

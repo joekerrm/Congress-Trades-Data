@@ -1,0 +1,181 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M000934",
+  "bioguideId": "M000934",
+  "name": "Jerry Moran",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "KS",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-cff197e2-b90b-4b53-b97d-eecf226a1980",
+   "source": "senate",
+   "docId": "cff197e2-b90b-4b53-b97d-eecf226a1980",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-21",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/cff197e2-b90b-4b53-b97d-eecf226a1980/",
+   "title": "Periodic Transaction Report for 07/21/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-cff197e2-b90b-4b53-b97d-eecf226a1980-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2026-06-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-cff197e2-b90b-4b53-b97d-eecf226a1980-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2026-06-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-7caf1b69-3678-4420-8812-a1476a1a6158",
+   "source": "senate",
+   "docId": "7caf1b69-3678-4420-8812-a1476a1a6158",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-25",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/7caf1b69-3678-4420-8812-a1476a1a6158/",
+   "title": "Periodic Transaction Report for 06/25/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-7caf1b69-3678-4420-8812-a1476a1a6158-5","sourceId":null,"owner":"spouse","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2026-05-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-7caf1b69-3678-4420-8812-a1476a1a6158-4","sourceId":null,"owner":"spouse","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2026-05-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-7caf1b69-3678-4420-8812-a1476a1a6158-3","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2026-05-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-7caf1b69-3678-4420-8812-a1476a1a6158-2","sourceId":null,"owner":"self","assetName":"Alphabet Inc. - Class C Capital Stock","ticker":"GOOG","assetType":"Stock","type":"partial_sale","transactionDate":"2026-05-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-7caf1b69-3678-4420-8812-a1476a1a6158-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Inc. New Common Stock","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2026-05-27","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-331462bf-6468-4c37-bb78-d8bcb4374cf8",
+   "source": "senate",
+   "docId": "331462bf-6468-4c37-bb78-d8bcb4374cf8",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/331462bf-6468-4c37-bb78-d8bcb4374cf8/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b83b6502-520b-4403-9777-60f6c2d93bc1",
+   "source": "senate",
+   "docId": "b83b6502-520b-4403-9777-60f6c2d93bc1",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-27",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b83b6502-520b-4403-9777-60f6c2d93bc1/",
+   "title": "Periodic Transaction Report for 10/27/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-b83b6502-520b-4403-9777-60f6c2d93bc1-3","sourceId":null,"owner":"spouse","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"partial_sale","transactionDate":"2025-09-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-b83b6502-520b-4403-9777-60f6c2d93bc1-2","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Cl B","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2025-09-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-b83b6502-520b-4403-9777-60f6c2d93bc1-1","sourceId":null,"owner":"self","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"partial_sale","transactionDate":"2025-09-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-56ecce5e-12a2-43db-916c-52cd3ba3a375",
+   "source": "senate",
+   "docId": "56ecce5e-12a2-43db-916c-52cd3ba3a375",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-18",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/56ecce5e-12a2-43db-916c-52cd3ba3a375/",
+   "title": "Periodic Transaction Report for 06/18/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-56ecce5e-12a2-43db-916c-52cd3ba3a375-4","sourceId":null,"owner":"spouse","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2025-05-08","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-56ecce5e-12a2-43db-916c-52cd3ba3a375-3","sourceId":null,"owner":"spouse","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2025-05-08","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-56ecce5e-12a2-43db-916c-52cd3ba3a375-2","sourceId":null,"owner":"self","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2025-05-08","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-56ecce5e-12a2-43db-916c-52cd3ba3a375-1","sourceId":null,"owner":"self","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2025-05-08","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-7beda471-6954-4a89-a1d8-9919afb1a571",
+   "source": "senate",
+   "docId": "7beda471-6954-4a89-a1d8-9919afb1a571",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/7beda471-6954-4a89-a1d8-9919afb1a571/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e37322e3-0829-4e3c-9faf-7a4a1a957e09",
+   "source": "senate",
+   "docId": "e37322e3-0829-4e3c-9faf-7a4a1a957e09",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-18",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/e37322e3-0829-4e3c-9faf-7a4a1a957e09/",
+   "title": "Periodic Transaction Report for 01/18/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Jerry",
+    "last": "Moran,",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-e37322e3-0829-4e3c-9faf-7a4a1a957e09-1","sourceId":null,"owner":"self","assetName":"Berkshire Hathaway Cl B","ticker":"BRK.B","assetType":"Stock","type":"purchase","transactionDate":"2024-12-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  }
+ ]
+}

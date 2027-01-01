@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001042",
+  "bioguideId": "H001042",
+  "name": "Mazie K. Hirono",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "HI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-563efdcb-07c4-41c1-90d7-b26f808d9dad",
+   "source": "senate",
+   "docId": "563efdcb-07c4-41c1-90d7-b26f808d9dad",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-28",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/563efdcb-07c4-41c1-90d7-b26f808d9dad/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Mazie K",
+    "last": "Hirono",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-328c5acc-8fe4-4a13-bb84-4cc3f37f884f",
+   "source": "senate",
+   "docId": "328c5acc-8fe4-4a13-bb84-4cc3f37f884f",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/328c5acc-8fe4-4a13-bb84-4cc3f37f884f/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Mazie K",
+    "last": "Hirono",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

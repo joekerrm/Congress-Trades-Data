@@ -1,0 +1,244 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000595",
+  "bioguideId": "P000595",
+  "name": "Gary C. Peters",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-328a9b36-1205-4117-bdc4-cd7c3ccbcbbc",
+   "source": "senate",
+   "docId": "328a9b36-1205-4117-bdc4-cd7c3ccbcbbc",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/328a9b36-1205-4117-bdc4-cd7c3ccbcbbc/",
+   "title": "Periodic Transaction Report for 08/07/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-328a9b36-1205-4117-bdc4-cd7c3ccbcbbc-1","sourceId":null,"owner":"self","assetName":"Realty Income Corporation Common Stock","ticker":"O","assetType":"Stock","type":"purchase","transactionDate":"2026-07-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-40fbe259-f282-4982-a53f-1c7278d041cd",
+   "source": "senate",
+   "docId": "40fbe259-f282-4982-a53f-1c7278d041cd",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/40fbe259-f282-4982-a53f-1c7278d041cd/",
+   "title": "Periodic Transaction Report for 07/02/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-40fbe259-f282-4982-a53f-1c7278d041cd-1","sourceId":null,"owner":"self","assetName":"AT&T Inc.","ticker":"T","assetType":"Stock","type":"purchase","transactionDate":"2026-06-29","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-be9bb561-8290-4364-85b4-06a59ef0ec01",
+   "source": "senate",
+   "docId": "be9bb561-8290-4364-85b4-06a59ef0ec01",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-11",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/be9bb561-8290-4364-85b4-06a59ef0ec01/",
+   "title": "Periodic Transaction Report for 06/11/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-be9bb561-8290-4364-85b4-06a59ef0ec01-1","sourceId":null,"owner":"self","assetName":"The Kraft Heinz Company - Common Stock","ticker":"KHC","assetType":"Stock","type":"purchase","transactionDate":"2026-05-21","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-566928d7-9094-4a22-aa48-350874c62259",
+   "source": "senate",
+   "docId": "566928d7-9094-4a22-aa48-350874c62259",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/566928d7-9094-4a22-aa48-350874c62259/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-969f5bc0-89d8-4c76-a55e-944fb03aff0d",
+   "source": "senate",
+   "docId": "969f5bc0-89d8-4c76-a55e-944fb03aff0d",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/969f5bc0-89d8-4c76-a55e-944fb03aff0d/",
+   "title": "Periodic Transaction Report for 05/11/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-969f5bc0-89d8-4c76-a55e-944fb03aff0d-3","sourceId":null,"owner":"self","assetName":"Corteva, Inc. Common Stock","ticker":"CTVA","assetType":"Stock","type":"sale","transactionDate":"2026-04-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-969f5bc0-89d8-4c76-a55e-944fb03aff0d-2","sourceId":null,"owner":"self","assetName":"SJM - The J.M. Smucker Company Common Stock","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-04-23","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-969f5bc0-89d8-4c76-a55e-944fb03aff0d-1","sourceId":null,"owner":"self","assetName":"PEP - PepsiCo, Inc. - Common Stock","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2026-04-23","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-5dfd6dd1-5c2f-4398-984b-79c88380fc84",
+   "source": "senate",
+   "docId": "5dfd6dd1-5c2f-4398-984b-79c88380fc84",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-20",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5dfd6dd1-5c2f-4398-984b-79c88380fc84/",
+   "title": "Periodic Transaction Report for 01/20/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5dfd6dd1-5c2f-4398-984b-79c88380fc84-2","sourceId":null,"owner":"self","assetName":"W. P. Carey Inc. REIT","ticker":"WPC","assetType":"Stock","type":"purchase","transactionDate":"2026-01-12","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-5dfd6dd1-5c2f-4398-984b-79c88380fc84-1","sourceId":null,"owner":"self","assetName":"Stanley Black & Decker Inc","ticker":"SWK","assetType":"Stock","type":"purchase","transactionDate":"2026-01-12","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-0dbb004e-a36f-4554-986d-d8b1a9a4769a",
+   "source": "senate",
+   "docId": "0dbb004e-a36f-4554-986d-d8b1a9a4769a",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/0dbb004e-a36f-4554-986d-d8b1a9a4769a/",
+   "title": "Periodic Transaction Report for 01/07/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-0dbb004e-a36f-4554-986d-d8b1a9a4769a-2","sourceId":null,"owner":"spouse","assetName":"Intel Corp","ticker":"INTC","assetType":"Stock","type":"sale","transactionDate":"2025-12-12","notificationDate":null,"amountMin":15001,"amountMax":50000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-0dbb004e-a36f-4554-986d-d8b1a9a4769a-1","sourceId":null,"owner":"self","assetName":"Verizon Communications Inc","ticker":"VZ","assetType":"Stock","type":"purchase","transactionDate":"2025-12-12","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-b9164fd3-7f99-4060-8e86-7ad89350cd03",
+   "source": "senate",
+   "docId": "b9164fd3-7f99-4060-8e86-7ad89350cd03",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-04",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/b9164fd3-7f99-4060-8e86-7ad89350cd03/",
+   "title": "Periodic Transaction Report for 12/04/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-b9164fd3-7f99-4060-8e86-7ad89350cd03-1","sourceId":null,"owner":"self","assetName":"Conagra Brands Inc","ticker":"CAG","assetType":"Stock","type":"purchase","transactionDate":"2025-11-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-18a1aea6-282e-4152-b3dd-d773e0302c7e",
+   "source": "senate",
+   "docId": "18a1aea6-282e-4152-b3dd-d773e0302c7e",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-24",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/18a1aea6-282e-4152-b3dd-d773e0302c7e/",
+   "title": "Periodic Transaction Report for 11/24/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-18a1aea6-282e-4152-b3dd-d773e0302c7e-1","sourceId":null,"owner":"self","assetName":"Organon & Co.","ticker":"OGN","assetType":"Stock","type":"sale","transactionDate":"2025-07-10","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-a2657875-8c06-48fd-914e-e32930731d32",
+   "source": "senate",
+   "docId": "a2657875-8c06-48fd-914e-e32930731d32",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a2657875-8c06-48fd-914e-e32930731d32/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Gary C",
+    "last": "Peters",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

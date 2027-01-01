@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 from . import config
+from .amendments import find_superseded
 
 
 def _filing_order(filing: dict):
@@ -94,6 +95,15 @@ class Store:
         paths = sorted(self.members_dir.glob("*.json"), key=lambda p: p.name)
         return [self._read(p) for p in paths if p.name != "index.json"]
 
+    def _mark_superseded(self, record: dict) -> None:
+        replaced = find_superseded(record["filings"])
+        changed = [{**f, "supersededBy": replaced.get(f["id"])} for f in record["filings"]
+                   if f.get("supersededBy") != replaced.get(f["id"])]
+        if changed:
+            self.save_filings(record["member"], changed)
+            for filing in record["filings"]:
+                filing["supersededBy"] = replaced.get(filing["id"])
+
     def finish(self) -> None:
         """Rebuild latest.json and the member index, then save state last.
 
@@ -102,6 +112,7 @@ class Store:
         """
         index, everything = [], []
         for record in self.member_records():
+            self._mark_superseded(record)
             member, filings = record["member"], record["filings"]
             index.append({
                 **member,

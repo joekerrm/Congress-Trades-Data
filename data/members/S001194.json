@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001194",
+  "bioguideId": "S001194",
+  "name": "Brian Schatz",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "HI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4fde18b9-6e75-4517-87f2-a623802662d2",
+   "source": "senate",
+   "docId": "4fde18b9-6e75-4517-87f2-a623802662d2",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-31",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4fde18b9-6e75-4517-87f2-a623802662d2/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Brian E",
+    "last": "Schatz",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-3940df10-b601-40ba-ad98-539ed8d1ea69",
+   "source": "senate",
+   "docId": "3940df10-b601-40ba-ad98-539ed8d1ea69",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/3940df10-b601-40ba-ad98-539ed8d1ea69/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Brian E",
+    "last": "Schatz",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-04f79f0a-2286-4cb1-954a-4c4bf4db643d",
+   "source": "senate",
+   "docId": "04f79f0a-2286-4cb1-954a-4c4bf4db643d",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/04f79f0a-2286-4cb1-954a-4c4bf4db643d/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "BRIAN E",
+    "last": "SCHATZ",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

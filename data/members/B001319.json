@@ -1,0 +1,123 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001319",
+  "bioguideId": "B001319",
+  "name": "Katie Boyd Britt",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "AL",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-e94da42f-0f1b-416b-9af2-48034c5651b1",
+   "source": "senate",
+   "docId": "e94da42f-0f1b-416b-9af2-48034c5651b1",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e94da42f-0f1b-416b-9af2-48034c5651b1/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Katie",
+    "last": "Britt",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-37900303-65bf-467d-962b-76555d510b28",
+   "source": "senate",
+   "docId": "37900303-65bf-467d-962b-76555d510b28",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-29",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/37900303-65bf-467d-962b-76555d510b28/",
+   "title": "Periodic Transaction Report for 01/29/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Katie",
+    "last": "Britt",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-37900303-65bf-467d-962b-76555d510b28-1","sourceId":null,"owner":"spouse","assetName":"JP Morgan Chase & Company","ticker":"JPM","assetType":"Stock","type":"sale","transactionDate":"2026-01-28","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-28e79480-3dcb-4793-86ed-48e7fd214587",
+   "source": "senate",
+   "docId": "28e79480-3dcb-4793-86ed-48e7fd214587",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-26",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/28e79480-3dcb-4793-86ed-48e7fd214587/",
+   "title": "Periodic Transaction Report for 01/26/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Katie",
+    "last": "Britt",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-22","sourceId":null,"owner":"spouse","assetName":"Exxon Mobil Corp","ticker":"XOM","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-21","sourceId":null,"owner":"spouse","assetName":"JP Morgan Chase & Company","ticker":"JPM","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-20","sourceId":null,"owner":"spouse","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-19","sourceId":null,"owner":"spouse","assetName":"EOG Resources, Inc. Common Stock","ticker":"EOG","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-18","sourceId":null,"owner":"spouse","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-17","sourceId":null,"owner":"spouse","assetName":"Amazon.com Inc","ticker":"AMZN","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-16","sourceId":null,"owner":"spouse","assetName":"Walmart Inc","ticker":"WMT","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-15","sourceId":null,"owner":"spouse","assetName":"Visa Inc","ticker":"V","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-14","sourceId":null,"owner":"spouse","assetName":"Microsoft Corp","ticker":"MSFT","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-13","sourceId":null,"owner":"spouse","assetName":"Unitedhealth Group Inc","ticker":"UNH","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-12","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2025-04-14","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-11","sourceId":null,"owner":"spouse","assetName":"Amazon.com Inc","ticker":"AMZN","assetType":"Stock","type":"purchase","transactionDate":"2025-04-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-10","sourceId":null,"owner":"spouse","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"purchase","transactionDate":"2025-04-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-9","sourceId":null,"owner":"spouse","assetName":"Unitedhealth Group Inc","ticker":"UNH","assetType":"Stock","type":"sale","transactionDate":"2025-04-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-8","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"purchase","transactionDate":"2025-04-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-7","sourceId":null,"owner":"spouse","assetName":"Exxon Mobil Corp","ticker":"XOM","assetType":"Stock","type":"sale","transactionDate":"2025-04-30","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-6","sourceId":null,"owner":"spouse","assetName":"Nvidia Corp","ticker":"NVDA","assetType":"Stock","type":"partial_sale","transactionDate":"2025-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-5","sourceId":null,"owner":"spouse","assetName":"Apple Inc","ticker":"AAPL","assetType":"Stock","type":"partial_sale","transactionDate":"2025-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-4","sourceId":null,"owner":"spouse","assetName":"Alphabet Cl C","ticker":"GOOG","assetType":"Stock","type":"partial_sale","transactionDate":"2025-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-3","sourceId":null,"owner":"spouse","assetName":"United Parcel Service","ticker":"UPS","assetType":"Stock","type":"purchase","transactionDate":"2025-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-2","sourceId":null,"owner":"spouse","assetName":"Amazon.com Inc","ticker":"AMZN","assetType":"Stock","type":"partial_sale","transactionDate":"2025-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-28e79480-3dcb-4793-86ed-48e7fd214587-1","sourceId":null,"owner":"spouse","assetName":"Visa Inc","ticker":"V","assetType":"Stock","type":"purchase","transactionDate":"2025-11-07","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-d5afe8e9-b8b3-4265-9075-7935cbb7ba0b",
+   "source": "senate",
+   "docId": "d5afe8e9-b8b3-4265-9075-7935cbb7ba0b",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d5afe8e9-b8b3-4265-9075-7935cbb7ba0b/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Katie",
+    "last": "Britt",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

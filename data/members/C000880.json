@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C000880",
+  "bioguideId": "C000880",
+  "name": "Mike Crapo",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "ID",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-b6a7bfb2-71d6-4b67-b3bd-8b36f895655e",
+   "source": "senate",
+   "docId": "b6a7bfb2-71d6-4b67-b3bd-8b36f895655e",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b6a7bfb2-71d6-4b67-b3bd-8b36f895655e/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Michael D",
+    "last": "Crapo",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-75ec449f-af6f-41af-b911-48b0e9ed23c2",
+   "source": "senate",
+   "docId": "75ec449f-af6f-41af-b911-48b0e9ed23c2",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/75ec449f-af6f-41af-b911-48b0e9ed23c2/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Michael D",
+    "last": "Crapo",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

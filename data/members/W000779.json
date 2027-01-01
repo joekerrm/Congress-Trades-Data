@@ -1,0 +1,170 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000779",
+  "bioguideId": "W000779",
+  "name": "Ron Wyden",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "OR",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-66f4a034-7dc6-44a1-89d4-7a5ab6ee642b",
+   "source": "senate",
+   "docId": "66f4a034-7dc6-44a1-89d4-7a5ab6ee642b",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-08-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/66f4a034-7dc6-44a1-89d4-7a5ab6ee642b/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "RON L",
+    "last": "WYDEN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-d7b3bb0a-8741-4b66-9a0c-73be372bc8b3",
+   "source": "senate",
+   "docId": "d7b3bb0a-8741-4b66-9a0c-73be372bc8b3",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d7b3bb0a-8741-4b66-9a0c-73be372bc8b3/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron L",
+    "last": "Wyden",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-5ecc9b5c-07c1-4ec1-bd4a-2db759eff299",
+   "source": "senate",
+   "docId": "5ecc9b5c-07c1-4ec1-bd4a-2db759eff299",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-08",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/5ecc9b5c-07c1-4ec1-bd4a-2db759eff299/",
+   "title": "Periodic Transaction Report for 08/09/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron L",
+    "last": "Wyden",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-5ecc9b5c-07c1-4ec1-bd4a-2db759eff299-1","sourceId":null,"owner":"spouse","assetName":"BERY - Berry Global Group, Inc. (Exchanged) Amcor plc Ordinary Shares (Received)","ticker":null,"assetType":"Stock","type":"exchange","transactionDate":"2025-04-30","notificationDate":null,"amountMin":100001,"amountMax":250000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-fcf96080-4cfe-4bcf-996f-9add72519ad4",
+   "source": "senate",
+   "docId": "fcf96080-4cfe-4bcf-996f-9add72519ad4",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/fcf96080-4cfe-4bcf-996f-9add72519ad4/",
+   "title": "Annual Report (Amendment)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "RON L",
+    "last": "WYDEN",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-e521a678-d546-42d3-9817-9f238d49ea6d",
+   "source": "senate",
+   "docId": "e521a678-d546-42d3-9817-9f238d49ea6d",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e521a678-d546-42d3-9817-9f238d49ea6d/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron L",
+    "last": "Wyden",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-fe7c39b7-a8ee-4011-b0f6-ab3a320546a0",
+   "source": "senate",
+   "docId": "fe7c39b7-a8ee-4011-b0f6-ab3a320546a0",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-02",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/fe7c39b7-a8ee-4011-b0f6-ab3a320546a0/",
+   "title": "Periodic Transaction Report for 07/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron L",
+    "last": "Wyden",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-fe7c39b7-a8ee-4011-b0f6-ab3a320546a0-1","sourceId":null,"owner":"spouse","assetName":"Pfizer, Inc. Common Stock","ticker":"PFE","assetType":"Stock","type":"sale","transactionDate":"2025-06-03","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-f3e6926f-70d4-4265-9b81-68798dfc73bb",
+   "source": "senate",
+   "docId": "f3e6926f-70d4-4265-9b81-68798dfc73bb",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-21",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f3e6926f-70d4-4265-9b81-68798dfc73bb/",
+   "title": "Periodic Transaction Report for 02/21/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Ron L",
+    "last": "Wyden",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f3e6926f-70d4-4265-9b81-68798dfc73bb-4","sourceId":null,"owner":"spouse","assetName":"iRobot Corporation - Common Stock","ticker":"IRBT","assetType":"Stock","type":"sale","transactionDate":"2025-02-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null},
+{"id":"senate-f3e6926f-70d4-4265-9b81-68798dfc73bb-3","sourceId":null,"owner":"spouse","assetName":"Solventum Corporation","ticker":"SOLV","assetType":"Stock","type":"sale","transactionDate":"2025-02-06","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Received shares through a spin-off with 3M Company"},
+{"id":"senate-f3e6926f-70d4-4265-9b81-68798dfc73bb-2","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"Stock","type":"sale","transactionDate":"2025-02-10","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"After learning that her independent broker purchased shares of LLY without her knowledge, the filer’s spouse requested that the shares be sold in full"},
+{"id":"senate-f3e6926f-70d4-4265-9b81-68798dfc73bb-1","sourceId":null,"owner":"spouse","assetName":"Eli Lilly and Company Common Stock","ticker":"LLY","assetType":"Stock","type":"purchase","transactionDate":"2025-01-22","notificationDate":null,"amountMin":50001,"amountMax":100000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":"Underlying asset of M. Schunker LLC"}
+]
+  }
+ ]
+}

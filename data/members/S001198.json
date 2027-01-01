@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001198",
+  "bioguideId": "S001198",
+  "name": "Dan Sullivan",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "AK",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-40eb03a2-e2c5-48a5-8834-05cdb32b29d6",
+   "source": "senate",
+   "docId": "40eb03a2-e2c5-48a5-8834-05cdb32b29d6",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/40eb03a2-e2c5-48a5-8834-05cdb32b29d6/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Daniel S",
+    "last": "Sullivan",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-fc795f79-3e7d-4043-94b3-3ae8eff54463",
+   "source": "senate",
+   "docId": "fc795f79-3e7d-4043-94b3-3ae8eff54463",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/fc795f79-3e7d-4043-94b3-3ae8eff54463/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Daniel S",
+    "last": "Sullivan",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

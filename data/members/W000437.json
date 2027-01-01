@@ -1,0 +1,77 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000437",
+  "bioguideId": "W000437",
+  "name": "Roger F. Wicker",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "MS",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-d2e119c8-6f3a-46f5-9212-9d9b8d6b4734",
+   "source": "senate",
+   "docId": "d2e119c8-6f3a-46f5-9212-9d9b8d6b4734",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-06-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/d2e119c8-6f3a-46f5-9212-9d9b8d6b4734/",
+   "title": "Annual Report for CY 2025 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Roger F",
+    "last": "Wicker",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-1840537e-8d5f-4d36-b33d-1b79bfd4a1ad",
+   "source": "senate",
+   "docId": "1840537e-8d5f-4d36-b33d-1b79bfd4a1ad",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/1840537e-8d5f-4d36-b33d-1b79bfd4a1ad/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Roger F",
+    "last": "Wicker",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-a919c45f-7d96-4621-873d-76b52cec60ba",
+   "source": "senate",
+   "docId": "a919c45f-7d96-4621-873d-76b52cec60ba",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/a919c45f-7d96-4621-873d-76b52cec60ba/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Roger F",
+    "last": "Wicker",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001079",
+  "bioguideId": "H001079",
+  "name": "Cindy Hyde-Smith",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "MS",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-df0469e4-8285-4dc7-b389-3d161bc950a0",
+   "source": "senate",
+   "docId": "df0469e4-8285-4dc7-b389-3d161bc950a0",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-30",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/df0469e4-8285-4dc7-b389-3d161bc950a0/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Cindy",
+    "last": "Hyde-Smith",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-48818935-c48f-4c97-8841-bc0cbe961869",
+   "source": "senate",
+   "docId": "48818935-c48f-4c97-8841-bc0cbe961869",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/48818935-c48f-4c97-8841-bc0cbe961869/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Cindy",
+    "last": "Hyde-Smith",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

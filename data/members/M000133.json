@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M000133",
+  "bioguideId": "M000133",
+  "name": "Edward J. Markey",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MA",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-e4bf8423-71f8-48cc-bbad-8c7e84038cf1",
+   "source": "senate",
+   "docId": "e4bf8423-71f8-48cc-bbad-8c7e84038cf1",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/e4bf8423-71f8-48cc-bbad-8c7e84038cf1/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Edward J",
+    "last": "Markey",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-2bba0b72-2603-4abb-bad6-a7d19e3e7a87",
+   "source": "senate",
+   "docId": "2bba0b72-2603-4abb-bad6-a7d19e3e7a87",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/paper/2bba0b72-2603-4abb-bad6-a7d19e3e7a87/",
+   "title": "Annual Report",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "EDWARD J",
+    "last": "MARKEY",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

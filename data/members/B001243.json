@@ -1,0 +1,119 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001243",
+  "bioguideId": "B001243",
+  "name": "Marsha Blackburn",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "TN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-4a2553f2-b133-42a1-b06c-b665b707734f",
+   "source": "senate",
+   "docId": "4a2553f2-b133-42a1-b06c-b665b707734f",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-09-17",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/4a2553f2-b133-42a1-b06c-b665b707734f/",
+   "title": "Annual Report for CY 2025 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Marsha",
+    "last": "Blackburn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-b1c40a20-23b4-4dcb-ad3e-dfa8c0e00e71",
+   "source": "senate",
+   "docId": "b1c40a20-23b4-4dcb-ad3e-dfa8c0e00e71",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b1c40a20-23b4-4dcb-ad3e-dfa8c0e00e71/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Marsha",
+    "last": "Blackburn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8c41ca4c-ccda-483e-99ed-d7f27f8a5c8f",
+   "source": "senate",
+   "docId": "8c41ca4c-ccda-483e-99ed-d7f27f8a5c8f",
+   "filingType": "amendment",
+   "reportYear": 2024,
+   "filingDate": "2025-11-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8c41ca4c-ccda-483e-99ed-d7f27f8a5c8f/",
+   "title": "Annual Report for CY 2024 (Amendment 1)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Marsha",
+    "last": "Blackburn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-acdd06ce-e59d-4504-b0d4-4048c85891e5",
+   "source": "senate",
+   "docId": "acdd06ce-e59d-4504-b0d4-4048c85891e5",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/acdd06ce-e59d-4504-b0d4-4048c85891e5/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Marsha",
+    "last": "Blackburn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-43b5014f-b24d-4b28-b119-f9df45d1a2d7",
+   "source": "senate",
+   "docId": "43b5014f-b24d-4b28-b119-f9df45d1a2d7",
+   "filingType": "amendment",
+   "reportYear": 2023,
+   "filingDate": "2025-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/43b5014f-b24d-4b28-b119-f9df45d1a2d7/",
+   "title": "Annual Report for CY 2023 (Amendment 2)",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Marsha",
+    "last": "Blackburn",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

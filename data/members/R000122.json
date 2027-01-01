@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000122",
+  "bioguideId": "R000122",
+  "name": "Jack Reed",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "RI",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-77ae8202-f38d-4fc2-918d-c7a626b5c95c",
+   "source": "senate",
+   "docId": "77ae8202-f38d-4fc2-918d-c7a626b5c95c",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/77ae8202-f38d-4fc2-918d-c7a626b5c95c/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John F",
+    "last": "Reed",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-8462e488-37da-44f6-84d2-410a3388114d",
+   "source": "senate",
+   "docId": "8462e488-37da-44f6-84d2-410a3388114d",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/8462e488-37da-44f6-84d2-410a3388114d/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John F",
+    "last": "Reed",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

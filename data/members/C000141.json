@@ -1,0 +1,35 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C000141",
+  "bioguideId": "C000141",
+  "name": "Benjamin L. Cardin",
+  "party": "Democrat",
+  "chamber": "senate",
+  "state": "MD",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-603b6027-da26-4c40-901e-f55384661a9c",
+   "source": "senate",
+   "docId": "603b6027-da26-4c40-901e-f55384661a9c",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/603b6027-da26-4c40-901e-f55384661a9c/",
+   "title": "Termination Report for 01/03/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "Benjamin L",
+    "last": "Cardin",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}

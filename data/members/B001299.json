@@ -1,0 +1,171 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001299",
+  "bioguideId": "B001299",
+  "name": "Jim Banks",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "IN",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-b12439ea-8513-4059-9ef3-a37326e7297c",
+   "source": "senate",
+   "docId": "b12439ea-8513-4059-9ef3-a37326e7297c",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/b12439ea-8513-4059-9ef3-a37326e7297c/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-59c6f909-ad10-429d-8a8c-df81b00cf5fd",
+   "source": "senate",
+   "docId": "59c6f909-ad10-429d-8a8c-df81b00cf5fd",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-07",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/59c6f909-ad10-429d-8a8c-df81b00cf5fd/",
+   "title": "Periodic Transaction Report for 06/07/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-59c6f909-ad10-429d-8a8c-df81b00cf5fd-1","sourceId":null,"owner":"self","assetName":"Peloton Interactive, Inc. - Common Stock","ticker":"PTON","assetType":"Stock","type":"sale","transactionDate":"2026-06-05","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-680da3d8-5f81-43a3-a658-0493c0070378",
+   "source": "senate",
+   "docId": "680da3d8-5f81-43a3-a658-0493c0070378",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-20",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/680da3d8-5f81-43a3-a658-0493c0070378/",
+   "title": "Periodic Transaction Report for 04/20/2026",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-680da3d8-5f81-43a3-a658-0493c0070378-1","sourceId":null,"owner":"self","assetName":"Starbucks Corporation - Common Stock","ticker":"SBUX","assetType":"Stock","type":"sale","transactionDate":"2026-04-15","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-743c6542-9aec-48ae-8fa6-62645757bc8f",
+   "source": "senate",
+   "docId": "743c6542-9aec-48ae-8fa6-62645757bc8f",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-10",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/743c6542-9aec-48ae-8fa6-62645757bc8f/",
+   "title": "Periodic Transaction Report for 08/10/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-743c6542-9aec-48ae-8fa6-62645757bc8f-1","sourceId":null,"owner":"self","assetName":"starbuck","ticker":null,"assetType":"Stock","type":"purchase","transactionDate":"2025-08-04","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-48db1810-e330-4152-bbcb-d5496928ac2a",
+   "source": "senate",
+   "docId": "48db1810-e330-4152-bbcb-d5496928ac2a",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/48db1810-e330-4152-bbcb-d5496928ac2a/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-9d380e2e-86d9-4378-a156-353054bb5833",
+   "source": "senate",
+   "docId": "9d380e2e-86d9-4378-a156-353054bb5833",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-26",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/9d380e2e-86d9-4378-a156-353054bb5833/",
+   "title": "Periodic Transaction Report for 06/26/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-9d380e2e-86d9-4378-a156-353054bb5833-1","sourceId":null,"owner":"joint","assetName":"RBLX","ticker":null,"assetType":"Stock","type":"sale","transactionDate":"2025-06-16","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":null,"comments":null}
+]
+  },
+  {
+   "id": "senate-f90fce4f-35b7-4e45-b540-a8f2e2372a63",
+   "source": "senate",
+   "docId": "f90fce4f-35b7-4e45-b540-a8f2e2372a63",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "parsed",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/f90fce4f-35b7-4e45-b540-a8f2e2372a63/",
+   "title": "Periodic Transaction Report for 03/10/2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "James",
+    "last": "Banks",
+    "stateDistrict": null
+   },
+   "transactions": [
+{"id":"senate-f90fce4f-35b7-4e45-b540-a8f2e2372a63-1","sourceId":null,"owner":"joint","assetName":"Yum! Brands","ticker":"YUM","assetType":"Other","type":"sale","transactionDate":"2025-02-18","notificationDate":null,"amountMin":1001,"amountMax":15000,"capitalGainsOver200":null,"status":null,"account":null,"location":null,"description":"Company: Yum (Louisville, KY); Description: Food","comments":null}
+]
+  }
+ ]
+}

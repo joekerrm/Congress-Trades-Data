@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001261",
+  "bioguideId": "B001261",
+  "name": "John Barrasso",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "WY",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "senate-1df9baca-d6f2-4de4-be9d-55027b3001df",
+   "source": "senate",
+   "docId": "1df9baca-d6f2-4de4-be9d-55027b3001df",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/1df9baca-d6f2-4de4-be9d-55027b3001df/",
+   "title": "Annual Report for CY 2025",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John A",
+    "last": "Barrasso",
+    "stateDistrict": null
+   },
+   "transactions": null
+  },
+  {
+   "id": "senate-9a90bea5-c762-4ccb-983f-db68a76b1e15",
+   "source": "senate",
+   "docId": "9a90bea5-c762-4ccb-983f-db68a76b1e15",
+   "filingType": "annual",
+   "reportYear": 2024,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://efdsearch.senate.gov/search/view/annual/9a90bea5-c762-4ccb-983f-db68a76b1e15/",
+   "title": "Annual Report for CY 2024",
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "",
+    "first": "John A",
+    "last": "Barrasso",
+    "stateDistrict": null
+   },
+   "transactions": null
+  }
+ ]
+}
