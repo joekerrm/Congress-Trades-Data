@@ -8,7 +8,7 @@ name: Deploy website
 on:
   push:
     branches: [main]
-    paths: ["site/**", "pipeline/build_site.py", "pipeline/companies.py", ".github/workflows/deploy.yml"]
+    paths: ["site/**", "pipeline/**", "config/**", ".github/workflows/deploy.yml"]
   workflow_dispatch:
   workflow_call: # from daily-sync.yml, because its own commits trigger nothing
 

@@ -5,11 +5,11 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config, sync
+from . import committees, config, sync
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
-from .sources import house, senate
+from .sources import house, lda, senate
 from .store import Store
 
 
@@ -21,6 +21,8 @@ def main() -> None:
                         help="year of filings to read; repeatable (default: last year and this year)")
     parser.add_argument("--retry-failed", action="store_true",
                         help="try again on electronic PTRs that could not be parsed")
+    parser.add_argument("--lobbying-minutes", type=float, default=20,
+                        help="longest time to spend on lobbying reports; 0 skips them (default: 20)")
     parser.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
@@ -59,6 +61,19 @@ def main() -> None:
     counts = sync.apply(new, store, directory)
     counts |= extract_pending(store, args.retry_failed)
     store.finish()
+
+    try:
+        store.save_committees(committees.download(session, config.TIMEOUT_SECONDS))
+    except Exception:  # the last saved copy stays in use
+        logging.exception("Committees could not be read")
+        failed.append("committees")
+    if args.lobbying_minutes:
+        try:
+            counts |= lda.sync(session, lda.LobbyingStore(args.data_dir), args.lobbying_minutes,
+                               config.TIMEOUT_SECONDS)
+        except Exception:  # what was read so far is saved
+            logging.exception("Lobbying reports could not be read")
+            failed.append("lobbying")
     print("Done: " + ", ".join(f"{key}={value}" for key, value in counts.items()))
     if failed:  # everything else is saved; fail so that GitHub sends an email
         sys.exit(f"Incomplete: could not read {' and '.join(failed)}")

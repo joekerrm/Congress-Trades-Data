@@ -4,7 +4,11 @@ on:
   schedule:
     # The Clerk's index is usually rebuilt around 9am Eastern (13:00-14:00 UTC).
     - cron: "17 15 * * *"
-  workflow_dispatch: # "Run workflow" button, for testing
+  workflow_dispatch: # "Run workflow" button
+    inputs:
+      lobbying_minutes:
+        description: Minutes to spend on lobbying reports (up to 320, for a first download)
+        default: "20"
 
 permissions:
   contents: write
@@ -16,11 +20,13 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main # a queued run must start from the data the previous run saved
 
       - uses: actions/setup-python@v7
         with:
@@ -35,7 +41,10 @@ jobs:
         run: python -m pytest -q
 
       - name: Sync
-        run: python -m pipeline
+        env:
+          LDA_API_KEY: ${{ secrets.LDA_API_KEY }} # optional: a free key makes this 8x faster
+          LOBBYING_MINUTES: ${{ inputs.lobbying_minutes || '20' }}
+        run: python -m pipeline --lobbying-minutes "$LOBBYING_MINUTES"
 
       # Runs even if Sync failed: one chamber may be down while the other worked.
       - name: Commit changed data

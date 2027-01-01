@@ -8,7 +8,8 @@ including the legal limits on using this data.
 
 **Status:** House and Senate filings are indexed and linked, and trades are extracted from
 electronic Periodic Transaction Reports in both chambers. Scanned reports and
-annual reports are links only (`transactions` is `null`).
+annual reports are links only (`transactions` is `null`). Current committee
+assignments and lobbying reports (from 2026 on) are added for context.
 
 ## Data
 
@@ -18,6 +19,8 @@ annual reports are links only (`transactions` is `null`).
 | `data/members/index.json` | All members with filings, for lookups |
 | `data/members/<bioguideId>.json` | One member's filings |
 | `data/state.json` | IDs already processed, with parse status |
+| `data/committees.json` | Current committees, subcommittees and their members |
+| `data/lobbying/<month>.jsonl` | Lobbying reports by month posted, one per line |
 
 Format: [schema/disclosures.schema.json](schema/disclosures.schema.json).
 Trades can be `amended` or `deleted` versions of earlier ones (see `status`), so
@@ -29,6 +32,14 @@ each run. To settle one by hand, add `"STATEDISTRICT|last|first": "bioguideId"`
 (or `"senate|last|first"`)
 to `config/member_overrides.json`.
 
+Lobbying reports come from LDA.gov. They include amendments, and a company's own
+report already includes what it pays outside firms, so do not add them all up;
+`pipeline/lobbying.py` handles both. Reports are matched to companies by full name.
+Other names a company files under go in `config/lobbying_aliases.json`, after checking
+them by hand. LDA.gov allows 15 requests a minute, so the first download takes
+over five hours; a free key in the `LDA_API_KEY` secret makes it faster. The website
+shows lobbying only once the download has nearly caught up.
+
 ## Run locally
 
 Needs Python 3.12 or later.
@@ -39,7 +50,7 @@ python -m venv .venv
 pip install -r requirements-dev.txt
 python -m pytest                  # offline
 python -m pipeline --dry-run      # list new filings, write nothing
-python -m pipeline                # update data/
+python -m pipeline                # update data/ (--lobbying-minutes 0 skips lobbying)
 python preview.py                 # view the website at http://localhost:8765/
 ```
 

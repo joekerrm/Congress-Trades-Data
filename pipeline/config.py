@@ -5,6 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 OVERRIDES_FILE = ROOT / "config" / "member_overrides.json"
+LOBBYING_ALIASES_FILE = ROOT / "config" / "lobbying_aliases.json"
 
 SCHEMA_VERSION = 1
 LATEST_LIMIT = 100

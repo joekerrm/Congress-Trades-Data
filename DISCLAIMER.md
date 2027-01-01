@@ -11,6 +11,11 @@ authoritative. Filings usually report value
 ranges, not exact amounts, and can contain the filer's own mistakes. A disclosed
 transaction is not evidence of wrongdoing.
 
+**Lobbying data.** Retrieved from LDA.gov. The Senate Office of Public Records
+cannot vouch for the data or analyses derived from these data after the data have
+been retrieved from LDA.gov. Lobbying reports are shown beside trades for context,
+which does not mean they are connected.
+
 **Not advice.** Nothing here is investment, legal or financial advice.
 
 **Restrictions on use.** Under 5 U.S.C. § 13107(c) (formerly 5 U.S.C. app.

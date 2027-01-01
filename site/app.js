@@ -67,6 +67,16 @@ function seat(m) {
 // Must give the same key as company_key() in pipeline/companies.py.
 const companyUrl = (ticker) => `company.html?id=${encodeURIComponent(ticker.replace(/[^A-Z0-9]+/g, "."))}`;
 
+const committeeUrl = (c) => `committee.html?id=${encodeURIComponent(c.id)}`;
+
+function committeeList(seats) {
+  return el("ul", { class: "members" }, ...seats.map((c) => el("li", {},
+    el("a", { href: committeeUrl(c) }, c.name),
+    c.title ? el("small", {}, c.title) : null,
+    c.subcommittees.length ? el("small", {}, "Subcommittees: "
+      + c.subcommittees.map((s) => s.title ? `${s.name} (${s.title})` : s.name).join("; ")) : null)));
+}
+
 function officialLink(filing, text) {
   return el("a", { href: filing.sourceUrl.startsWith("https://") ? filing.sourceUrl : null,
     target: "_blank", rel: "noopener" }, text);
@@ -207,7 +217,7 @@ async function membersPage() {
 async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
-  const { member, filings } = await load(`members/${id}.json`);
+  const { member, filings, committees } = await load(`members/${id}.json`);
   document.title = `${member.name} | KnowInfluence`;
   const trades = filings.filter((f) => !f.supersededBy)
     .flatMap((filing) => (filing.transactions || []).map((trade) => ({ trade, filing, member })));
@@ -219,6 +229,8 @@ async function memberPage() {
       "This filer could not be matched to a member of Congress and may not be one."),
     unread ? el("p", { class: "notice" },
       `The list below is incomplete. ${plural(unread, "trade report")} could not be read automatically, usually because of scanning. Open ${unread === 1 ? "it" : "them"} under All filings.`) : "",
+    ...(committees ? [el("h2", {}, "Current committees"), committeeList(committees),
+      el("p", { class: "muted" }, "Assignments today. They may have been different when a trade was made.")] : []),
     el("h2", {}, "Trades"),
     ...(trades.length ? tradeList(trades, false)
       : [el("p", {}, "No trades have been read from this member’s filings since 2025.")]),
@@ -256,14 +268,18 @@ async function companiesPage() {
   draw();
 }
 
-async function companyPage() {
-  const id = new URLSearchParams(location.search).get("id") || "";
-  // Must pick the same file as shard_name() in pipeline/companies.py.
+// Must pick the same file as shard_name() in pipeline/companies.py.
+function shardName(id) {
   const first = id.replace(/^n-/, "").charAt(0).toLowerCase();
   if (!/^[a-z0-9]$/.test(first)) throw new Error("bad company id");
-  const shard = await load(`companies/${/[a-z]/.test(first) ? first : "0"}.json`);
+  return /[a-z]/.test(first) ? first : "0";
+}
+
+async function companyPage() {
+  const id = new URLSearchParams(location.search).get("id") || "";
+  const shard = await load(`companies/${shardName(id)}.json`);
   if (!Object.hasOwn(shard.companies, id)) throw new Error("unknown company");
-  const { name, ticker, transactions } = shard.companies[id];
+  const { name, ticker, transactions, lobbying } = shard.companies[id];
   const rows = transactions.map((trade) => ({ trade,
     filing: shard.filings[trade.filingId], member: shard.members[trade.memberId] }));
   const people = new Set(transactions.map((t) => t.memberId)).size;
@@ -273,18 +289,94 @@ async function companyPage() {
     el("p", { class: "intro" }, `${plural(people, "member")} reported ${plural(rows.length, "trade")} in filings since 2025.`),
     el("p", { class: "muted" }, "Trades in scanned reports are not included."
       + (ticker ? " Bonds and funds may be listed separately by name." : "")),
+    lobbying ? el("p", {}, el("a", { href: "#lobbying" }, "See its lobbying reports")) : "",
+    el("h2", {}, "Trades"),
     ...tradeList(rows, true));
+  if (lobbying) await showLobbying(id);
+}
+
+async function showLobbying(id) {
+  const section = el("section", { id: "lobbying" }, el("h2", {}, "Lobbying"));
+  app.append(section);
+  let data;
+  try {
+    data = await load(`lobbying/${shardName(id)}.json`);
+  } catch (error) {
+    console.error(error);
+    section.append(el("p", { class: "notice" }, "The lobbying reports could not be loaded. Please reload the page."));
+    return;
+  }
+  const { quarters, issues, reports } = data.companies[id];
+  const dollars = (n) => n === null ? "Under $5,000" : money(n);
+  const table = (heads, rows) => el("table", {},
+    el("thead", {}, el("tr", {}, ...heads.map((h) => el("th", { scope: "col" }, h)))),
+    el("tbody", {}, ...rows.map((row) => el("tr", {}, ...row.map((value, i) =>
+      el("td", { "data-label": heads[i] }, el("div", {}, value)))))));
+  section.append(
+    el("p", {}, "What this company reported spending to lobby the federal government. This is shown for context and does not mean it is connected to any trade. ",
+      el("a", { href: "about.html#lobbying" }, "How this is counted")),
+    table(["Quarter", "Amount", "Based on"], quarters.map((q) => [
+      `${q.year} Q${q.quarter}`, dollars(q.amount),
+      q.ownReport ? "The company’s own report" : `Fees reported by ${plural(q.reports, "outside report")}`])),
+    el("h3", {}, "Issues listed"), el("p", {}, issues.join(", ") || "None"),
+    el("details", {}, el("summary", {}, `All ${plural(reports.length, "report")}`),
+      table(["Quarter", "Filed by", "For client", "Amount", "Report"], reports.map((r) => [
+        `${r.year} Q${r.quarter}`, r.registrant, r.client, dollars(r.expenses ?? r.income),
+        el("a", { href: `https://lda.gov/filings/public/filing/${encodeURIComponent(r.id)}/print/`,
+          target: "_blank", rel: "noopener" }, "Official report")]))),
+    el("p", { class: "muted" }, `Reports posted ${showDate(data.from)} to ${showDate(data.through)}, retrieved from LDA.gov on ${showDate(data.accessed)}. The Senate Office of Public Records cannot vouch for the data or analyses derived from these data after the data have been retrieved from LDA.gov.`));
+}
+
+const CHAMBERS = [["house", "House"], ["senate", "Senate"], ["joint", "Joint"]];
+
+async function committeesPage() {
+  const { committees } = await load("committees/index.json");
+  const short = (c) => c.name.replace(/^(House|Senate) (Committee on )?(the )?/, "");
+  app.replaceChildren(...CHAMBERS.flatMap(([key, label]) => [
+    el("h2", {}, label),
+    el("ul", { class: "members" }, ...committees.filter((c) => c.chamber === key)
+      .sort((a, b) => short(a).localeCompare(short(b))).map((c) => el("li", {},
+        el("a", { href: committeeUrl(c) }, short(c)), el("small", {}, plural(c.members, "member"))))),
+  ]));
+}
+
+async function committeePage() {
+  const id = new URLSearchParams(location.search).get("id") || "";
+  if (!/^[A-Z0-9]+$/.test(id)) throw new Error("bad committee id");
+  const c = await load(`committees/${id}.json`);
+  document.title = `${c.name} | KnowInfluence`;
+  const person = (m) => m.member ? el("a", { href: memberUrl(m.member) }, m.member.name) : m.name;
+  const known = new Map(c.members.map((m) => [m.id, m]));
+  app.replaceChildren(
+    el("h1", {}, c.name),
+    c.jurisdiction ? el("p", { class: "intro" }, c.jurisdiction) : "",
+    c.url?.startsWith("https://") ? el("p", {}, el("a", { href: c.url, target: "_blank", rel: "noopener" }, "Committee website")) : "",
+    el("h2", {}, "Members"),
+    el("ul", { class: "members" }, ...c.members.map((m) => el("li", {}, person(m),
+      el("small", {}, [m.title, m.member && seat(m.member)].filter(Boolean).join(". ")),
+      el("small", {}, m.trades ? `${plural(m.trades, "trade")} reported since 2025` : "No trades read since 2025")))),
+    ...(c.companies.length ? [el("h2", {}, "Stocks traded by the most members"),
+      el("p", { class: "muted" }, "Trades reported since 2025 by today’s members of this committee. Some were made before they joined it."),
+      el("ul", { class: "members" }, ...c.companies.map((x) => el("li", {},
+        el("a", { href: `company.html?id=${encodeURIComponent(x.id)}` }, `${x.name} (${x.id})`),
+        el("small", {}, `${x.members} of ${plural(c.members.length, "member")}`))))] : []),
+    ...(c.subcommittees.length ? [el("h2", {}, "Subcommittees"), ...c.subcommittees.map((s) => el("details", {},
+      el("summary", {}, `${s.name} (${s.members.length})`),
+      el("p", {}, ...s.members.flatMap((m, i) => [i ? ", " : "", person(known.get(m.id) || m), m.title ? ` (${m.title})` : ""]))))] : []));
 }
 
 const page = document.body.dataset.page;
-document.querySelector(`nav a[href="${{ recent: "index", member: "members", company: "companies" }[page] || page}.html"]`)
+document.querySelector(`nav a[href="${{ recent: "index", member: "members", company: "companies",
+  committee: "committees" }[page] || page}.html"]`)
   ?.setAttribute("aria-current", "page");
 const start = { recent: recentPage, members: membersPage, member: memberPage,
-  companies: companiesPage, company: companyPage }[page];
+  companies: companiesPage, company: companyPage,
+  committees: committeesPage, committee: committeePage }[page];
 start?.().catch((error) => {
   console.error(error);
   app.replaceChildren(el("p", { class: "notice" }, {
     member: "This member’s filings could not be loaded. Check the link, or search on the Members page.",
     company: "No trades were found for this link. Try searching on the Companies page.",
+    committee: "This committee could not be loaded. Choose one on the Committees page.",
   }[page] || "The filings could not be loaded. Please reload the page."));
 });

@@ -95,6 +95,10 @@ class Store:
         paths = sorted(self.members_dir.glob("*.json"), key=lambda p: p.name)
         return [self._read(p) for p in paths if p.name != "index.json"]
 
+    def save_committees(self, committees: dict) -> None:
+        self._write(self.data_dir / "committees.json",
+                    {"schemaVersion": config.SCHEMA_VERSION, **committees})
+
     def _mark_superseded(self, record: dict) -> None:
         replaced = find_superseded(record["filings"])
         changed = [{**f, "supersededBy": replaced.get(f["id"])} for f in record["filings"]

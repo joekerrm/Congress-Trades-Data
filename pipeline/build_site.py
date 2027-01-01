@@ -1,39 +1,95 @@
 """Assemble the finished website in _site/: python -m pipeline.build_site
 
-Needs only the standard library. The company files are derived from
-data/members/, so they are built here and not kept in the repository.
+Needs only the standard library. Everything derived from the stored data
+(company, committee and lobbying pages) is built here and not kept in the
+repository.
 """
 import json
 import shutil
+from collections import Counter, defaultdict
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import companies, config
+from . import committees, companies, config, lobbying
+from .sources.lda import START, LobbyingStore
 from .store import Store
 
 OUTPUT = config.ROOT / "_site"
+# Quarterly totals are misleading while the first download is still under way,
+# so lobbying appears only once it has nearly caught up.
+MAX_LOBBYING_LAG = timedelta(days=21)
 
 
 def _write(path: Path, payload: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps({"schemaVersion": config.SCHEMA_VERSION, **payload},
                       ensure_ascii=False, separators=(",", ":"))
     path.write_text(text + "\n", encoding="utf-8", newline="\n")
 
 
-def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT) -> int:
-    """Return the number of companies."""
+def _ticker_names(shards: dict[str, dict]) -> dict[str, Counter]:
+    groups = defaultdict(Counter)
+    for shard in shards.values():
+        for key, company in shard["companies"].items():
+            if company["ticker"]:
+                for trade in company["transactions"]:
+                    groups[key][companies.short_name(trade["assetName"])] += 1
+    return groups
+
+
+def _build_lobbying(data_dir: Path, folder: Path, shards: dict, today: date) -> set[str]:
+    """Write one file per first letter. Return the companies that have reports."""
+    store = LobbyingStore(data_dir)
+    through = datetime.fromisoformat(store.cursor).date()
+    if today - through > MAX_LOBBYING_LAG:
+        return set()
+    found = lobbying.build(store.read_all(), _ticker_names(shards), config.LOBBYING_ALIASES_FILE)
+    letters = defaultdict(dict)
+    for company, summary in found.items():
+        letters[companies.shard_name(company)][company] = summary
+    for letter, content in letters.items():
+        _write(folder / f"{letter}.json", {
+            "from": START[:10], "through": through.isoformat(), "accessed": store.retrieved,
+            "companies": content})
+    return set(found)
+
+
+def _build_committees(data_dir: Path, output: Path, records: list[dict]) -> None:
+    source = data_dir / "committees.json"
+    if not source.exists():
+        return
+    everything = json.loads(source.read_text(encoding="utf-8"))["committees"]
+    by_id = {record["member"]["id"]: record for record in records}
+    folder = output / "data" / "committees"
+    _write(folder / "index.json", {"committees": [
+        {"id": c["id"], "name": c["name"], "chamber": c["chamber"], "members": len(c["members"])}
+        for c in everything]})
+    for committee in everything:
+        _write(folder / f"{committee['id']}.json", committees.with_trades(committee, by_id))
+    for member_id, seats in committees.by_member(everything).items():
+        if member_id in by_id:
+            _write(output / "data" / "members" / f"{member_id}.json",
+                   {**by_id[member_id], "committees": seats})
+
+
+def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date | None = None) -> dict:
+    today = today or datetime.now(timezone.utc).date()
     if output.exists():
         shutil.rmtree(output)
     shutil.copytree(config.ROOT / "site", output)
     shutil.copytree(data_dir / "members", output / "data" / "members")
     shutil.copy2(data_dir / "latest.json", output / "data")
-    folder = output / "data" / "companies"
-    folder.mkdir()
-    index, shards = companies.build(Store(data_dir).member_records())
-    _write(folder / "index.json", {"companies": index})
+    records = Store(data_dir).member_records()
+    _build_committees(data_dir, output, records)
+    index, shards = companies.build(records)
+    lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", shards, today)
+    _write(output / "data" / "companies" / "index.json", {"companies": index})
     for letter, shard in shards.items():
-        _write(folder / f"{letter}.json", shard)
-    return len(index)
+        for key, company in shard["companies"].items():
+            company["lobbying"] = key in lobbied
+        _write(output / "data" / "companies" / f"{letter}.json", shard)
+    return {"companies": len(index), "companiesWithLobbying": len(lobbied)}
 
 
 if __name__ == "__main__":
-    print(f"Built {OUTPUT} with {build()} companies")
+    print(f"Built {OUTPUT}: {build()}")

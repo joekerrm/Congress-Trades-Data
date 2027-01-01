@@ -135,7 +135,7 @@ def test_site_counts_an_amended_report_once(tmp_path):
     validate(data / "members" / "S000002.json", "memberFile")
     validate(data / "latest.json", "latestFile")
 
-    assert build_site.build(data, tmp_path / "out") == 2
+    assert build_site.build(data, tmp_path / "out")["companies"] == 2
     shard = json.loads((tmp_path / "out/data/companies/b.json").read_text("utf-8"))
     trade, = shard["companies"]["BRK.B"]["transactions"]
     assert trade["filingId"] == f"senate-{ids[1]}"
