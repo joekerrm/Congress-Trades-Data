@@ -67,7 +67,8 @@ class Store:
         next run repeats it harmlessly.
         """
         index, everything = [], []
-        for path in sorted(self.members_dir.glob("*.json")):
+        # Sort by name text: Path sorting ignores case on Windows but not on Linux.
+        for path in sorted(self.members_dir.glob("*.json"), key=lambda p: p.name):
             if path.name == "index.json":
                 continue
             record = self._read(path)

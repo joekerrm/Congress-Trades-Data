@@ -130,6 +130,10 @@ def test_sync_is_idempotent_and_rematches(tmp_path):
     validate(tmp_path / "members" / "A000372.json", "memberFile")
     validate(tmp_path / "members" / "unmatched-tx01-newcomer-nia.json", "memberFile")
 
+    # Same order on every OS: uppercase bioguide IDs before "unmatched-...".
+    members = json.loads((tmp_path / "members" / "index.json").read_text("utf-8"))["members"]
+    assert [m["id"] for m in members] == ["A000372", "unmatched-tx01-newcomer-nia"]
+
     # Second run: nothing new, and no file changes.
     before = {p: p.read_bytes() for p in tmp_path.rglob("*.json")}
     store = Store(tmp_path)
