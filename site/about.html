@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com">
+  <title>About | Congress Trades</title>
+  <meta name="description" content="Stock trades and financial disclosures reported by members of Congress, linked to the official filings.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="about">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <a class="wordmark" href="index.html"><span>Congress</span><span>Trades</span></a>
+    <nav aria-label="Site">
+      <a href="index.html">Recent</a>
+      <a href="members.html">Members</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>About this site</h1>
+    <h2>Where the data comes from</h2>
+    <p>Members of Congress must report most trades in stocks and other securities. This site reads the reports published by the <a href="https://disclosures-clerk.house.gov/FinancialDisclosure">Clerk of the House</a> once a day and links to every original. Reports are due within 45 days of a trade, and some arrive late.</p>
+    <h2>What to keep in mind</h2>
+    <ul>
+      <li><strong>Amounts are ranges.</strong> Filers usually report a range such as $1,001 to $15,000, not an exact figure.</li>
+      <li><strong>The member may not have made the trade.</strong> Reports also cover spouses and dependent children, and many accounts are run by a manager.</li>
+      <li><strong>Some reports are missing trades here.</strong> Scanned and handwritten reports are linked, but their trades are not listed. Annual reports are linked only.</li>
+      <li><strong>Mistakes are kept as filed.</strong> Dates that cannot be right are marked.</li>
+      <li><strong>Corrections appear separately.</strong> Amended and deleted entries are labelled, so adding up every row can count a trade twice.</li>
+      <li><strong>A trade is not evidence of wrongdoing.</strong></li>
+    </ul>
+    <h2 id="limits">Legal limits on using this data</h2>
+    <p>Under 5 U.S.C. § 13107(c), it is unlawful to obtain or use these reports:</p>
+    <ul>
+      <li>for any unlawful purpose;</li>
+      <li>for any commercial purpose, other than by news and communications media for dissemination to the general public;</li>
+      <li>to determine or establish any individual’s credit rating; or</li>
+      <li>directly or indirectly, to solicit money for any political, charitable or other purpose.</li>
+    </ul>
+    <h2>Disclaimer</h2>
+    <p>This is an independent, non-commercial, public-interest project. It is not affiliated with, endorsed by or sponsored by the U.S. Congress, the House, the Senate or any other government body. The data may be incomplete, delayed or wrong, and the official filing is authoritative. Nothing here is investment, legal or financial advice.</p>
+  </main>
+  <footer class="colophon">
+    <p>Independent and non-commercial. Not affiliated with Congress or any government body. Extracted automatically and may contain errors, so check the official filing. Not investment advice. <a href="about.html#limits">Legal limits on using this data</a></p>
+  </footer>
+</body>
+</html>

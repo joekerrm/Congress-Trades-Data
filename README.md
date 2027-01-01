@@ -36,6 +36,7 @@ pip install -r requirements-dev.txt
 python -m pytest                  # offline
 python -m pipeline --dry-run      # list new filings, write nothing
 python -m pipeline                # update data/
+python preview.py                 # view the website at http://localhost:8765/
 ```
 
 Member IDs come from the public-domain
