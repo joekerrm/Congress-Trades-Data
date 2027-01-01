@@ -267,6 +267,87 @@ async function membersPage() {
   draw();
 }
 
+// Reported assets and debts, from pipeline/wealth.py.
+const estimated = (t) => t.items === t.unknown ? (t.items ? "Not stated" : "None") : `About ${money(round(t.estimate))}`;
+const limits = (t) => t.max === null ? `At least ${money(t.min)}` : amount({ amountMin: t.min, amountMax: t.max });
+
+function wealthSection(all) {
+  const heads = ["Dec 31", "Assets", "Debts", "Assets minus debts"];
+  const readable = all.filter((y) => y.assets);
+  const signed = (n) => `${n < 0 ? "−" : ""}${money(Math.abs(n))}`;
+  const cell = (t) => [estimated(t), t.items ? el("small", {}, limits(t)) : "",
+    t.unknown ? el("small", {}, `${plural(t.unknown, "item")} with no stated value`) : ""];
+  const net = ({ assets: a, debts: d }) => {
+    const low = d.max === null ? null : a.min - d.max;
+    const high = a.max === null ? null : a.max - d.min;
+    return [`About ${signed(round(a.estimate - d.estimate))}`, el("small", {},
+      low === null && high === null ? "No limits can be given" : low === null ? `At most ${signed(high)}`
+        : high === null ? `At least ${signed(low)}` : low === high ? "" : `${signed(low)} to ${signed(high)}`)];
+  };
+  const rows = [...all].reverse().map((y) => {
+    const report = el("small", {}, el("a", { href: y.url, target: "_blank", rel: "noopener" }, "Official report"));
+    return [[String(y.year), report, y.newerUnread ? el("small", { class: "flag" }, "A later correction could not be read") : ""],
+      ...(y.assets ? [cell(y.assets), cell(y.debts), net(y)] : [["Could not be read"], ["–"], ["–"]])];
+  });
+  return [el("h2", {}, "Reported assets and debts"),
+    el("p", { class: "muted" }, "Reports give ranges, so these are rough estimates and not net worth. Members’ own homes and federal retirement savings are usually not listed, but mortgages on those homes are. ",
+      el("a", { href: "about.html#assets" }, "How this is counted")),
+    readable.length ? wealthChart(all) : "",
+    el("table", {}, el("thead", {}, el("tr", {}, ...heads.map((h) => el("th", { scope: "col" }, h)))),
+      el("tbody", {}, ...rows.map((row) => el("tr", {}, ...row.map((content, i) =>
+        el("td", { "data-label": heads[i] }, el("div", {}, ...content)))))))];
+}
+
+// For each year, a bar from the lowest to the highest possible total, with a line at the estimate.
+function wealthChart(all) {
+  const svg = (tag, attrs, ...children) => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, value);
+    node.append(...children);
+    return node;
+  };
+  const width = Math.min(app.clientWidth || 640, 680), height = 260, left = 58, bottom = 26, top = 16;
+  const years = [];
+  for (let year = all[0].year; year <= all[all.length - 1].year; year += 1) years.push(year);
+  const highest = Math.max(1, ...all.flatMap((y) => y.assets ? [y.assets, y.debts].map((t) => t.max ?? t.estimate) : []));
+  const power = 10 ** Math.floor(Math.log10(highest / 4));
+  const step = [1, 2, 2.5, 5, 10].map((n) => n * power).find((n) => n * 4 >= highest);
+  const ceiling = step * Math.ceil(highest / step);
+  const y = (value) => top + (height - top - bottom) * (1 - value / ceiling);
+  const short = (n) => "$" + n.toLocaleString("en-US", { notation: "compact", maximumFractionDigits: 1 });
+  const chart = svg("svg", { class: "chart", viewBox: `0 0 ${width} ${height}`, width, height, role: "img",
+    "aria-label": "Range of reported assets and debts by year. The table below has the same figures." });
+  for (let value = 0; value <= ceiling; value += step) {
+    chart.append(svg("line", { class: "grid", x1: left, x2: width, y1: y(value), y2: y(value) }),
+      svg("text", { x: left - 8, y: y(value) + 4, "text-anchor": "end" }, short(value)));
+  }
+  const slot = (width - left) / years.length, bar = Math.min(22, slot / 4);
+  years.forEach((year, i) => {
+    const middle = left + slot * (i + 0.5);
+    chart.append(svg("text", { x: middle, y: height - 6, "text-anchor": "middle" }, year));
+    const entry = all.find((e) => e.year === year);
+    if (!entry?.assets) {
+      chart.append(svg("text", { x: middle, y: y(0) - 8, "text-anchor": "middle" }, entry ? "Unread" : "No report"));
+      return;
+    }
+    [["assets", "Assets", -bar - 1], ["debts", "Debts", 1]].forEach(([key, label, shift]) => {
+      const t = entry[key];
+      if (t.items === t.unknown) return;
+      const high = y(t.max ?? t.estimate), x = middle + shift;
+      chart.append(svg("g", { class: key },
+        svg("title", {}, `${label}, Dec 31, ${year}: ${estimated(t)} (${limits(t)})`),
+        svg("rect", { class: "hit", x, y: top, width: bar, height: y(0) - top }),
+        svg("rect", { class: "range", x, y: high, width: bar, height: Math.max(2, y(t.min) - high), rx: Math.min(4, bar / 4) }),
+        svg("line", { class: "middle", x1: x, x2: x + bar, y1: y(t.estimate), y2: y(t.estimate) }),
+        ...(t.max === null ? [svg("text", { x: x + bar / 2, y: high - 4, "text-anchor": "middle" }, "+")] : [])));
+    });
+  });
+  const key = (name, label) => el("span", { class: `key ${name}` }, label);
+  const open = all.some((e) => e.assets && (e.assets.max === null || e.debts.max === null));
+  return el("figure", {}, el("figcaption", {}, key("assets", "Assets"), key("debts", "Debts"),
+    el("span", {}, `Bars show the possible range, lines the estimate.${open ? " “+” means there is no upper limit." : ""}`)), chart);
+}
+
 // Totals come from pipeline/outlay.py.
 function yearTotals(years) {
   const heads = ["Year", "Bought", "Sold", "Net"];
@@ -300,7 +381,7 @@ function round(n) {
 async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
-  const { member, filings, years, committees, committeesUpdated } = await load(`members/${id}.json`);
+  const { member, filings, years, wealth, committees, committeesUpdated } = await load(`members/${id}.json`);
   document.title = `${member.name} | KnowInfluence`;
   const trades = filings.filter((f) => !f.supersededBy)
     .flatMap((filing) => (filing.transactions || []).map((trade) => ({ trade, filing, member })));
@@ -317,6 +398,7 @@ async function memberPage() {
       `The list below is incomplete. ${plural(unread, "trade report")} could not be read automatically, usually because of scanning. Open ${unread === 1 ? "it" : "them"} under All filings.`) : "",
     ...(committees ? [el("h2", {}, "Current committees"), committeeList(committees),
       el("p", { class: "muted" }, `Current assignments, which may have been different when a trade was made.${updatedText(committeesUpdated)}`)] : []),
+    ...(wealth.length ? wealthSection(wealth) : []),
     ...(years.length ? yearTotals(years) : []),
     el("h2", {}, "Trades"),
     ...(trades.length ? tradeList(trades, false)

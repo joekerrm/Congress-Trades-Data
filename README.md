@@ -21,6 +21,7 @@ assignments and lobbying reports (from 2026 on) are added for context.
 | `data/state.json` | IDs already processed, with parse status |
 | `data/roster.json` | Who is in office, from the public member list |
 | `data/committees.json` | Current committees, subcommittees and their members |
+| `data/wealth.jsonl` | Totals of reported assets and debts, one line per annual report since 2021 |
 | `data/lobbying/<month>.jsonl` | Lobbying reports by month posted, one per line |
 
 Format: [schema/disclosures.schema.json](schema/disclosures.schema.json).

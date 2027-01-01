@@ -28,7 +28,7 @@ FILER_TYPES = "[1,5]"  # senators and former senators, not candidates
 TITLES = (
     ("Periodic Transaction Report", "ptr"),
     ("Annual Report", "annual"),
-    ("Termination Report", "termination"),
+    ("Termination", "termination"),  # older ones lack the word "Report"
     ("New Filer Report", "new_filer"),
     ("Blind Trust", "blind_trust"),
     ("Candidate Report", None),  # skipped, as for the House

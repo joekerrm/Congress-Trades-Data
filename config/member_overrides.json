@@ -1,9 +1,12 @@
 {
+  "AQ00|radewagen|aumua amata coleman": "R000600",
   "AS00|amata|aumua": "R000600",
+  "NY07|velasquez|nydia m.": "V000081",
   "senate|banks|james": "B001299",
   "senate|budd|theodore p": "B001305",
   "senate|cassidy|william": "C001075",
   "senate|cruz|rafael e": "C001098",
+  "senate|graham|darline": "G000608",
   "senate|hagerty, iv|william f": "H000601",
   "senate|lee|michael s": "L000577",
   "senate|manchin, iii|joseph": "M001183",
@@ -11,6 +14,5 @@
   "senate|ricketts|john p": "R000618",
   "senate|rounds|m. michael": "R000605",
   "senate|tester|raymond j": "T000464",
-  "senate|tuberville|thomas h": "T000278",
-  "senate|graham|darline": "G000608"
+  "senate|tuberville|thomas h": "T000278"
 }

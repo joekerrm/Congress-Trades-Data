@@ -5,7 +5,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import committees, config, roster, sync
+from . import committees, config, roster, sync, wealth
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
@@ -23,6 +23,8 @@ def main() -> None:
                         help="try again on electronic PTRs that could not be parsed")
     parser.add_argument("--lobbying-minutes", type=float, default=20,
                         help="longest time to spend on lobbying reports; 0 skips them (default: 20)")
+    parser.add_argument("--wealth-only", action="store_true",
+                        help="with --year, only read annual reports, e.g. to add older years")
     parser.add_argument("-v", "--verbose", action="store_true")
     args = parser.parse_args()
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
@@ -58,8 +60,12 @@ def main() -> None:
     directory = MemberDirectory.download(
         session, config.LEGISLATOR_URLS, config.OVERRIDES_FILE, config.TIMEOUT_SECONDS
     )
+    if args.wealth_only:
+        print(wealth.sync(filings, directory, wealth.WealthStore(args.data_dir)))
+        sys.exit(1 if failed else 0)
     counts = sync.apply(new, store, directory)
     counts |= extract_pending(store, args.retry_failed)
+    counts |= wealth.sync(filings, directory, wealth.WealthStore(args.data_dir))
     member_ids = store.refresh_profiles(directory)
     store.finish()
 

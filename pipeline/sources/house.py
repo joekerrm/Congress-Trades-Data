@@ -52,7 +52,9 @@ def is_scanned(doc_id: str) -> bool:
 
 
 def years_to_check(today: date) -> list[int]:
-    return [today.year - 1, today.year]
+    # An index holds trade reports of its own year, but annual reports about it
+    # and their amendments, which are filed one or more years later.
+    return [today.year - 2, today.year - 1, today.year]
 
 
 def fetch_index(session, year: int, today: date, timeout: int) -> bytes | None:
