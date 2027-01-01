@@ -5051,17 +5051,6 @@
    "latestFilingDate": "2026-05-13"
   },
   {
-   "id": "unmatched-sc02-redmond-hampton",
-   "bioguideId": null,
-   "name": "Hampton Redmond",
-   "party": null,
-   "chamber": "house",
-   "state": "SC",
-   "district": 2,
-   "filingCount": 1,
-   "latestFilingDate": "2025-09-18"
-  },
-  {
    "id": "V000081",
    "bioguideId": "V000081",
    "name": "Nydia M. Velázquez",
@@ -5445,6 +5434,17 @@
    "district": 1,
    "filingCount": 1,
    "latestFilingDate": "2026-04-28"
+  },
+  {
+   "id": "unmatched-sc02-redmond-hampton",
+   "bioguideId": null,
+   "name": "Hampton Redmond",
+   "party": null,
+   "chamber": "house",
+   "state": "SC",
+   "district": 2,
+   "filingCount": 1,
+   "latestFilingDate": "2025-09-18"
   }
  ]
 }
