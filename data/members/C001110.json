@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001110",
+  "bioguideId": "C001110",
+  "name": "J. Luis Correa",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 46
+ },
+ "filings": [
+  {
+   "id": "house-10077252",
+   "source": "house",
+   "docId": "10077252",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077252.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lou",
+    "last": "Correa",
+    "stateDistrict": "CA46"
+   },
+   "transactions": null
+  }
+ ]
+}

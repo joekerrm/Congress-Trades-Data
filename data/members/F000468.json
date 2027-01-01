@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000468",
+  "bioguideId": "F000468",
+  "name": "Lizzie Fletcher",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10076222",
+   "source": "house",
+   "docId": "10076222",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-09",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076222.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Elizabeth",
+    "last": "Fletcher",
+    "stateDistrict": "TX07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034413",
+   "source": "house",
+   "docId": "20034413",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034413.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Elizabeth",
+    "last": "Fletcher",
+    "stateDistrict": "TX07"
+   },
+   "transactions": null
+  }
+ ]
+}

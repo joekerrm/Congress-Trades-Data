@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001134",
+  "bioguideId": "C001134",
+  "name": "Yadira Caraveo",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CO",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10063260",
+   "source": "house",
+   "docId": "10063260",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063260.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Yadira",
+    "last": "Caraveo",
+    "stateDistrict": "CO08"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000617",
+  "bioguideId": "P000617",
+  "name": "Ayanna Pressley",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10078418",
+   "source": "house",
+   "docId": "10078418",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078418.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ayanna",
+    "last": "Pressley",
+    "stateDistrict": "MA07"
+   },
+   "transactions": null
+  }
+ ]
+}

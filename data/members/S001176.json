@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001176",
+  "bioguideId": "S001176",
+  "name": "Steve Scalise",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "LA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10075779",
+   "source": "house",
+   "docId": "10075779",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075779.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Scalise",
+    "stateDistrict": "LA01"
+   },
+   "transactions": null
+  }
+ ]
+}

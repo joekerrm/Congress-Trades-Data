@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000593",
+  "bioguideId": "L000593",
+  "name": "Mike Levin",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 49
+ },
+ "filings": [
+  {
+   "id": "house-10075542",
+   "source": "house",
+   "docId": "10075542",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-16",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075542.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Levin",
+    "stateDistrict": "CA49"
+   },
+   "transactions": null
+  }
+ ]
+}

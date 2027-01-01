@@ -1,0 +1,356 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000032",
+  "bioguideId": "D000032",
+  "name": "Byron Donalds",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 19
+ },
+ "filings": [
+  {
+   "id": "house-20037998",
+   "source": "house",
+   "docId": "20037998",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035811",
+   "source": "house",
+   "docId": "20035811",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035420",
+   "source": "house",
+   "docId": "20035420",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035420.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075306",
+   "source": "house",
+   "docId": "10075306",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075306.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034968",
+   "source": "house",
+   "docId": "20034968",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034968.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034478",
+   "source": "house",
+   "docId": "20034478",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034478.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034297",
+   "source": "house",
+   "docId": "20034297",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034297.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034134",
+   "source": "house",
+   "docId": "20034134",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034134.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033981",
+   "source": "house",
+   "docId": "20033981",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033981.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033780",
+   "source": "house",
+   "docId": "20033780",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033780.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033747",
+   "source": "house",
+   "docId": "20033747",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033747.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033491",
+   "source": "house",
+   "docId": "20033491",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033491.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032234",
+   "source": "house",
+   "docId": "20032234",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032234.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032038",
+   "source": "house",
+   "docId": "20032038",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032038.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030342",
+   "source": "house",
+   "docId": "20030342",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030342.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029092",
+   "source": "house",
+   "docId": "20029092",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029092.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027903",
+   "source": "house",
+   "docId": "20027903",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027903.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026712",
+   "source": "house",
+   "docId": "20026712",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026712.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null
+  }
+ ]
+}

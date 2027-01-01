@@ -1,0 +1,470 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000110",
+  "bioguideId": "F000110",
+  "name": "Cleo Fields",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "LA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20035669",
+   "source": "house",
+   "docId": "20035669",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035669.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035464",
+   "source": "house",
+   "docId": "20035464",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035464.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035345",
+   "source": "house",
+   "docId": "20035345",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035345.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035023",
+   "source": "house",
+   "docId": "20035023",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035023.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034894",
+   "source": "house",
+   "docId": "20034894",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034894.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034800",
+   "source": "house",
+   "docId": "20034800",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034800.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034591",
+   "source": "house",
+   "docId": "20034591",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034591.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074378",
+   "source": "house",
+   "docId": "10074378",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074378.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034357",
+   "source": "house",
+   "docId": "20034357",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034357.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034295",
+   "source": "house",
+   "docId": "20034295",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034295.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034179",
+   "source": "house",
+   "docId": "20034179",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034179.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034018",
+   "source": "house",
+   "docId": "20034018",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034018.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033858",
+   "source": "house",
+   "docId": "20033858",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033858.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033732",
+   "source": "house",
+   "docId": "20033732",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033732.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033616",
+   "source": "house",
+   "docId": "20033616",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033616.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033559",
+   "source": "house",
+   "docId": "20033559",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033559.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033493",
+   "source": "house",
+   "docId": "20033493",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033493.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033424",
+   "source": "house",
+   "docId": "20033424",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033424.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033326",
+   "source": "house",
+   "docId": "20033326",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033326.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032106",
+   "source": "house",
+   "docId": "20032106",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032106.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031017",
+   "source": "house",
+   "docId": "20031017",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031017.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030803",
+   "source": "house",
+   "docId": "20030803",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030803.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030472",
+   "source": "house",
+   "docId": "20030472",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030472.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027855",
+   "source": "house",
+   "docId": "20027855",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027855.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Cleo",
+    "last": "Fields",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  }
+ ]
+}

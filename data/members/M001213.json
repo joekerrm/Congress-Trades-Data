@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001213",
+  "bioguideId": "M001213",
+  "name": "Blake D. Moore",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "UT",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10074823",
+   "source": "house",
+   "docId": "10074823",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074823.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Blake",
+    "last": "Moore",
+    "stateDistrict": "UT01"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001302",
+  "bioguideId": "B001302",
+  "name": "Andy Biggs",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10076619",
+   "source": "house",
+   "docId": "10076619",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076619.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Andy",
+    "last": "Biggs",
+    "stateDistrict": "AZ05"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001078",
+  "bioguideId": "C001078",
+  "name": "Gerald E. Connolly",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-20030388",
+   "source": "house",
+   "docId": "20030388",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030388.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gerald E.",
+    "last": "Connolly",
+    "stateDistrict": "VA11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026724",
+   "source": "house",
+   "docId": "20026724",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026724.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gerald E.",
+    "last": "Connolly",
+    "stateDistrict": "VA11"
+   },
+   "transactions": null
+  }
+ ]
+}

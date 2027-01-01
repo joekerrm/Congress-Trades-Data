@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000576",
+  "bioguideId": "R000576",
+  "name": "C. A. Dutch Ruppersberger",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10063256",
+   "source": "house",
+   "docId": "10063256",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063256.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "C. A. Dutch",
+    "last": "Ruppersberger",
+    "stateDistrict": "MD02"
+   },
+   "transactions": null
+  }
+ ]
+}

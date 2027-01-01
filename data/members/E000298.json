@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000298",
+  "bioguideId": "E000298",
+  "name": "Ron Estes",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "KS",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10076698",
+   "source": "house",
+   "docId": "10076698",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076698.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ron",
+    "last": "Estes",
+    "stateDistrict": "KS04"
+   },
+   "transactions": null
+  }
+ ]
+}

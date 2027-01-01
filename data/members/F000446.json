@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000446",
+  "bioguideId": "F000446",
+  "name": "Randy Feenstra",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IA",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10076528",
+   "source": "house",
+   "docId": "10076528",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076528.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Randall",
+    "last": "Feenstra",
+    "stateDistrict": "IA04"
+   },
+   "transactions": null
+  }
+ ]
+}

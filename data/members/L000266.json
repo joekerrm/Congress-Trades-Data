@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000266",
+  "bioguideId": "L000266",
+  "name": "Jake LaTurner",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "KS",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10063344",
+   "source": "house",
+   "docId": "10063344",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063344.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "LaTurner",
+    "stateDistrict": "KS02"
+   },
+   "transactions": null
+  }
+ ]
+}

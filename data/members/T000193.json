@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000193",
+  "bioguideId": "T000193",
+  "name": "Bennie G. Thompson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MS",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075892",
+   "source": "house",
+   "docId": "10075892",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075892.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bennie G.",
+    "last": "Thompson",
+    "stateDistrict": "MS02"
+   },
+   "transactions": null
+  }
+ ]
+}

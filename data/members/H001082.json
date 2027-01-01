@@ -1,0 +1,432 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001082",
+  "bioguideId": "H001082",
+  "name": "Kevin Hern",
+  "party": "Republican",
+  "chamber": "senate",
+  "state": "OK",
+  "district": null
+ },
+ "filings": [
+  {
+   "id": "house-20038076",
+   "source": "house",
+   "docId": "20038076",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20036875",
+   "source": "house",
+   "docId": "20036875",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035710",
+   "source": "house",
+   "docId": "20035710",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035710.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035588",
+   "source": "house",
+   "docId": "20035588",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035588.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035491",
+   "source": "house",
+   "docId": "20035491",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035491.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035326",
+   "source": "house",
+   "docId": "20035326",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035326.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035196",
+   "source": "house",
+   "docId": "20035196",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035196.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035134",
+   "source": "house",
+   "docId": "20035134",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035134.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035013",
+   "source": "house",
+   "docId": "20035013",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035013.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075834",
+   "source": "house",
+   "docId": "10075834",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-25",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075834.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034695",
+   "source": "house",
+   "docId": "20034695",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034695.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034461",
+   "source": "house",
+   "docId": "20034461",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034461.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034262",
+   "source": "house",
+   "docId": "20034262",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034262.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034128",
+   "source": "house",
+   "docId": "20034128",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034128.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034012",
+   "source": "house",
+   "docId": "20034012",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034012.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033829",
+   "source": "house",
+   "docId": "20033829",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033829.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033458",
+   "source": "house",
+   "docId": "20033458",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033458.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032284",
+   "source": "house",
+   "docId": "20032284",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032284.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030339",
+   "source": "house",
+   "docId": "20030339",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030339.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030185",
+   "source": "house",
+   "docId": "20030185",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030185.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026794",
+   "source": "house",
+   "docId": "20026794",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026794.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026597",
+   "source": "house",
+   "docId": "20026597",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026597.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null
+  }
+ ]
+}

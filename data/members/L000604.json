@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000604",
+  "bioguideId": "L000604",
+  "name": "Greg Lopez",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CO",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10063348",
+   "source": "house",
+   "docId": "10063348",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063348.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Lopez",
+    "stateDistrict": "CO04"
+   },
+   "transactions": null
+  }
+ ]
+}

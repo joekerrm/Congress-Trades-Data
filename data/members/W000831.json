@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000831",
+  "bioguideId": "W000831",
+  "name": "James R. Walkinshaw",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-10075460",
+   "source": "house",
+   "docId": "10075460",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075460.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Walkinshaw",
+    "stateDistrict": "VA11"
+   },
+   "transactions": null
+  }
+ ]
+}

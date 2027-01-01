@@ -1,0 +1,318 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000310",
+  "bioguideId": "J000310",
+  "name": "Julie Johnson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 32
+ },
+ "filings": [
+  {
+   "id": "house-20035806",
+   "source": "house",
+   "docId": "20035806",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035806.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075196",
+   "source": "house",
+   "docId": "10075196",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075196.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035035",
+   "source": "house",
+   "docId": "20035035",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035035.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034706",
+   "source": "house",
+   "docId": "20034706",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034706.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033789",
+   "source": "house",
+   "docId": "20033789",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033789.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033611",
+   "source": "house",
+   "docId": "20033611",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033611.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033420",
+   "source": "house",
+   "docId": "20033420",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033420.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032242",
+   "source": "house",
+   "docId": "20032242",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032242.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032066",
+   "source": "house",
+   "docId": "20032066",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032066.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030909",
+   "source": "house",
+   "docId": "20030909",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030909.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030647",
+   "source": "house",
+   "docId": "20030647",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030647.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030474",
+   "source": "house",
+   "docId": "20030474",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030474.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030296",
+   "source": "house",
+   "docId": "20030296",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030296.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029064",
+   "source": "house",
+   "docId": "20029064",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029064.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027936",
+   "source": "house",
+   "docId": "20027936",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027936.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026762",
+   "source": "house",
+   "docId": "20026762",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026762.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  }
+ ]
+}

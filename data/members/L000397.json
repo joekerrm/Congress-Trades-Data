@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000397",
+  "bioguideId": "L000397",
+  "name": "Zoe Lofgren",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 18
+ },
+ "filings": [
+  {
+   "id": "house-10074949",
+   "source": "house",
+   "docId": "10074949",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074949.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Zoe",
+    "last": "Lofgren",
+    "stateDistrict": "CA18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033738",
+   "source": "house",
+   "docId": "20033738",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033738.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Zoe",
+    "last": "Lofgren",
+    "stateDistrict": "CA18"
+   },
+   "transactions": null
+  }
+ ]
+}

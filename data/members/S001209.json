@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001209",
+  "bioguideId": "S001209",
+  "name": "Abigail Davis Spanberger",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10063255",
+   "source": "house",
+   "docId": "10063255",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063255.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Abigail",
+    "last": "Spanberger",
+    "stateDistrict": "VA07"
+   },
+   "transactions": null
+  }
+ ]
+}

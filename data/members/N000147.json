@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000147",
+  "bioguideId": "N000147",
+  "name": "Eleanor Holmes Norton",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "DC",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10076125",
+   "source": "house",
+   "docId": "10076125",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076125.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Eleanor Holmes",
+    "last": "Norton",
+    "stateDistrict": "DC00"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033318",
+   "source": "house",
+   "docId": "20033318",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033318.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Eleanor Holmes",
+    "last": "Norton",
+    "stateDistrict": "DC00"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027950",
+   "source": "house",
+   "docId": "20027950",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027950.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Eleanor Holmes",
+    "last": "Norton",
+    "stateDistrict": "DC00"
+   },
+   "transactions": null
+  }
+ ]
+}

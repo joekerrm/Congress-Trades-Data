@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001160",
+  "bioguideId": "M001160",
+  "name": "Gwen Moore",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WI",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-9116164",
+   "source": "house",
+   "docId": "9116164",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116164.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gwen",
+    "last": "Moore",
+    "stateDistrict": "WI04"
+   },
+   "transactions": null
+  }
+ ]
+}

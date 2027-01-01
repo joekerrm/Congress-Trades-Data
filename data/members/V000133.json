@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000133",
+  "bioguideId": "V000133",
+  "name": "Jefferson Van Drew",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-9116169",
+   "source": "house",
+   "docId": "9116169",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116169.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jeff Mr",
+    "last": "Van Drew",
+    "stateDistrict": "NJ02"
+   },
+   "transactions": null
+  }
+ ]
+}

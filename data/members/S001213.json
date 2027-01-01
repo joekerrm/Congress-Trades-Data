@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001213",
+  "bioguideId": "S001213",
+  "name": "Bryan Steil",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WI",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10075925",
+   "source": "house",
+   "docId": "10075925",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075925.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bryan George",
+    "last": "Steil",
+    "stateDistrict": "WI01"
+   },
+   "transactions": null
+  }
+ ]
+}

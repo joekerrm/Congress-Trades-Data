@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M000687",
+  "bioguideId": "M000687",
+  "name": "Kweisi Mfume",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10077256",
+   "source": "house",
+   "docId": "10077256",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077256.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kweisi",
+    "last": "Mfume",
+    "stateDistrict": "MD07"
+   },
+   "transactions": null
+  }
+ ]
+}

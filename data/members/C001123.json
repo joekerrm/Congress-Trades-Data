@@ -1,0 +1,470 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001123",
+  "bioguideId": "C001123",
+  "name": "Gilbert Ray Cisneros, Jr.",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 31
+ },
+ "filings": [
+  {
+   "id": "house-20038026",
+   "source": "house",
+   "docId": "20038026",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035788",
+   "source": "house",
+   "docId": "20035788",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035622",
+   "source": "house",
+   "docId": "20035622",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035622.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035390",
+   "source": "house",
+   "docId": "20035390",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035390.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035190",
+   "source": "house",
+   "docId": "20035190",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035190.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074952",
+   "source": "house",
+   "docId": "10074952",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074952.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034906",
+   "source": "house",
+   "docId": "20034906",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034906.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034713",
+   "source": "house",
+   "docId": "20034713",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034713.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034500",
+   "source": "house",
+   "docId": "20034500",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034500.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034285",
+   "source": "house",
+   "docId": "20034285",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034285.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034144",
+   "source": "house",
+   "docId": "20034144",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034144.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033983",
+   "source": "house",
+   "docId": "20033983",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033983.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033762",
+   "source": "house",
+   "docId": "20033762",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033762.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033619",
+   "source": "house",
+   "docId": "20033619",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033619.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033455",
+   "source": "house",
+   "docId": "20033455",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033455.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032248",
+   "source": "house",
+   "docId": "20032248",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032248.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031022",
+   "source": "house",
+   "docId": "20031022",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031022.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030901",
+   "source": "house",
+   "docId": "20030901",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030901.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030634",
+   "source": "house",
+   "docId": "20030634",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030634.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030461",
+   "source": "house",
+   "docId": "20030461",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030461.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030288",
+   "source": "house",
+   "docId": "20030288",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030288.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029026",
+   "source": "house",
+   "docId": "20029026",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029026.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027891",
+   "source": "house",
+   "docId": "20027891",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027891.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026726",
+   "source": "house",
+   "docId": "20026726",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026726.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  }
+ ]
+}

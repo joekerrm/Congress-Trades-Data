@@ -1,0 +1,299 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001325",
+  "bioguideId": "B001325",
+  "name": "Sheri Biggs",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SC",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-20036879",
+   "source": "house",
+   "docId": "20036879",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035525",
+   "source": "house",
+   "docId": "20035525",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035525.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035489",
+   "source": "house",
+   "docId": "20035489",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035489.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075607",
+   "source": "house",
+   "docId": "10075607",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075607.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035007",
+   "source": "house",
+   "docId": "20035007",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035007.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034496",
+   "source": "house",
+   "docId": "20034496",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034496.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034346",
+   "source": "house",
+   "docId": "20034346",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034346.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034195",
+   "source": "house",
+   "docId": "20034195",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034195.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034013",
+   "source": "house",
+   "docId": "20034013",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034013.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033927",
+   "source": "house",
+   "docId": "20033927",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033927.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033800",
+   "source": "house",
+   "docId": "20033800",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033800.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033694",
+   "source": "house",
+   "docId": "20033694",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033694.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033579",
+   "source": "house",
+   "docId": "20033579",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033579.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033379",
+   "source": "house",
+   "docId": "20033379",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033379.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032149",
+   "source": "house",
+   "docId": "20032149",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032149.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  }
+ ]
+}

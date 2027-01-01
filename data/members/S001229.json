@@ -1,0 +1,261 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001229",
+  "bioguideId": "S001229",
+  "name": "Jefferson Shreve",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10075352",
+   "source": "house",
+   "docId": "10075352",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075352.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034653",
+   "source": "house",
+   "docId": "20034653",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034653.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034084",
+   "source": "house",
+   "docId": "20034084",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034084.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033709",
+   "source": "house",
+   "docId": "20033709",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033709.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033705",
+   "source": "house",
+   "docId": "20033705",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033705.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033700",
+   "source": "house",
+   "docId": "20033700",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033700.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033699",
+   "source": "house",
+   "docId": "20033699",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033699.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033575",
+   "source": "house",
+   "docId": "20033575",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033575.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030387",
+   "source": "house",
+   "docId": "20030387",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030387.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030231",
+   "source": "house",
+   "docId": "20030231",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030231.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029038",
+   "source": "house",
+   "docId": "20029038",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029038.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027879",
+   "source": "house",
+   "docId": "20027879",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027879.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026770",
+   "source": "house",
+   "docId": "20026770",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026770.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jefferson",
+    "last": "Shreve",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  }
+ ]
+}

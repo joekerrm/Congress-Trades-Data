@@ -1,0 +1,375 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001222",
+  "bioguideId": "M001222",
+  "name": "Max L. Miller",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OH",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-20037954",
+   "source": "house",
+   "docId": "20037954",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035715",
+   "source": "house",
+   "docId": "20035715",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035715.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035528",
+   "source": "house",
+   "docId": "20035528",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035528.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076162",
+   "source": "house",
+   "docId": "10076162",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076162.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035075",
+   "source": "house",
+   "docId": "20035075",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035075.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034869",
+   "source": "house",
+   "docId": "20034869",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034869.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034651",
+   "source": "house",
+   "docId": "20034651",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034651.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034419",
+   "source": "house",
+   "docId": "20034419",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034419.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034247",
+   "source": "house",
+   "docId": "20034247",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034247.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033881",
+   "source": "house",
+   "docId": "20033881",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033881.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032187",
+   "source": "house",
+   "docId": "20032187",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032187.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030989",
+   "source": "house",
+   "docId": "20030989",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030989.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030742",
+   "source": "house",
+   "docId": "20030742",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030742.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030585",
+   "source": "house",
+   "docId": "20030585",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030585.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030401",
+   "source": "house",
+   "docId": "20030401",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030401.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030236",
+   "source": "house",
+   "docId": "20030236",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030236.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029035",
+   "source": "house",
+   "docId": "20029035",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029035.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027838",
+   "source": "house",
+   "docId": "20027838",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027838.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026684",
+   "source": "house",
+   "docId": "20026684",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026684.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null
+  }
+ ]
+}

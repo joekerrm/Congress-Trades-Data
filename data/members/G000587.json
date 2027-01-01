@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000587",
+  "bioguideId": "G000587",
+  "name": "Sylvia R. Garcia",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 29
+ },
+ "filings": [
+  {
+   "id": "house-10075794",
+   "source": "house",
+   "docId": "10075794",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075794.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sylvia R.",
+    "last": "Garcia",
+    "stateDistrict": "TX29"
+   },
+   "transactions": null
+  }
+ ]
+}

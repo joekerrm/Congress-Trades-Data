@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001047",
+  "bioguideId": "H001047",
+  "name": "James A. Himes",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CT",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-20035687",
+   "source": "house",
+   "docId": "20035687",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035687.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James A.",
+    "last": "Himes",
+    "stateDistrict": "CT04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035047",
+   "source": "house",
+   "docId": "20035047",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035047.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James A.",
+    "last": "Himes",
+    "stateDistrict": "CT04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077713",
+   "source": "house",
+   "docId": "10077713",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077713.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James A.",
+    "last": "Himes",
+    "stateDistrict": "CT04"
+   },
+   "transactions": null
+  }
+ ]
+}

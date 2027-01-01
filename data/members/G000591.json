@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000591",
+  "bioguideId": "G000591",
+  "name": "Michael Guest",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MS",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-20035130",
+   "source": "house",
+   "docId": "20035130",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035130.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael Patrick",
+    "last": "Guest",
+    "stateDistrict": "MS03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116295",
+   "source": "house",
+   "docId": "9116295",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116295.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael Patrick",
+    "last": "Guest",
+    "stateDistrict": "MS03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033944",
+   "source": "house",
+   "docId": "20033944",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033944.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael Patrick",
+    "last": "Guest",
+    "stateDistrict": "MS03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033416",
+   "source": "house",
+   "docId": "20033416",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033416.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael Patrick",
+    "last": "Guest",
+    "stateDistrict": "MS03"
+   },
+   "transactions": null
+  }
+ ]
+}

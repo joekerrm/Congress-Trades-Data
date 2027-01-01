@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001184",
+  "bioguideId": "M001184",
+  "name": "Thomas Massie",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "KY",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077444",
+   "source": "house",
+   "docId": "10077444",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077444.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Massie",
+    "stateDistrict": "KY04"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000577",
+  "bioguideId": "G000577",
+  "name": "Garret Graves",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "LA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10063371",
+   "source": "house",
+   "docId": "10063371",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063371.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Garret",
+    "last": "Graves",
+    "stateDistrict": "LA06"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000470",
+  "bioguideId": "F000470",
+  "name": "Michelle Fischbach",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MN",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10077470",
+   "source": "house",
+   "docId": "10077470",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077470.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michelle",
+    "last": "Fischbach",
+    "stateDistrict": "MN07"
+   },
+   "transactions": null
+  }
+ ]
+}

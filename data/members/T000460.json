@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000460",
+  "bioguideId": "T000460",
+  "name": "Mike Thompson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-9116168",
+   "source": "house",
+   "docId": "9116168",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116168.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Thompson",
+    "stateDistrict": "CA04"
+   },
+   "transactions": null
+  }
+ ]
+}

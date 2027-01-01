@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000597",
+  "bioguideId": "G000597",
+  "name": "Andrew R. Garbarino",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NY",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076832",
+   "source": "house",
+   "docId": "10076832",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076832.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Andrew",
+    "last": "Garbarino",
+    "stateDistrict": "NY02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030952",
+   "source": "house",
+   "docId": "20030952",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030952.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Andrew",
+    "last": "Garbarino",
+    "stateDistrict": "NY02"
+   },
+   "transactions": null
+  }
+ ]
+}

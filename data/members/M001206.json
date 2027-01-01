@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001206",
+  "bioguideId": "M001206",
+  "name": "Joseph D. Morelle",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 25
+ },
+ "filings": [
+  {
+   "id": "house-10078020",
+   "source": "house",
+   "docId": "10078020",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078020.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joseph D.",
+    "last": "Morelle",
+    "stateDistrict": "NY25"
+   },
+   "transactions": null
+  }
+ ]
+}

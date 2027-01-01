@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000566",
+  "bioguideId": "L000566",
+  "name": "Robert E. Latta",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OH",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-20035763",
+   "source": "house",
+   "docId": "20035763",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035065",
+   "source": "house",
+   "docId": "20035065",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035065.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034726",
+   "source": "house",
+   "docId": "20034726",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034726.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075087",
+   "source": "house",
+   "docId": "10075087",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075087.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034401",
+   "source": "house",
+   "docId": "20034401",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034401.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033857",
+   "source": "house",
+   "docId": "20033857",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033857.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033346",
+   "source": "house",
+   "docId": "20033346",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033346.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030730",
+   "source": "house",
+   "docId": "20030730",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030730.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030480",
+   "source": "house",
+   "docId": "20030480",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030480.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030234",
+   "source": "house",
+   "docId": "20030234",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030234.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026650",
+   "source": "house",
+   "docId": "20026650",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026650.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null
+  }
+ ]
+}

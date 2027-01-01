@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001196",
+  "bioguideId": "S001196",
+  "name": "Elise M. Stefanik",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NY",
+  "district": 21
+ },
+ "filings": [
+  {
+   "id": "house-9116231",
+   "source": "house",
+   "docId": "9116231",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116231.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Elise M.",
+    "last": "Stefanik",
+    "stateDistrict": "NY21"
+   },
+   "transactions": null
+  }
+ ]
+}

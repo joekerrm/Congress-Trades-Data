@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000026",
+  "bioguideId": "N000026",
+  "name": "Troy E. Nehls",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 22
+ },
+ "filings": [
+  {
+   "id": "house-10081643",
+   "source": "house",
+   "docId": "10081643",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081643.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Troy",
+    "last": "Nehls",
+    "stateDistrict": "TX22"
+   },
+   "transactions": null
+  }
+ ]
+}

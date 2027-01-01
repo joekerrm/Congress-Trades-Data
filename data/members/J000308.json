@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000308",
+  "bioguideId": "J000308",
+  "name": "Jeff Jackson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NC",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10063246",
+   "source": "house",
+   "docId": "10063246",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063246.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jeff",
+    "last": "Jackson",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  }
+ ]
+}

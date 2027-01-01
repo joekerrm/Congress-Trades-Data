@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001211",
+  "bioguideId": "S001211",
+  "name": "Greg Stanton",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077484",
+   "source": "house",
+   "docId": "10077484",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077484.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Stanton",
+    "stateDistrict": "AZ04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034717",
+   "source": "house",
+   "docId": "20034717",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034717.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Stanton",
+    "stateDistrict": "AZ04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034499",
+   "source": "house",
+   "docId": "20034499",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034499.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Stanton",
+    "stateDistrict": "AZ04"
+   },
+   "transactions": null
+  }
+ ]
+}

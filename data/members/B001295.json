@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001295",
+  "bioguideId": "B001295",
+  "name": "Mike Bost",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IL",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-10076261",
+   "source": "house",
+   "docId": "10076261",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076261.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael",
+    "last": "Bost",
+    "stateDistrict": "IL12"
+   },
+   "transactions": null
+  }
+ ]
+}

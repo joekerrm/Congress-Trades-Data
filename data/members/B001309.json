@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001309",
+  "bioguideId": "B001309",
+  "name": "Tim Burchett",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075225",
+   "source": "house",
+   "docId": "10075225",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075225.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Burchett",
+    "stateDistrict": "TN02"
+   },
+   "transactions": null
+  }
+ ]
+}

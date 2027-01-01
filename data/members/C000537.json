@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C000537",
+  "bioguideId": "C000537",
+  "name": "James E. Clyburn",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "SC",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10076090",
+   "source": "house",
+   "docId": "10076090",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076090.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James E.",
+    "last": "Clyburn",
+    "stateDistrict": "SC06"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001300",
+  "bioguideId": "B001300",
+  "name": "Nanette Diaz Barragán",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 44
+ },
+ "filings": [
+  {
+   "id": "house-10081390",
+   "source": "house",
+   "docId": "10081390",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081390.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nanette",
+    "last": "Barragan",
+    "stateDistrict": "CA44"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078029",
+   "source": "house",
+   "docId": "10078029",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078029.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nanette",
+    "last": "Barragan",
+    "stateDistrict": "CA44"
+   },
+   "transactions": null
+  }
+ ]
+}

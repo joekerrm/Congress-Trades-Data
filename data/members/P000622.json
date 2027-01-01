@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000622",
+  "bioguideId": "P000622",
+  "name": "Jimmy Patronis",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10076284",
+   "source": "house",
+   "docId": "10076284",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076284.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jimmy",
+    "last": "Patronis",
+    "stateDistrict": "FL01"
+   },
+   "transactions": null
+  }
+ ]
+}

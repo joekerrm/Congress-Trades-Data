@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000569",
+  "bioguideId": "L000569",
+  "name": "Blaine Luetkemeyer",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MO",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-8220737",
+   "source": "house",
+   "docId": "8220737",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-16",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/8220737.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Blaine",
+    "last": "Luetkemeyer",
+    "stateDistrict": "MO03"
+   },
+   "transactions": null
+  }
+ ]
+}

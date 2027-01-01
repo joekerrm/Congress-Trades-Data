@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000620",
+  "bioguideId": "R000620",
+  "name": "Luz M. Rivas",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 29
+ },
+ "filings": [
+  {
+   "id": "house-10081225",
+   "source": "house",
+   "docId": "10081225",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081225.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Luz",
+    "last": "Rivas",
+    "stateDistrict": "CA29"
+   },
+   "transactions": null
+  }
+ ]
+}

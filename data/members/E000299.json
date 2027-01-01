@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000299",
+  "bioguideId": "E000299",
+  "name": "Veronica Escobar",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 16
+ },
+ "filings": [
+  {
+   "id": "house-9116273",
+   "source": "house",
+   "docId": "9116273",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-07-22",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116273.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Veronica",
+    "last": "Escobar",
+    "stateDistrict": "TX16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076181",
+   "source": "house",
+   "docId": "10076181",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076181.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Veronica",
+    "last": "Escobar",
+    "stateDistrict": "TX16"
+   },
+   "transactions": null
+  }
+ ]
+}

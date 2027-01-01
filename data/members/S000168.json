@@ -1,0 +1,204 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000168",
+  "bioguideId": "S000168",
+  "name": "Maria Elvira Salazar",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 27
+ },
+ "filings": [
+  {
+   "id": "house-20037940",
+   "source": "house",
+   "docId": "20037940",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035778",
+   "source": "house",
+   "docId": "20035778",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035562",
+   "source": "house",
+   "docId": "20035562",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035562.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035411",
+   "source": "house",
+   "docId": "20035411",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035411.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075495",
+   "source": "house",
+   "docId": "10075495",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075495.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035138",
+   "source": "house",
+   "docId": "20035138",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035138.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034928",
+   "source": "house",
+   "docId": "20034928",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034928.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034709",
+   "source": "house",
+   "docId": "20034709",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034709.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034479",
+   "source": "house",
+   "docId": "20034479",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034479.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033993",
+   "source": "house",
+   "docId": "20033993",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033993.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null
+  }
+ ]
+}

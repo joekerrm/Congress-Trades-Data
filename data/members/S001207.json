@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001207",
+  "bioguideId": "S001207",
+  "name": "Mikie Sherrill",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-10072992",
+   "source": "house",
+   "docId": "10072992",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2026-01-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10072992.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mikie",
+    "last": "Sherrill",
+    "stateDistrict": "NJ11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027937",
+   "source": "house",
+   "docId": "20027937",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027937.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mikie",
+    "last": "Sherrill",
+    "stateDistrict": "NJ11"
+   },
+   "transactions": null
+  }
+ ]
+}

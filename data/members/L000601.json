@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000601",
+  "bioguideId": "L000601",
+  "name": "Greg Landsman",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OH",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10074384",
+   "source": "house",
+   "docId": "10074384",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-20",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074384.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Landsman",
+    "stateDistrict": "OH01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030207",
+   "source": "house",
+   "docId": "20030207",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030207.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Landsman",
+    "stateDistrict": "OH01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029084",
+   "source": "house",
+   "docId": "20029084",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029084.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Landsman",
+    "stateDistrict": "OH01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027885",
+   "source": "house",
+   "docId": "20027885",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027885.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Landsman",
+    "stateDistrict": "OH01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026551",
+   "source": "house",
+   "docId": "20026551",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026551.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Landsman",
+    "stateDistrict": "OH01"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000623",
+  "bioguideId": "D000623",
+  "name": "Mark DeSaulnier",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10078110",
+   "source": "house",
+   "docId": "10078110",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078110.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Desaulnier",
+    "stateDistrict": "CA10"
+   },
+   "transactions": null
+  }
+ ]
+}

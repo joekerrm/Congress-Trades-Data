@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000467",
+  "bioguideId": "T000467",
+  "name": "Glenn Thompson",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 15
+ },
+ "filings": [
+  {
+   "id": "house-10076978",
+   "source": "house",
+   "docId": "10076978",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076978.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Glenn",
+    "last": "Thompson",
+    "stateDistrict": "PA15"
+   },
+   "transactions": null
+  }
+ ]
+}

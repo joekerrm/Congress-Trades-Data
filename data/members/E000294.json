@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000294",
+  "bioguideId": "E000294",
+  "name": "Tom Emmer",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MN",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-9116158",
+   "source": "house",
+   "docId": "9116158",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-29",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116158.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas Earl",
+    "last": "Emmer",
+    "stateDistrict": "MN06"
+   },
+   "transactions": null
+  }
+ ]
+}

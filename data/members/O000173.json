@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000173",
+  "bioguideId": "O000173",
+  "name": "Ilhan Omar",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MN",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10077400",
+   "source": "house",
+   "docId": "10077400",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077400.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ilhan",
+    "last": "Omar",
+    "stateDistrict": "MN05"
+   },
+   "transactions": null
+  }
+ ]
+}

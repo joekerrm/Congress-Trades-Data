@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001228",
+  "bioguideId": "M001228",
+  "name": "Celeste Maloy",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "UT",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10081600",
+   "source": "house",
+   "docId": "10081600",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081600.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Celeste",
+    "last": "Maloy",
+    "stateDistrict": "UT02"
+   },
+   "transactions": null
+  }
+ ]
+}

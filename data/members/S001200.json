@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001200",
+  "bioguideId": "S001200",
+  "name": "Darren Soto",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "FL",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10079929",
+   "source": "house",
+   "docId": "10079929",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-06-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10079929.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Darren",
+    "last": "Soto",
+    "stateDistrict": "FL09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077158",
+   "source": "house",
+   "docId": "10077158",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077158.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Darren",
+    "last": "Soto",
+    "stateDistrict": "FL09"
+   },
+   "transactions": null
+  }
+ ]
+}

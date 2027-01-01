@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000230",
+  "bioguideId": "D000230",
+  "name": "Donald G. Davis",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NC",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10078601",
+   "source": "house",
+   "docId": "10078601",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-16",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078601.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Don",
+    "last": "Davis",
+    "stateDistrict": "NC01"
+   },
+   "transactions": null
+  }
+ ]
+}

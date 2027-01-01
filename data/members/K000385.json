@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000385",
+  "bioguideId": "K000385",
+  "name": "Robin L. Kelly",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076866",
+   "source": "house",
+   "docId": "10076866",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076866.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robin",
+    "last": "Kelly",
+    "stateDistrict": "IL02"
+   },
+   "transactions": null
+  }
+ ]
+}

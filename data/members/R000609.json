@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000609",
+  "bioguideId": "R000609",
+  "name": "John H. Rutherford",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10076796",
+   "source": "house",
+   "docId": "10076796",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076796.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "Rutherford",
+    "stateDistrict": "FL05"
+   },
+   "transactions": null
+  }
+ ]
+}

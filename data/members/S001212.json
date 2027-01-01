@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001212",
+  "bioguideId": "S001212",
+  "name": "Pete Stauber",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MN",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10083162",
+   "source": "house",
+   "docId": "10083162",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083162.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Peter Allen",
+    "last": "Stauber",
+    "stateDistrict": "MN08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075454",
+   "source": "house",
+   "docId": "10075454",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075454.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Peter Allen",
+    "last": "Stauber",
+    "stateDistrict": "MN08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033488",
+   "source": "house",
+   "docId": "20033488",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033488.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Peter Allen",
+    "last": "Stauber",
+    "stateDistrict": "MN08"
+   },
+   "transactions": null
+  }
+ ]
+}

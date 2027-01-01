@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000246",
+  "bioguideId": "E000246",
+  "name": "Chuck Edwards",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-10077030",
+   "source": "house",
+   "docId": "10077030",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077030.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chuck",
+    "last": "Edwards",
+    "stateDistrict": "NC11"
+   },
+   "transactions": null
+  }
+ ]
+}

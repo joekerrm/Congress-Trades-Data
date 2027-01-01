@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000131",
+  "bioguideId": "V000131",
+  "name": "Marc A. Veasey",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 33
+ },
+ "filings": [
+  {
+   "id": "house-10074876",
+   "source": "house",
+   "docId": "10074876",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074876.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marc A.",
+    "last": "Veasey",
+    "stateDistrict": "TX33"
+   },
+   "transactions": null
+  }
+ ]
+}

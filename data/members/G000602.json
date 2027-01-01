@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000602",
+  "bioguideId": "G000602",
+  "name": "Laura Gillen",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077133",
+   "source": "house",
+   "docId": "10077133",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077133.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laura",
+    "last": "Gillen",
+    "stateDistrict": "NY04"
+   },
+   "transactions": null
+  }
+ ]
+}

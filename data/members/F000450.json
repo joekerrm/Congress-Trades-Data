@@ -1,0 +1,280 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000450",
+  "bioguideId": "F000450",
+  "name": "Virginia Foxx",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-20034895",
+   "source": "house",
+   "docId": "20034895",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034895.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034670",
+   "source": "house",
+   "docId": "20034670",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034670.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076776",
+   "source": "house",
+   "docId": "10076776",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076776.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034095",
+   "source": "house",
+   "docId": "20034095",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034095.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033947",
+   "source": "house",
+   "docId": "20033947",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033947.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033734",
+   "source": "house",
+   "docId": "20033734",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033734.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033553",
+   "source": "house",
+   "docId": "20033553",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033553.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032215",
+   "source": "house",
+   "docId": "20032215",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032215.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032040",
+   "source": "house",
+   "docId": "20032040",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032040.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030587",
+   "source": "house",
+   "docId": "20030587",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030587.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030450",
+   "source": "house",
+   "docId": "20030450",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030450.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029061",
+   "source": "house",
+   "docId": "20029061",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029061.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027876",
+   "source": "house",
+   "docId": "20027876",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027876.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026516",
+   "source": "house",
+   "docId": "20026516",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026516.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Virginia",
+    "last": "Foxx",
+    "stateDistrict": "NC05"
+   },
+   "transactions": null
+  }
+ ]
+}

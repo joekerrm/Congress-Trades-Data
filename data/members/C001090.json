@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001090",
+  "bioguideId": "C001090",
+  "name": "Matt Cartwright",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10063287",
+   "source": "house",
+   "docId": "10063287",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063287.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Matt",
+    "last": "Cartwright",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  }
+ ]
+}

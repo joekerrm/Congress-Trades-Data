@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M000317",
+  "bioguideId": "M000317",
+  "name": "Nicole Malliotakis",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NY",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-9116449",
+   "source": "house",
+   "docId": "9116449",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "stateDistrict": "NY11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076820",
+   "source": "house",
+   "docId": "10076820",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076820.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "stateDistrict": "NY11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116217",
+   "source": "house",
+   "docId": "9116217",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116217.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "stateDistrict": "NY11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221287",
+   "source": "house",
+   "docId": "8221287",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2026-01-07",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221287.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "stateDistrict": "NY11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221276",
+   "source": "house",
+   "docId": "8221276",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221276.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "stateDistrict": "NY11"
+   },
+   "transactions": null
+  }
+ ]
+}

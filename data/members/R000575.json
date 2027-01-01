@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000575",
+  "bioguideId": "R000575",
+  "name": "Mike Rogers",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AL",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-9116167",
+   "source": "house",
+   "docId": "9116167",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116167.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Rogers",
+    "stateDistrict": "AL03"
+   },
+   "transactions": null
+  }
+ ]
+}

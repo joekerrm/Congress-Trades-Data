@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000583",
+  "bioguideId": "L000583",
+  "name": "Barry Loudermilk",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-10077817",
+   "source": "house",
+   "docId": "10077817",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077817.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Barry",
+    "last": "Loudermilk",
+    "stateDistrict": "GA11"
+   },
+   "transactions": null
+  }
+ ]
+}

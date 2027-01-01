@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001117",
+  "bioguideId": "C001117",
+  "name": "Sean Casten",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10076925",
+   "source": "house",
+   "docId": "10076925",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076925.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sean",
+    "last": "Casten",
+    "stateDistrict": "IL06"
+   },
+   "transactions": null
+  }
+ ]
+}

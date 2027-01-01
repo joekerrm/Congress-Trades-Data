@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000825",
+  "bioguideId": "W000825",
+  "name": "Jennifer Wexton",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10063296",
+   "source": "house",
+   "docId": "10063296",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2026-04-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063296.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jennifer",
+    "last": "Wexton",
+    "stateDistrict": "VA10"
+   },
+   "transactions": null
+  }
+ ]
+}

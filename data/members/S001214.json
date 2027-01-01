@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001214",
+  "bioguideId": "S001214",
+  "name": "W. Gregory Steube",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 17
+ },
+ "filings": [
+  {
+   "id": "house-20035057",
+   "source": "house",
+   "docId": "20035057",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Steube",
+    "stateDistrict": "FL17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075309",
+   "source": "house",
+   "docId": "10075309",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075309.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Steube",
+    "stateDistrict": "FL17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034345",
+   "source": "house",
+   "docId": "20034345",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034345.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Steube",
+    "stateDistrict": "FL17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030673",
+   "source": "house",
+   "docId": "20030673",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030673.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Steube",
+    "stateDistrict": "FL17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20024927",
+   "source": "house",
+   "docId": "20024927",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20024927.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Steube",
+    "stateDistrict": "FL17"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001091",
+  "bioguideId": "H001091",
+  "name": "Ashley Hinson",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076278",
+   "source": "house",
+   "docId": "10076278",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076278.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ashley Hinson",
+    "last": "Arenholz",
+    "stateDistrict": "IA02"
+   },
+   "transactions": null
+  }
+ ]
+}

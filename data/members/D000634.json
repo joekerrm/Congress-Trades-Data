@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000634",
+  "bioguideId": "D000634",
+  "name": "Troy Downing",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MT",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10078011",
+   "source": "house",
+   "docId": "10078011",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078011.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Troy",
+    "last": "Downing",
+    "stateDistrict": "MT02"
+   },
+   "transactions": null
+  }
+ ]
+}

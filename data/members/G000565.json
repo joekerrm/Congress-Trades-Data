@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000565",
+  "bioguideId": "G000565",
+  "name": "Paul A. Gosar",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-9116160",
+   "source": "house",
+   "docId": "9116160",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-29",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116160.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Paul A.",
+    "last": "Gosar",
+    "stateDistrict": "AZ09"
+   },
+   "transactions": null
+  }
+ ]
+}

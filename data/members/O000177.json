@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000177",
+  "bioguideId": "O000177",
+  "name": "Robert F. Onder, Jr.",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MO",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-20036908",
+   "source": "house",
+   "docId": "20036908",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert For",
+    "last": "Onder",
+    "stateDistrict": "MO03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10081471",
+   "source": "house",
+   "docId": "10081471",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081471.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert For",
+    "last": "Onder",
+    "stateDistrict": "MO03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076829",
+   "source": "house",
+   "docId": "10076829",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076829.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert For",
+    "last": "Onder",
+    "stateDistrict": "MO03"
+   },
+   "transactions": null
+  }
+ ]
+}

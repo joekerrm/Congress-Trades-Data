@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000597",
+  "bioguideId": "L000597",
+  "name": "Laurel M. Lee",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 15
+ },
+ "filings": [
+  {
+   "id": "house-20035490",
+   "source": "house",
+   "docId": "20035490",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035490.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10081525",
+   "source": "house",
+   "docId": "10081525",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081525.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034694",
+   "source": "house",
+   "docId": "20034694",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034694.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030875",
+   "source": "house",
+   "docId": "20030875",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030875.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030810",
+   "source": "house",
+   "docId": "20030810",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030810.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030458",
+   "source": "house",
+   "docId": "20030458",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030458.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026513",
+   "source": "house",
+   "docId": "20026513",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026513.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laurel",
+    "last": "Lee",
+    "stateDistrict": "FL15"
+   },
+   "transactions": null
+  }
+ ]
+}

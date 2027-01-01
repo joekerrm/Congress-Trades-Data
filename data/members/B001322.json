@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001322",
+  "bioguideId": "B001322",
+  "name": "Michael Baumgartner",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10082778",
+   "source": "house",
+   "docId": "10082778",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-09-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082778.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael James",
+    "last": "Baumgartner",
+    "stateDistrict": "WA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075625",
+   "source": "house",
+   "docId": "10075625",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075625.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael James",
+    "last": "Baumgartner",
+    "stateDistrict": "WA05"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000002",
+  "bioguideId": "N000002",
+  "name": "Jerrold Nadler",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-9116165",
+   "source": "house",
+   "docId": "9116165",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116165.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jerrold",
+    "last": "Nadler",
+    "stateDistrict": "NY12"
+   },
+   "transactions": null
+  }
+ ]
+}

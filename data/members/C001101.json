@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001101",
+  "bioguideId": "C001101",
+  "name": "Katherine M. Clark",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-20034892",
+   "source": "house",
+   "docId": "20034892",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034892.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Katherine M.",
+    "last": "Clark",
+    "stateDistrict": "MA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075831",
+   "source": "house",
+   "docId": "10075831",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075831.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Katherine M.",
+    "last": "Clark",
+    "stateDistrict": "MA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033393",
+   "source": "house",
+   "docId": "20033393",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033393.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Katherine M.",
+    "last": "Clark",
+    "stateDistrict": "MA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032205",
+   "source": "house",
+   "docId": "20032205",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032205.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Katherine M.",
+    "last": "Clark",
+    "stateDistrict": "MA05"
+   },
+   "transactions": null
+  }
+ ]
+}

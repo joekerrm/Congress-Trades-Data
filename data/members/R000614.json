@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000614",
+  "bioguideId": "R000614",
+  "name": "Chip Roy",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 21
+ },
+ "filings": [
+  {
+   "id": "house-20034762",
+   "source": "house",
+   "docId": "20034762",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034762.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chip",
+    "last": "Roy",
+    "stateDistrict": "TX21"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077199",
+   "source": "house",
+   "docId": "10077199",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077199.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chip",
+    "last": "Roy",
+    "stateDistrict": "TX21"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034528",
+   "source": "house",
+   "docId": "20034528",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034528.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chip",
+    "last": "Roy",
+    "stateDistrict": "TX21"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034375",
+   "source": "house",
+   "docId": "20034375",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034375.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chip",
+    "last": "Roy",
+    "stateDistrict": "TX21"
+   },
+   "transactions": null
+  }
+ ]
+}

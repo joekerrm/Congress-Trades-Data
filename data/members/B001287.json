@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001287",
+  "bioguideId": "B001287",
+  "name": "Ami Bera",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10081578",
+   "source": "house",
+   "docId": "10081578",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081578.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ami",
+    "last": "Bera",
+    "stateDistrict": "CA06"
+   },
+   "transactions": null
+  }
+ ]
+}

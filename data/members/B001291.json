@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001291",
+  "bioguideId": "B001291",
+  "name": "Brian Babin",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 36
+ },
+ "filings": [
+  {
+   "id": "house-20034522",
+   "source": "house",
+   "docId": "20034522",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034522.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brian",
+    "last": "Babin",
+    "stateDistrict": "TX36"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076043",
+   "source": "house",
+   "docId": "10076043",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076043.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brian",
+    "last": "Babin",
+    "stateDistrict": "TX36"
+   },
+   "transactions": null
+  }
+ ]
+}

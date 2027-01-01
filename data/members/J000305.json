@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000305",
+  "bioguideId": "J000305",
+  "name": "Sara Jacobs",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 51
+ },
+ "filings": [
+  {
+   "id": "house-10074394",
+   "source": "house",
+   "docId": "10074394",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-26",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074394.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sara",
+    "last": "Jacobs",
+    "stateDistrict": "CA51"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034498",
+   "source": "house",
+   "docId": "20034498",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034498.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sara",
+    "last": "Jacobs",
+    "stateDistrict": "CA51"
+   },
+   "transactions": null
+  }
+ ]
+}

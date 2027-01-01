@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000598",
+  "bioguideId": "L000598",
+  "name": "Nick LaLota",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NY",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077693",
+   "source": "house",
+   "docId": "10077693",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077693.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicholas Joseph",
+    "last": "Lalota",
+    "stateDistrict": "NY01"
+   },
+   "transactions": null
+  }
+ ]
+}

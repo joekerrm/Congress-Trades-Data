@@ -1,0 +1,565 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001234",
+  "bioguideId": "M001234",
+  "name": "Kelly Morrison",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MN",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-20035244",
+   "source": "house",
+   "docId": "20035244",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035244.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075173",
+   "source": "house",
+   "docId": "10075173",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075173.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034972",
+   "source": "house",
+   "docId": "20034972",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034972.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034806",
+   "source": "house",
+   "docId": "20034806",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034806.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034520",
+   "source": "house",
+   "docId": "20034520",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034520.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034300",
+   "source": "house",
+   "docId": "20034300",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034300.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034213",
+   "source": "house",
+   "docId": "20034213",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034213.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034156",
+   "source": "house",
+   "docId": "20034156",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034156.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034123",
+   "source": "house",
+   "docId": "20034123",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034123.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034102",
+   "source": "house",
+   "docId": "20034102",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034102.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034082",
+   "source": "house",
+   "docId": "20034082",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034082.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034056",
+   "source": "house",
+   "docId": "20034056",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034056.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033989",
+   "source": "house",
+   "docId": "20033989",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033989.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033928",
+   "source": "house",
+   "docId": "20033928",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033928.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033830",
+   "source": "house",
+   "docId": "20033830",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033830.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033651",
+   "source": "house",
+   "docId": "20033651",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033651.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033425",
+   "source": "house",
+   "docId": "20033425",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033425.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032061",
+   "source": "house",
+   "docId": "20032061",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032061.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030893",
+   "source": "house",
+   "docId": "20030893",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030893.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030802",
+   "source": "house",
+   "docId": "20030802",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030802.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030475",
+   "source": "house",
+   "docId": "20030475",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030475.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030448",
+   "source": "house",
+   "docId": "20030448",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030448.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030313",
+   "source": "house",
+   "docId": "20030313",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030313.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030267",
+   "source": "house",
+   "docId": "20030267",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030267.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029121",
+   "source": "house",
+   "docId": "20029121",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029121.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029067",
+   "source": "house",
+   "docId": "20029067",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029067.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027951",
+   "source": "house",
+   "docId": "20027951",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027951.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027907",
+   "source": "house",
+   "docId": "20027907",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027907.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026695",
+   "source": "house",
+   "docId": "20026695",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026695.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kelly Louise",
+    "last": "Morrison",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  }
+ ]
+}

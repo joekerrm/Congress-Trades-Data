@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000579",
+  "bioguideId": "R000579",
+  "name": "Patrick Ryan",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 18
+ },
+ "filings": [
+  {
+   "id": "house-10074808",
+   "source": "house",
+   "docId": "10074808",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074808.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Patrick",
+    "last": "Ryan",
+    "stateDistrict": "NY18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030800",
+   "source": "house",
+   "docId": "20030800",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030800.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Patrick",
+    "last": "Ryan",
+    "stateDistrict": "NY18"
+   },
+   "transactions": null
+  }
+ ]
+}

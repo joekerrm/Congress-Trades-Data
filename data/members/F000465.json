@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000465",
+  "bioguideId": "F000465",
+  "name": "A. Drew Ferguson IV",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10063324",
+   "source": "house",
+   "docId": "10063324",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063324.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Anderson Drew",
+    "last": "Ferguson",
+    "stateDistrict": "GA03"
+   },
+   "transactions": null
+  }
+ ]
+}

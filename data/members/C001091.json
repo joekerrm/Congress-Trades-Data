@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001091",
+  "bioguideId": "C001091",
+  "name": "Joaquin Castro",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 20
+ },
+ "filings": [
+  {
+   "id": "house-9116275",
+   "source": "house",
+   "docId": "9116275",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116275.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joaquin",
+    "last": "Castro",
+    "stateDistrict": "TX20"
+   },
+   "transactions": null
+  }
+ ]
+}

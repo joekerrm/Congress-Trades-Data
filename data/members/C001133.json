@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001133",
+  "bioguideId": "C001133",
+  "name": "Juan Ciscomani",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10075962",
+   "source": "house",
+   "docId": "10075962",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075962.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Juan",
+    "last": "Ciscomani",
+    "stateDistrict": "AZ06"
+   },
+   "transactions": null
+  }
+ ]
+}

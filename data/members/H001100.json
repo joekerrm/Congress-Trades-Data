@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001100",
+  "bioguideId": "H001100",
+  "name": "Jeff Hurd",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CO",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10079866",
+   "source": "house",
+   "docId": "10079866",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-06-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10079866.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jeffrey",
+    "last": "Hurd",
+    "stateDistrict": "CO03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076786",
+   "source": "house",
+   "docId": "10076786",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076786.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jeffrey",
+    "last": "Hurd",
+    "stateDistrict": "CO03"
+   },
+   "transactions": null
+  }
+ ]
+}

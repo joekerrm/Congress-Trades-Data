@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000558",
+  "bioguideId": "G000558",
+  "name": "Brett Guthrie",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "KY",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-9116161",
+   "source": "house",
+   "docId": "9116161",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116161.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brett",
+    "last": "Guthrie",
+    "stateDistrict": "KY02"
+   },
+   "transactions": null
+  }
+ ]
+}

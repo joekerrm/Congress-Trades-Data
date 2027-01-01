@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001168",
+  "bioguideId": "S001168",
+  "name": "John P. Sarbanes",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10063257",
+   "source": "house",
+   "docId": "10063257",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-25",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063257.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John P.",
+    "last": "Sarbanes",
+    "stateDistrict": "MD03"
+   },
+   "transactions": null
+  }
+ ]
+}

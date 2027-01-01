@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000788",
+  "bioguideId": "W000788",
+  "name": "Nikema Williams",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "GA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10078096",
+   "source": "house",
+   "docId": "10078096",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078096.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nikema N.",
+    "last": "Williams",
+    "stateDistrict": "GA05"
+   },
+   "transactions": null
+  }
+ ]
+}

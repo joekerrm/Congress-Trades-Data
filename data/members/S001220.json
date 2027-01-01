@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001220",
+  "bioguideId": "S001220",
+  "name": "Dale W. Strong",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AL",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10074989",
+   "source": "house",
+   "docId": "10074989",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074989.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dale Whitney",
+    "last": "Strong",
+    "stateDistrict": "AL05"
+   },
+   "transactions": null
+  }
+ ]
+}

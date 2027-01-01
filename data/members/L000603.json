@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000603",
+  "bioguideId": "L000603",
+  "name": "Morgan Luttrell",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10081366",
+   "source": "house",
+   "docId": "10081366",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081366.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Morgan Joe",
+    "last": "Luttrell",
+    "stateDistrict": "TX08"
+   },
+   "transactions": null
+  }
+ ]
+}

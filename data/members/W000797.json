@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000797",
+  "bioguideId": "W000797",
+  "name": "Debbie Wasserman Schultz",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "FL",
+  "district": 25
+ },
+ "filings": [
+  {
+   "id": "house-10081126",
+   "source": "house",
+   "docId": "10081126",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081126.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034999",
+   "source": "house",
+   "docId": "20034999",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034999.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033581",
+   "source": "house",
+   "docId": "20033581",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033581.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033320",
+   "source": "house",
+   "docId": "20033320",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033320.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032230",
+   "source": "house",
+   "docId": "20032230",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032230.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032087",
+   "source": "house",
+   "docId": "20032087",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032087.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030929",
+   "source": "house",
+   "docId": "20030929",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030929.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030839",
+   "source": "house",
+   "docId": "20030839",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030839.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030600",
+   "source": "house",
+   "docId": "20030600",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030600.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030577",
+   "source": "house",
+   "docId": "20030577",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030577.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027912",
+   "source": "house",
+   "docId": "20027912",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027912.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Wasserman Schultz",
+    "stateDistrict": "FL25"
+   },
+   "transactions": null
+  }
+ ]
+}

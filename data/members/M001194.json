@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001194",
+  "bioguideId": "M001194",
+  "name": "John R. Moolenaar",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076468",
+   "source": "house",
+   "docId": "10076468",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076468.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John Mr",
+    "last": "Moolenaar",
+    "stateDistrict": "MI02"
+   },
+   "transactions": null
+  }
+ ]
+}

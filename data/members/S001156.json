@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001156",
+  "bioguideId": "S001156",
+  "name": "Linda T. Sánchez",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 38
+ },
+ "filings": [
+  {
+   "id": "house-10077966",
+   "source": "house",
+   "docId": "10077966",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-23",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077966.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Linda T.",
+    "last": "Sanchez",
+    "stateDistrict": "CA38"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033755",
+   "source": "house",
+   "docId": "20033755",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033755.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Linda T.",
+    "last": "Sanchez",
+    "stateDistrict": "CA38"
+   },
+   "transactions": null
+  }
+ ]
+}

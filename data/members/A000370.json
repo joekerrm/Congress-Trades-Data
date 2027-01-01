@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000370",
+  "bioguideId": "A000370",
+  "name": "Alma S. Adams",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NC",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-10077643",
+   "source": "house",
+   "docId": "10077643",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077643.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Alma Shealey",
+    "last": "Adams",
+    "stateDistrict": "NC12"
+   },
+   "transactions": null
+  }
+ ]
+}

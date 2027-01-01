@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001224",
+  "bioguideId": "B001224",
+  "name": "Cori Bush",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MO",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10064612",
+   "source": "house",
+   "docId": "10064612",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2026-04-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10064612.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Cori",
+    "last": "Bush",
+    "stateDistrict": "MO01"
+   },
+   "transactions": null
+  }
+ ]
+}

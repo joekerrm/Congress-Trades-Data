@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001097",
+  "bioguideId": "C001097",
+  "name": "Tony Cárdenas",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 29
+ },
+ "filings": [
+  {
+   "id": "house-10063335",
+   "source": "house",
+   "docId": "10063335",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-31",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063335.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tony",
+    "last": "Cárdenas",
+    "stateDistrict": "CA29"
+   },
+   "transactions": null
+  }
+ ]
+}

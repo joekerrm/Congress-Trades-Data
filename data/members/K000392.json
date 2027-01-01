@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000392",
+  "bioguideId": "K000392",
+  "name": "David Kustoff",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-9116452",
+   "source": "house",
+   "docId": "9116452",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David",
+    "last": "Kustoff",
+    "stateDistrict": "TN08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20024921",
+   "source": "house",
+   "docId": "20024921",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David",
+    "last": "Kustoff",
+    "stateDistrict": "TN08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076393",
+   "source": "house",
+   "docId": "10076393",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076393.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David",
+    "last": "Kustoff",
+    "stateDistrict": "TN08"
+   },
+   "transactions": null
+  }
+ ]
+}

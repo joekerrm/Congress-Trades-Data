@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000382",
+  "bioguideId": "K000382",
+  "name": "Ann M. Kuster",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NH",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-8220960",
+   "source": "house",
+   "docId": "8220960",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-22",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/8220960.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann M.",
+    "last": "Kuster",
+    "stateDistrict": "NH02"
+   },
+   "transactions": null
+  }
+ ]
+}

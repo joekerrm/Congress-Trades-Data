@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000369",
+  "bioguideId": "A000369",
+  "name": "Mark E. Amodei",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NV",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075736",
+   "source": "house",
+   "docId": "10075736",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075736.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark E.",
+    "last": "Amodei",
+    "stateDistrict": "NV02"
+   },
+   "transactions": null
+  }
+ ]
+}

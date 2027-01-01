@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000606",
+  "bioguideId": "L000606",
+  "name": "George Latimer",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 16
+ },
+ "filings": [
+  {
+   "id": "house-10077972",
+   "source": "house",
+   "docId": "10077972",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077972.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "George",
+    "last": "Latimer",
+    "stateDistrict": "NY16"
+   },
+   "transactions": null
+  }
+ ]
+}

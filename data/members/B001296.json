@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001296",
+  "bioguideId": "B001296",
+  "name": "Brendan F. Boyle",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10081432",
+   "source": "house",
+   "docId": "10081432",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081432.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brendan F.",
+    "last": "Boyle",
+    "stateDistrict": "PA02"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000628",
+  "bioguideId": "D000628",
+  "name": "Neal P. Dunn",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076120",
+   "source": "house",
+   "docId": "10076120",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076120.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034815",
+   "source": "house",
+   "docId": "20034815",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034815.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034114",
+   "source": "house",
+   "docId": "20034114",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034114.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032191",
+   "source": "house",
+   "docId": "20032191",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032191.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030735",
+   "source": "house",
+   "docId": "20030735",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030735.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029068",
+   "source": "house",
+   "docId": "20029068",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029068.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027895",
+   "source": "house",
+   "docId": "20027895",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027895.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Neal Patrick MD, Facs",
+    "last": "Dunn",
+    "stateDistrict": "FL02"
+   },
+   "transactions": null
+  }
+ ]
+}

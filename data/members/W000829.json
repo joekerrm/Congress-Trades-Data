@@ -1,0 +1,337 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000829",
+  "bioguideId": "W000829",
+  "name": "Tony Wied",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WI",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-9116425",
+   "source": "house",
+   "docId": "9116425",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116361",
+   "source": "house",
+   "docId": "9116361",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-02",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116326",
+   "source": "house",
+   "docId": "9116326",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-02",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116326.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116308",
+   "source": "house",
+   "docId": "9116308",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-18",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116308.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116260",
+   "source": "house",
+   "docId": "9116260",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-24",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116260.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076758",
+   "source": "house",
+   "docId": "10076758",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076758.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115816",
+   "source": "house",
+   "docId": "9115816",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-05",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115816.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221360",
+   "source": "house",
+   "docId": "8221360",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221360.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221297",
+   "source": "house",
+   "docId": "8221297",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2026-01-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221297.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221233",
+   "source": "house",
+   "docId": "8221233",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221233.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115665",
+   "source": "house",
+   "docId": "9115665",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115665.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221177",
+   "source": "house",
+   "docId": "8221177",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221177.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10066607",
+   "source": "house",
+   "docId": "10066607",
+   "filingType": "new_filer",
+   "reportYear": 2025,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10066607.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220903",
+   "source": "house",
+   "docId": "8220903",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220903.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220824",
+   "source": "house",
+   "docId": "8220824",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220824.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220799",
+   "source": "house",
+   "docId": "8220799",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220799.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220757",
+   "source": "house",
+   "docId": "8220757",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220757.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null
+  }
+ ]
+}

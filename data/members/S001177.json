@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001177",
+  "bioguideId": "S001177",
+  "name": "Gregorio Kilili Camacho Sablan",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MP",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10063261",
+   "source": "house",
+   "docId": "10063261",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-03-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063261.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gregorio Kilili Camacho",
+    "last": "Sablan",
+    "stateDistrict": "MP00"
+   },
+   "transactions": null
+  }
+ ]
+}

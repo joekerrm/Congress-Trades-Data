@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000381",
+  "bioguideId": "K000381",
+  "name": "Derek Kilmer",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10063259",
+   "source": "house",
+   "docId": "10063259",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063259.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Derek",
+    "last": "Kilmer",
+    "stateDistrict": "WA06"
+   },
+   "transactions": null
+  }
+ ]
+}

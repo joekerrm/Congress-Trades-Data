@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000615",
+  "bioguideId": "D000615",
+  "name": "Jeff Duncan",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SC",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10063270",
+   "source": "house",
+   "docId": "10063270",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063270.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jeff",
+    "last": "Duncan",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null
+  }
+ ]
+}

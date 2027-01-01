@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000388",
+  "bioguideId": "K000388",
+  "name": "Trent Kelly",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MS",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10075653",
+   "source": "house",
+   "docId": "10075653",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-20",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075653.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John Trent",
+    "last": "Kelly",
+    "stateDistrict": "MS01"
+   },
+   "transactions": null
+  }
+ ]
+}

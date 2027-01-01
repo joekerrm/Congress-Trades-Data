@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001159",
+  "bioguideId": "S001159",
+  "name": "Marilyn Strickland",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10076603",
+   "source": "house",
+   "docId": "10076603",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-09-09",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076603.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marilyn",
+    "last": "Strickland",
+    "stateDistrict": "WA10"
+   },
+   "transactions": null
+  }
+ ]
+}

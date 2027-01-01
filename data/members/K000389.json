@@ -1,0 +1,470 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000389",
+  "bioguideId": "K000389",
+  "name": "Ro Khanna",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 17
+ },
+ "filings": [
+  {
+   "id": "house-9116437",
+   "source": "house",
+   "docId": "9116437",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116399",
+   "source": "house",
+   "docId": "9116399",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116376",
+   "source": "house",
+   "docId": "9116376",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-07",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116376.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116328",
+   "source": "house",
+   "docId": "9116328",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116328.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116272",
+   "source": "house",
+   "docId": "9116272",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116272.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116267",
+   "source": "house",
+   "docId": "9116267",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-07",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116267.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116206",
+   "source": "house",
+   "docId": "9116206",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116206.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116142",
+   "source": "house",
+   "docId": "9116142",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116142.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115822",
+   "source": "house",
+   "docId": "9115822",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-11",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115822.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115726",
+   "source": "house",
+   "docId": "9115726",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-07",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115726.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221358",
+   "source": "house",
+   "docId": "8221358",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221358.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221322",
+   "source": "house",
+   "docId": "8221322",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221322.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221285",
+   "source": "house",
+   "docId": "8221285",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2026-01-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221285.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221264",
+   "source": "house",
+   "docId": "8221264",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-08",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221264.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221231",
+   "source": "house",
+   "docId": "8221231",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221231.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115679",
+   "source": "house",
+   "docId": "9115679",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115679.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115676",
+   "source": "house",
+   "docId": "9115676",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115676.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115671",
+   "source": "house",
+   "docId": "9115671",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-07",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115671.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221176",
+   "source": "house",
+   "docId": "8221176",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221176.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221124",
+   "source": "house",
+   "docId": "8221124",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221124.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220906",
+   "source": "house",
+   "docId": "8220906",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220906.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220827",
+   "source": "house",
+   "docId": "8220827",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220827.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220783",
+   "source": "house",
+   "docId": "8220783",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220783.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220750",
+   "source": "house",
+   "docId": "8220750",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220750.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000631",
+  "bioguideId": "D000631",
+  "name": "Madeleine Dean",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077397",
+   "source": "house",
+   "docId": "10077397",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077397.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Madeleine",
+    "last": "Dean",
+    "stateDistrict": "PA04"
+   },
+   "transactions": null
+  }
+ ]
+}

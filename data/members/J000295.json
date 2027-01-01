@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000295",
+  "bioguideId": "J000295",
+  "name": "David P. Joyce",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OH",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10078592",
+   "source": "house",
+   "docId": "10078592",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078592.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David P.",
+    "last": "Joyce",
+    "stateDistrict": "OH14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026736",
+   "source": "house",
+   "docId": "20026736",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026736.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David P.",
+    "last": "Joyce",
+    "stateDistrict": "OH14"
+   },
+   "transactions": null
+  }
+ ]
+}

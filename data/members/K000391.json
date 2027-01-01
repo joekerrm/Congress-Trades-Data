@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000391",
+  "bioguideId": "K000391",
+  "name": "Raja Krishnamoorthi",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10074805",
+   "source": "house",
+   "docId": "10074805",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074805.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "S. Raja",
+    "last": "Krishnamoorthi",
+    "stateDistrict": "IL08"
+   },
+   "transactions": null
+  }
+ ]
+}

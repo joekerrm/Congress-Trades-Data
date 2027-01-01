@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000618",
+  "bioguideId": "P000618",
+  "name": "Katie Porter",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 47
+ },
+ "filings": [
+  {
+   "id": "house-10063230",
+   "source": "house",
+   "docId": "10063230",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-16",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063230.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Katherine",
+    "last": "Porter",
+    "stateDistrict": "CA47"
+   },
+   "transactions": null
+  }
+ ]
+}

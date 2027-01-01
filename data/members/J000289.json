@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000289",
+  "bioguideId": "J000289",
+  "name": "Jim Jordan",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OH",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10076961",
+   "source": "house",
+   "docId": "10076961",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076961.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James D",
+    "last": "Jordan",
+    "stateDistrict": "OH04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033803",
+   "source": "house",
+   "docId": "20033803",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033803.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James D",
+    "last": "Jordan",
+    "stateDistrict": "OH04"
+   },
+   "transactions": null
+  }
+ ]
+}

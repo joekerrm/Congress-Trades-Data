@@ -1,0 +1,394 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001068",
+  "bioguideId": "C001068",
+  "name": "Steve Cohen",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TN",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-20038013",
+   "source": "house",
+   "docId": "20038013",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20037975",
+   "source": "house",
+   "docId": "20037975",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20036849",
+   "source": "house",
+   "docId": "20036849",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035350",
+   "source": "house",
+   "docId": "20035350",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035350.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035235",
+   "source": "house",
+   "docId": "20035235",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035235.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034796",
+   "source": "house",
+   "docId": "20034796",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034796.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034589",
+   "source": "house",
+   "docId": "20034589",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034589.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034452",
+   "source": "house",
+   "docId": "20034452",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034452.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074620",
+   "source": "house",
+   "docId": "10074620",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074620.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034368",
+   "source": "house",
+   "docId": "20034368",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034368.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034167",
+   "source": "house",
+   "docId": "20034167",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034167.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034119",
+   "source": "house",
+   "docId": "20034119",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034119.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033889",
+   "source": "house",
+   "docId": "20033889",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033889.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033813",
+   "source": "house",
+   "docId": "20033813",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033813.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033754",
+   "source": "house",
+   "docId": "20033754",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033754.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033572",
+   "source": "house",
+   "docId": "20033572",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033572.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031011",
+   "source": "house",
+   "docId": "20031011",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031011.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030416",
+   "source": "house",
+   "docId": "20030416",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030416.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20028025",
+   "source": "house",
+   "docId": "20028025",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028025.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026548",
+   "source": "house",
+   "docId": "20026548",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026548.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001052",
+  "bioguideId": "H001052",
+  "name": "Andy Harris",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MD",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10078274",
+   "source": "house",
+   "docId": "10078274",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078274.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Andy",
+    "last": "Harris",
+    "stateDistrict": "MD01"
+   },
+   "transactions": null
+  }
+ ]
+}

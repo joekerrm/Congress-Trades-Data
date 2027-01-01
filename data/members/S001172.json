@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001172",
+  "bioguideId": "S001172",
+  "name": "Adrian Smith",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NE",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-20035067",
+   "source": "house",
+   "docId": "20035067",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035067.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adrian",
+    "last": "Smith",
+    "stateDistrict": "NE03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076487",
+   "source": "house",
+   "docId": "10076487",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076487.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adrian",
+    "last": "Smith",
+    "stateDistrict": "NE03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221238",
+   "source": "house",
+   "docId": "8221238",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221238.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adrian",
+    "last": "Smith",
+    "stateDistrict": "NE03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115549",
+   "source": "house",
+   "docId": "9115549",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-24",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115549.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adrian",
+    "last": "Smith",
+    "stateDistrict": "NE03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220764",
+   "source": "house",
+   "docId": "8220764",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220764.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adrian",
+    "last": "Smith",
+    "stateDistrict": "NE03"
+   },
+   "transactions": null
+  }
+ ]
+}

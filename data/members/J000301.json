@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000301",
+  "bioguideId": "J000301",
+  "name": "Dusty Johnson",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SD",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10075320",
+   "source": "house",
+   "docId": "10075320",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075320.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dusty",
+    "last": "Johnson",
+    "stateDistrict": "SD00"
+   },
+   "transactions": null
+  }
+ ]
+}

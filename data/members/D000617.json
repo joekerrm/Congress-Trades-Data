@@ -1,0 +1,641 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000617",
+  "bioguideId": "D000617",
+  "name": "Suzan K. DelBene",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-20038077",
+   "source": "house",
+   "docId": "20038077",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20037982",
+   "source": "house",
+   "docId": "20037982",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20036857",
+   "source": "house",
+   "docId": "20036857",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035779",
+   "source": "house",
+   "docId": "20035779",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035689",
+   "source": "house",
+   "docId": "20035689",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035689.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035627",
+   "source": "house",
+   "docId": "20035627",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035627.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035498",
+   "source": "house",
+   "docId": "20035498",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035498.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035400",
+   "source": "house",
+   "docId": "20035400",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035400.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035274",
+   "source": "house",
+   "docId": "20035274",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035274.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035175",
+   "source": "house",
+   "docId": "20035175",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035175.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034727",
+   "source": "house",
+   "docId": "20034727",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034727.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034615",
+   "source": "house",
+   "docId": "20034615",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034615.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076133",
+   "source": "house",
+   "docId": "10076133",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076133.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034466",
+   "source": "house",
+   "docId": "20034466",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034466.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034400",
+   "source": "house",
+   "docId": "20034400",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034400.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034155",
+   "source": "house",
+   "docId": "20034155",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034155.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033835",
+   "source": "house",
+   "docId": "20033835",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033835.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033766",
+   "source": "house",
+   "docId": "20033766",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033766.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033587",
+   "source": "house",
+   "docId": "20033587",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033587.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033431",
+   "source": "house",
+   "docId": "20033431",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033431.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033335",
+   "source": "house",
+   "docId": "20033335",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033335.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032245",
+   "source": "house",
+   "docId": "20032245",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032245.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032102",
+   "source": "house",
+   "docId": "20032102",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032102.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030955",
+   "source": "house",
+   "docId": "20030955",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030955.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030826",
+   "source": "house",
+   "docId": "20030826",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030826.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030619",
+   "source": "house",
+   "docId": "20030619",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030619.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030541",
+   "source": "house",
+   "docId": "20030541",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030541.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030444",
+   "source": "house",
+   "docId": "20030444",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030444.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030289",
+   "source": "house",
+   "docId": "20030289",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030289.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029070",
+   "source": "house",
+   "docId": "20029070",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029070.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027999",
+   "source": "house",
+   "docId": "20027999",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027999.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027807",
+   "source": "house",
+   "docId": "20027807",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027807.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026602",
+   "source": "house",
+   "docId": "20026602",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026602.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null
+  }
+ ]
+}

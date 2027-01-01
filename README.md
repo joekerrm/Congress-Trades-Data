@@ -1,0 +1,39 @@
+# Congress Trades Data
+
+Daily JSON data on U.S. congressional financial disclosures, with links to the
+official filings. Not affiliated with Congress. See [DISCLAIMER.md](DISCLAIMER.md),
+including the legal limits on using this data.
+
+**Status:** House filings are indexed and linked. Individual trades are not
+extracted yet (`transactions` is `null`), and the Senate is not covered yet.
+
+## Data
+
+| File | Contents |
+|---|---|
+| `data/latest.json` | 100 most recent filings |
+| `data/members/index.json` | All members with filings, for lookups |
+| `data/members/<bioguideId>.json` | One member's filings |
+| `data/state.json` | IDs already processed, with parse status |
+
+Format: [schema/disclosures.schema.json](schema/disclosures.schema.json).
+Scanned filings have `"needsManualReview": true`. `unmatched-*.json` files hold
+filers who could not be confidently matched to a member; they are retried on
+each run. To settle one by hand, add `"STATEDISTRICT|last|first": "bioguideId"`
+to `config/member_overrides.json`.
+
+## Run locally
+
+Needs Python 3.12 or later.
+
+```
+python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
+pip install -r requirements-dev.txt
+python -m pytest                  # offline
+python -m pipeline --dry-run      # list new filings, write nothing
+python -m pipeline                # update data/
+```
+
+Member IDs come from the public-domain
+[congress-legislators](https://github.com/unitedstates/congress-legislators) dataset.

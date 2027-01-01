@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000568",
+  "bioguideId": "G000568",
+  "name": "H. Morgan Griffith",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "VA",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10081460",
+   "source": "house",
+   "docId": "10081460",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081460.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "H. Morgan",
+    "last": "Griffith",
+    "stateDistrict": "VA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078018",
+   "source": "house",
+   "docId": "10078018",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078018.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "H. Morgan",
+    "last": "Griffith",
+    "stateDistrict": "VA09"
+   },
+   "transactions": null
+  }
+ ]
+}

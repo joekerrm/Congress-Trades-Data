@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000823",
+  "bioguideId": "W000823",
+  "name": "Michael Waltz",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20026639",
+   "source": "house",
+   "docId": "20026639",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026639.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael",
+    "last": "Waltz",
+    "stateDistrict": "FL06"
+   },
+   "transactions": null
+  }
+ ]
+}

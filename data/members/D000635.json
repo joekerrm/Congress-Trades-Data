@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000635",
+  "bioguideId": "D000635",
+  "name": "Maxine Dexter",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OR",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10077553",
+   "source": "house",
+   "docId": "10077553",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077553.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maxine",
+    "last": "Dexter",
+    "stateDistrict": "OR03"
+   },
+   "transactions": null
+  }
+ ]
+}

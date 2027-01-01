@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000138",
+  "bioguideId": "V000138",
+  "name": "Eugene Simon Vindman",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10074947",
+   "source": "house",
+   "docId": "10074947",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074947.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Yevgeny 'Eugene'",
+    "last": "Vindman",
+    "stateDistrict": "VA07"
+   },
+   "transactions": null
+  }
+ ]
+}

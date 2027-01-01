@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000589",
+  "bioguideId": "G000589",
+  "name": "Lance Gooden",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10077981",
+   "source": "house",
+   "docId": "10077981",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077981.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lance",
+    "last": "Gooden",
+    "stateDistrict": "TX05"
+   },
+   "transactions": null
+  }
+ ]
+}

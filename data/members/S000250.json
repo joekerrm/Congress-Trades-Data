@@ -1,0 +1,204 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000250",
+  "bioguideId": "S000250",
+  "name": "Pete Sessions",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 17
+ },
+ "filings": [
+  {
+   "id": "house-20035563",
+   "source": "house",
+   "docId": "20035563",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035563.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035499",
+   "source": "house",
+   "docId": "20035499",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035499.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035480",
+   "source": "house",
+   "docId": "20035480",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035480.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035068",
+   "source": "house",
+   "docId": "20035068",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035068.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075867",
+   "source": "house",
+   "docId": "10075867",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075867.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033500",
+   "source": "house",
+   "docId": "20033500",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033500.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033427",
+   "source": "house",
+   "docId": "20033427",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033427.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033330",
+   "source": "house",
+   "docId": "20033330",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033330.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032080",
+   "source": "house",
+   "docId": "20032080",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032080.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030544",
+   "source": "house",
+   "docId": "20030544",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030544.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Sessions",
+    "stateDistrict": "TX17"
+   },
+   "transactions": null
+  }
+ ]
+}

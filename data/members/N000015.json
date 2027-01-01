@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000015",
+  "bioguideId": "N000015",
+  "name": "Richard E. Neal",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077376",
+   "source": "house",
+   "docId": "10077376",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077376.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard E.",
+    "last": "Neal",
+    "stateDistrict": "MA01"
+   },
+   "transactions": null
+  }
+ ]
+}

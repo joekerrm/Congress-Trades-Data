@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000585",
+  "bioguideId": "L000585",
+  "name": "Darin LaHood",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IL",
+  "district": 16
+ },
+ "filings": [
+  {
+   "id": "house-10076177",
+   "source": "house",
+   "docId": "10076177",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076177.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Darin McKay",
+    "last": "LaHood",
+    "stateDistrict": "IL16"
+   },
+   "transactions": null
+  }
+ ]
+}

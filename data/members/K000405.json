@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000405",
+  "bioguideId": "K000405",
+  "name": "Brad Knott",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10081536",
+   "source": "house",
+   "docId": "10081536",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081536.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Knott",
+    "stateDistrict": "NC13"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027846",
+   "source": "house",
+   "docId": "20027846",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027846.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Knott",
+    "stateDistrict": "NC13"
+   },
+   "transactions": null
+  }
+ ]
+}

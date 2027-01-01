@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000605",
+  "bioguideId": "G000605",
+  "name": "Adam Gray",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10076344",
+   "source": "house",
+   "docId": "10076344",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076344.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adam C.",
+    "last": "Gray",
+    "stateDistrict": "CA13"
+   },
+   "transactions": null
+  }
+ ]
+}

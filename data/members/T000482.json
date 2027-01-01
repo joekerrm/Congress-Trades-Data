@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000482",
+  "bioguideId": "T000482",
+  "name": "Lori Trahan",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10075586",
+   "source": "house",
+   "docId": "10075586",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075586.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lori",
+    "last": "Trahan",
+    "stateDistrict": "MA03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034414",
+   "source": "house",
+   "docId": "20034414",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034414.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lori",
+    "last": "Trahan",
+    "stateDistrict": "MA03"
+   },
+   "transactions": null
+  }
+ ]
+}

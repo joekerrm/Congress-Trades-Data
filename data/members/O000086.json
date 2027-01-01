@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000086",
+  "bioguideId": "O000086",
+  "name": "Burgess Owens",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "UT",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-9116274",
+   "source": "house",
+   "docId": "9116274",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116274.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Burgess",
+    "last": "Owens",
+    "stateDistrict": "UT04"
+   },
+   "transactions": null
+  }
+ ]
+}

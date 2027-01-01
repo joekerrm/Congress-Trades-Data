@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000559",
+  "bioguideId": "G000559",
+  "name": "John Garamendi",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10075753",
+   "source": "house",
+   "docId": "10075753",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075753.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "Garamendi",
+    "stateDistrict": "CA08"
+   },
+   "transactions": null
+  }
+ ]
+}

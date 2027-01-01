@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000469",
+  "bioguideId": "T000469",
+  "name": "Paul Tonko",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 20
+ },
+ "filings": [
+  {
+   "id": "house-10077091",
+   "source": "house",
+   "docId": "10077091",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077091.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Paul",
+    "last": "Tonko",
+    "stateDistrict": "NY20"
+   },
+   "transactions": null
+  }
+ ]
+}

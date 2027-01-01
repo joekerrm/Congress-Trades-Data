@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000134",
+  "bioguideId": "V000134",
+  "name": "Beth Van Duyne",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 24
+ },
+ "filings": [
+  {
+   "id": "house-10081582",
+   "source": "house",
+   "docId": "10081582",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081582.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Elizabeth Ann",
+    "last": "Van Duyne",
+    "stateDistrict": "TX24"
+   },
+   "transactions": null
+  }
+ ]
+}

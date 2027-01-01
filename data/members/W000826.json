@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000826",
+  "bioguideId": "W000826",
+  "name": "Susan Wild",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10063269",
+   "source": "house",
+   "docId": "10063269",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063269.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susan",
+    "last": "Wild",
+    "stateDistrict": "PA07"
+   },
+   "transactions": null
+  }
+ ]
+}

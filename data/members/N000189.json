@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000189",
+  "bioguideId": "N000189",
+  "name": "Dan Newhouse",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WA",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-20038037",
+   "source": "house",
+   "docId": "20038037",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034998",
+   "source": "house",
+   "docId": "20034998",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034998.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078107",
+   "source": "house",
+   "docId": "10078107",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078107.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033654",
+   "source": "house",
+   "docId": "20033654",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033654.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032091",
+   "source": "house",
+   "docId": "20032091",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032091.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030292",
+   "source": "house",
+   "docId": "20030292",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030292.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null
+  }
+ ]
+}

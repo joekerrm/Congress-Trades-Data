@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000595",
+  "bioguideId": "G000595",
+  "name": "Bob Good",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "VA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10063325",
+   "source": "house",
+   "docId": "10063325",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-04-28",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063325.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert G.",
+    "last": "Good",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  }
+ ]
+}

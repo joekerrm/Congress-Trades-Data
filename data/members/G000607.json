@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000607",
+  "bioguideId": "G000607",
+  "name": "James Gallagher",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10082786",
+   "source": "house",
+   "docId": "10082786",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-09-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10082786.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Gallagher",
+    "stateDistrict": "CA01"
+   },
+   "transactions": null
+  }
+ ]
+}

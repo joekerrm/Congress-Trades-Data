@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001227",
+  "bioguideId": "M001227",
+  "name": "Jennifer L. McClellan",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-20036883",
+   "source": "house",
+   "docId": "20036883",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jennifer",
+    "last": "McClellan",
+    "stateDistrict": "VA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076903",
+   "source": "house",
+   "docId": "10076903",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076903.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jennifer",
+    "last": "McClellan",
+    "stateDistrict": "VA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034311",
+   "source": "house",
+   "docId": "20034311",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034311.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jennifer",
+    "last": "McClellan",
+    "stateDistrict": "VA04"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001135",
+  "bioguideId": "M001135",
+  "name": "Kathy E. Manning",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NC",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20029046",
+   "source": "house",
+   "docId": "20029046",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029046.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kathy",
+    "last": "Manning",
+    "stateDistrict": "NC06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10063235",
+   "source": "house",
+   "docId": "10063235",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-04-21",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063235.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kathy",
+    "last": "Manning",
+    "stateDistrict": "NC06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026638",
+   "source": "house",
+   "docId": "20026638",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026638.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kathy",
+    "last": "Manning",
+    "stateDistrict": "NC06"
+   },
+   "transactions": null
+  }
+ ]
+}

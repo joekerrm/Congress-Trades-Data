@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001214",
+  "bioguideId": "M001214",
+  "name": "Frank J. Mrvan",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IN",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10078141",
+   "source": "house",
+   "docId": "10078141",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078141.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Frank J.",
+    "last": "Mrvan",
+    "stateDistrict": "IN01"
+   },
+   "transactions": null
+  }
+ ]
+}

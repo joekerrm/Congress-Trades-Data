@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001215",
+  "bioguideId": "S001215",
+  "name": "Haley M. Stevens",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MI",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-10075421",
+   "source": "house",
+   "docId": "10075421",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075421.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Haley",
+    "last": "Stevens",
+    "stateDistrict": "MI11"
+   },
+   "transactions": null
+  }
+ ]
+}

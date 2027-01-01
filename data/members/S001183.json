@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001183",
+  "bioguideId": "S001183",
+  "name": "David Schweikert",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077931",
+   "source": "house",
+   "docId": "10077931",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077931.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David",
+    "last": "Schweikert",
+    "stateDistrict": "AZ01"
+   },
+   "transactions": null
+  }
+ ]
+}

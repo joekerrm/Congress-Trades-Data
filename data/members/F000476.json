@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000476",
+  "bioguideId": "F000476",
+  "name": "Maxwell Frost",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "FL",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10077999",
+   "source": "house",
+   "docId": "10077999",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077999.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maxwell Alejandro",
+    "last": "Frost",
+    "stateDistrict": "FL10"
+   },
+   "transactions": null
+  }
+ ]
+}

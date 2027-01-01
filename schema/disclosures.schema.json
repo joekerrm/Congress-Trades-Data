@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Congressional disclosure data files",
+  "description": "Validate member files against #/$defs/memberFile and latest.json against #/$defs/latestFile.",
+  "$defs": {
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "bioguideId", "name", "party", "chamber", "state", "district"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^([A-Z][0-9]{6}|unmatched-[a-z0-9-]+)$", "description": "File name under data/members/" },
+        "bioguideId": { "type": ["string", "null"], "description": "null if the filer was not matched to a member" },
+        "name": { "type": "string" },
+        "party": { "type": ["string", "null"] },
+        "chamber": { "enum": ["house", "senate"], "description": "Chamber of the member's most recent term" },
+        "state": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "district": { "type": ["integer", "null"], "description": "0 is at-large; null for senators" }
+      }
+    },
+    "filing": {
+      "type": "object",
+      "required": ["id", "source", "docId", "filingType", "reportYear", "filingDate", "format", "parseStatus", "needsManualReview", "sourceUrl", "filedAs", "transactions"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^(house|senate)-.+$" },
+        "source": { "enum": ["house", "senate"] },
+        "docId": { "type": "string" },
+        "filingType": { "enum": ["ptr", "annual", "amendment", "termination", "new_filer", "blind_trust"] },
+        "reportYear": { "type": "integer" },
+        "filingDate": { "type": "string", "format": "date" },
+        "format": { "enum": ["electronic", "scanned"] },
+        "parseStatus": {
+          "enum": ["pending", "parsed", "manual_review", "link_only"],
+          "description": "pending: awaiting the PTR parser. manual_review: cannot be parsed reliably. link_only: report type we link to but do not parse."
+        },
+        "needsManualReview": { "type": "boolean" },
+        "sourceUrl": { "type": "string", "pattern": "^https://(disclosures-clerk\\.house|efdsearch\\.senate)\\.gov/" },
+        "filedAs": {
+          "type": "object",
+          "description": "Filer exactly as the source lists them",
+          "required": ["prefix", "first", "last", "stateDistrict"],
+          "properties": {
+            "prefix": { "type": "string" },
+            "first": { "type": "string" },
+            "last": { "type": "string" },
+            "stateDistrict": { "type": "string" }
+          }
+        },
+        "transactions": {
+          "type": ["array", "null"],
+          "description": "null: not extracted. []: extracted, and the filing lists none.",
+          "items": { "$ref": "#/$defs/transaction" }
+        },
+        "member": { "$ref": "#/$defs/member", "description": "Present only in latest.json" }
+      }
+    },
+    "transaction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "owner", "assetName", "ticker", "assetType", "type", "transactionDate", "notificationDate", "amountMin", "amountMax", "capitalGainsOver200", "status", "account", "description"],
+      "properties": {
+        "id": { "type": "string", "description": "<filing id>-<row number from 1>" },
+        "owner": { "enum": ["self", "spouse", "joint", "dependent_child"] },
+        "assetName": { "type": "string" },
+        "ticker": { "type": ["string", "null"] },
+        "assetType": { "type": ["string", "null"], "description": "Source's code, e.g. ST (stock), CS (corporate security)" },
+        "type": { "enum": ["purchase", "sale", "partial_sale", "exchange"] },
+        "transactionDate": { "type": "string", "format": "date" },
+        "notificationDate": { "type": ["string", "null"], "format": "date" },
+        "amountMin": { "type": "integer", "description": "Whole dollars. Filings disclose ranges, never exact amounts." },
+        "amountMax": { "type": ["integer", "null"], "description": "null for open-ended ranges" },
+        "capitalGainsOver200": { "type": ["boolean", "null"] },
+        "status": { "enum": ["new", "amended", "deleted", null] },
+        "account": { "type": ["string", "null"], "description": "House 'Subholding Of' line" },
+        "description": { "type": ["string", "null"] }
+      }
+    },
+    "memberFile": {
+      "type": "object",
+      "required": ["schemaVersion", "member", "filings"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "member": { "$ref": "#/$defs/member" },
+        "filings": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/filing" } }
+      }
+    },
+    "latestFile": {
+      "type": "object",
+      "required": ["schemaVersion", "filings"],
+      "properties": {
+        "schemaVersion": { "const": 1 },
+        "filings": {
+          "type": "array",
+          "maxItems": 100,
+          "items": { "allOf": [{ "$ref": "#/$defs/filing" }, { "required": ["member"] }] }
+        }
+      }
+    }
+  }
+}

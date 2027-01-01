@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001199",
+  "bioguideId": "M001199",
+  "name": "Brian J. Mast",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 21
+ },
+ "filings": [
+  {
+   "id": "house-10076430",
+   "source": "house",
+   "docId": "10076430",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076430.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brian",
+    "last": "Mast",
+    "stateDistrict": "FL21"
+   },
+   "transactions": null
+  }
+ ]
+}

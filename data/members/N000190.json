@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000190",
+  "bioguideId": "N000190",
+  "name": "Ralph Norman",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SC",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10075380",
+   "source": "house",
+   "docId": "10075380",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075380.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ralph W.",
+    "last": "Norman",
+    "stateDistrict": "SC05"
+   },
+   "transactions": null
+  }
+ ]
+}

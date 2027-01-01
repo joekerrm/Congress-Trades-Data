@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000302",
+  "bioguideId": "J000302",
+  "name": "John Joyce",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10076448",
+   "source": "house",
+   "docId": "10076448",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076448.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "Joyce",
+    "stateDistrict": "PA13"
+   },
+   "transactions": null
+  }
+ ]
+}

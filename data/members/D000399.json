@@ -1,0 +1,375 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000399",
+  "bioguideId": "D000399",
+  "name": "Lloyd Doggett",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 37
+ },
+ "filings": [
+  {
+   "id": "house-20037960",
+   "source": "house",
+   "docId": "20037960",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035826",
+   "source": "house",
+   "docId": "20035826",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035580",
+   "source": "house",
+   "docId": "20035580",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035580.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035401",
+   "source": "house",
+   "docId": "20035401",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035401.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035136",
+   "source": "house",
+   "docId": "20035136",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035136.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074933",
+   "source": "house",
+   "docId": "10074933",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074933.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034923",
+   "source": "house",
+   "docId": "20034923",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034923.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034712",
+   "source": "house",
+   "docId": "20034712",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034712.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034486",
+   "source": "house",
+   "docId": "20034486",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034486.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034292",
+   "source": "house",
+   "docId": "20034292",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034292.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034132",
+   "source": "house",
+   "docId": "20034132",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034132.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033713",
+   "source": "house",
+   "docId": "20033713",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033713.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030820",
+   "source": "house",
+   "docId": "20030820",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030820.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030618",
+   "source": "house",
+   "docId": "20030618",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030618.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030454",
+   "source": "house",
+   "docId": "20030454",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030454.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030285",
+   "source": "house",
+   "docId": "20030285",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030285.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029088",
+   "source": "house",
+   "docId": "20029088",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029088.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027935",
+   "source": "house",
+   "docId": "20027935",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027935.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026535",
+   "source": "house",
+   "docId": "20026535",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026535.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null
+  }
+ ]
+}

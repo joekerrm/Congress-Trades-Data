@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000172",
+  "bioguideId": "O000172",
+  "name": "Alexandria Ocasio-Cortez",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10081499",
+   "source": "house",
+   "docId": "10081499",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081499.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Alexandria",
+    "last": "Ocasio-Cortez",
+    "stateDistrict": "NY14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076462",
+   "source": "house",
+   "docId": "10076462",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076462.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Alexandria",
+    "last": "Ocasio-Cortez",
+    "stateDistrict": "NY14"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000522",
+  "bioguideId": "S000522",
+  "name": "Christopher H. Smith",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077869",
+   "source": "house",
+   "docId": "10077869",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077869.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Christopher H.",
+    "last": "Smith",
+    "stateDistrict": "NJ04"
+   },
+   "transactions": null
+  }
+ ]
+}

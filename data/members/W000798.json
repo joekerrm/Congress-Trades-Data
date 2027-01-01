@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000798",
+  "bioguideId": "W000798",
+  "name": "Tim Walberg",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-20034660",
+   "source": "house",
+   "docId": "20034660",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034660.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Walberg",
+    "stateDistrict": "MI05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076315",
+   "source": "house",
+   "docId": "10076315",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076315.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Walberg",
+    "stateDistrict": "MI05"
+   },
+   "transactions": null
+  }
+ ]
+}

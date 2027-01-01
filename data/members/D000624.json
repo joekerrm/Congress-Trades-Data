@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000624",
+  "bioguideId": "D000624",
+  "name": "Debbie Dingell",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MI",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20035601",
+   "source": "house",
+   "docId": "20035601",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035048",
+   "source": "house",
+   "docId": "20035048",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035048.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034960",
+   "source": "house",
+   "docId": "20034960",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034960.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034702",
+   "source": "house",
+   "docId": "20034702",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034702.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075123",
+   "source": "house",
+   "docId": "10075123",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075123.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034416",
+   "source": "house",
+   "docId": "20034416",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034416.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034035",
+   "source": "house",
+   "docId": "20034035",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034035.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033744",
+   "source": "house",
+   "docId": "20033744",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033744.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029105",
+   "source": "house",
+   "docId": "20029105",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029105.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029053",
+   "source": "house",
+   "docId": "20029053",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029053.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026647",
+   "source": "house",
+   "docId": "20026647",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026647.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null
+  }
+ ]
+}

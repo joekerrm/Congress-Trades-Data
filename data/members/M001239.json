@@ -1,0 +1,261 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001239",
+  "bioguideId": "M001239",
+  "name": "John J. McGuire III",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "VA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-20037974",
+   "source": "house",
+   "docId": "20037974",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035775",
+   "source": "house",
+   "docId": "20035775",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035775.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035484",
+   "source": "house",
+   "docId": "20035484",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035367",
+   "source": "house",
+   "docId": "20035367",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035367.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035180",
+   "source": "house",
+   "docId": "20035180",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035180.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075908",
+   "source": "house",
+   "docId": "10075908",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075908.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034942",
+   "source": "house",
+   "docId": "20034942",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034942.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034748",
+   "source": "house",
+   "docId": "20034748",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034748.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034521",
+   "source": "house",
+   "docId": "20034521",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034521.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033956",
+   "source": "house",
+   "docId": "20033956",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033956.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030620",
+   "source": "house",
+   "docId": "20030620",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030620.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030509",
+   "source": "house",
+   "docId": "20030509",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030509.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20016861",
+   "source": "house",
+   "docId": "20016861",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20016861.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null
+  }
+ ]
+}

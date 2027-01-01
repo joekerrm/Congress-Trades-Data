@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001201",
+  "bioguideId": "S001201",
+  "name": "Thomas R. Suozzi",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-20037956",
+   "source": "house",
+   "docId": "20037956",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035014",
+   "source": "house",
+   "docId": "20035014",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077078",
+   "source": "house",
+   "docId": "10077078",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077078.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034747",
+   "source": "house",
+   "docId": "20034747",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034747.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034503",
+   "source": "house",
+   "docId": "20034503",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034503.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034188",
+   "source": "house",
+   "docId": "20034188",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034188.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033565",
+   "source": "house",
+   "docId": "20033565",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033565.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033394",
+   "source": "house",
+   "docId": "20033394",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033394.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033321",
+   "source": "house",
+   "docId": "20033321",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033321.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030307",
+   "source": "house",
+   "docId": "20030307",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030307.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030188",
+   "source": "house",
+   "docId": "20030188",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030188.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null
+  }
+ ]
+}

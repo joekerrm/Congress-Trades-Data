@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000581",
+  "bioguideId": "G000581",
+  "name": "Vicente Gonzalez",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 34
+ },
+ "filings": [
+  {
+   "id": "house-9116230",
+   "source": "house",
+   "docId": "9116230",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-27",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116230.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vicente",
+    "last": "Gonzalez",
+    "stateDistrict": "TX34"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220845",
+   "source": "house",
+   "docId": "8220845",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-30",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220845.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vicente",
+    "last": "Gonzalez",
+    "stateDistrict": "TX34"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220809",
+   "source": "house",
+   "docId": "8220809",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-31",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220809.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vicente",
+    "last": "Gonzalez",
+    "stateDistrict": "TX34"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220796",
+   "source": "house",
+   "docId": "8220796",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220796.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vicente",
+    "last": "Gonzalez",
+    "stateDistrict": "TX34"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001225",
+  "bioguideId": "M001225",
+  "name": "Kevin Mullin",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 15
+ },
+ "filings": [
+  {
+   "id": "house-10077398",
+   "source": "house",
+   "docId": "10077398",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077398.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Mullin",
+    "stateDistrict": "CA15"
+   },
+   "transactions": null
+  }
+ ]
+}

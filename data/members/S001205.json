@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001205",
+  "bioguideId": "S001205",
+  "name": "Mary Gay Scanlon",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10075774",
+   "source": "house",
+   "docId": "10075774",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075774.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mary Gay",
+    "last": "Scanlon",
+    "stateDistrict": "PA05"
+   },
+   "transactions": null
+  }
+ ]
+}

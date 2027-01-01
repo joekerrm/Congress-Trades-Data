@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001298",
+  "bioguideId": "B001298",
+  "name": "Don Bacon",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NE",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10081069",
+   "source": "house",
+   "docId": "10081069",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-09-09",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081069.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald J.",
+    "last": "Bacon",
+    "stateDistrict": "NE02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10079783",
+   "source": "house",
+   "docId": "10079783",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-06-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10079783.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald J.",
+    "last": "Bacon",
+    "stateDistrict": "NE02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075432",
+   "source": "house",
+   "docId": "10075432",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-19",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075432.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald J.",
+    "last": "Bacon",
+    "stateDistrict": "NE02"
+   },
+   "transactions": null
+  }
+ ]
+}

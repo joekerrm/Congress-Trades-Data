@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000564",
+  "bioguideId": "L000564",
+  "name": "Doug Lamborn",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CO",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-8220766",
+   "source": "house",
+   "docId": "8220766",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-11",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/8220766.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Doug",
+    "last": "Lamborn",
+    "stateDistrict": "CO05"
+   },
+   "transactions": null
+  }
+ ]
+}

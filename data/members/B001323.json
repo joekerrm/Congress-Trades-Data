@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001323",
+  "bioguideId": "B001323",
+  "name": "Nicholas J. Begich III",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AK",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10075994",
+   "source": "house",
+   "docId": "10075994",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075994.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicholas",
+    "last": "Begich",
+    "stateDistrict": "AK00"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034920",
+   "source": "house",
+   "docId": "20034920",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034920.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicholas",
+    "last": "Begich",
+    "stateDistrict": "AK00"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20020055",
+   "source": "house",
+   "docId": "20020055",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20020055.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicholas",
+    "last": "Begich",
+    "stateDistrict": "AK00"
+   },
+   "transactions": null
+  }
+ ]
+}

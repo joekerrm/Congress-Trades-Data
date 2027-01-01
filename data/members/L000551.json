@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000551",
+  "bioguideId": "L000551",
+  "name": "Barbara Lee",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-10063262",
+   "source": "house",
+   "docId": "10063262",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063262.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Barbara",
+    "last": "Lee",
+    "stateDistrict": "CA12"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001086",
+  "bioguideId": "H001086",
+  "name": "Diana Harshbarger",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-9116448",
+   "source": "house",
+   "docId": "9116448",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116447",
+   "source": "house",
+   "docId": "9116447",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116446",
+   "source": "house",
+   "docId": "9116446",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116430",
+   "source": "house",
+   "docId": "9116430",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116429",
+   "source": "house",
+   "docId": "9116429",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116428",
+   "source": "house",
+   "docId": "9116428",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116427",
+   "source": "house",
+   "docId": "9116427",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116391",
+   "source": "house",
+   "docId": "9116391",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116391.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116390",
+   "source": "house",
+   "docId": "9116390",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116390.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116389",
+   "source": "house",
+   "docId": "9116389",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116389.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116357",
+   "source": "house",
+   "docId": "9116357",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116357.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116356",
+   "source": "house",
+   "docId": "9116356",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116356.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116355",
+   "source": "house",
+   "docId": "9116355",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116355.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116331",
+   "source": "house",
+   "docId": "9116331",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-11",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116331.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116296",
+   "source": "house",
+   "docId": "9116296",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116296.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116258",
+   "source": "house",
+   "docId": "9116258",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116258.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116257",
+   "source": "house",
+   "docId": "9116257",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116257.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116256",
+   "source": "house",
+   "docId": "9116256",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116256.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115901",
+   "source": "house",
+   "docId": "9115901",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115901.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115815",
+   "source": "house",
+   "docId": "9115815",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115815.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115814",
+   "source": "house",
+   "docId": "9115814",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115814.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115813",
+   "source": "house",
+   "docId": "9115813",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115813.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115812",
+   "source": "house",
+   "docId": "9115812",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115812.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115811",
+   "source": "house",
+   "docId": "9115811",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115811.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115809",
+   "source": "house",
+   "docId": "9115809",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115809.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null
+  }
+ ]
+}

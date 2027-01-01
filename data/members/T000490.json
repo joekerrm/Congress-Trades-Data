@@ -1,0 +1,679 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000490",
+  "bioguideId": "T000490",
+  "name": "David J. Taylor",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OH",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-20038113",
+   "source": "house",
+   "docId": "20038113",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20038015",
+   "source": "house",
+   "docId": "20038015",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20037919",
+   "source": "house",
+   "docId": "20037919",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035831",
+   "source": "house",
+   "docId": "20035831",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035727",
+   "source": "house",
+   "docId": "20035727",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035727.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10083090",
+   "source": "house",
+   "docId": "10083090",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-10-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083090.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035660",
+   "source": "house",
+   "docId": "20035660",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035660.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035549",
+   "source": "house",
+   "docId": "20035549",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035549.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035471",
+   "source": "house",
+   "docId": "20035471",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035471.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035392",
+   "source": "house",
+   "docId": "20035392",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035392.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035289",
+   "source": "house",
+   "docId": "20035289",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035289.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035146",
+   "source": "house",
+   "docId": "20035146",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035146.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034897",
+   "source": "house",
+   "docId": "20034897",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034897.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034780",
+   "source": "house",
+   "docId": "20034780",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034650",
+   "source": "house",
+   "docId": "20034650",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034650.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075596",
+   "source": "house",
+   "docId": "10075596",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075596.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034489",
+   "source": "house",
+   "docId": "20034489",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034489.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034280",
+   "source": "house",
+   "docId": "20034280",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034280.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034207",
+   "source": "house",
+   "docId": "20034207",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034207.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034138",
+   "source": "house",
+   "docId": "20034138",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034138.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034036",
+   "source": "house",
+   "docId": "20034036",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034036.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033918",
+   "source": "house",
+   "docId": "20033918",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033918.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033916",
+   "source": "house",
+   "docId": "20033916",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033916.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033845",
+   "source": "house",
+   "docId": "20033845",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033845.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033666",
+   "source": "house",
+   "docId": "20033666",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033666.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033590",
+   "source": "house",
+   "docId": "20033590",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033590.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033495",
+   "source": "house",
+   "docId": "20033495",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033495.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033395",
+   "source": "house",
+   "docId": "20033395",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033395.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032236",
+   "source": "house",
+   "docId": "20032236",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032236.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032094",
+   "source": "house",
+   "docId": "20032094",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032094.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030782",
+   "source": "house",
+   "docId": "20030782",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030782.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030567",
+   "source": "house",
+   "docId": "20030567",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030567.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030402",
+   "source": "house",
+   "docId": "20030402",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030402.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029069",
+   "source": "house",
+   "docId": "20029069",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029069.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029060",
+   "source": "house",
+   "docId": "20029060",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029060.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null
+  }
+ ]
+}

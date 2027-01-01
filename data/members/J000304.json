@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000304",
+  "bioguideId": "J000304",
+  "name": "Ronny Jackson",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10075233",
+   "source": "house",
+   "docId": "10075233",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075233.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ronny Lynn",
+    "last": "Jackson",
+    "stateDistrict": "TX13"
+   },
+   "transactions": null
+  }
+ ]
+}

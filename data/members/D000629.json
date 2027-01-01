@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000629",
+  "bioguideId": "D000629",
+  "name": "Sharice Davids",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "KS",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10077176",
+   "source": "house",
+   "docId": "10077176",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077176.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sharice",
+    "last": "Davids",
+    "stateDistrict": "KS03"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001116",
+  "bioguideId": "C001116",
+  "name": "Andrew S. Clyde",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10077683",
+   "source": "house",
+   "docId": "10077683",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077683.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Andrew",
+    "last": "Clyde",
+    "stateDistrict": "GA09"
+   },
+   "transactions": null
+  }
+ ]
+}

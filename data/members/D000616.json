@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000616",
+  "bioguideId": "D000616",
+  "name": "Scott DesJarlais",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077566",
+   "source": "house",
+   "docId": "10077566",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077566.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott",
+    "last": "DesJarlais",
+    "stateDistrict": "TN04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033490",
+   "source": "house",
+   "docId": "20033490",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033490.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott",
+    "last": "DesJarlais",
+    "stateDistrict": "TN04"
+   },
+   "transactions": null
+  }
+ ]
+}

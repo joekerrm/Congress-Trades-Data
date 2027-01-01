@@ -1,0 +1,185 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001218",
+  "bioguideId": "M001218",
+  "name": "Richard McCormick",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-20035651",
+   "source": "house",
+   "docId": "20035651",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035651.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035204",
+   "source": "house",
+   "docId": "20035204",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035204.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075846",
+   "source": "house",
+   "docId": "10075846",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075846.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034954",
+   "source": "house",
+   "docId": "20034954",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034954.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034542",
+   "source": "house",
+   "docId": "20034542",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034542.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033648",
+   "source": "house",
+   "docId": "20033648",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033648.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033610",
+   "source": "house",
+   "docId": "20033610",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033610.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032255",
+   "source": "house",
+   "docId": "20032255",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032255.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030699",
+   "source": "house",
+   "docId": "20030699",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030699.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard Dean Dr",
+    "last": "McCormick",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  }
+ ]
+}

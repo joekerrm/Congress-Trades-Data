@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000379",
+  "bioguideId": "A000379",
+  "name": "Mark Alford",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MO",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10076207",
+   "source": "house",
+   "docId": "10076207",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076207.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Alford",
+    "stateDistrict": "MO04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034201",
+   "source": "house",
+   "docId": "20034201",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034201.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Alford",
+    "stateDistrict": "MO04"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001245",
+  "bioguideId": "M001245",
+  "name": "Christian D. Menefee",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 18
+ },
+ "filings": [
+  {
+   "id": "house-20035157",
+   "source": "house",
+   "docId": "20035157",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035157.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Christian D.",
+    "last": "Menefee",
+    "stateDistrict": "TX18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034099",
+   "source": "house",
+   "docId": "20034099",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034099.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Christian D.",
+    "last": "Menefee",
+    "stateDistrict": "TX18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075931",
+   "source": "house",
+   "docId": "10075931",
+   "filingType": "new_filer",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075931.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Christian D.",
+    "last": "Menefee",
+    "stateDistrict": "TX18"
+   },
+   "transactions": null
+  }
+ ]
+}

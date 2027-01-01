@@ -1,0 +1,413 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000376",
+  "bioguideId": "K000376",
+  "name": "Mike Kelly",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 16
+ },
+ "filings": [
+  {
+   "id": "house-20037961",
+   "source": "house",
+   "docId": "20037961",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035765",
+   "source": "house",
+   "docId": "20035765",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035765.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035652",
+   "source": "house",
+   "docId": "20035652",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035652.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035403",
+   "source": "house",
+   "docId": "20035403",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035403.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075845",
+   "source": "house",
+   "docId": "10075845",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075845.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035209",
+   "source": "house",
+   "docId": "20035209",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035209.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035203",
+   "source": "house",
+   "docId": "20035203",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035203.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034947",
+   "source": "house",
+   "docId": "20034947",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034947.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034767",
+   "source": "house",
+   "docId": "20034767",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034767.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034607",
+   "source": "house",
+   "docId": "20034607",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034607.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034302",
+   "source": "house",
+   "docId": "20034302",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034302.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034168",
+   "source": "house",
+   "docId": "20034168",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034168.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033991",
+   "source": "house",
+   "docId": "20033991",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033991.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033763",
+   "source": "house",
+   "docId": "20033763",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033763.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033615",
+   "source": "house",
+   "docId": "20033615",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033615.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033447",
+   "source": "house",
+   "docId": "20033447",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033447.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032254",
+   "source": "house",
+   "docId": "20032254",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032254.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030892",
+   "source": "house",
+   "docId": "20030892",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030892.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030639",
+   "source": "house",
+   "docId": "20030639",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030639.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026792",
+   "source": "house",
+   "docId": "20026792",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026792.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026550",
+   "source": "house",
+   "docId": "20026550",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026550.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null
+  }
+ ]
+}

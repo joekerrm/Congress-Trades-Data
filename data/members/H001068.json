@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001068",
+  "bioguideId": "H001068",
+  "name": "Jared Huffman",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10078256",
+   "source": "house",
+   "docId": "10078256",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-30",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078256.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Huffman",
+    "stateDistrict": "CA02"
+   },
+   "transactions": null
+  }
+ ]
+}

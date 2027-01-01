@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000830",
+  "bioguideId": "W000830",
+  "name": "George Whitesides",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 27
+ },
+ "filings": [
+  {
+   "id": "house-9116304",
+   "source": "house",
+   "docId": "9116304",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116304.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "George",
+    "last": "Whitesides",
+    "stateDistrict": "CA27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030886",
+   "source": "house",
+   "docId": "20030886",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030886.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "George",
+    "last": "Whitesides",
+    "stateDistrict": "CA27"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027982",
+   "source": "house",
+   "docId": "20027982",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027982.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "George",
+    "last": "Whitesides",
+    "stateDistrict": "CA27"
+   },
+   "transactions": null
+  }
+ ]
+}

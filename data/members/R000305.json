@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000305",
+  "bioguideId": "R000305",
+  "name": "Deborah K. Ross",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NC",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10074987",
+   "source": "house",
+   "docId": "10074987",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074987.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Deborah",
+    "last": "Ross",
+    "stateDistrict": "NC02"
+   },
+   "transactions": null
+  }
+ ]
+}

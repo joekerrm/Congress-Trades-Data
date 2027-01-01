@@ -1,0 +1,185 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000048",
+  "bioguideId": "P000048",
+  "name": "August Pfluger",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-20035432",
+   "source": "house",
+   "docId": "20035432",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035432.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075620",
+   "source": "house",
+   "docId": "10075620",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075620.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034348",
+   "source": "house",
+   "docId": "20034348",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034348.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034054",
+   "source": "house",
+   "docId": "20034054",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034054.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033920",
+   "source": "house",
+   "docId": "20033920",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033920.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033804",
+   "source": "house",
+   "docId": "20033804",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033804.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030737",
+   "source": "house",
+   "docId": "20030737",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030737.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030714",
+   "source": "house",
+   "docId": "20030714",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030714.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20021220",
+   "source": "house",
+   "docId": "20021220",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20021220.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "August Lee",
+    "last": "Pfluger",
+    "stateDistrict": "TX11"
+   },
+   "transactions": null
+  }
+ ]
+}

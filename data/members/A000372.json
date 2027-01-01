@@ -1,0 +1,451 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000372",
+  "bioguideId": "A000372",
+  "name": "Rick W. Allen",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-20035821",
+   "source": "house",
+   "docId": "20035821",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035648",
+   "source": "house",
+   "docId": "20035648",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035648.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035492",
+   "source": "house",
+   "docId": "20035492",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035492.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035260",
+   "source": "house",
+   "docId": "20035260",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035260.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074380",
+   "source": "house",
+   "docId": "10074380",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074380.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034945",
+   "source": "house",
+   "docId": "20034945",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034945.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034740",
+   "source": "house",
+   "docId": "20034740",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034740.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034473",
+   "source": "house",
+   "docId": "20034473",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034473.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034315",
+   "source": "house",
+   "docId": "20034315",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034315.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034133",
+   "source": "house",
+   "docId": "20034133",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034133.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033945",
+   "source": "house",
+   "docId": "20033945",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033945.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033751",
+   "source": "house",
+   "docId": "20033751",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033751.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033589",
+   "source": "house",
+   "docId": "20033589",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033589.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033415",
+   "source": "house",
+   "docId": "20033415",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033415.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032204",
+   "source": "house",
+   "docId": "20032204",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032204.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032052",
+   "source": "house",
+   "docId": "20032052",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032052.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030850",
+   "source": "house",
+   "docId": "20030850",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030850.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030608",
+   "source": "house",
+   "docId": "20030608",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030608.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030502",
+   "source": "house",
+   "docId": "20030502",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030502.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030316",
+   "source": "house",
+   "docId": "20030316",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030316.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027927",
+   "source": "house",
+   "docId": "20027927",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027927.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026727",
+   "source": "house",
+   "docId": "20026727",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026727.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026537",
+   "source": "house",
+   "docId": "20026537",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026537.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null
+  }
+ ]
+}

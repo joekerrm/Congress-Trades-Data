@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001216",
+  "bioguideId": "S001216",
+  "name": "Kim Schrier",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10075089",
+   "source": "house",
+   "docId": "10075089",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075089.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kim Dr",
+    "last": "Schrier",
+    "stateDistrict": "WA08"
+   },
+   "transactions": null
+  }
+ ]
+}

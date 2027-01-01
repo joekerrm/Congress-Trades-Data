@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001205",
+  "bioguideId": "M001205",
+  "name": "Carol D. Miller",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WV",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-20037987",
+   "source": "house",
+   "docId": "20037987",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035734",
+   "source": "house",
+   "docId": "20035734",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035734.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033779",
+   "source": "house",
+   "docId": "20033779",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033779.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076025",
+   "source": "house",
+   "docId": "10076025",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076025.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029135",
+   "source": "house",
+   "docId": "20029135",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029135.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000400",
+  "bioguideId": "K000400",
+  "name": "Sydney Kamlager-Dove",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 37
+ },
+ "filings": [
+  {
+   "id": "house-10076932",
+   "source": "house",
+   "docId": "10076932",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076932.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sydney",
+    "last": "Kamlager-Dove",
+    "stateDistrict": "CA37"
+   },
+   "transactions": null
+  }
+ ]
+}

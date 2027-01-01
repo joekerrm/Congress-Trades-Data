@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001066",
+  "bioguideId": "C001066",
+  "name": "Kathy Castor",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "FL",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10076959",
+   "source": "house",
+   "docId": "10076959",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-24",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076959.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Kathy",
+    "last": "Castor",
+    "stateDistrict": "FL14"
+   },
+   "transactions": null
+  }
+ ]
+}

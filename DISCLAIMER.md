@@ -1,0 +1,25 @@
+# Disclaimer
+
+This is an independent, non-commercial, public-interest project. It is **not
+affiliated with, endorsed by, or sponsored by** the U.S. Congress, the House of
+Representatives, the Senate, the Clerk of the House, the Secretary of the
+Senate, or any other government body.
+
+**Accuracy.** Data is extracted automatically from public filings and may be
+incomplete, delayed or wrong. The official filing at each `sourceUrl` is
+authoritative. Filings report value ranges, not exact amounts. A disclosed
+transaction is not evidence of wrongdoing.
+
+**Not advice.** Nothing here is investment, legal or financial advice.
+
+**Restrictions on use.** Under 5 U.S.C. § 13107(c) (formerly 5 U.S.C. app.
+§ 105(c)), it is unlawful for any person to obtain or use these reports:
+
+- for any unlawful purpose;
+- for any commercial purpose, other than by news and communications media for
+  dissemination to the general public;
+- for determining or establishing the credit rating of any individual; or
+- for use, directly or indirectly, in the solicitation of money for any
+  political, charitable, or other purpose.
+
+These restrictions apply to anyone who reuses this data.

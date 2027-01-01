@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000297",
+  "bioguideId": "E000297",
+  "name": "Adriano Espaillat",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10077866",
+   "source": "house",
+   "docId": "10077866",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077866.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Adriano",
+    "last": "Espaillat",
+    "stateDistrict": "NY13"
+   },
+   "transactions": null
+  }
+ ]
+}

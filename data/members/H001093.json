@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001093",
+  "bioguideId": "H001093",
+  "name": "Erin Houchin",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10076347",
+   "source": "house",
+   "docId": "10076347",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076347.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Erin",
+    "last": "Houchin",
+    "stateDistrict": "IN09"
+   },
+   "transactions": null
+  }
+ ]
+}

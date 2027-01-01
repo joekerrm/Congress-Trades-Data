@@ -1,0 +1,166 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000560",
+  "bioguideId": "L000560",
+  "name": "Rick Larsen",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-20035635",
+   "source": "house",
+   "docId": "20035635",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035635.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034977",
+   "source": "house",
+   "docId": "20034977",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034977.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075151",
+   "source": "house",
+   "docId": "10075151",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075151.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034351",
+   "source": "house",
+   "docId": "20034351",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034351.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033814",
+   "source": "house",
+   "docId": "20033814",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033814.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032298",
+   "source": "house",
+   "docId": "20032298",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032298.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030158",
+   "source": "house",
+   "docId": "20030158",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030158.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026587",
+   "source": "house",
+   "docId": "20026587",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026587.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rick",
+    "last": "Larsen",
+    "stateDistrict": "WA02"
+   },
+   "transactions": null
+  }
+ ]
+}

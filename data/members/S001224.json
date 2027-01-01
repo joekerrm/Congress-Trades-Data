@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001224",
+  "bioguideId": "S001224",
+  "name": "Keith Self",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-9116401",
+   "source": "house",
+   "docId": "9116401",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-05",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116401.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Keith Alan",
+    "last": "Self",
+    "stateDistrict": "TX03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116197",
+   "source": "house",
+   "docId": "9116197",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-30",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116197.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Keith Alan",
+    "last": "Self",
+    "stateDistrict": "TX03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116196",
+   "source": "house",
+   "docId": "9116196",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-30",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116196.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Keith Alan",
+    "last": "Self",
+    "stateDistrict": "TX03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115686",
+   "source": "house",
+   "docId": "9115686",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115686.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Keith Alan",
+    "last": "Self",
+    "stateDistrict": "TX03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220731",
+   "source": "house",
+   "docId": "8220731",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220731.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Keith Alan",
+    "last": "Self",
+    "stateDistrict": "TX03"
+   },
+   "transactions": null
+  }
+ ]
+}

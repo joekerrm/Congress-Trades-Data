@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000475",
+  "bioguideId": "F000475",
+  "name": "Brad Finstad",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MN",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077771",
+   "source": "house",
+   "docId": "10077771",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077771.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Finstad",
+    "stateDistrict": "MN01"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001067",
+  "bioguideId": "H001067",
+  "name": "Richard Hudson",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10081164",
+   "source": "house",
+   "docId": "10081164",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081164.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard",
+    "last": "Hudson",
+    "stateDistrict": "NC09"
+   },
+   "transactions": null
+  }
+ ]
+}

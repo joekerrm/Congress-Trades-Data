@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001054",
+  "bioguideId": "C001054",
+  "name": "Jerry L. Carl",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AL",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10063337",
+   "source": "house",
+   "docId": "10063337",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-31",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063337.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jerry Lee",
+    "last": "Carl",
+    "stateDistrict": "AL01"
+   },
+   "transactions": null
+  }
+ ]
+}

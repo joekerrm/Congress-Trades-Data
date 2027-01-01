@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000194",
+  "bioguideId": "N000194",
+  "name": "Wiley Nickel",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NC",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10063236",
+   "source": "house",
+   "docId": "10063236",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063236.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Wiley",
+    "last": "Nickel",
+    "stateDistrict": "NC13"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000371",
+  "bioguideId": "A000371",
+  "name": "Pete Aguilar",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 33
+ },
+ "filings": [
+  {
+   "id": "house-10076409",
+   "source": "house",
+   "docId": "10076409",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076409.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pete",
+    "last": "Aguilar",
+    "stateDistrict": "CA33"
+   },
+   "transactions": null
+  }
+ ]
+}

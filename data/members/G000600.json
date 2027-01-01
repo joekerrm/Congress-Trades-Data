@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000600",
+  "bioguideId": "G000600",
+  "name": "Marie Gluesenkamp Perez",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10082762",
+   "source": "house",
+   "docId": "10082762",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-09-16",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082762.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marie",
+    "last": "Gluesenkamp Perez",
+    "stateDistrict": "WA03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076749",
+   "source": "house",
+   "docId": "10076749",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076749.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marie",
+    "last": "Gluesenkamp Perez",
+    "stateDistrict": "WA03"
+   },
+   "transactions": null
+  }
+ ]
+}

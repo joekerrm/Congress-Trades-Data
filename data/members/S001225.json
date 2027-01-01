@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001225",
+  "bioguideId": "S001225",
+  "name": "Eric Sorensen",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 17
+ },
+ "filings": [
+  {
+   "id": "house-10074927",
+   "source": "house",
+   "docId": "10074927",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074927.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Eric",
+    "last": "Sorensen",
+    "stateDistrict": "IL17"
+   },
+   "transactions": null
+  }
+ ]
+}

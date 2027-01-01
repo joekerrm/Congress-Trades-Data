@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000610",
+  "bioguideId": "P000610",
+  "name": "Stacey E. Plaskett",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VI",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10082756",
+   "source": "house",
+   "docId": "10082756",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-31",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082756.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Stacey",
+    "last": "Plaskett",
+    "stateDistrict": "VI00"
+   },
+   "transactions": null
+  }
+ ]
+}

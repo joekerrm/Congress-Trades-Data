@@ -1,0 +1,2805 @@
+{
+ "schemaVersion": 1,
+ "filings": [
+  {
+   "id": "house-20038123",
+   "source": "house",
+   "docId": "20038123",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Messmer",
+    "stateDistrict": "IN08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001233",
+    "bioguideId": "M001233",
+    "name": "Mark B. Messmer",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "IN",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20038113",
+   "source": "house",
+   "docId": "20038113",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038113.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "T000490",
+    "bioguideId": "T000490",
+    "name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20038077",
+   "source": "house",
+   "docId": "20038077",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038077.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000617",
+    "bioguideId": "D000617",
+    "name": "Suzan K. DelBene",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "WA",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20038106",
+   "source": "house",
+   "docId": "20038106",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038106.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dwight",
+    "last": "Evans",
+    "stateDistrict": "PA03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "E000296",
+    "bioguideId": "E000296",
+    "name": "Dwight Evans",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "PA",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20038076",
+   "source": "house",
+   "docId": "20038076",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038076.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001082",
+    "bioguideId": "H001082",
+    "name": "Kevin Hern",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "OK",
+    "district": null
+   }
+  },
+  {
+   "id": "house-20037998",
+   "source": "house",
+   "docId": "20037998",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037998.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000032",
+    "bioguideId": "D000032",
+    "name": "Byron Donalds",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "FL",
+    "district": 19
+   }
+  },
+  {
+   "id": "house-20035402",
+   "source": "house",
+   "docId": "20035402",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lucia Kay Ms",
+    "last": "McBath",
+    "stateDistrict": "GA07"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001208",
+    "bioguideId": "M001208",
+    "name": "Lucy McBath",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "GA",
+    "district": 6
+   }
+  },
+  {
+   "id": "house-20037985",
+   "source": "house",
+   "docId": "20037985",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001217",
+    "bioguideId": "M001217",
+    "name": "Jared Moskowitz",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "FL",
+    "district": 23
+   }
+  },
+  {
+   "id": "house-20038037",
+   "source": "house",
+   "docId": "20038037",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038037.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan",
+    "last": "Newhouse",
+    "stateDistrict": "WA04"
+   },
+   "transactions": null,
+   "member": {
+    "id": "N000189",
+    "bioguideId": "N000189",
+    "name": "Dan Newhouse",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "WA",
+    "district": 4
+   }
+  },
+  {
+   "id": "house-20036884",
+   "source": "house",
+   "docId": "20036884",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "James",
+    "stateDistrict": "MI10"
+   },
+   "transactions": null,
+   "member": {
+    "id": "J000307",
+    "bioguideId": "J000307",
+    "name": "John James",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "MI",
+    "district": 10
+   }
+  },
+  {
+   "id": "house-9116438",
+   "source": "house",
+   "docId": "9116438",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-17",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116438.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joyce",
+    "last": "Beatty",
+    "stateDistrict": "OH03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "B001281",
+    "bioguideId": "B001281",
+    "name": "Joyce Beatty",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "OH",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20038047",
+   "source": "house",
+   "docId": "20038047",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000398",
+    "bioguideId": "K000398",
+    "name": "Thomas H. Kean, Jr.",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "NJ",
+    "district": 7
+   }
+  },
+  {
+   "id": "house-20038013",
+   "source": "house",
+   "docId": "20038013",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038013.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "C001068",
+    "bioguideId": "C001068",
+    "name": "Steve Cohen",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TN",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-9116452",
+   "source": "house",
+   "docId": "9116452",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116452.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David",
+    "last": "Kustoff",
+    "stateDistrict": "TN08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000392",
+    "bioguideId": "K000392",
+    "name": "David Kustoff",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20038024",
+   "source": "house",
+   "docId": "20038024",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null,
+   "member": {
+    "id": "P000608",
+    "bioguideId": "P000608",
+    "name": "Scott H. Peters",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 50
+   }
+  },
+  {
+   "id": "house-20037968",
+   "source": "house",
+   "docId": "20037968",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Messmer",
+    "stateDistrict": "IN08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001233",
+    "bioguideId": "M001233",
+    "name": "Mark B. Messmer",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "IN",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20021826",
+   "source": "house",
+   "docId": "20021826",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Grace",
+    "last": "Meng",
+    "stateDistrict": "NY06"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001188",
+    "bioguideId": "M001188",
+    "name": "Grace Meng",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "NY",
+    "district": 6
+   }
+  },
+  {
+   "id": "house-9116439",
+   "source": "house",
+   "docId": "9116439",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116439.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Doris O.",
+    "last": "Matsui",
+    "stateDistrict": "CA07"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001163",
+    "bioguideId": "M001163",
+    "name": "Doris O. Matsui",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 7
+   }
+  },
+  {
+   "id": "house-20038054",
+   "source": "house",
+   "docId": "20038054",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Timmons",
+    "stateDistrict": "SC04"
+   },
+   "transactions": null,
+   "member": {
+    "id": "T000480",
+    "bioguideId": "T000480",
+    "name": "William R. Timmons IV",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "SC",
+    "district": 4
+   }
+  },
+  {
+   "id": "house-20038026",
+   "source": "house",
+   "docId": "20038026",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038026.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null,
+   "member": {
+    "id": "C001123",
+    "bioguideId": "C001123",
+    "name": "Gilbert Ray Cisneros, Jr.",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 31
+   }
+  },
+  {
+   "id": "house-20037978",
+   "source": "house",
+   "docId": "20037978",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "G000583",
+    "bioguideId": "G000583",
+    "name": "Josh Gottheimer",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "NJ",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-9116449",
+   "source": "house",
+   "docId": "9116449",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116449.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nicole",
+    "last": "Malliotakis",
+    "stateDistrict": "NY11"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M000317",
+    "bioguideId": "M000317",
+    "name": "Nicole Malliotakis",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "NY",
+    "district": 11
+   }
+  },
+  {
+   "id": "house-9116448",
+   "source": "house",
+   "docId": "9116448",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116448.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-9116447",
+   "source": "house",
+   "docId": "9116447",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116447.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-9116446",
+   "source": "house",
+   "docId": "9116446",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116446.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20038041",
+   "source": "house",
+   "docId": "20038041",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "Y000067",
+    "bioguideId": "Y000067",
+    "name": "Rudy Yakym III",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "IN",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20037982",
+   "source": "house",
+   "docId": "20037982",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037982.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000617",
+    "bioguideId": "D000617",
+    "name": "Suzan K. DelBene",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "WA",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20037936",
+   "source": "house",
+   "docId": "20037936",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "J000309",
+    "bioguideId": "J000309",
+    "name": "Jonathan L. Jackson",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "IL",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20037991",
+   "source": "house",
+   "docId": "20037991",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nancy",
+    "last": "Pelosi",
+    "stateDistrict": "CA11"
+   },
+   "transactions": null,
+   "member": {
+    "id": "P000197",
+    "bioguideId": "P000197",
+    "name": "Nancy Pelosi",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 11
+   }
+  },
+  {
+   "id": "house-10084300",
+   "source": "house",
+   "docId": "10084300",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10084300.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Colin",
+    "last": "Allred",
+    "stateDistrict": "TX33"
+   },
+   "transactions": null,
+   "member": {
+    "id": "A000376",
+    "bioguideId": "A000376",
+    "name": "Colin Z. Allred",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TX",
+    "district": 32
+   }
+  },
+  {
+   "id": "house-9116437",
+   "source": "house",
+   "docId": "9116437",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116437.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000389",
+    "bioguideId": "K000389",
+    "name": "Ro Khanna",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 17
+   }
+  },
+  {
+   "id": "house-20038015",
+   "source": "house",
+   "docId": "20038015",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "T000490",
+    "bioguideId": "T000490",
+    "name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20036867",
+   "source": "house",
+   "docId": "20036867",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null,
+   "member": {
+    "id": "A000148",
+    "bioguideId": "A000148",
+    "name": "Jake Auchincloss",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "MA",
+    "district": 4
+   }
+  },
+  {
+   "id": "house-20037975",
+   "source": "house",
+   "docId": "20037975",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037975.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "C001068",
+    "bioguideId": "C001068",
+    "name": "Steve Cohen",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TN",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-20037974",
+   "source": "house",
+   "docId": "20037974",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037974.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001239",
+    "bioguideId": "M001239",
+    "name": "John J. McGuire III",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "VA",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-20037940",
+   "source": "house",
+   "docId": "20037940",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S000168",
+    "bioguideId": "S000168",
+    "name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "FL",
+    "district": 27
+   }
+  },
+  {
+   "id": "house-20037987",
+   "source": "house",
+   "docId": "20037987",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001205",
+    "bioguideId": "M001205",
+    "name": "Carol D. Miller",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "WV",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20037942",
+   "source": "house",
+   "docId": "20037942",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Goldman",
+    "stateDistrict": "NY10"
+   },
+   "transactions": null,
+   "member": {
+    "id": "G000599",
+    "bioguideId": "G000599",
+    "name": "Daniel S. Goldman",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "NY",
+    "district": 10
+   }
+  },
+  {
+   "id": "house-9116425",
+   "source": "house",
+   "docId": "9116425",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116425.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Tony",
+    "last": "Wied",
+    "stateDistrict": "WI08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "W000829",
+    "bioguideId": "W000829",
+    "name": "Tony Wied",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "WI",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20037961",
+   "source": "house",
+   "docId": "20037961",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000376",
+    "bioguideId": "K000376",
+    "name": "Mike Kelly",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "PA",
+    "district": 16
+   }
+  },
+  {
+   "id": "house-20037960",
+   "source": "house",
+   "docId": "20037960",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037960.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000399",
+    "bioguideId": "D000399",
+    "name": "Lloyd Doggett",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TX",
+    "district": 37
+   }
+  },
+  {
+   "id": "house-20035057",
+   "source": "house",
+   "docId": "20035057",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg",
+    "last": "Steube",
+    "stateDistrict": "FL17"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001214",
+    "bioguideId": "S001214",
+    "name": "W. Gregory Steube",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "FL",
+    "district": 17
+   }
+  },
+  {
+   "id": "house-9116423",
+   "source": "house",
+   "docId": "9116423",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116423.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harold Dallas",
+    "last": "Rogers",
+    "stateDistrict": "KY05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "R000395",
+    "bioguideId": "R000395",
+    "name": "Harold Rogers",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "KY",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-9116422",
+   "source": "house",
+   "docId": "9116422",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116422.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harold Dallas",
+    "last": "Rogers",
+    "stateDistrict": "KY05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "R000395",
+    "bioguideId": "R000395",
+    "name": "Harold Rogers",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "KY",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-9116421",
+   "source": "house",
+   "docId": "9116421",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116421.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harold Dallas",
+    "last": "Rogers",
+    "stateDistrict": "KY05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "R000395",
+    "bioguideId": "R000395",
+    "name": "Harold Rogers",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "KY",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-20037958",
+   "source": "house",
+   "docId": "20037958",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam T.",
+    "last": "Liccardo",
+    "stateDistrict": "CA16"
+   },
+   "transactions": null,
+   "member": {
+    "id": "L000607",
+    "bioguideId": "L000607",
+    "name": "Sam T. Liccardo",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 16
+   }
+  },
+  {
+   "id": "house-20037956",
+   "source": "house",
+   "docId": "20037956",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037956.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001201",
+    "bioguideId": "S001201",
+    "name": "Thomas R. Suozzi",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "NY",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20037954",
+   "source": "house",
+   "docId": "20037954",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037954.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Max",
+    "last": "Miller",
+    "stateDistrict": "OH07"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001222",
+    "bioguideId": "M001222",
+    "name": "Max L. Miller",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 7
+   }
+  },
+  {
+   "id": "house-20037952",
+   "source": "house",
+   "docId": "20037952",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harriet",
+    "last": "Hageman",
+    "stateDistrict": "WY00"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001096",
+    "bioguideId": "H001096",
+    "name": "Harriet M. Hageman",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "WY",
+    "district": 0
+   }
+  },
+  {
+   "id": "house-20036879",
+   "source": "house",
+   "docId": "20036879",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036879.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sheri",
+    "last": "Biggs",
+    "stateDistrict": "SC03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "B001325",
+    "bioguideId": "B001325",
+    "name": "Sheri Biggs",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "SC",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20035601",
+   "source": "house",
+   "docId": "20035601",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Debbie",
+    "last": "Dingell",
+    "stateDistrict": "MI06"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000624",
+    "bioguideId": "D000624",
+    "name": "Debbie Dingell",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "MI",
+    "district": 6
+   }
+  },
+  {
+   "id": "house-20035340",
+   "source": "house",
+   "docId": "20035340",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000375",
+    "bioguideId": "K000375",
+    "name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "MA",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-10082731",
+   "source": "house",
+   "docId": "10082731",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082731.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000375",
+    "bioguideId": "K000375",
+    "name": "William R. Keating",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "MA",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-9116426",
+   "source": "house",
+   "docId": "9116426",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-30",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam T.",
+    "last": "Liccardo",
+    "stateDistrict": "CA16"
+   },
+   "transactions": null,
+   "member": {
+    "id": "L000607",
+    "bioguideId": "L000607",
+    "name": "Sam T. Liccardo",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 16
+   }
+  },
+  {
+   "id": "house-20037919",
+   "source": "house",
+   "docId": "20037919",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "T000490",
+    "bioguideId": "T000490",
+    "name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20036857",
+   "source": "house",
+   "docId": "20036857",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000617",
+    "bioguideId": "D000617",
+    "name": "Suzan K. DelBene",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "WA",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20036908",
+   "source": "house",
+   "docId": "20036908",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert For",
+    "last": "Onder",
+    "stateDistrict": "MO03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "O000177",
+    "bioguideId": "O000177",
+    "name": "Robert F. Onder, Jr.",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "MO",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20036875",
+   "source": "house",
+   "docId": "20036875",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036875.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kevin",
+    "last": "Hern",
+    "stateDistrict": "OK01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001082",
+    "bioguideId": "H001082",
+    "name": "Kevin Hern",
+    "party": "Republican",
+    "chamber": "senate",
+    "state": "OK",
+    "district": null
+   }
+  },
+  {
+   "id": "house-20036848",
+   "source": "house",
+   "docId": "20036848",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001204",
+    "bioguideId": "M001204",
+    "name": "Daniel Meuser",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "PA",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-9116430",
+   "source": "house",
+   "docId": "9116430",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116430.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-9116429",
+   "source": "house",
+   "docId": "9116429",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116429.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-9116428",
+   "source": "house",
+   "docId": "9116428",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116428.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-9116427",
+   "source": "house",
+   "docId": "9116427",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116427.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "Harshbarger",
+    "stateDistrict": "TN01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001086",
+    "bioguideId": "H001086",
+    "name": "Diana Harshbarger",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20035776",
+   "source": "house",
+   "docId": "20035776",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harriet",
+    "last": "Hageman",
+    "stateDistrict": "WY00"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001096",
+    "bioguideId": "H001096",
+    "name": "Harriet M. Hageman",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "WY",
+    "district": 0
+   }
+  },
+  {
+   "id": "house-20036891",
+   "source": "house",
+   "docId": "20036891",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "C001055",
+    "bioguideId": "C001055",
+    "name": "Ed Case",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "HI",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20036883",
+   "source": "house",
+   "docId": "20036883",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036883.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jennifer",
+    "last": "McClellan",
+    "stateDistrict": "VA04"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001227",
+    "bioguideId": "M001227",
+    "name": "Jennifer L. McClellan",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "VA",
+    "district": 4
+   }
+  },
+  {
+   "id": "house-20036844",
+   "source": "house",
+   "docId": "20036844",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000398",
+    "bioguideId": "K000398",
+    "name": "Thomas H. Kean, Jr.",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "NJ",
+    "district": 7
+   }
+  },
+  {
+   "id": "house-9116416",
+   "source": "house",
+   "docId": "9116416",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/9116416.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Aisha",
+    "last": "Wahab",
+    "stateDistrict": "CA14"
+   },
+   "transactions": null,
+   "member": {
+    "id": "W000832",
+    "bioguideId": "W000832",
+    "name": "Aisha Wahab",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 14
+   }
+  },
+  {
+   "id": "house-20036864",
+   "source": "house",
+   "docId": "20036864",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Terri A.",
+    "last": "Sewell",
+    "stateDistrict": "AL07"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001185",
+    "bioguideId": "S001185",
+    "name": "Terri A. Sewell",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "AL",
+    "district": 7
+   }
+  },
+  {
+   "id": "house-20036855",
+   "source": "house",
+   "docId": "20036855",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036855.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael",
+    "last": "Rulli",
+    "stateDistrict": "OH06"
+   },
+   "transactions": null,
+   "member": {
+    "id": "R000619",
+    "bioguideId": "R000619",
+    "name": "Michael A. Rulli",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 6
+   }
+  },
+  {
+   "id": "house-20036849",
+   "source": "house",
+   "docId": "20036849",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036849.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Cohen",
+    "stateDistrict": "TN09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "C001068",
+    "bioguideId": "C001068",
+    "name": "Steve Cohen",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TN",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-20035811",
+   "source": "house",
+   "docId": "20035811",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035811.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Byron",
+    "last": "Donalds",
+    "stateDistrict": "FL19"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000032",
+    "bioguideId": "D000032",
+    "name": "Byron Donalds",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "FL",
+    "district": 19
+   }
+  },
+  {
+   "id": "house-20035807",
+   "source": "house",
+   "docId": "20035807",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James French",
+    "last": "Hill",
+    "stateDistrict": "AR02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "H001072",
+    "bioguideId": "H001072",
+    "name": "J. French Hill",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "AR",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20035786",
+   "source": "house",
+   "docId": "20035786",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null,
+   "member": {
+    "id": "P000608",
+    "bioguideId": "P000608",
+    "name": "Scott H. Peters",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 50
+   }
+  },
+  {
+   "id": "house-20035779",
+   "source": "house",
+   "docId": "20035779",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035779.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzan K.",
+    "last": "DelBene",
+    "stateDistrict": "WA01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000617",
+    "bioguideId": "D000617",
+    "name": "Suzan K. DelBene",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "WA",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20035757",
+   "source": "house",
+   "docId": "20035757",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "J000309",
+    "bioguideId": "J000309",
+    "name": "Jonathan L. Jackson",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "IL",
+    "district": 1
+   }
+  },
+  {
+   "id": "house-20035831",
+   "source": "house",
+   "docId": "20035831",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035831.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David J.",
+    "last": "Taylor",
+    "stateDistrict": "OH02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "T000490",
+    "bioguideId": "T000490",
+    "name": "David J. Taylor",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20035826",
+   "source": "house",
+   "docId": "20035826",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035826.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lloyd",
+    "last": "Doggett",
+    "stateDistrict": "TX37"
+   },
+   "transactions": null,
+   "member": {
+    "id": "D000399",
+    "bioguideId": "D000399",
+    "name": "Lloyd Doggett",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TX",
+    "district": 37
+   }
+  },
+  {
+   "id": "house-20035821",
+   "source": "house",
+   "docId": "20035821",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035821.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Richard W.",
+    "last": "Allen",
+    "stateDistrict": "GA12"
+   },
+   "transactions": null,
+   "member": {
+    "id": "A000372",
+    "bioguideId": "A000372",
+    "name": "Rick W. Allen",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "GA",
+    "district": 12
+   }
+  },
+  {
+   "id": "house-9116403",
+   "source": "house",
+   "docId": "9116403",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "F000459",
+    "bioguideId": "F000459",
+    "name": "Charles J. \"Chuck\" Fleischmann",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20035806",
+   "source": "house",
+   "docId": "20035806",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035806.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Johnson",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null,
+   "member": {
+    "id": "J000310",
+    "bioguideId": "J000310",
+    "name": "Julie Johnson",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "TX",
+    "district": 32
+   }
+  },
+  {
+   "id": "house-20035788",
+   "source": "house",
+   "docId": "20035788",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gilbert",
+    "last": "Cisneros",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null,
+   "member": {
+    "id": "C001123",
+    "bioguideId": "C001123",
+    "name": "Gilbert Ray Cisneros, Jr.",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 31
+   }
+  },
+  {
+   "id": "house-20035014",
+   "source": "house",
+   "docId": "20035014",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035014.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas",
+    "last": "Suozzi",
+    "stateDistrict": "NY03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001201",
+    "bioguideId": "S001201",
+    "name": "Thomas R. Suozzi",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "NY",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-20024921",
+   "source": "house",
+   "docId": "20024921",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20024921.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David",
+    "last": "Kustoff",
+    "stateDistrict": "TN08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000392",
+    "bioguideId": "K000392",
+    "name": "David Kustoff",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TN",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20035780",
+   "source": "house",
+   "docId": "20035780",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035780.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nancy",
+    "last": "Pelosi",
+    "stateDistrict": "CA11"
+   },
+   "transactions": null,
+   "member": {
+    "id": "P000197",
+    "bioguideId": "P000197",
+    "name": "Nancy Pelosi",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 11
+   }
+  },
+  {
+   "id": "house-20035775",
+   "source": "house",
+   "docId": "20035775",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035775.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001239",
+    "bioguideId": "M001239",
+    "name": "John J. McGuire III",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "VA",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-9116401",
+   "source": "house",
+   "docId": "9116401",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-05",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116401.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Keith Alan",
+    "last": "Self",
+    "stateDistrict": "TX03"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001224",
+    "bioguideId": "S001224",
+    "name": "Keith Self",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "TX",
+    "district": 3
+   }
+  },
+  {
+   "id": "house-9116399",
+   "source": "house",
+   "docId": "9116399",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rohit",
+    "last": "Khanna",
+    "stateDistrict": "CA17"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000389",
+    "bioguideId": "K000389",
+    "name": "Ro Khanna",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "CA",
+    "district": 17
+   }
+  },
+  {
+   "id": "house-20035778",
+   "source": "house",
+   "docId": "20035778",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035778.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Maria Elvira",
+    "last": "Salazar",
+    "stateDistrict": "FL27"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S000168",
+    "bioguideId": "S000168",
+    "name": "Maria Elvira Salazar",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "FL",
+    "district": 27
+   }
+  },
+  {
+   "id": "house-20035770",
+   "source": "house",
+   "docId": "20035770",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "G000583",
+    "bioguideId": "G000583",
+    "name": "Josh Gottheimer",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "NJ",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-20035662",
+   "source": "house",
+   "docId": "20035662",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001204",
+    "bioguideId": "M001204",
+    "name": "Daniel Meuser",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "PA",
+    "district": 9
+   }
+  },
+  {
+   "id": "house-10083162",
+   "source": "house",
+   "docId": "10083162",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083162.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Peter Allen",
+    "last": "Stauber",
+    "stateDistrict": "MN08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001212",
+    "bioguideId": "S001212",
+    "name": "Pete Stauber",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "MN",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20035765",
+   "source": "house",
+   "docId": "20035765",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035765.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Kelly",
+    "stateDistrict": "PA16"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000376",
+    "bioguideId": "K000376",
+    "name": "Mike Kelly",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "PA",
+    "district": 16
+   }
+  },
+  {
+   "id": "house-10083187",
+   "source": "house",
+   "docId": "10083187",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083187.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Young",
+    "last": "Kim",
+    "stateDistrict": "CA40"
+   },
+   "transactions": null,
+   "member": {
+    "id": "K000397",
+    "bioguideId": "K000397",
+    "name": "Young Kim",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "CA",
+    "district": 40
+   }
+  },
+  {
+   "id": "house-20035763",
+   "source": "house",
+   "docId": "20035763",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035763.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert E.",
+    "last": "Latta",
+    "stateDistrict": "OH05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "L000566",
+    "bioguideId": "L000566",
+    "name": "Robert E. Latta",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "OH",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-10083153",
+   "source": "house",
+   "docId": "10083153",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083153.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Austin",
+    "last": "Scott",
+    "stateDistrict": "GA08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "S001189",
+    "bioguideId": "S001189",
+    "name": "Austin Scott",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "GA",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20035751",
+   "source": "house",
+   "docId": "20035751",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035751.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null,
+   "member": {
+    "id": "W000812",
+    "bioguideId": "W000812",
+    "name": "Ann Wagner",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "MO",
+    "district": 2
+   }
+  },
+  {
+   "id": "house-20035743",
+   "source": "house",
+   "docId": "20035743",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null,
+   "member": {
+    "id": "B001292",
+    "bioguideId": "B001292",
+    "name": "Donald S. Beyer, Jr.",
+    "party": "Democrat",
+    "chamber": "house",
+    "state": "VA",
+    "district": 8
+   }
+  },
+  {
+   "id": "house-20035484",
+   "source": "house",
+   "docId": "20035484",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035484.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John J Mr",
+    "last": "McGuire",
+    "stateDistrict": "VA05"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001239",
+    "bioguideId": "M001239",
+    "name": "John J. McGuire III",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "VA",
+    "district": 5
+   }
+  },
+  {
+   "id": "house-20035734",
+   "source": "house",
+   "docId": "20035734",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035734.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Carol Devine",
+    "last": "Miller",
+    "stateDistrict": "WV01"
+   },
+   "transactions": null,
+   "member": {
+    "id": "M001205",
+    "bioguideId": "M001205",
+    "name": "Carol D. Miller",
+    "party": "Republican",
+    "chamber": "house",
+    "state": "WV",
+    "district": 1
+   }
+  }
+ ]
+}

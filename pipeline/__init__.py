@@ -1,0 +1,1 @@
+"""Congressional financial disclosure pipeline."""

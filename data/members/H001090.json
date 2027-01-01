@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001090",
+  "bioguideId": "H001090",
+  "name": "Josh Harder",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10076099",
+   "source": "house",
+   "docId": "10076099",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076099.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Harder",
+    "stateDistrict": "CA09"
+   },
+   "transactions": null
+  }
+ ]
+}

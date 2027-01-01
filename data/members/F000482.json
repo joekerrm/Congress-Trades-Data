@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000482",
+  "bioguideId": "F000482",
+  "name": "Julie Fedorchak",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "ND",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10077206",
+   "source": "house",
+   "docId": "10077206",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077206.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julie",
+    "last": "Fedorchak",
+    "stateDistrict": "ND00"
+   },
+   "transactions": null
+  }
+ ]
+}

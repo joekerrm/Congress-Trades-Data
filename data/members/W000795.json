@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000795",
+  "bioguideId": "W000795",
+  "name": "Joe Wilson",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SC",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075469",
+   "source": "house",
+   "docId": "10075469",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075469.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joe",
+    "last": "Wilson",
+    "stateDistrict": "SC02"
+   },
+   "transactions": null
+  }
+ ]
+}

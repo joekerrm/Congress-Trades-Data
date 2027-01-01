@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000176",
+  "bioguideId": "O000176",
+  "name": "Johnny Olszewski, Jr.",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075628",
+   "source": "house",
+   "docId": "10075628",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075628.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Johnny Anthony",
+    "last": "Olszewski",
+    "stateDistrict": "MD02"
+   },
+   "transactions": null
+  }
+ ]
+}

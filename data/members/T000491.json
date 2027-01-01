@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000491",
+  "bioguideId": "T000491",
+  "name": "Derek Tran",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 45
+ },
+ "filings": [
+  {
+   "id": "house-20035183",
+   "source": "house",
+   "docId": "20035183",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035183.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Derek",
+    "last": "Tran",
+    "stateDistrict": "CA45"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074943",
+   "source": "house",
+   "docId": "10074943",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074943.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Derek",
+    "last": "Tran",
+    "stateDistrict": "CA45"
+   },
+   "transactions": null
+  }
+ ]
+}

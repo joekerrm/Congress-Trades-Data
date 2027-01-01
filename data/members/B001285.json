@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001285",
+  "bioguideId": "B001285",
+  "name": "Julia Brownley",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 26
+ },
+ "filings": [
+  {
+   "id": "house-10075256",
+   "source": "house",
+   "docId": "10075256",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075256.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julia",
+    "last": "Brownley",
+    "stateDistrict": "CA26"
+   },
+   "transactions": null
+  }
+ ]
+}

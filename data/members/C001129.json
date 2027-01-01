@@ -1,0 +1,261 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001129",
+  "bioguideId": "C001129",
+  "name": "Mike Collins",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10081384",
+   "source": "house",
+   "docId": "10081384",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081384.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033840",
+   "source": "house",
+   "docId": "20033840",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033840.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031007",
+   "source": "house",
+   "docId": "20031007",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031007.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030692",
+   "source": "house",
+   "docId": "20030692",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030692.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030622",
+   "source": "house",
+   "docId": "20030622",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030622.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030466",
+   "source": "house",
+   "docId": "20030466",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030466.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030439",
+   "source": "house",
+   "docId": "20030439",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030439.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029131",
+   "source": "house",
+   "docId": "20029131",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029131.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029130",
+   "source": "house",
+   "docId": "20029130",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029130.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027962",
+   "source": "house",
+   "docId": "20027962",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027962.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027820",
+   "source": "house",
+   "docId": "20027820",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027820.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026696",
+   "source": "house",
+   "docId": "20026696",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026696.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026489",
+   "source": "house",
+   "docId": "20026489",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026489.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael A.",
+    "last": "Collins",
+    "stateDistrict": "GA10"
+   },
+   "transactions": null
+  }
+ ]
+}

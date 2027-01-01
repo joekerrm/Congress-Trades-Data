@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H000874",
+  "bioguideId": "H000874",
+  "name": "Steny H. Hoyer",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10081440",
+   "source": "house",
+   "docId": "10081440",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081440.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steny H.",
+    "last": "Hoyer",
+    "stateDistrict": "MD05"
+   },
+   "transactions": null
+  }
+ ]
+}

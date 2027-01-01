@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000344",
+  "bioguideId": "S000344",
+  "name": "Brad Sherman",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 32
+ },
+ "filings": [
+  {
+   "id": "house-9116209",
+   "source": "house",
+   "docId": "9116209",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116209.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Sherman",
+    "stateDistrict": "CA32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220780",
+   "source": "house",
+   "docId": "8220780",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-03",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220780.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Sherman",
+    "stateDistrict": "CA32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220770",
+   "source": "house",
+   "docId": "8220770",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-25",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220770.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Sherman",
+    "stateDistrict": "CA32"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220768",
+   "source": "house",
+   "docId": "8220768",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-20",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220768.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brad",
+    "last": "Sherman",
+    "stateDistrict": "CA32"
+   },
+   "transactions": null
+  }
+ ]
+}

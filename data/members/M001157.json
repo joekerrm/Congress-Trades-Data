@@ -1,0 +1,394 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001157",
+  "bioguideId": "M001157",
+  "name": "Michael T. McCaul",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-9116378",
+   "source": "house",
+   "docId": "9116378",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116377",
+   "source": "house",
+   "docId": "9116377",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-10-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116377.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116211",
+   "source": "house",
+   "docId": "9116211",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116211.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116141",
+   "source": "house",
+   "docId": "9116141",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116141.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115820",
+   "source": "house",
+   "docId": "9115820",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-04",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115820.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115728",
+   "source": "house",
+   "docId": "9115728",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-08",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115728.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221359",
+   "source": "house",
+   "docId": "8221359",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221359.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221326",
+   "source": "house",
+   "docId": "8221326",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-11",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221326.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221302",
+   "source": "house",
+   "docId": "8221302",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2026-01-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221302.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221263",
+   "source": "house",
+   "docId": "8221263",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221263.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221228",
+   "source": "house",
+   "docId": "8221228",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221228.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115684",
+   "source": "house",
+   "docId": "9115684",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115684.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115662",
+   "source": "house",
+   "docId": "9115662",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-25",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115662.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115677",
+   "source": "house",
+   "docId": "9115677",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-11",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115677.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115664",
+   "source": "house",
+   "docId": "9115664",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115664.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221173",
+   "source": "house",
+   "docId": "8221173",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-07",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221173.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221120",
+   "source": "house",
+   "docId": "8221120",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221120.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220904",
+   "source": "house",
+   "docId": "8220904",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220904.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220834",
+   "source": "house",
+   "docId": "8220834",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-17",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220834.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220754",
+   "source": "house",
+   "docId": "8220754",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-11",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220754.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael T.",
+    "last": "McCaul",
+    "stateDistrict": "TX10"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000165",
+  "bioguideId": "T000165",
+  "name": "Thomas P. Tiffany",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WI",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10076532",
+   "source": "house",
+   "docId": "10076532",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076532.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tom",
+    "last": "Tiffany",
+    "stateDistrict": "WI07"
+   },
+   "transactions": null
+  }
+ ]
+}

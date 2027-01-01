@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000179",
+  "bioguideId": "N000179",
+  "name": "Grace F. Napolitano",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 31
+ },
+ "filings": [
+  {
+   "id": "house-10063249",
+   "source": "house",
+   "docId": "10063249",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-03-04",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063249.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Grace F.",
+    "last": "Napolitano",
+    "stateDistrict": "CA31"
+   },
+   "transactions": null
+  }
+ ]
+}

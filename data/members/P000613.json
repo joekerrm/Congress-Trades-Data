@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000613",
+  "bioguideId": "P000613",
+  "name": "Jimmy Panetta",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 19
+ },
+ "filings": [
+  {
+   "id": "house-10074944",
+   "source": "house",
+   "docId": "10074944",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074944.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jimmy",
+    "last": "Panetta",
+    "stateDistrict": "CA19"
+   },
+   "transactions": null
+  }
+ ]
+}

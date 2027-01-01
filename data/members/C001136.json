@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001136",
+  "bioguideId": "C001136",
+  "name": "Herbert C. Conaway, Jr.",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10081464",
+   "source": "house",
+   "docId": "10081464",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081464.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Herb",
+    "last": "Conaway",
+    "stateDistrict": "NJ03"
+   },
+   "transactions": null
+  }
+ ]
+}

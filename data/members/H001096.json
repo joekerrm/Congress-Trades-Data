@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001096",
+  "bioguideId": "H001096",
+  "name": "Harriet M. Hageman",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WY",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-20037952",
+   "source": "house",
+   "docId": "20037952",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037952.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harriet",
+    "last": "Hageman",
+    "stateDistrict": "WY00"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035776",
+   "source": "house",
+   "docId": "20035776",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harriet",
+    "last": "Hageman",
+    "stateDistrict": "WY00"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076067",
+   "source": "house",
+   "docId": "10076067",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076067.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Harriet",
+    "last": "Hageman",
+    "stateDistrict": "WY00"
+   },
+   "transactions": null
+  }
+ ]
+}

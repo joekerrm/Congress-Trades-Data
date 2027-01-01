@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001188",
+  "bioguideId": "M001188",
+  "name": "Grace Meng",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20021826",
+   "source": "house",
+   "docId": "20021826",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20021826.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Grace",
+    "last": "Meng",
+    "stateDistrict": "NY06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075835",
+   "source": "house",
+   "docId": "10075835",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075835.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Grace",
+    "last": "Meng",
+    "stateDistrict": "NY06"
+   },
+   "transactions": null
+  }
+ ]
+}

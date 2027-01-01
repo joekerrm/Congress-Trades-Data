@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "N000193",
+  "bioguideId": "N000193",
+  "name": "Zachary Nunn",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IA",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10075011",
+   "source": "house",
+   "docId": "10075011",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075011.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Zach",
+    "last": "Nunn",
+    "stateDistrict": "IA03"
+   },
+   "transactions": null
+  }
+ ]
+}

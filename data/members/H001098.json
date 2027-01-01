@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001098",
+  "bioguideId": "H001098",
+  "name": "Abraham J. Hamadeh",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10074768",
+   "source": "house",
+   "docId": "10074768",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074768.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Abraham",
+    "last": "Hamadeh",
+    "stateDistrict": "AZ08"
+   },
+   "transactions": null
+  }
+ ]
+}

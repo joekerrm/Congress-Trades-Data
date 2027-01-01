@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S000929",
+  "bioguideId": "S000929",
+  "name": "Victoria Spartz",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10077259",
+   "source": "house",
+   "docId": "10077259",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077259.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Victoria",
+    "last": "Spartz",
+    "stateDistrict": "IN05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030233",
+   "source": "house",
+   "docId": "20030233",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030233.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Victoria",
+    "last": "Spartz",
+    "stateDistrict": "IN05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026754",
+   "source": "house",
+   "docId": "20026754",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026754.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Victoria",
+    "last": "Spartz",
+    "stateDistrict": "IN05"
+   },
+   "transactions": null
+  }
+ ]
+}

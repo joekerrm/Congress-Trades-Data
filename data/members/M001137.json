@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001137",
+  "bioguideId": "M001137",
+  "name": "Gregory W. Meeks",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10077964",
+   "source": "house",
+   "docId": "10077964",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077964.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gregory W.",
+    "last": "Meeks",
+    "stateDistrict": "NY05"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000616",
+  "bioguideId": "P000616",
+  "name": "Dean Phillips",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MN",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10063264",
+   "source": "house",
+   "docId": "10063264",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-04-23",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063264.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dean",
+    "last": "Phillips",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220736",
+   "source": "house",
+   "docId": "8220736",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-01-31",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/8220736.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dean",
+    "last": "Phillips",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220735",
+   "source": "house",
+   "docId": "8220735",
+   "filingType": "blind_trust",
+   "reportYear": 2025,
+   "filingDate": "2025-01-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/8220735.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dean",
+    "last": "Phillips",
+    "stateDistrict": "MN03"
+   },
+   "transactions": null
+  }
+ ]
+}

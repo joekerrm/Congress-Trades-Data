@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001061",
+  "bioguideId": "C001061",
+  "name": "Emanuel Cleaver",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MO",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10077708",
+   "source": "house",
+   "docId": "10077708",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077708.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Emanuel",
+    "last": "Cleaver",
+    "stateDistrict": "MO05"
+   },
+   "transactions": null
+  }
+ ]
+}

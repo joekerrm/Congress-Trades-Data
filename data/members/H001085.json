@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001085",
+  "bioguideId": "H001085",
+  "name": "Chrissy Houlahan",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10077226",
+   "source": "house",
+   "docId": "10077226",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077226.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chrissy",
+    "last": "Houlahan",
+    "stateDistrict": "PA06"
+   },
+   "transactions": null
+  }
+ ]
+}

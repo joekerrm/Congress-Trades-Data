@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000609",
+  "bioguideId": "P000609",
+  "name": "Gary J. Palmer",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AL",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10075305",
+   "source": "house",
+   "docId": "10075305",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075305.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gary",
+    "last": "Palmer",
+    "stateDistrict": "AL06"
+   },
+   "transactions": null
+  }
+ ]
+}

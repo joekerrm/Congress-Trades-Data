@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000381",
+  "bioguideId": "A000381",
+  "name": "Yassamin Ansari",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10078188",
+   "source": "house",
+   "docId": "10078188",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078188.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Yassamin",
+    "last": "Ansari",
+    "stateDistrict": "AZ03"
+   },
+   "transactions": null
+  }
+ ]
+}

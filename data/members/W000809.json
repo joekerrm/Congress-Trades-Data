@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000809",
+  "bioguideId": "W000809",
+  "name": "Steve Womack",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AR",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10076686",
+   "source": "house",
+   "docId": "10076686",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076686.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steve",
+    "last": "Womack",
+    "stateDistrict": "AR03"
+   },
+   "transactions": null
+  }
+ ]
+}

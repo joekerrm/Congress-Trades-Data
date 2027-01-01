@@ -1,0 +1,489 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000398",
+  "bioguideId": "K000398",
+  "name": "Thomas H. Kean, Jr.",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-20038047",
+   "source": "house",
+   "docId": "20038047",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038047.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20036844",
+   "source": "house",
+   "docId": "20036844",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036844.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035591",
+   "source": "house",
+   "docId": "20035591",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035591.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035431",
+   "source": "house",
+   "docId": "20035431",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035431.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035273",
+   "source": "house",
+   "docId": "20035273",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035273.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075136",
+   "source": "house",
+   "docId": "10075136",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075136.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035003",
+   "source": "house",
+   "docId": "20035003",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035003.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034783",
+   "source": "house",
+   "docId": "20034783",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034783.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034616",
+   "source": "house",
+   "docId": "20034616",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034616.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034327",
+   "source": "house",
+   "docId": "20034327",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034327.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034190",
+   "source": "house",
+   "docId": "20034190",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034190.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034025",
+   "source": "house",
+   "docId": "20034025",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034025.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033821",
+   "source": "house",
+   "docId": "20033821",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033821.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033659",
+   "source": "house",
+   "docId": "20033659",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033659.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033474",
+   "source": "house",
+   "docId": "20033474",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033474.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032269",
+   "source": "house",
+   "docId": "20032269",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032269.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032089",
+   "source": "house",
+   "docId": "20032089",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032089.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030946",
+   "source": "house",
+   "docId": "20030946",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030946.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030671",
+   "source": "house",
+   "docId": "20030671",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030671.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030491",
+   "source": "house",
+   "docId": "20030491",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030491.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030275",
+   "source": "house",
+   "docId": "20030275",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030275.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030155",
+   "source": "house",
+   "docId": "20030155",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030155.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027931",
+   "source": "house",
+   "docId": "20027931",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027931.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026802",
+   "source": "house",
+   "docId": "20026802",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026802.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026591",
+   "source": "house",
+   "docId": "20026591",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026591.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas H.",
+    "last": "Kean",
+    "stateDistrict": "NJ07"
+   },
+   "transactions": null
+  }
+ ]
+}

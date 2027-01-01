@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001081",
+  "bioguideId": "H001081",
+  "name": "Jahana Hayes",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CT",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10076853",
+   "source": "house",
+   "docId": "10076853",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076853.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jahana",
+    "last": "Hayes",
+    "stateDistrict": "CT05"
+   },
+   "transactions": null
+  }
+ ]
+}

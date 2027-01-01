@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001051",
+  "bioguideId": "C001051",
+  "name": "John R. Carter",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 31
+ },
+ "filings": [
+  {
+   "id": "house-10077379",
+   "source": "house",
+   "docId": "10077379",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077379.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John R.",
+    "last": "Carter",
+    "stateDistrict": "TX31"
+   },
+   "transactions": null
+  }
+ ]
+}

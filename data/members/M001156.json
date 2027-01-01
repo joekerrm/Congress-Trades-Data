@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001156",
+  "bioguideId": "M001156",
+  "name": "Patrick T. McHenry",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10063331",
+   "source": "house",
+   "docId": "10063331",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-31",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063331.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Patrick T.",
+    "last": "McHenry",
+    "stateDistrict": "NC10"
+   },
+   "transactions": null
+  }
+ ]
+}

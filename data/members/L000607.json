@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000607",
+  "bioguideId": "L000607",
+  "name": "Sam T. Liccardo",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 16
+ },
+ "filings": [
+  {
+   "id": "house-20037958",
+   "source": "house",
+   "docId": "20037958",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037958.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam T.",
+    "last": "Liccardo",
+    "stateDistrict": "CA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116426",
+   "source": "house",
+   "docId": "9116426",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-30",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116426.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam T.",
+    "last": "Liccardo",
+    "stateDistrict": "CA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034736",
+   "source": "house",
+   "docId": "20034736",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034736.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam T.",
+    "last": "Liccardo",
+    "stateDistrict": "CA16"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078554",
+   "source": "house",
+   "docId": "10078554",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078554.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam T.",
+    "last": "Liccardo",
+    "stateDistrict": "CA16"
+   },
+   "transactions": null
+  }
+ ]
+}

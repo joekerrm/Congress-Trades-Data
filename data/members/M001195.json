@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001195",
+  "bioguideId": "M001195",
+  "name": "Alexander X. Mooney",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WV",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10063352",
+   "source": "house",
+   "docId": "10063352",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063352.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Alexander Xavier",
+    "last": "Mooney",
+    "stateDistrict": "WV02"
+   },
+   "transactions": null
+  }
+ ]
+}

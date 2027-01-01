@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001248",
+  "bioguideId": "B001248",
+  "name": "Michael C. Burgess",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 26
+ },
+ "filings": [
+  {
+   "id": "house-10063293",
+   "source": "house",
+   "docId": "10063293",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063293.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael C.",
+    "last": "Burgess",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B000740",
+  "bioguideId": "B000740",
+  "name": "Stephanie I. Bice",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OK",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10077486",
+   "source": "house",
+   "docId": "10077486",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077486.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Stephanie",
+    "last": "Bice",
+    "stateDistrict": "OK05"
+   },
+   "transactions": null
+  }
+ ]
+}

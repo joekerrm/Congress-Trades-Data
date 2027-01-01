@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000380",
+  "bioguideId": "K000380",
+  "name": "Daniel T. Kildee",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MI",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10063228",
+   "source": "house",
+   "docId": "10063228",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063228.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel T.",
+    "last": "Kildee",
+    "stateDistrict": "MI08"
+   },
+   "transactions": null
+  }
+ ]
+}

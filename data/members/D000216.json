@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000216",
+  "bioguideId": "D000216",
+  "name": "Rosa L. DeLauro",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CT",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10078564",
+   "source": "house",
+   "docId": "10078564",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078564.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rosa L.",
+    "last": "DeLauro",
+    "stateDistrict": "CT03"
+   },
+   "transactions": null
+  }
+ ]
+}

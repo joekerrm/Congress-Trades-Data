@@ -1,0 +1,318 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001292",
+  "bioguideId": "B001292",
+  "name": "Donald S. Beyer, Jr.",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-20035743",
+   "source": "house",
+   "docId": "20035743",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035743.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035555",
+   "source": "house",
+   "docId": "20035555",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035555.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035349",
+   "source": "house",
+   "docId": "20035349",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035349.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035106",
+   "source": "house",
+   "docId": "20035106",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035106.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10081234",
+   "source": "house",
+   "docId": "10081234",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-07-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081234.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034891",
+   "source": "house",
+   "docId": "20034891",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034891.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075444",
+   "source": "house",
+   "docId": "10075444",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075444.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034085",
+   "source": "house",
+   "docId": "20034085",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034085.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033903",
+   "source": "house",
+   "docId": "20033903",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033903.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033714",
+   "source": "house",
+   "docId": "20033714",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033714.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033325",
+   "source": "house",
+   "docId": "20033325",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033325.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032200",
+   "source": "house",
+   "docId": "20032200",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032200.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030746",
+   "source": "house",
+   "docId": "20030746",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030746.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030262",
+   "source": "house",
+   "docId": "20030262",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030262.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027932",
+   "source": "house",
+   "docId": "20027932",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027932.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026517",
+   "source": "house",
+   "docId": "20026517",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026517.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Donald Sternoff",
+    "last": "Beyer",
+    "stateDistrict": "VA08"
+   },
+   "transactions": null
+  }
+ ]
+}

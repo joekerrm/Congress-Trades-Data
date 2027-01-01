@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000530",
+  "bioguideId": "D000530",
+  "name": "Christopher R. Deluzio",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 17
+ },
+ "filings": [
+  {
+   "id": "house-10074671",
+   "source": "house",
+   "docId": "10074671",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074671.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Christopher",
+    "last": "Deluzio",
+    "stateDistrict": "PA17"
+   },
+   "transactions": null
+  }
+ ]
+}

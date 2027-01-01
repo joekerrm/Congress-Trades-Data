@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001095",
+  "bioguideId": "H001095",
+  "name": "Wesley Hunt",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 38
+ },
+ "filings": [
+  {
+   "id": "house-10081489",
+   "source": "house",
+   "docId": "10081489",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081489.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Wesley",
+    "last": "Hunt",
+    "stateDistrict": "TX38"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078168",
+   "source": "house",
+   "docId": "10078168",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078168.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Wesley",
+    "last": "Hunt",
+    "stateDistrict": "TX38"
+   },
+   "transactions": null
+  }
+ ]
+}

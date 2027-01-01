@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000454",
+  "bioguideId": "F000454",
+  "name": "Bill Foster",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-10074956",
+   "source": "house",
+   "docId": "10074956",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074956.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bill William",
+    "last": "Foster",
+    "stateDistrict": "IL11"
+   },
+   "transactions": null
+  }
+ ]
+}

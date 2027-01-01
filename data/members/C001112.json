@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001112",
+  "bioguideId": "C001112",
+  "name": "Salud O. Carbajal",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 24
+ },
+ "filings": [
+  {
+   "id": "house-10077955",
+   "source": "house",
+   "docId": "10077955",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-23",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077955.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Salud O.",
+    "last": "Carbajal",
+    "stateDistrict": "CA24"
+   },
+   "transactions": null
+  }
+ ]
+}

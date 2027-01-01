@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "Z000018",
+  "bioguideId": "Z000018",
+  "name": "Ryan K. Zinke",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MT",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10076292",
+   "source": "house",
+   "docId": "10076292",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076292.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ryan K.",
+    "last": "Zinke",
+    "stateDistrict": "MT01"
+   },
+   "transactions": null
+  }
+ ]
+}

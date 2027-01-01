@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000459",
+  "bioguideId": "F000459",
+  "name": "Charles J. \"Chuck\" Fleischmann",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-9116403",
+   "source": "house",
+   "docId": "9116403",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116403.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116290",
+   "source": "house",
+   "docId": "9116290",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116290.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116212",
+   "source": "house",
+   "docId": "9116212",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116212.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116159",
+   "source": "house",
+   "docId": "9116159",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116159.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115821",
+   "source": "house",
+   "docId": "9115821",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-12",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115821.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115704",
+   "source": "house",
+   "docId": "9115704",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-20",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9115704.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221321",
+   "source": "house",
+   "docId": "8221321",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/8221321.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221237",
+   "source": "house",
+   "docId": "8221237",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221237.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9115670",
+   "source": "house",
+   "docId": "9115670",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/9115670.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220902",
+   "source": "house",
+   "docId": "8220902",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220902.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220753",
+   "source": "house",
+   "docId": "8220753",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-10",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220753.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Charles J. \"Chuck\"",
+    "last": "Fleischmann",
+    "stateDistrict": "TN03"
+   },
+   "transactions": null
+  }
+ ]
+}

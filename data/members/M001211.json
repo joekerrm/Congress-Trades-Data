@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001211",
+  "bioguideId": "M001211",
+  "name": "Mary E. Miller",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IL",
+  "district": 15
+ },
+ "filings": [
+  {
+   "id": "house-10076451",
+   "source": "house",
+   "docId": "10076451",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076451.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mary",
+    "last": "Miller",
+    "stateDistrict": "IL15"
+   },
+   "transactions": null
+  }
+ ]
+}

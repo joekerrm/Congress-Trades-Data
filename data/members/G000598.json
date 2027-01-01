@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000598",
+  "bioguideId": "G000598",
+  "name": "Robert Garcia",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 42
+ },
+ "filings": [
+  {
+   "id": "house-10076607",
+   "source": "house",
+   "docId": "10076607",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076607.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert",
+    "last": "Garcia",
+    "stateDistrict": "CA42"
+   },
+   "transactions": null
+  }
+ ]
+}

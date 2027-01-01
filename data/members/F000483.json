@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000483",
+  "bioguideId": "F000483",
+  "name": "Laura Friedman",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 30
+ },
+ "filings": [
+  {
+   "id": "house-20034563",
+   "source": "house",
+   "docId": "20034563",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034563.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laura",
+    "last": "Friedman",
+    "stateDistrict": "CA30"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076263",
+   "source": "house",
+   "docId": "10076263",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076263.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laura",
+    "last": "Friedman",
+    "stateDistrict": "CA30"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034355",
+   "source": "house",
+   "docId": "20034355",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034355.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laura",
+    "last": "Friedman",
+    "stateDistrict": "CA30"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032250",
+   "source": "house",
+   "docId": "20032250",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032250.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laura",
+    "last": "Friedman",
+    "stateDistrict": "CA30"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032051",
+   "source": "house",
+   "docId": "20032051",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032051.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Laura",
+    "last": "Friedman",
+    "stateDistrict": "CA30"
+   },
+   "transactions": null
+  }
+ ]
+}

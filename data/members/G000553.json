@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000553",
+  "bioguideId": "G000553",
+  "name": "Al Green",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10076561",
+   "source": "house",
+   "docId": "10076561",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076561.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Al",
+    "last": "Green",
+    "stateDistrict": "TX09"
+   },
+   "transactions": null
+  }
+ ]
+}

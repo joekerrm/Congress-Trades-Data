@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001103",
+  "bioguideId": "C001103",
+  "name": "Earl L. \"Buddy\" Carter",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10076245",
+   "source": "house",
+   "docId": "10076245",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076245.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Earl Leroy",
+    "last": "Carter",
+    "stateDistrict": "GA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034502",
+   "source": "house",
+   "docId": "20034502",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034502.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Earl Leroy",
+    "last": "Carter",
+    "stateDistrict": "GA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030632",
+   "source": "house",
+   "docId": "20030632",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030632.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Earl Leroy",
+    "last": "Carter",
+    "stateDistrict": "GA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030215",
+   "source": "house",
+   "docId": "20030215",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030215.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Earl Leroy",
+    "last": "Carter",
+    "stateDistrict": "GA01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027913",
+   "source": "house",
+   "docId": "20027913",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027913.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Earl Leroy",
+    "last": "Carter",
+    "stateDistrict": "GA01"
+   },
+   "transactions": null
+  }
+ ]
+}

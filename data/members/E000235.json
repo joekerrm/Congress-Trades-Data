@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000235",
+  "bioguideId": "E000235",
+  "name": "Mike Ezell",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MS",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10075579",
+   "source": "house",
+   "docId": "10075579",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-22",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075579.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Walter Michael",
+    "last": "Ezell",
+    "stateDistrict": "MS04"
+   },
+   "transactions": null
+  }
+ ]
+}

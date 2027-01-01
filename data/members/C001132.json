@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001132",
+  "bioguideId": "C001132",
+  "name": "Elijah Crane",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AZ",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076777",
+   "source": "house",
+   "docId": "10076777",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076777.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Eli",
+    "last": "Crane",
+    "stateDistrict": "AZ02"
+   },
+   "transactions": null
+  }
+ ]
+}

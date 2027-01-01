@@ -1,0 +1,489 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000583",
+  "bioguideId": "G000583",
+  "name": "Josh Gottheimer",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-20037978",
+   "source": "house",
+   "docId": "20037978",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037978.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035770",
+   "source": "house",
+   "docId": "20035770",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035770.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035590",
+   "source": "house",
+   "docId": "20035590",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035590.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035455",
+   "source": "house",
+   "docId": "20035455",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035455.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035186",
+   "source": "house",
+   "docId": "20035186",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035186.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074410",
+   "source": "house",
+   "docId": "10074410",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074410.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034938",
+   "source": "house",
+   "docId": "20034938",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034938.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034693",
+   "source": "house",
+   "docId": "20034693",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034693.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034585",
+   "source": "house",
+   "docId": "20034585",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034585.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034305",
+   "source": "house",
+   "docId": "20034305",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034305.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034130",
+   "source": "house",
+   "docId": "20034130",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034130.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033930",
+   "source": "house",
+   "docId": "20033930",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033930.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033756",
+   "source": "house",
+   "docId": "20033756",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033756.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033576",
+   "source": "house",
+   "docId": "20033576",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033576.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033398",
+   "source": "house",
+   "docId": "20033398",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033398.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032246",
+   "source": "house",
+   "docId": "20032246",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032246.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031032",
+   "source": "house",
+   "docId": "20031032",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031032.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030848",
+   "source": "house",
+   "docId": "20030848",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030848.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030621",
+   "source": "house",
+   "docId": "20030621",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030621.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030462",
+   "source": "house",
+   "docId": "20030462",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030462.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030338",
+   "source": "house",
+   "docId": "20030338",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030338.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029083",
+   "source": "house",
+   "docId": "20029083",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029083.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027901",
+   "source": "house",
+   "docId": "20027901",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027901.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026732",
+   "source": "house",
+   "docId": "20026732",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026732.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026533",
+   "source": "house",
+   "docId": "20026533",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026533.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Gottheimer",
+    "stateDistrict": "NJ05"
+   },
+   "transactions": null
+  }
+ ]
+}

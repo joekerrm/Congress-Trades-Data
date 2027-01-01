@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001190",
+  "bioguideId": "S001190",
+  "name": "Bradley Scott Schneider",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10075108",
+   "source": "house",
+   "docId": "10075108",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075108.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bradley S.",
+    "last": "Schneider",
+    "stateDistrict": "IL10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030594",
+   "source": "house",
+   "docId": "20030594",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030594.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bradley S.",
+    "last": "Schneider",
+    "stateDistrict": "IL10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030591",
+   "source": "house",
+   "docId": "20030591",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030591.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bradley S.",
+    "last": "Schneider",
+    "stateDistrict": "IL10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027911",
+   "source": "house",
+   "docId": "20027911",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027911.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bradley S.",
+    "last": "Schneider",
+    "stateDistrict": "IL10"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000466",
+  "bioguideId": "F000466",
+  "name": "Brian K. Fitzpatrick",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10074614",
+   "source": "house",
+   "docId": "10074614",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074614.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brian",
+    "last": "Fitzpatrick",
+    "stateDistrict": "PA01"
+   },
+   "transactions": null
+  }
+ ]
+}

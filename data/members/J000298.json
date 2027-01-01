@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000298",
+  "bioguideId": "J000298",
+  "name": "Pramila Jayapal",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10076844",
+   "source": "house",
+   "docId": "10076844",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076844.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pramila",
+    "last": "Jayapal",
+    "stateDistrict": "WA07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034160",
+   "source": "house",
+   "docId": "20034160",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034160.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pramila",
+    "last": "Jayapal",
+    "stateDistrict": "WA07"
+   },
+   "transactions": null
+  }
+ ]
+}

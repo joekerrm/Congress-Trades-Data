@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000614",
+  "bioguideId": "P000614",
+  "name": "Chris Pappas",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NH",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077615",
+   "source": "house",
+   "docId": "10077615",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077615.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Chris",
+    "last": "Pappas",
+    "stateDistrict": "NH01"
+   },
+   "transactions": null
+  }
+ ]
+}

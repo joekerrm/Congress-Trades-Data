@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001119",
+  "bioguideId": "C001119",
+  "name": "Angie Craig",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MN",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-9116157",
+   "source": "house",
+   "docId": "9116157",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116157.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Angela Dawn",
+    "last": "Craig",
+    "stateDistrict": "MN02"
+   },
+   "transactions": null
+  }
+ ]
+}

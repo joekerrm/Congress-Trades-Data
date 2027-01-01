@@ -1,0 +1,432 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001327",
+  "bioguideId": "B001327",
+  "name": "Robert P. Bresnahan, Jr.",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10075331",
+   "source": "house",
+   "docId": "10075331",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075331.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035216",
+   "source": "house",
+   "docId": "20035216",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035216.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034202",
+   "source": "house",
+   "docId": "20034202",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034202.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034044",
+   "source": "house",
+   "docId": "20034044",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034044.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033574",
+   "source": "house",
+   "docId": "20033574",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033574.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032276",
+   "source": "house",
+   "docId": "20032276",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032276.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030998",
+   "source": "house",
+   "docId": "20030998",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030998.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030857",
+   "source": "house",
+   "docId": "20030857",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030857.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030635",
+   "source": "house",
+   "docId": "20030635",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030635.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030546",
+   "source": "house",
+   "docId": "20030546",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030546.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030482",
+   "source": "house",
+   "docId": "20030482",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030482.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030433",
+   "source": "house",
+   "docId": "20030433",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030433.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030336",
+   "source": "house",
+   "docId": "20030336",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030336.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030312",
+   "source": "house",
+   "docId": "20030312",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030312.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030291",
+   "source": "house",
+   "docId": "20030291",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030291.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030238",
+   "source": "house",
+   "docId": "20030238",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030238.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030212",
+   "source": "house",
+   "docId": "20030212",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030212.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029055",
+   "source": "house",
+   "docId": "20029055",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029055.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029034",
+   "source": "house",
+   "docId": "20029034",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029034.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027940",
+   "source": "house",
+   "docId": "20027940",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027940.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027923",
+   "source": "house",
+   "docId": "20027923",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027923.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20024346",
+   "source": "house",
+   "docId": "20024346",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20024346.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rob",
+    "last": "Bresnahan",
+    "stateDistrict": "PA08"
+   },
+   "transactions": null
+  }
+ ]
+}

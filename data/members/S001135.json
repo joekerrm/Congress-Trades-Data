@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001135",
+  "bioguideId": "S001135",
+  "name": "Michelle Steel",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 45
+ },
+ "filings": [
+  {
+   "id": "house-10063281",
+   "source": "house",
+   "docId": "10063281",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-03-23",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063281.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michelle",
+    "last": "Steel",
+    "stateDistrict": "CA45"
+   },
+   "transactions": null
+  }
+ ]
+}

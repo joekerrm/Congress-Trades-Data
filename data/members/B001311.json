@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001311",
+  "bioguideId": "B001311",
+  "name": "Dan Bishop",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10063263",
+   "source": "house",
+   "docId": "10063263",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-17",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063263.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dan Daniel",
+    "last": "Bishop",
+    "stateDistrict": "NC08"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001115",
+  "bioguideId": "C001115",
+  "name": "Michael Cloud",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 27
+ },
+ "filings": [
+  {
+   "id": "house-10077004",
+   "source": "house",
+   "docId": "10077004",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077004.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael",
+    "last": "Cloud",
+    "stateDistrict": "TX27"
+   },
+   "transactions": null
+  }
+ ]
+}

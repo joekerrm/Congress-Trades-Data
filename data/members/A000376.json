@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000376",
+  "bioguideId": "A000376",
+  "name": "Colin Z. Allred",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 32
+ },
+ "filings": [
+  {
+   "id": "house-10084300",
+   "source": "house",
+   "docId": "10084300",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10084300.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Colin",
+    "last": "Allred",
+    "stateDistrict": "TX33"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10063338",
+   "source": "house",
+   "docId": "10063338",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-05-02",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063338.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Colin",
+    "last": "Allred",
+    "stateDistrict": "TX32"
+   },
+   "transactions": null
+  }
+ ]
+}

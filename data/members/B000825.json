@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B000825",
+  "bioguideId": "B000825",
+  "name": "Lauren Boebert",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CO",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10078175",
+   "source": "house",
+   "docId": "10078175",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-09-24",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078175.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lauren",
+    "last": "Boebert",
+    "stateDistrict": "CO04"
+   },
+   "transactions": null
+  }
+ ]
+}

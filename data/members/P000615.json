@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000615",
+  "bioguideId": "P000615",
+  "name": "Greg Pence",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10063314",
+   "source": "house",
+   "docId": "10063314",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063314.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gregory J.",
+    "last": "Pence",
+    "stateDistrict": "IN06"
+   },
+   "transactions": null
+  }
+ ]
+}

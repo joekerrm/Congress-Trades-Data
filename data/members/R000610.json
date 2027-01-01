@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000610",
+  "bioguideId": "R000610",
+  "name": "Guy Reschenthaler",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10075419",
+   "source": "house",
+   "docId": "10075419",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-24",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075419.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Guy Mr",
+    "last": "Reschenthaler",
+    "stateDistrict": "PA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030371",
+   "source": "house",
+   "docId": "20030371",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030371.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Guy Mr",
+    "last": "Reschenthaler",
+    "stateDistrict": "PA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030237",
+   "source": "house",
+   "docId": "20030237",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030237.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Guy Mr",
+    "last": "Reschenthaler",
+    "stateDistrict": "PA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026547",
+   "source": "house",
+   "docId": "20026547",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026547.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Guy Mr",
+    "last": "Reschenthaler",
+    "stateDistrict": "PA14"
+   },
+   "transactions": null
+  }
+ ]
+}

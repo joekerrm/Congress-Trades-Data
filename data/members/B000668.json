@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B000668",
+  "bioguideId": "B000668",
+  "name": "Cliff Bentz",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OR",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075533",
+   "source": "house",
+   "docId": "10075533",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075533.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Cliff",
+    "last": "Bentz",
+    "stateDistrict": "OR02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034524",
+   "source": "house",
+   "docId": "20034524",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034524.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Cliff",
+    "last": "Bentz",
+    "stateDistrict": "OR02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030646",
+   "source": "house",
+   "docId": "20030646",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030646.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Cliff",
+    "last": "Bentz",
+    "stateDistrict": "OR02"
+   },
+   "transactions": null
+  }
+ ]
+}

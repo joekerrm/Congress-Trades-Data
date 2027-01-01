@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001321",
+  "bioguideId": "B001321",
+  "name": "Tom Barrett",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10081387",
+   "source": "house",
+   "docId": "10081387",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081387.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Thomas More",
+    "last": "Barrett",
+    "stateDistrict": "MI07"
+   },
+   "transactions": null
+  }
+ ]
+}

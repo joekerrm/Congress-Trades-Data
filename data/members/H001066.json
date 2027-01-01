@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001066",
+  "bioguideId": "H001066",
+  "name": "Steven Horsford",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NV",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077978",
+   "source": "house",
+   "docId": "10077978",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077978.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Steven A.",
+    "last": "Horsford",
+    "stateDistrict": "NV04"
+   },
+   "transactions": null
+  }
+ ]
+}

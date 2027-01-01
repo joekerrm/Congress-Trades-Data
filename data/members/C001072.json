@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001072",
+  "bioguideId": "C001072",
+  "name": "André Carson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IN",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10077495",
+   "source": "house",
+   "docId": "10077495",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077495.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "André",
+    "last": "Carson",
+    "stateDistrict": "IN07"
+   },
+   "transactions": null
+  }
+ ]
+}

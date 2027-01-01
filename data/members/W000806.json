@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000806",
+  "bioguideId": "W000806",
+  "name": "Daniel Webster",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 11
+ },
+ "filings": [
+  {
+   "id": "house-20034562",
+   "source": "house",
+   "docId": "20034562",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034562.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Webster",
+    "stateDistrict": "FL11"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076872",
+   "source": "house",
+   "docId": "10076872",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Webster",
+    "stateDistrict": "FL11"
+   },
+   "transactions": null
+  }
+ ]
+}

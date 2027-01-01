@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000596",
+  "bioguideId": "L000596",
+  "name": "Anna Paulina Luna",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-10076371",
+   "source": "house",
+   "docId": "10076371",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076371.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Anna",
+    "last": "Paulina Luna",
+    "stateDistrict": "FL13"
+   },
+   "transactions": null
+  }
+ ]
+}

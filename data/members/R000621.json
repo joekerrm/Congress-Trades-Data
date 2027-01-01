@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000621",
+  "bioguideId": "R000621",
+  "name": "Emily Randall",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "WA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10076237",
+   "source": "house",
+   "docId": "10076237",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076237.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Emily",
+    "last": "Randall",
+    "stateDistrict": "WA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026756",
+   "source": "house",
+   "docId": "20026756",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026756.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Emily",
+    "last": "Randall",
+    "stateDistrict": "WA06"
+   },
+   "transactions": null
+  }
+ ]
+}

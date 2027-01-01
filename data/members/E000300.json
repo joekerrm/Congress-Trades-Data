@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000300",
+  "bioguideId": "E000300",
+  "name": "Gabe Evans",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CO",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10078293",
+   "source": "house",
+   "docId": "10078293",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078293.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Timothy Gabriel Joseph",
+    "last": "Evans",
+    "stateDistrict": "CO08"
+   },
+   "transactions": null
+  }
+ ]
+}

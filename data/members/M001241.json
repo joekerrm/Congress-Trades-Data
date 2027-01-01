@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001241",
+  "bioguideId": "M001241",
+  "name": "Dave Min",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 47
+ },
+ "filings": [
+  {
+   "id": "house-10075550",
+   "source": "house",
+   "docId": "10075550",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075550.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dave",
+    "last": "Min",
+    "stateDistrict": "CA47"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029100",
+   "source": "house",
+   "docId": "20029100",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029100.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Dave",
+    "last": "Min",
+    "stateDistrict": "CA47"
+   },
+   "transactions": null
+  }
+ ]
+}

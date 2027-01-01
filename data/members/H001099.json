@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001099",
+  "bioguideId": "H001099",
+  "name": "Mike Haridopolos",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10076343",
+   "source": "house",
+   "docId": "10076343",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076343.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mike",
+    "last": "Haridopolos",
+    "stateDistrict": "FL08"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B000574",
+  "bioguideId": "B000574",
+  "name": "Earl Blumenauer",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OR",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10063241",
+   "source": "house",
+   "docId": "10063241",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063241.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Earl",
+    "last": "Blumenauer",
+    "stateDistrict": "OR03"
+   },
+   "transactions": null
+  }
+ ]
+}

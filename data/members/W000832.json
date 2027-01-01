@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000832",
+  "bioguideId": "W000832",
+  "name": "Aisha Wahab",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-9116416",
+   "source": "house",
+   "docId": "9116416",
+   "filingType": "amendment",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/9116416.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Aisha",
+    "last": "Wahab",
+    "stateDistrict": "CA14"
+   },
+   "transactions": null
+  }
+ ]
+}

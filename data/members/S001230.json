@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001230",
+  "bioguideId": "S001230",
+  "name": "Suhas Subramanyam",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "VA",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10078081",
+   "source": "house",
+   "docId": "10078081",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078081.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suhas",
+    "last": "Subramanyam",
+    "stateDistrict": "VA10"
+   },
+   "transactions": null
+  }
+ ]
+}

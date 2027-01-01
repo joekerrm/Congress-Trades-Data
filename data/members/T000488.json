@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000488",
+  "bioguideId": "T000488",
+  "name": "Shri Thanedar",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MI",
+  "district": 13
+ },
+ "filings": [
+  {
+   "id": "house-20033910",
+   "source": "house",
+   "docId": "20033910",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033910.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Shri",
+    "last": "Thanedar",
+    "stateDistrict": "MI13"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075203",
+   "source": "house",
+   "docId": "10075203",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075203.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Shri",
+    "last": "Thanedar",
+    "stateDistrict": "MI13"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030869",
+   "source": "house",
+   "docId": "20030869",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030869.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Shri",
+    "last": "Thanedar",
+    "stateDistrict": "MI13"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001118",
+  "bioguideId": "C001118",
+  "name": "Ben Cline",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "VA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10081459",
+   "source": "house",
+   "docId": "10081459",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081459.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Benjamin Lee",
+    "last": "Cline",
+    "stateDistrict": "VA06"
+   },
+   "transactions": null
+  }
+ ]
+}

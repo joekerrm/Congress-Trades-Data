@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000622",
+  "bioguideId": "R000622",
+  "name": "Josh Riley",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 19
+ },
+ "filings": [
+  {
+   "id": "house-10074651",
+   "source": "house",
+   "docId": "10074651",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074651.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Riley",
+    "stateDistrict": "NY19"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000599",
+  "bioguideId": "R000599",
+  "name": "Raul Ruiz",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 25
+ },
+ "filings": [
+  {
+   "id": "house-10076447",
+   "source": "house",
+   "docId": "10076447",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076447.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Raul",
+    "last": "Ruiz",
+    "stateDistrict": "CA25"
+   },
+   "transactions": null
+  }
+ ]
+}

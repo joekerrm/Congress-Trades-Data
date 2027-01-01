@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "I000056",
+  "bioguideId": "I000056",
+  "name": "Darrell Issa",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 48
+ },
+ "filings": [
+  {
+   "id": "house-20035700",
+   "source": "house",
+   "docId": "20035700",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035700.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Darrell E.",
+    "last": "Issa",
+    "stateDistrict": "CA48"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075815",
+   "source": "house",
+   "docId": "10075815",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075815.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Darrell E.",
+    "last": "Issa",
+    "stateDistrict": "CA48"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030181",
+   "source": "house",
+   "docId": "20030181",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030181.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Darrell E.",
+    "last": "Issa",
+    "stateDistrict": "CA48"
+   },
+   "transactions": null
+  }
+ ]
+}

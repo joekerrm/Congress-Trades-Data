@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001233",
+  "bioguideId": "M001233",
+  "name": "Mark B. Messmer",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-20038123",
+   "source": "house",
+   "docId": "20038123",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038123.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Messmer",
+    "stateDistrict": "IN08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20037968",
+   "source": "house",
+   "docId": "20037968",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037968.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Messmer",
+    "stateDistrict": "IN08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077191",
+   "source": "house",
+   "docId": "10077191",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077191.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Messmer",
+    "stateDistrict": "IN08"
+   },
+   "transactions": null
+  }
+ ]
+}

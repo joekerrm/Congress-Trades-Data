@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001053",
+  "bioguideId": "C001053",
+  "name": "Tom Cole",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OK",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10077471",
+   "source": "house",
+   "docId": "10077471",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-24",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077471.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tom",
+    "last": "Cole",
+    "stateDistrict": "OK04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116249",
+   "source": "house",
+   "docId": "9116249",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-21",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116249.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tom",
+    "last": "Cole",
+    "stateDistrict": "OK04"
+   },
+   "transactions": null
+  }
+ ]
+}

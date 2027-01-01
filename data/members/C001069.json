@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001069",
+  "bioguideId": "C001069",
+  "name": "Joe Courtney",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CT",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076814",
+   "source": "house",
+   "docId": "10076814",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076814.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joe",
+    "last": "Courtney",
+    "stateDistrict": "CT02"
+   },
+   "transactions": null
+  }
+ ]
+}

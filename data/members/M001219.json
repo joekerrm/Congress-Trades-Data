@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001219",
+  "bioguideId": "M001219",
+  "name": "James C. Moylan",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GU",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10076785",
+   "source": "house",
+   "docId": "10076785",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076785.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James C.",
+    "last": "Moylan",
+    "stateDistrict": "GU00"
+   },
+   "transactions": null
+  }
+ ]
+}

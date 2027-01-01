@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000307",
+  "bioguideId": "J000307",
+  "name": "John James",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-20036884",
+   "source": "house",
+   "docId": "20036884",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036884.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "James",
+    "stateDistrict": "MI10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076053",
+   "source": "house",
+   "docId": "10076053",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076053.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "James",
+    "stateDistrict": "MI10"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034949",
+   "source": "house",
+   "docId": "20034949",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034949.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "James",
+    "stateDistrict": "MI10"
+   },
+   "transactions": null
+  }
+ ]
+}

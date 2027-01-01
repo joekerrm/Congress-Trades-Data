@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000606",
+  "bioguideId": "R000606",
+  "name": "Jamie Raskin",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-9116175",
+   "source": "house",
+   "docId": "9116175",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-06-16",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116175.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jamie",
+    "last": "Raskin",
+    "stateDistrict": "MD08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076353",
+   "source": "house",
+   "docId": "10076353",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076353.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jamie",
+    "last": "Raskin",
+    "stateDistrict": "MD08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220828",
+   "source": "house",
+   "docId": "8220828",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220828.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jamie",
+    "last": "Raskin",
+    "stateDistrict": "MD08"
+   },
+   "transactions": null
+  }
+ ]
+}

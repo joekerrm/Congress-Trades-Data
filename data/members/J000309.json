@@ -1,0 +1,432 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000309",
+  "bioguideId": "J000309",
+  "name": "Jonathan L. Jackson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-20037936",
+   "source": "house",
+   "docId": "20037936",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037936.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035757",
+   "source": "house",
+   "docId": "20035757",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035757.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035551",
+   "source": "house",
+   "docId": "20035551",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035551.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035370",
+   "source": "house",
+   "docId": "20035370",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035370.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034908",
+   "source": "house",
+   "docId": "20034908",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034908.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034688",
+   "source": "house",
+   "docId": "20034688",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034688.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034519",
+   "source": "house",
+   "docId": "20034519",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034519.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10073351",
+   "source": "house",
+   "docId": "10073351",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10073351.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034301",
+   "source": "house",
+   "docId": "20034301",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034301.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034113",
+   "source": "house",
+   "docId": "20034113",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034113.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033929",
+   "source": "house",
+   "docId": "20033929",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033929.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033739",
+   "source": "house",
+   "docId": "20033739",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033739.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033566",
+   "source": "house",
+   "docId": "20033566",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033566.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033409",
+   "source": "house",
+   "docId": "20033409",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033409.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032232",
+   "source": "house",
+   "docId": "20032232",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032232.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031023",
+   "source": "house",
+   "docId": "20031023",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031023.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030860",
+   "source": "house",
+   "docId": "20030860",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030860.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030599",
+   "source": "house",
+   "docId": "20030599",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030599.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030452",
+   "source": "house",
+   "docId": "20030452",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030452.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030283",
+   "source": "house",
+   "docId": "20030283",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030283.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029065",
+   "source": "house",
+   "docId": "20029065",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029065.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026545",
+   "source": "house",
+   "docId": "20026545",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026545.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jonathan",
+    "last": "Jackson",
+    "stateDistrict": "IL01"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000471",
+  "bioguideId": "F000471",
+  "name": "Scott Fitzgerald",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WI",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10081309",
+   "source": "house",
+   "docId": "10081309",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-07-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081309.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott",
+    "last": "Fitzgerald",
+    "stateDistrict": "WI05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076165",
+   "source": "house",
+   "docId": "10076165",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-17",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076165.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott",
+    "last": "Fitzgerald",
+    "stateDistrict": "WI05"
+   },
+   "transactions": null
+  }
+ ]
+}

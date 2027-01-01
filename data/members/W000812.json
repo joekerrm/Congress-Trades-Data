@@ -1,0 +1,166 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000812",
+  "bioguideId": "W000812",
+  "name": "Ann Wagner",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MO",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-20035751",
+   "source": "house",
+   "docId": "20035751",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035751.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034915",
+   "source": "house",
+   "docId": "20034915",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034915.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075727",
+   "source": "house",
+   "docId": "10075727",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075727.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034462",
+   "source": "house",
+   "docId": "20034462",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034462.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033718",
+   "source": "house",
+   "docId": "20033718",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033718.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033403",
+   "source": "house",
+   "docId": "20033403",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033403.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220836",
+   "source": "house",
+   "docId": "8220836",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-16",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220836.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8220765",
+   "source": "house",
+   "docId": "8220765",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8220765.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ann",
+    "last": "Wagner",
+    "stateDistrict": "MO02"
+   },
+   "transactions": null
+  }
+ ]
+}

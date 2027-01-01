@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000576",
+  "bioguideId": "G000576",
+  "name": "Glenn Grothman",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WI",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10077401",
+   "source": "house",
+   "docId": "10077401",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077401.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Glenn S.",
+    "last": "Grothman",
+    "stateDistrict": "WI06"
+   },
+   "transactions": null
+  }
+ ]
+}

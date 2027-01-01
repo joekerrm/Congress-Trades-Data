@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000081",
+  "bioguideId": "V000081",
+  "name": "Nydia M. Velázquez",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10077087",
+   "source": "house",
+   "docId": "10077087",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077087.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nydia M.",
+    "last": "Velázquez",
+    "stateDistrict": "NY07"
+   },
+   "transactions": null
+  }
+ ]
+}

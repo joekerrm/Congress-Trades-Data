@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000486",
+  "bioguideId": "T000486",
+  "name": "Ritchie Torres",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 15
+ },
+ "filings": [
+  {
+   "id": "house-10078169",
+   "source": "house",
+   "docId": "10078169",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078169.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ritchie John",
+    "last": "Torres",
+    "stateDistrict": "NY15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034224",
+   "source": "house",
+   "docId": "20034224",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034224.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ritchie John",
+    "last": "Torres",
+    "stateDistrict": "NY15"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030930",
+   "source": "house",
+   "docId": "20030930",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030930.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ritchie John",
+    "last": "Torres",
+    "stateDistrict": "NY15"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001102",
+  "bioguideId": "H001102",
+  "name": "Mark Harris",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10076282",
+   "source": "house",
+   "docId": "10076282",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076282.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark E.",
+    "last": "Harris",
+    "stateDistrict": "NC08"
+   },
+   "transactions": null
+  }
+ ]
+}

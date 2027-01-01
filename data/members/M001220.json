@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001220",
+  "bioguideId": "M001220",
+  "name": "Morgan McGarvey",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "KY",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10075970",
+   "source": "house",
+   "docId": "10075970",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075970.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Morgan",
+    "last": "McGarvey",
+    "stateDistrict": "KY03"
+   },
+   "transactions": null
+  }
+ ]
+}

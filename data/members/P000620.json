@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000620",
+  "bioguideId": "P000620",
+  "name": "Brittany Pettersen",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CO",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10077057",
+   "source": "house",
+   "docId": "10077057",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077057.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brittany Louise",
+    "last": "Pettersen",
+    "stateDistrict": "CO07"
+   },
+   "transactions": null
+  }
+ ]
+}

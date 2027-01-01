@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "unmatched-sc02-redmond-hampton",
+  "bioguideId": null,
+  "name": "Hampton Redmond",
+  "party": null,
+  "chamber": "house",
+  "state": "SC",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-9115661",
+   "source": "house",
+   "docId": "9115661",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2025-09-18",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9115661.pdf",
+   "filedAs": {
+    "prefix": "Mr.",
+    "first": "Hampton",
+    "last": "Redmond",
+    "stateDistrict": "SC02"
+   },
+   "transactions": null
+  }
+ ]
+}

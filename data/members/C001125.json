@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001125",
+  "bioguideId": "C001125",
+  "name": "Troy A. Carter",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "LA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-9116155",
+   "source": "house",
+   "docId": "9116155",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116155.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Troy A.",
+    "last": "Carter",
+    "stateDistrict": "LA02"
+   },
+   "transactions": null
+  }
+ ]
+}

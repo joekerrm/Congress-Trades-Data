@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001072",
+  "bioguideId": "H001072",
+  "name": "J. French Hill",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AR",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-20035807",
+   "source": "house",
+   "docId": "20035807",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035807.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James French",
+    "last": "Hill",
+    "stateDistrict": "AR02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076109",
+   "source": "house",
+   "docId": "10076109",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076109.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James French",
+    "last": "Hill",
+    "stateDistrict": "AR02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033661",
+   "source": "house",
+   "docId": "20033661",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033661.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James French",
+    "last": "Hill",
+    "stateDistrict": "AR02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030551",
+   "source": "house",
+   "docId": "20030551",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030551.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James French",
+    "last": "Hill",
+    "stateDistrict": "AR02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026706",
+   "source": "house",
+   "docId": "20026706",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026706.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James French",
+    "last": "Hill",
+    "stateDistrict": "AR02"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001210",
+  "bioguideId": "M001210",
+  "name": "Gregory F. Murphy",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10083062",
+   "source": "house",
+   "docId": "10083062",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-10-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083062.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg Francis",
+    "last": "Murphy",
+    "stateDistrict": "NC03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075847",
+   "source": "house",
+   "docId": "10075847",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075847.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Greg Francis",
+    "last": "Murphy",
+    "stateDistrict": "NC03"
+   },
+   "transactions": null
+  }
+ ]
+}

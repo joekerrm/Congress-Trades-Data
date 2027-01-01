@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000612",
+  "bioguideId": "R000612",
+  "name": "John W. Rose",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20035445",
+   "source": "house",
+   "docId": "20035445",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035445.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John W.",
+    "last": "Rose",
+    "stateDistrict": "TN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035444",
+   "source": "house",
+   "docId": "20035444",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035444.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John W.",
+    "last": "Rose",
+    "stateDistrict": "TN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075338",
+   "source": "house",
+   "docId": "10075338",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-09-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075338.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John W.",
+    "last": "Rose",
+    "stateDistrict": "TN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030611",
+   "source": "house",
+   "docId": "20030611",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030611.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John W.",
+    "last": "Rose",
+    "stateDistrict": "TN06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030610",
+   "source": "house",
+   "docId": "20030610",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030610.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John W.",
+    "last": "Rose",
+    "stateDistrict": "TN06"
+   },
+   "transactions": null
+  }
+ ]
+}

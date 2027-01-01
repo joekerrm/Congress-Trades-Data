@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "O000019",
+  "bioguideId": "O000019",
+  "name": "Jay Obernolte",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 23
+ },
+ "filings": [
+  {
+   "id": "house-10075438",
+   "source": "house",
+   "docId": "10075438",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-09",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075438.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jay",
+    "last": "Obernolte",
+    "stateDistrict": "CA23"
+   },
+   "transactions": null
+  }
+ ]
+}

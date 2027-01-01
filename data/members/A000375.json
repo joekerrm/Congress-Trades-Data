@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000375",
+  "bioguideId": "A000375",
+  "name": "Jodey C. Arrington",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 19
+ },
+ "filings": [
+  {
+   "id": "house-20035714",
+   "source": "house",
+   "docId": "20035714",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035714.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jodey",
+    "last": "Arrington",
+    "stateDistrict": "TX19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10083130",
+   "source": "house",
+   "docId": "10083130",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-10-27",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083130.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jodey",
+    "last": "Arrington",
+    "stateDistrict": "TX19"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078577",
+   "source": "house",
+   "docId": "10078577",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078577.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jodey",
+    "last": "Arrington",
+    "stateDistrict": "TX19"
+   },
+   "transactions": null
+  }
+ ]
+}

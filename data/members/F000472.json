@@ -1,0 +1,261 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000472",
+  "bioguideId": "F000472",
+  "name": "Scott Franklin",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 18
+ },
+ "filings": [
+  {
+   "id": "house-20035450",
+   "source": "house",
+   "docId": "20035450",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035450.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077449",
+   "source": "house",
+   "docId": "10077449",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077449.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034050",
+   "source": "house",
+   "docId": "20034050",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034050.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033327",
+   "source": "house",
+   "docId": "20033327",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033327.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030918",
+   "source": "house",
+   "docId": "20030918",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030918.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030778",
+   "source": "house",
+   "docId": "20030778",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030778.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030670",
+   "source": "house",
+   "docId": "20030670",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030670.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030494",
+   "source": "house",
+   "docId": "20030494",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030494.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030445",
+   "source": "house",
+   "docId": "20030445",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030445.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030187",
+   "source": "house",
+   "docId": "20030187",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030187.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029132",
+   "source": "house",
+   "docId": "20029132",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029132.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027995",
+   "source": "house",
+   "docId": "20027995",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027995.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027834",
+   "source": "house",
+   "docId": "20027834",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027834.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott Scott",
+    "last": "Franklin",
+    "stateDistrict": "FL18"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000135",
+  "bioguideId": "V000135",
+  "name": "Derrick Van Orden",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WI",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10077672",
+   "source": "house",
+   "docId": "10077672",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077672.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Derrick F Mr",
+    "last": "Van Orden",
+    "stateDistrict": "WI03"
+   },
+   "transactions": null
+  }
+ ]
+}

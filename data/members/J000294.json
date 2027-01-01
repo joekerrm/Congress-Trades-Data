@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "J000294",
+  "bioguideId": "J000294",
+  "name": "Hakeem S. Jeffries",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NY",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10076550",
+   "source": "house",
+   "docId": "10076550",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076550.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Hakeem S.",
+    "last": "Jeffries",
+    "stateDistrict": "NY08"
+   },
+   "transactions": null
+  }
+ ]
+}

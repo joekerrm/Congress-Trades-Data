@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001101",
+  "bioguideId": "H001101",
+  "name": "Pat Harrigan",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10081474",
+   "source": "house",
+   "docId": "10081474",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081474.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Pat",
+    "last": "Harrigan",
+    "stateDistrict": "NC10"
+   },
+   "transactions": null
+  }
+ ]
+}

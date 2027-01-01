@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001260",
+  "bioguideId": "B001260",
+  "name": "Vern Buchanan",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 16
+ },
+ "filings": [
+  {
+   "id": "house-10078132",
+   "source": "house",
+   "docId": "10078132",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078132.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vern",
+    "last": "Buchanan",
+    "stateDistrict": "FL16"
+   },
+   "transactions": null
+  }
+ ]
+}

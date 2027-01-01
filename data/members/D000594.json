@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000594",
+  "bioguideId": "D000594",
+  "name": "Monica De La Cruz",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 15
+ },
+ "filings": [
+  {
+   "id": "house-10075630",
+   "source": "house",
+   "docId": "10075630",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-25",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075630.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Monica",
+    "last": "De La Cruz",
+    "stateDistrict": "TX15"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000375",
+  "bioguideId": "K000375",
+  "name": "William R. Keating",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-20035340",
+   "source": "house",
+   "docId": "20035340",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-01",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10082731",
+   "source": "house",
+   "docId": "10082731",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-01",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082731.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035293",
+   "source": "house",
+   "docId": "20035293",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035293.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034898",
+   "source": "house",
+   "docId": "20034898",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034898.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078334",
+   "source": "house",
+   "docId": "10078334",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-07-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078334.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034417",
+   "source": "house",
+   "docId": "20034417",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034417.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034307",
+   "source": "house",
+   "docId": "20034307",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034307.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034177",
+   "source": "house",
+   "docId": "20034177",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034177.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034068",
+   "source": "house",
+   "docId": "20034068",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034068.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033946",
+   "source": "house",
+   "docId": "20033946",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033946.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033628",
+   "source": "house",
+   "docId": "20033628",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033628.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031014",
+   "source": "house",
+   "docId": "20031014",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031014.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030174",
+   "source": "house",
+   "docId": "20030174",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030174.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20028007",
+   "source": "house",
+   "docId": "20028007",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028007.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027837",
+   "source": "house",
+   "docId": "20027837",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027837.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026556",
+   "source": "house",
+   "docId": "20026556",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026556.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Keating",
+    "stateDistrict": "MA09"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000594",
+  "bioguideId": "G000594",
+  "name": "Tony Gonzales",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 23
+ },
+ "filings": [
+  {
+   "id": "house-10079695",
+   "source": "house",
+   "docId": "10079695",
+   "filingType": "termination",
+   "reportYear": 2026,
+   "filingDate": "2026-05-16",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10079695.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ernest Anthony Tony",
+    "last": "Gonzales",
+    "stateDistrict": "TX23"
+   },
+   "transactions": null
+  }
+ ]
+}

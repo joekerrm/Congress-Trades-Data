@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001108",
+  "bioguideId": "C001108",
+  "name": "James Comer",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "KY",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10083052",
+   "source": "house",
+   "docId": "10083052",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-10-19",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083052.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Comer",
+    "stateDistrict": "KY01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077651",
+   "source": "house",
+   "docId": "10077651",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077651.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Comer",
+    "stateDistrict": "KY01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030716",
+   "source": "house",
+   "docId": "20030716",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030716.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Comer",
+    "stateDistrict": "KY01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026750",
+   "source": "house",
+   "docId": "20026750",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026750.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Comer",
+    "stateDistrict": "KY01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20018054",
+   "source": "house",
+   "docId": "20018054",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20018054.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James",
+    "last": "Comer",
+    "stateDistrict": "KY01"
+   },
+   "transactions": null
+  }
+ ]
+}

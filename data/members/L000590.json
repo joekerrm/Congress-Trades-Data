@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000590",
+  "bioguideId": "L000590",
+  "name": "Susie Lee",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NV",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10075708",
+   "source": "house",
+   "docId": "10075708",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075708.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034790",
+   "source": "house",
+   "docId": "20034790",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034790.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034552",
+   "source": "house",
+   "docId": "20034552",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034552.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030822",
+   "source": "house",
+   "docId": "20030822",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030822.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030558",
+   "source": "house",
+   "docId": "20030558",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030558.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029082",
+   "source": "house",
+   "docId": "20029082",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029082.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027805",
+   "source": "house",
+   "docId": "20027805",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027805.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Susie",
+    "last": "Lee",
+    "stateDistrict": "NV03"
+   },
+   "transactions": null
+  }
+ ]
+}

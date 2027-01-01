@@ -1,0 +1,394 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001232",
+  "bioguideId": "M001232",
+  "name": "April McClain Delaney",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-20035408",
+   "source": "house",
+   "docId": "20035408",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035408.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074769",
+   "source": "house",
+   "docId": "10074769",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-09-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074769.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035118",
+   "source": "house",
+   "docId": "20035118",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035118.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034932",
+   "source": "house",
+   "docId": "20034932",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034932.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034718",
+   "source": "house",
+   "docId": "20034718",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034718.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034487",
+   "source": "house",
+   "docId": "20034487",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034487.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034299",
+   "source": "house",
+   "docId": "20034299",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034299.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034159",
+   "source": "house",
+   "docId": "20034159",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034159.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033921",
+   "source": "house",
+   "docId": "20033921",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033921.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033737",
+   "source": "house",
+   "docId": "20033737",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033737.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033604",
+   "source": "house",
+   "docId": "20033604",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033604.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033408",
+   "source": "house",
+   "docId": "20033408",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033408.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032233",
+   "source": "house",
+   "docId": "20032233",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032233.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031013",
+   "source": "house",
+   "docId": "20031013",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031013.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030832",
+   "source": "house",
+   "docId": "20030832",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030832.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030592",
+   "source": "house",
+   "docId": "20030592",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030592.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030442",
+   "source": "house",
+   "docId": "20030442",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030442.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030265",
+   "source": "house",
+   "docId": "20030265",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030265.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029059",
+   "source": "house",
+   "docId": "20029059",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029059.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027975",
+   "source": "house",
+   "docId": "20027975",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027975.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "April McClain",
+    "last": "Delaney",
+    "stateDistrict": "MD06"
+   },
+   "transactions": null
+  }
+ ]
+}

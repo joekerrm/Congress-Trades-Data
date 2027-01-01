@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001204",
+  "bioguideId": "M001204",
+  "name": "Daniel Meuser",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "PA",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-20036848",
+   "source": "house",
+   "docId": "20036848",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036848.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035662",
+   "source": "house",
+   "docId": "20035662",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035662.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035487",
+   "source": "house",
+   "docId": "20035487",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035487.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076074",
+   "source": "house",
+   "docId": "10076074",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076074.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034774",
+   "source": "house",
+   "docId": "20034774",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034774.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034547",
+   "source": "house",
+   "docId": "20034547",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034547.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034359",
+   "source": "house",
+   "docId": "20034359",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034359.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034158",
+   "source": "house",
+   "docId": "20034158",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034158.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034016",
+   "source": "house",
+   "docId": "20034016",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034016.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030922",
+   "source": "house",
+   "docId": "20030922",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030922.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030884",
+   "source": "house",
+   "docId": "20030884",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030884.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Meuser",
+    "stateDistrict": "PA09"
+   },
+   "transactions": null
+  }
+ ]
+}

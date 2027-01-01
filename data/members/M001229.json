@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001229",
+  "bioguideId": "M001229",
+  "name": "LaMonica McIver",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 10
+ },
+ "filings": [
+  {
+   "id": "house-10076045",
+   "source": "house",
+   "docId": "10076045",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076045.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lamonica",
+    "last": "McIver",
+    "stateDistrict": "NJ10"
+   },
+   "transactions": null
+  }
+ ]
+}

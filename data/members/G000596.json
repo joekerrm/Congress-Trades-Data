@@ -1,0 +1,508 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000596",
+  "bioguideId": "G000596",
+  "name": "Marjorie Taylor Greene",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10073322",
+   "source": "house",
+   "docId": "10073322",
+   "filingType": "termination",
+   "reportYear": 2026,
+   "filingDate": "2026-05-07",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10073322.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033649",
+   "source": "house",
+   "docId": "20033649",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033649.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033570",
+   "source": "house",
+   "docId": "20033570",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033570.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033505",
+   "source": "house",
+   "docId": "20033505",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033505.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033462",
+   "source": "house",
+   "docId": "20033462",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033462.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033428",
+   "source": "house",
+   "docId": "20033428",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033428.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033360",
+   "source": "house",
+   "docId": "20033360",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033360.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033314",
+   "source": "house",
+   "docId": "20033314",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033314.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032174",
+   "source": "house",
+   "docId": "20032174",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032174.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030996",
+   "source": "house",
+   "docId": "20030996",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030996.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030944",
+   "source": "house",
+   "docId": "20030944",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030944.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030925",
+   "source": "house",
+   "docId": "20030925",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030925.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030924",
+   "source": "house",
+   "docId": "20030924",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030924.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030711",
+   "source": "house",
+   "docId": "20030711",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030711.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030548",
+   "source": "house",
+   "docId": "20030548",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030548.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030539",
+   "source": "house",
+   "docId": "20030539",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030539.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030389",
+   "source": "house",
+   "docId": "20030389",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030389.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030295",
+   "source": "house",
+   "docId": "20030295",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030295.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029138",
+   "source": "house",
+   "docId": "20029138",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029138.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029089",
+   "source": "house",
+   "docId": "20029089",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029089.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029028",
+   "source": "house",
+   "docId": "20029028",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029028.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20028016",
+   "source": "house",
+   "docId": "20028016",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028016.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20028002",
+   "source": "house",
+   "docId": "20028002",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20028002.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027933",
+   "source": "house",
+   "docId": "20027933",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027933.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026791",
+   "source": "house",
+   "docId": "20026791",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026791.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026658",
+   "source": "house",
+   "docId": "20026658",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026658.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Marjorie Taylor",
+    "last": "Greene",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  }
+ ]
+}

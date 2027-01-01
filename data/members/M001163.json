@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001163",
+  "bioguideId": "M001163",
+  "name": "Doris O. Matsui",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-9116439",
+   "source": "house",
+   "docId": "9116439",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-15",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116439.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Doris O.",
+    "last": "Matsui",
+    "stateDistrict": "CA07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-9116163",
+   "source": "house",
+   "docId": "9116163",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116163.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Doris O.",
+    "last": "Matsui",
+    "stateDistrict": "CA07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033695",
+   "source": "house",
+   "docId": "20033695",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033695.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Doris O.",
+    "last": "Matsui",
+    "stateDistrict": "CA07"
+   },
+   "transactions": null
+  }
+ ]
+}

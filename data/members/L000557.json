@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000557",
+  "bioguideId": "L000557",
+  "name": "John B. Larson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CT",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10074715",
+   "source": "house",
+   "docId": "10074715",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074715.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John B.",
+    "last": "Larson",
+    "stateDistrict": "CT01"
+   },
+   "transactions": null
+  }
+ ]
+}

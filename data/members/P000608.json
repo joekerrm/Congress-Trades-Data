@@ -1,0 +1,489 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000608",
+  "bioguideId": "P000608",
+  "name": "Scott H. Peters",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 50
+ },
+ "filings": [
+  {
+   "id": "house-20038024",
+   "source": "house",
+   "docId": "20038024",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038024.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035786",
+   "source": "house",
+   "docId": "20035786",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035786.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035637",
+   "source": "house",
+   "docId": "20035637",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035637.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035434",
+   "source": "house",
+   "docId": "20035434",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035434.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035191",
+   "source": "house",
+   "docId": "20035191",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035191.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076386",
+   "source": "house",
+   "docId": "10076386",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076386.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034911",
+   "source": "house",
+   "docId": "20034911",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034911.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034784",
+   "source": "house",
+   "docId": "20034784",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034784.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034579",
+   "source": "house",
+   "docId": "20034579",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034579.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034342",
+   "source": "house",
+   "docId": "20034342",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-29",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034342.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034178",
+   "source": "house",
+   "docId": "20034178",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034178.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034010",
+   "source": "house",
+   "docId": "20034010",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-25",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034010.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033815",
+   "source": "house",
+   "docId": "20033815",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033815.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033588",
+   "source": "house",
+   "docId": "20033588",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033588.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033472",
+   "source": "house",
+   "docId": "20033472",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033472.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032283",
+   "source": "house",
+   "docId": "20032283",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032283.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032054",
+   "source": "house",
+   "docId": "20032054",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032054.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030876",
+   "source": "house",
+   "docId": "20030876",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030876.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030663",
+   "source": "house",
+   "docId": "20030663",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030663.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030517",
+   "source": "house",
+   "docId": "20030517",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030517.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030340",
+   "source": "house",
+   "docId": "20030340",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030340.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029120",
+   "source": "house",
+   "docId": "20029120",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029120.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027961",
+   "source": "house",
+   "docId": "20027961",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027961.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026774",
+   "source": "house",
+   "docId": "20026774",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026774.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026577",
+   "source": "house",
+   "docId": "20026577",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026577.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Scott H.",
+    "last": "Peters",
+    "stateDistrict": "CA50"
+   },
+   "transactions": null
+  }
+ ]
+}

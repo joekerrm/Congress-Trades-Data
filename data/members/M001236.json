@@ -1,0 +1,432 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001236",
+  "bioguideId": "M001236",
+  "name": "Tim Moore",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NC",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-20035291",
+   "source": "house",
+   "docId": "20035291",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035291.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034952",
+   "source": "house",
+   "docId": "20034952",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034952.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034721",
+   "source": "house",
+   "docId": "20034721",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034721.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034587",
+   "source": "house",
+   "docId": "20034587",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034587.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075481",
+   "source": "house",
+   "docId": "10075481",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075481.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034424",
+   "source": "house",
+   "docId": "20034424",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034424.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034217",
+   "source": "house",
+   "docId": "20034217",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034217.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034034",
+   "source": "house",
+   "docId": "20034034",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034034.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033856",
+   "source": "house",
+   "docId": "20033856",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033856.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033746",
+   "source": "house",
+   "docId": "20033746",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033746.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033670",
+   "source": "house",
+   "docId": "20033670",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033670.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033564",
+   "source": "house",
+   "docId": "20033564",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-02",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033564.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033413",
+   "source": "house",
+   "docId": "20033413",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033413.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032256",
+   "source": "house",
+   "docId": "20032256",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032256.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031020",
+   "source": "house",
+   "docId": "20031020",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-03",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031020.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030824",
+   "source": "house",
+   "docId": "20030824",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030824.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030637",
+   "source": "house",
+   "docId": "20030637",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030637.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030522",
+   "source": "house",
+   "docId": "20030522",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030522.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030516",
+   "source": "house",
+   "docId": "20030516",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030516.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029134",
+   "source": "house",
+   "docId": "20029134",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029134.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027944",
+   "source": "house",
+   "docId": "20027944",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027944.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026796",
+   "source": "house",
+   "docId": "20026796",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026796.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Tim",
+    "last": "Moore",
+    "stateDistrict": "NC14"
+   },
+   "transactions": null
+  }
+ ]
+}

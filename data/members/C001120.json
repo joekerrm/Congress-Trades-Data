@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001120",
+  "bioguideId": "C001120",
+  "name": "Dan Crenshaw",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-20035024",
+   "source": "house",
+   "docId": "20035024",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035024.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Daniel",
+    "last": "Crenshaw",
+    "stateDistrict": "TX02"
+   },
+   "transactions": null
+  }
+ ]
+}

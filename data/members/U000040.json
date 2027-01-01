@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "U000040",
+  "bioguideId": "U000040",
+  "name": "Lauren Underwood",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "IL",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10075904",
+   "source": "house",
+   "docId": "10075904",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075904.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lauren",
+    "last": "Underwood",
+    "stateDistrict": "IL14"
+   },
+   "transactions": null
+  }
+ ]
+}

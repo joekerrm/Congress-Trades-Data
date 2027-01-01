@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000301",
+  "bioguideId": "E000301",
+  "name": "Sarah Elfreth",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MD",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10075345",
+   "source": "house",
+   "docId": "10075345",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075345.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sarah Kelly",
+    "last": "Elfreth",
+    "stateDistrict": "MD03"
+   },
+   "transactions": null
+  }
+ ]
+}

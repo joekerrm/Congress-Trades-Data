@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000480",
+  "bioguideId": "T000480",
+  "name": "William R. Timmons IV",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SC",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-20038054",
+   "source": "house",
+   "docId": "20038054",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038054.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Timmons",
+    "stateDistrict": "SC04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076954",
+   "source": "house",
+   "docId": "10076954",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076954.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Timmons",
+    "stateDistrict": "SC04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035042",
+   "source": "house",
+   "docId": "20035042",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035042.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Timmons",
+    "stateDistrict": "SC04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20022577",
+   "source": "house",
+   "docId": "20022577",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20022577.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "William R.",
+    "last": "Timmons",
+    "stateDistrict": "SC04"
+   },
+   "transactions": null
+  }
+ ]
+}

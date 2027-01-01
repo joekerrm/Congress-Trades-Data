@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001281",
+  "bioguideId": "B001281",
+  "name": "Joyce Beatty",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OH",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-9116438",
+   "source": "house",
+   "docId": "9116438",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-12-17",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116438.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joyce",
+    "last": "Beatty",
+    "stateDistrict": "OH03"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076774",
+   "source": "house",
+   "docId": "10076774",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076774.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Joyce",
+    "last": "Beatty",
+    "stateDistrict": "OH03"
+   },
+   "transactions": null
+  }
+ ]
+}

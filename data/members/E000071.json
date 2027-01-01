@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "E000071",
+  "bioguideId": "E000071",
+  "name": "Jake Ellzey",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10075218",
+   "source": "house",
+   "docId": "10075218",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075218.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John Kevin",
+    "last": "Ellzey",
+    "stateDistrict": "TX06"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001231",
+  "bioguideId": "S001231",
+  "name": "Lateefah Simon",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-10075192",
+   "source": "house",
+   "docId": "10075192",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075192.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lateefah",
+    "last": "Simon",
+    "stateDistrict": "CA12"
+   },
+   "transactions": null
+  }
+ ]
+}

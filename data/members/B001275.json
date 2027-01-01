@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001275",
+  "bioguideId": "B001275",
+  "name": "Larry Bucshon",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10063365",
+   "source": "house",
+   "docId": "10063365",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-02-28",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063365.pdf",
+   "filedAs": {
+    "prefix": "",
+    "first": "Larry D.",
+    "last": "Bucshon",
+    "stateDistrict": "IN08"
+   },
+   "transactions": null
+  }
+ ]
+}

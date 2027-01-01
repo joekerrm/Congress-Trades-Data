@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000469",
+  "bioguideId": "F000469",
+  "name": "Russ Fulcher",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "ID",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077463",
+   "source": "house",
+   "docId": "10077463",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077463.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Russ",
+    "last": "Fulcher",
+    "stateDistrict": "ID01"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000474",
+  "bioguideId": "T000474",
+  "name": "Norma J. Torres",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 35
+ },
+ "filings": [
+  {
+   "id": "house-10075170",
+   "source": "house",
+   "docId": "10075170",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075170.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Norma",
+    "last": "Torres",
+    "stateDistrict": "CA35"
+   },
+   "transactions": null
+  }
+ ]
+}

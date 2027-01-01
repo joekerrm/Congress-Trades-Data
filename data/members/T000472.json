@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000472",
+  "bioguideId": "T000472",
+  "name": "Mark Takano",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 39
+ },
+ "filings": [
+  {
+   "id": "house-10076332",
+   "source": "house",
+   "docId": "10076332",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076332.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark",
+    "last": "Takano",
+    "stateDistrict": "CA39"
+   },
+   "transactions": null
+  }
+ ]
+}

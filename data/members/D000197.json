@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "D000197",
+  "bioguideId": "D000197",
+  "name": "Diana DeGette",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CO",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10075330",
+   "source": "house",
+   "docId": "10075330",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075330.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Diana",
+    "last": "DeGette",
+    "stateDistrict": "CO01"
+   },
+   "transactions": null
+  }
+ ]
+}

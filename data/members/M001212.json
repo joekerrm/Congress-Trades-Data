@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001212",
+  "bioguideId": "M001212",
+  "name": "Barry Moore",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AL",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10076378",
+   "source": "house",
+   "docId": "10076378",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-29",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076378.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Felix Barry",
+    "last": "Moore",
+    "stateDistrict": "AL01"
+   },
+   "transactions": null
+  }
+ ]
+}

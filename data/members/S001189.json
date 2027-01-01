@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001189",
+  "bioguideId": "S001189",
+  "name": "Austin Scott",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 8
+ },
+ "filings": [
+  {
+   "id": "house-10083153",
+   "source": "house",
+   "docId": "10083153",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-11-03",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083153.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Austin",
+    "last": "Scott",
+    "stateDistrict": "GA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10078163",
+   "source": "house",
+   "docId": "10078163",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078163.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Austin",
+    "last": "Scott",
+    "stateDistrict": "GA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032279",
+   "source": "house",
+   "docId": "20032279",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20032279.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Austin",
+    "last": "Scott",
+    "stateDistrict": "GA08"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030902",
+   "source": "house",
+   "docId": "20030902",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030902.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Austin",
+    "last": "Scott",
+    "stateDistrict": "GA08"
+   },
+   "transactions": null
+  }
+ ]
+}

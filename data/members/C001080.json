@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001080",
+  "bioguideId": "C001080",
+  "name": "Judy Chu",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 28
+ },
+ "filings": [
+  {
+   "id": "house-10078299",
+   "source": "house",
+   "docId": "10078299",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078299.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Judy",
+    "last": "Chu",
+    "stateDistrict": "CA28"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077247",
+   "source": "house",
+   "docId": "10077247",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077247.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Judy",
+    "last": "Chu",
+    "stateDistrict": "CA28"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20031001",
+   "source": "house",
+   "docId": "20031001",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20031001.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Judy",
+    "last": "Chu",
+    "stateDistrict": "CA28"
+   },
+   "transactions": null
+  }
+ ]
+}

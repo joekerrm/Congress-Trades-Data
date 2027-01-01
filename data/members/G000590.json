@@ -1,0 +1,185 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000590",
+  "bioguideId": "G000590",
+  "name": "Mark E. Green",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10071977",
+   "source": "house",
+   "docId": "10071977",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10071977.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030579",
+   "source": "house",
+   "docId": "20030579",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030579.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030441",
+   "source": "house",
+   "docId": "20030441",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030441.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030331",
+   "source": "house",
+   "docId": "20030331",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030331.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029097",
+   "source": "house",
+   "docId": "20029097",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029097.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027900",
+   "source": "house",
+   "docId": "20027900",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027900.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027845",
+   "source": "house",
+   "docId": "20027845",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027845.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026701",
+   "source": "house",
+   "docId": "20026701",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026701.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026538",
+   "source": "house",
+   "docId": "20026538",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026538.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mark Dr",
+    "last": "Green",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001278",
+  "bioguideId": "B001278",
+  "name": "Suzanne Bonamici",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OR",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10074745",
+   "source": "house",
+   "docId": "10074745",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074745.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Suzanne",
+    "last": "Bonamici",
+    "stateDistrict": "OR01"
+   },
+   "transactions": null
+  }
+ ]
+}

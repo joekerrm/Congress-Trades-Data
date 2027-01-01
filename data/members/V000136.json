@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000136",
+  "bioguideId": "V000136",
+  "name": "Gabe Vasquez",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NM",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10077180",
+   "source": "house",
+   "docId": "10077180",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077180.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gabriel",
+    "last": "Vasquez",
+    "stateDistrict": "NM02"
+   },
+   "transactions": null
+  }
+ ]
+}

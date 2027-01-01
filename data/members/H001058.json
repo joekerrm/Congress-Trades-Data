@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001058",
+  "bioguideId": "H001058",
+  "name": "Bill Huizenga",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10076950",
+   "source": "house",
+   "docId": "10076950",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076950.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bill",
+    "last": "Huizenga",
+    "stateDistrict": "MI04"
+   },
+   "transactions": null
+  }
+ ]
+}

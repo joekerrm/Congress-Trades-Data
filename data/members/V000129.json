@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000129",
+  "bioguideId": "V000129",
+  "name": "David G. Valadao",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 22
+ },
+ "filings": [
+  {
+   "id": "house-10075195",
+   "source": "house",
+   "docId": "10075195",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075195.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "David G.",
+    "last": "Valadao",
+    "stateDistrict": "CA22"
+   },
+   "transactions": null
+  }
+ ]
+}

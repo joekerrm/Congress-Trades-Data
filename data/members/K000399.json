@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "K000399",
+  "bioguideId": "K000399",
+  "name": "Jennifer A. Kiggans",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "VA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10079859",
+   "source": "house",
+   "docId": "10079859",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10079859.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jennifer",
+    "last": "Kiggans",
+    "stateDistrict": "VA02"
+   },
+   "transactions": null
+  }
+ ]
+}

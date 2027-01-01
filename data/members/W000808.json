@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000808",
+  "bioguideId": "W000808",
+  "name": "Frederica S. Wilson",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "FL",
+  "district": 24
+ },
+ "filings": [
+  {
+   "id": "house-10077391",
+   "source": "house",
+   "docId": "10077391",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077391.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Frederica S.",
+    "last": "Wilson",
+    "stateDistrict": "FL24"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "R000103",
+  "bioguideId": "R000103",
+  "name": "Matthew M. Rosendale, Sr.",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MT",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10063300",
+   "source": "house",
+   "docId": "10063300",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-30",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063300.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Matt M.",
+    "last": "Rosendale",
+    "stateDistrict": "MT02"
+   },
+   "transactions": null
+  }
+ ]
+}

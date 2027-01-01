@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000621",
+  "bioguideId": "P000621",
+  "name": "Nellie Pou",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-10077198",
+   "source": "house",
+   "docId": "10077198",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077198.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Nelida",
+    "last": "Pou",
+    "stateDistrict": "NJ09"
+   },
+   "transactions": null
+  }
+ ]
+}

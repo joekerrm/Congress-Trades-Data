@@ -1,0 +1,223 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001136",
+  "bioguideId": "M001136",
+  "name": "Lisa C. McClain",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 9
+ },
+ "filings": [
+  {
+   "id": "house-20035585",
+   "source": "house",
+   "docId": "20035585",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035585.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076052",
+   "source": "house",
+   "docId": "10076052",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076052.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035131",
+   "source": "house",
+   "docId": "20035131",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035131.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034105",
+   "source": "house",
+   "docId": "20034105",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-04",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034105.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033964",
+   "source": "house",
+   "docId": "20033964",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-11",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033964.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033736",
+   "source": "house",
+   "docId": "20033736",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-07",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033736.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033446",
+   "source": "house",
+   "docId": "20033446",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033446.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-8221212",
+   "source": "house",
+   "docId": "8221212",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-23",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/8221212.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032129",
+   "source": "house",
+   "docId": "20032129",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032129.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030932",
+   "source": "house",
+   "docId": "20030932",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030932.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030891",
+   "source": "house",
+   "docId": "20030891",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030891.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lisa",
+    "last": "McClain",
+    "stateDistrict": "MI09"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001039",
+  "bioguideId": "C001039",
+  "name": "Kat Cammack",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "FL",
+  "district": 3
+ },
+ "filings": [
+  {
+   "id": "house-10081635",
+   "source": "house",
+   "docId": "10081635",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081635.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Kat",
+    "last": "Cammack",
+    "stateDistrict": "FL03"
+   },
+   "transactions": null
+  }
+ ]
+}

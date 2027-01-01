@@ -1,0 +1,280 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001217",
+  "bioguideId": "M001217",
+  "name": "Jared Moskowitz",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "FL",
+  "district": 23
+ },
+ "filings": [
+  {
+   "id": "house-20037985",
+   "source": "house",
+   "docId": "20037985",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037985.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035243",
+   "source": "house",
+   "docId": "20035243",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035243.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074897",
+   "source": "house",
+   "docId": "10074897",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074897.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034963",
+   "source": "house",
+   "docId": "20034963",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-26",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034963.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034749",
+   "source": "house",
+   "docId": "20034749",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034749.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034274",
+   "source": "house",
+   "docId": "20034274",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034274.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034129",
+   "source": "house",
+   "docId": "20034129",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034129.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033760",
+   "source": "house",
+   "docId": "20033760",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-16",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20033760.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033421",
+   "source": "house",
+   "docId": "20033421",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033421.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030455",
+   "source": "house",
+   "docId": "20030455",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-06-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030455.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030282",
+   "source": "house",
+   "docId": "20030282",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030282.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20029079",
+   "source": "house",
+   "docId": "20029079",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-04-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20029079.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027896",
+   "source": "house",
+   "docId": "20027896",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-03-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027896.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026731",
+   "source": "house",
+   "docId": "20026731",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026731.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jared",
+    "last": "Moskowitz",
+    "stateDistrict": "FL23"
+   },
+   "transactions": null
+  }
+ ]
+}

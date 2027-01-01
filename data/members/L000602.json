@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000602",
+  "bioguideId": "L000602",
+  "name": "Summer L. Lee",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "PA",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-10078665",
+   "source": "house",
+   "docId": "10078665",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078665.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Summer",
+    "last": "Lee",
+    "stateDistrict": "PA12"
+   },
+   "transactions": null
+  }
+ ]
+}

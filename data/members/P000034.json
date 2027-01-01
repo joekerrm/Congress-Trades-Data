@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000034",
+  "bioguideId": "P000034",
+  "name": "Frank Pallone, Jr.",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10075741",
+   "source": "house",
+   "docId": "10075741",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075741.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Frank",
+    "last": "Pallone",
+    "stateDistrict": "NJ06"
+   },
+   "transactions": null
+  }
+ ]
+}

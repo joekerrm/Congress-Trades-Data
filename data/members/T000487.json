@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000487",
+  "bioguideId": "T000487",
+  "name": "Jill N. Tokuda",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "HI",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10076318",
+   "source": "house",
+   "docId": "10076318",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076318.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jill Naomi",
+    "last": "Tokuda",
+    "stateDistrict": "HI02"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000822",
+  "bioguideId": "W000822",
+  "name": "Bonnie Watson Coleman",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "NJ",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-9116156",
+   "source": "house",
+   "docId": "9116156",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-09",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116156.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Bonnie Watson",
+    "last": "Coleman",
+    "stateDistrict": "NJ12"
+   },
+   "transactions": null
+  }
+ ]
+}

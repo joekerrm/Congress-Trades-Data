@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000480",
+  "bioguideId": "F000480",
+  "name": "Vince Fong",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 20
+ },
+ "filings": [
+  {
+   "id": "house-20035539",
+   "source": "house",
+   "docId": "20035539",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035539.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vince",
+    "last": "Fong",
+    "stateDistrict": "CA20"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10076689",
+   "source": "house",
+   "docId": "10076689",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076689.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Vince",
+    "last": "Fong",
+    "stateDistrict": "CA20"
+   },
+   "transactions": null
+  }
+ ]
+}

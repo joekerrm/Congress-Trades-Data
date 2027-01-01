@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000055",
+  "bioguideId": "A000055",
+  "name": "Robert B. Aderholt",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "AL",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-10078366",
+   "source": "house",
+   "docId": "10078366",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078366.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert B.",
+    "last": "Aderholt",
+    "stateDistrict": "AL04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032062",
+   "source": "house",
+   "docId": "20032062",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032062.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Robert B.",
+    "last": "Aderholt",
+    "stateDistrict": "AL04"
+   },
+   "transactions": null
+  }
+ ]
+}

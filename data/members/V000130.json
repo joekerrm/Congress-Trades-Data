@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000130",
+  "bioguideId": "V000130",
+  "name": "Juan Vargas",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "CA",
+  "district": 52
+ },
+ "filings": [
+  {
+   "id": "house-10077073",
+   "source": "house",
+   "docId": "10077073",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077073.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Juan",
+    "last": "Vargas",
+    "stateDistrict": "CA52"
+   },
+   "transactions": null
+  }
+ ]
+}

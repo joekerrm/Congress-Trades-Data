@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000485",
+  "bioguideId": "F000485",
+  "name": "Clay Fuller",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "GA",
+  "district": 14
+ },
+ "filings": [
+  {
+   "id": "house-10078339",
+   "source": "house",
+   "docId": "10078339",
+   "filingType": "new_filer",
+   "reportYear": 2026,
+   "filingDate": "2026-05-19",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10078339.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Clay",
+    "last": "Fuller",
+    "stateDistrict": "GA14"
+   },
+   "transactions": null
+  }
+ ]
+}

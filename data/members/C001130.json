@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001130",
+  "bioguideId": "C001130",
+  "name": "Jasmine Crockett",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "TX",
+  "district": 30
+ },
+ "filings": [
+  {
+   "id": "house-10074813",
+   "source": "house",
+   "docId": "10074813",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074813.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jasmine",
+    "last": "Crockett",
+    "stateDistrict": "TX30"
+   },
+   "transactions": null
+  }
+ ]
+}

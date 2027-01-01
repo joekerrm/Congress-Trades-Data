@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001326",
+  "bioguideId": "B001326",
+  "name": "Janelle S. Bynum",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OR",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10075640",
+   "source": "house",
+   "docId": "10075640",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075640.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Janelle",
+    "last": "Bynum",
+    "stateDistrict": "OR05"
+   },
+   "transactions": null
+  }
+ ]
+}

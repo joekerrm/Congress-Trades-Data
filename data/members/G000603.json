@@ -1,0 +1,128 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000603",
+  "bioguideId": "G000603",
+  "name": "Brandon Gill",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TX",
+  "district": 26
+ },
+ "filings": [
+  {
+   "id": "house-20035410",
+   "source": "house",
+   "docId": "20035410",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-09-09",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035410.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon",
+    "last": "Gill",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077427",
+   "source": "house",
+   "docId": "10077427",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077427.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon",
+    "last": "Gill",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033476",
+   "source": "house",
+   "docId": "20033476",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033476.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon",
+    "last": "Gill",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030889",
+   "source": "house",
+   "docId": "20030889",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030889.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon",
+    "last": "Gill",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030641",
+   "source": "house",
+   "docId": "20030641",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-07-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030641.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon",
+    "last": "Gill",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030417",
+   "source": "house",
+   "docId": "20030417",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-30",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030417.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon",
+    "last": "Gill",
+    "stateDistrict": "TX26"
+   },
+   "transactions": null
+  }
+ ]
+}

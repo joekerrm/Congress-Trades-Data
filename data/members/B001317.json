@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001317",
+  "bioguideId": "B001317",
+  "name": "Josh Brecheen",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "OK",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10077410",
+   "source": "house",
+   "docId": "10077410",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077410.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Josh",
+    "last": "Brecheen",
+    "stateDistrict": "OK02"
+   },
+   "transactions": null
+  }
+ ]
+}

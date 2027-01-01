@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M000312",
+  "bioguideId": "M000312",
+  "name": "James P. McGovern",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10075749",
+   "source": "house",
+   "docId": "10075749",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-12",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075749.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "James P.",
+    "last": "McGovern",
+    "stateDistrict": "MA02"
+   },
+   "transactions": null
+  }
+ ]
+}

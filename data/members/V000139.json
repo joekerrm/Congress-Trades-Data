@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "V000139",
+  "bioguideId": "V000139",
+  "name": "Matt Van Epps",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "TN",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-20034807",
+   "source": "house",
+   "docId": "20034807",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-06-17",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Matthew Robert",
+    "last": "Van Epps",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10079856",
+   "source": "house",
+   "docId": "10079856",
+   "filingType": "new_filer",
+   "reportYear": 2026,
+   "filingDate": "2026-06-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026/10079856.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Matthew Robert",
+    "last": "Van Epps",
+    "stateDistrict": "TN07"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001196",
+  "bioguideId": "M001196",
+  "name": "Seth Moulton",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10076609",
+   "source": "house",
+   "docId": "10076609",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-06-25",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076609.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Seth",
+    "last": "Moulton",
+    "stateDistrict": "MA06"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030756",
+   "source": "house",
+   "docId": "20030756",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-05",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030756.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Seth",
+    "last": "Moulton",
+    "stateDistrict": "MA06"
+   },
+   "transactions": null
+  }
+ ]
+}

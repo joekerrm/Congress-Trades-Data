@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "W000828",
+  "bioguideId": "W000828",
+  "name": "Brandon Williams",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "NY",
+  "district": 22
+ },
+ "filings": [
+  {
+   "id": "house-10063311",
+   "source": "house",
+   "docId": "10063311",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2026-04-20",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063311.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Brandon McDonald",
+    "last": "Williams",
+    "stateDistrict": "NY22"
+   },
+   "transactions": null
+  }
+ ]
+}

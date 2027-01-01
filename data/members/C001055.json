@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "C001055",
+  "bioguideId": "C001055",
+  "name": "Ed Case",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "HI",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-20036891",
+   "source": "house",
+   "docId": "20036891",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036891.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035275",
+   "source": "house",
+   "docId": "20035275",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-08-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035275.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034668",
+   "source": "house",
+   "docId": "20034668",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-31",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034668.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074497",
+   "source": "house",
+   "docId": "10074497",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074497.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034221",
+   "source": "house",
+   "docId": "20034221",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034221.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034176",
+   "source": "house",
+   "docId": "20034176",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034176.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033691",
+   "source": "house",
+   "docId": "20033691",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-24",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033691.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Ed",
+    "last": "Case",
+    "stateDistrict": "HI01"
+   },
+   "transactions": null
+  }
+ ]
+}

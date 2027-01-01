@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000061",
+  "bioguideId": "G000061",
+  "name": "Mike Garcia",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "CA",
+  "district": 27
+ },
+ "filings": [
+  {
+   "id": "house-10063229",
+   "source": "house",
+   "docId": "10063229",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-08",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063229.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Michael",
+    "last": "Garcia",
+    "stateDistrict": "CA27"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "L000595",
+  "bioguideId": "L000595",
+  "name": "Julia Letlow",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "LA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10076014",
+   "source": "house",
+   "docId": "10076014",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076014.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julia",
+    "last": "Letlow",
+    "stateDistrict": "LA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034106",
+   "source": "house",
+   "docId": "20034106",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-03-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034106.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julia",
+    "last": "Letlow",
+    "stateDistrict": "LA05"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030977",
+   "source": "house",
+   "docId": "20030977",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-01-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20030977.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Julia",
+    "last": "Letlow",
+    "stateDistrict": "LA05"
+   },
+   "transactions": null
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "G000546",
+  "bioguideId": "G000546",
+  "name": "Sam Graves",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MO",
+  "district": 6
+ },
+ "filings": [
+  {
+   "id": "house-10076300",
+   "source": "house",
+   "docId": "10076300",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076300.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Sam B.",
+    "last": "Graves",
+    "stateDistrict": "MO06"
+   },
+   "transactions": null
+  }
+ ]
+}

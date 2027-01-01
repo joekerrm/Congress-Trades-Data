@@ -1,0 +1,52 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "T000481",
+  "bioguideId": "T000481",
+  "name": "Rashida Tlaib",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MI",
+  "district": 12
+ },
+ "filings": [
+  {
+   "id": "house-10082722",
+   "source": "house",
+   "docId": "10082722",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-08-20",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082722.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rashida",
+    "last": "Tlaib",
+    "stateDistrict": "MI12"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10074621",
+   "source": "house",
+   "docId": "10074621",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-11",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074621.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rashida",
+    "last": "Tlaib",
+    "stateDistrict": "MI12"
+   },
+   "transactions": null
+  }
+ ]
+}

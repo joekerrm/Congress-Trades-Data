@@ -1,0 +1,109 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "S001185",
+  "bioguideId": "S001185",
+  "name": "Terri A. Sewell",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "AL",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-20036864",
+   "source": "house",
+   "docId": "20036864",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036864.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Terri A.",
+    "last": "Sewell",
+    "stateDistrict": "AL07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10082953",
+   "source": "house",
+   "docId": "10082953",
+   "filingType": "amendment",
+   "reportYear": 2025,
+   "filingDate": "2026-09-25",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082953.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Terri A.",
+    "last": "Sewell",
+    "stateDistrict": "AL07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10081495",
+   "source": "house",
+   "docId": "10081495",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081495.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Terri A.",
+    "last": "Sewell",
+    "stateDistrict": "AL07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034384",
+   "source": "house",
+   "docId": "20034384",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034384.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Terri A.",
+    "last": "Sewell",
+    "stateDistrict": "AL07"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030235",
+   "source": "house",
+   "docId": "20030235",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030235.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Terri A.",
+    "last": "Sewell",
+    "stateDistrict": "AL07"
+   },
+   "transactions": null
+  }
+ ]
+}

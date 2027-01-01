@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001235",
+  "bioguideId": "M001235",
+  "name": "Riley M. Moore",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WV",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-10074829",
+   "source": "house",
+   "docId": "10074829",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-06",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074829.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Riley M.",
+    "last": "Moore",
+    "stateDistrict": "WV02"
+   },
+   "transactions": null
+  }
+ ]
+}

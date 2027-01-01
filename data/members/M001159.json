@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001159",
+  "bioguideId": "M001159",
+  "name": "Cathy McMorris Rodgers",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "WA",
+  "district": 5
+ },
+ "filings": [
+  {
+   "id": "house-10063285",
+   "source": "house",
+   "docId": "10063285",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-01-18",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063285.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Cathy McMorris",
+    "last": "Rodgers",
+    "stateDistrict": "WA05"
+   },
+   "transactions": null
+  }
+ ]
+}

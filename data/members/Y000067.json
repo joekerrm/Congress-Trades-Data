@@ -1,0 +1,185 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "Y000067",
+  "bioguideId": "Y000067",
+  "name": "Rudy Yakym III",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IN",
+  "district": 2
+ },
+ "filings": [
+  {
+   "id": "house-20038041",
+   "source": "house",
+   "docId": "20038041",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-14",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038041.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20035691",
+   "source": "house",
+   "docId": "20035691",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-10-20",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035691.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10075193",
+   "source": "house",
+   "docId": "10075193",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075193.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034984",
+   "source": "house",
+   "docId": "20034984",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-07-13",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034984.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034298",
+   "source": "house",
+   "docId": "20034298",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-04-06",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034298.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033684",
+   "source": "house",
+   "docId": "20033684",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-12-23",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033684.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030933",
+   "source": "house",
+   "docId": "20030933",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030933.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030311",
+   "source": "house",
+   "docId": "20030311",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-08",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030311.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20026666",
+   "source": "house",
+   "docId": "20026666",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-01-28",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20026666.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Rudy C.",
+    "last": "Yakym",
+    "stateDistrict": "IN02"
+   },
+   "transactions": null
+  }
+ ]
+}

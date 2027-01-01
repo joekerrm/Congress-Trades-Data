@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000380",
+  "bioguideId": "A000380",
+  "name": "Gabe Amo",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "RI",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10076093",
+   "source": "house",
+   "docId": "10076093",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-14",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076093.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Gabe F.",
+    "last": "Amo",
+    "stateDistrict": "RI01"
+   },
+   "transactions": null
+  }
+ ]
+}

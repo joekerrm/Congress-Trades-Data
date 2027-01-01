@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "F000478",
+  "bioguideId": "F000478",
+  "name": "Russell Fry",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "SC",
+  "district": 7
+ },
+ "filings": [
+  {
+   "id": "house-10076793",
+   "source": "house",
+   "docId": "10076793",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-08-13",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076793.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Russell",
+    "last": "Fry",
+    "stateDistrict": "SC07"
+   },
+   "transactions": null
+  }
+ ]
+}

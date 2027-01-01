@@ -1,0 +1,166 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "A000148",
+  "bioguideId": "A000148",
+  "name": "Jake Auchincloss",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "MA",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-20036867",
+   "source": "house",
+   "docId": "20036867",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034622",
+   "source": "house",
+   "docId": "20034622",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034622.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10073339",
+   "source": "house",
+   "docId": "10073339",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-04-09",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10073339.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20034024",
+   "source": "house",
+   "docId": "20034024",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-02-19",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034024.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20033492",
+   "source": "house",
+   "docId": "20033492",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-11-18",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20033492.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030976",
+   "source": "house",
+   "docId": "20030976",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-08-27",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030976.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20030397",
+   "source": "house",
+   "docId": "20030397",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-05-22",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20030397.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20027810",
+   "source": "house",
+   "docId": "20027810",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-02-21",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20027810.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Jake",
+    "last": "Auchincloss",
+    "stateDistrict": "MA04"
+   },
+   "transactions": null
+  }
+ ]
+}

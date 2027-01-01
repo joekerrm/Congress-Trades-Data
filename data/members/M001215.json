@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "M001215",
+  "bioguideId": "M001215",
+  "name": "Mariannette Miller-Meeks",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "IA",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10077246",
+   "source": "house",
+   "docId": "10077246",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077246.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mariannette Jane",
+    "last": "Miller-Meeks",
+    "stateDistrict": "IA01"
+   },
+   "transactions": null
+  }
+ ]
+}

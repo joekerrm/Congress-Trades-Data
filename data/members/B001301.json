@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "B001301",
+  "bioguideId": "B001301",
+  "name": "Jack Bergman",
+  "party": "Republican",
+  "chamber": "house",
+  "state": "MI",
+  "district": 1
+ },
+ "filings": [
+  {
+   "id": "house-10076771",
+   "source": "house",
+   "docId": "10076771",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-05",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076771.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "John",
+    "last": "Bergman",
+    "stateDistrict": "MI01"
+   },
+   "transactions": null
+  }
+ ]
+}

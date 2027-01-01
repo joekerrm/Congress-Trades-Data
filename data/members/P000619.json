@@ -1,0 +1,33 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "P000619",
+  "bioguideId": "P000619",
+  "name": "Mary Sattler Peltola",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "AK",
+  "district": 0
+ },
+ "filings": [
+  {
+   "id": "house-10063340",
+   "source": "house",
+   "docId": "10063340",
+   "filingType": "termination",
+   "reportYear": 2025,
+   "filingDate": "2025-03-10",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063340.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Mary",
+    "last": "Peltola",
+    "stateDistrict": "AK00"
+   },
+   "transactions": null
+  }
+ ]
+}

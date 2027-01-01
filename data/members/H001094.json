@@ -1,0 +1,90 @@
+{
+ "schemaVersion": 1,
+ "member": {
+  "id": "H001094",
+  "bioguideId": "H001094",
+  "name": "Val T. Hoyle",
+  "party": "Democrat",
+  "chamber": "house",
+  "state": "OR",
+  "district": 4
+ },
+ "filings": [
+  {
+   "id": "house-20034581",
+   "source": "house",
+   "docId": "20034581",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034581.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Valerie",
+    "last": "Hoyle",
+    "stateDistrict": "OR04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-10077015",
+   "source": "house",
+   "docId": "10077015",
+   "filingType": "annual",
+   "reportYear": 2025,
+   "filingDate": "2026-05-15",
+   "format": "electronic",
+   "parseStatus": "link_only",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077015.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Valerie",
+    "last": "Hoyle",
+    "stateDistrict": "OR04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032211",
+   "source": "house",
+   "docId": "20032211",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-10-10",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032211.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Valerie",
+    "last": "Hoyle",
+    "stateDistrict": "OR04"
+   },
+   "transactions": null
+  },
+  {
+   "id": "house-20032070",
+   "source": "house",
+   "docId": "20032070",
+   "filingType": "ptr",
+   "reportYear": 2025,
+   "filingDate": "2025-09-12",
+   "format": "electronic",
+   "parseStatus": "pending",
+   "needsManualReview": false,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2025/20032070.pdf",
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Valerie",
+    "last": "Hoyle",
+    "stateDistrict": "OR04"
+   },
+   "transactions": null
+  }
+ ]
+}
