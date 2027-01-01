@@ -92,6 +92,26 @@ function officialLink(filing, text) {
 // A trade cannot happen after it was filed, and the law requiring these reports dates from 2012.
 const oddDate = (iso, filing) => iso > filing.filingDate || iso < "2012-01-01";
 
+// Notes come from pipeline/notes.py. The first four are worth a reader's attention.
+const NOTES = {
+  late: [(v) => `Filed ${plural(v, "day")} after the trade, past the usual 45-day limit`, "Filed late",
+    (n) => `${plural(n, "trade")} filed past the usual 45-day limit`],
+  soldBefore: [(v) => `Also reported as fully sold on ${showDate(v)}, with no purchase since in the reports we could read`, "Sold again after a full sale",
+    (n) => `${plural(n, "sale")} of a stock already reported as fully sold`],
+  repeat: [() => "Same trade is listed in another report", "Listed twice",
+    (n) => `${plural(n, "trade")} also listed in another report`],
+  badNotification: [(v) => `Notification date in the report (${showDate(v)}) looks wrong`, "Odd date",
+    (n) => `${plural(n, "trade")} with a notification date that looks wrong`],
+  noPurchase: [() => "No earlier purchase in our records, which start in January 2025", "No earlier purchase"],
+};
+const noteLines = (t) => Object.entries(t.notes || {}).map(([kind, value]) =>
+  el("small", { class: kind === "noPurchase" ? null : "flag" }, NOTES[kind][0](value)));
+function filingNotes(filing) {
+  return filing.notes ? el("p", { class: "notice" }, "Worth checking: "
+    + Object.entries(filing.notes).map(([kind, n]) => NOTES[kind][2](n)).join("; ") + ". ",
+    el("a", { href: "about.html#notes" }, "What these notes mean")) : "";
+}
+
 // Columns: the member is shown on company pages, the filing date wherever reports are mixed.
 function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
   const [label, style] = TYPES[t.type];
@@ -103,6 +123,7 @@ function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
     t.status === "deleted" ? el("small", { class: "flag" }, "Deletes an earlier entry") : null,
     t.description ? el("small", {}, t.description) : null,
     t.comments ? el("small", {}, t.comments) : null,
+    ...noteLines(t),
   ];
   const first = showMember
     ? cell("Member", el("a", { href: memberUrl(member) }, member.name), el("small", {}, seat(member)),
@@ -130,6 +151,9 @@ function tradeList(rows, showMember) {
   const query = el("input", { type: "search", autocomplete: "off" });
   const type = el("select", {}, el("option", { value: "" }, "All"),
     ...Object.entries(TYPES).map(([value, [label]]) => el("option", { value }, label)));
+  const note = el("select", {}, el("option", { value: "" }, "All trades"),
+    ...Object.entries(NOTES).filter(([kind]) => rows.some(({ trade }) => trade.notes?.[kind]))
+      .map(([value, [, label]]) => el("option", { value }, label)));
   const order = el("select", {}, el("option", { value: "filed" }, "Newest filed"),
     el("option", { value: "traded" }, "Newest traded"), el("option", { value: "amount" }, "Largest amount"));
   const count = el("p", { class: "muted", "aria-live": "polite" });
@@ -139,7 +163,7 @@ function tradeList(rows, showMember) {
     const words = plain(query.value).split(/\s+/);
     const found = rows.filter(({ trade: t, member }) => {
       const text = plain(showMember ? `${member.name} ${member.state} ${STATES[member.state]} ${member.party}` : `${t.assetName} ${t.ticker || ""}`);
-      return (!type.value || t.type === type.value) && words.every((w) => text.includes(w));
+      return (!type.value || t.type === type.value) && (!note.value || t.notes?.[note.value]) && words.every((w) => text.includes(w));
     });
     if (order.value === "traded") found.sort((a, b) => b.trade.transactionDate.localeCompare(a.trade.transactionDate));
     if (order.value === "amount") found.sort((a, b) => b.trade.amountMin - a.trade.amountMin);
@@ -150,13 +174,13 @@ function tradeList(rows, showMember) {
         onclick: () => { shown += PAGE_SIZE; draw(); } }, `Show more (${(found.length - shown).toLocaleString("en-US")} left)`));
     }
   };
-  for (const input of [query, type, order]) {
+  for (const input of [query, type, note, order]) {
     input.addEventListener("input", () => { shown = PAGE_SIZE; draw(); });
   }
   draw();
   return [el("div", { class: "filters" },
     el("label", {}, showMember ? "Member, state or party" : "Company or ticker", query),
-    el("label", {}, "Type", type), el("label", {}, "Order", order)), count, results];
+    el("label", {}, "Type", type), note.length > 1 ? el("label", {}, "Notes", note) : null, el("label", {}, "Order", order)), count, results];
 }
 
 function filingCard(filing) {
@@ -164,7 +188,7 @@ function filingCard(filing) {
   const card = el("article", { class: "filing" },
     el("h2", {}, el("a", { href: memberUrl(member) }, member.name), " ", el("small", {}, seat(member))),
     el("p", { class: "meta" }, `Filed ${showDate(filing.filingDate)}. `,
-      trades ? `${plural(total, "trade")}. ` : "", officialLink(filing, filing.source === "house" ? "Official report (PDF)" : "Official report (Senate)")));
+      trades ? `${plural(total, "trade")}. ` : "", officialLink(filing, filing.source === "house" ? "Official report (PDF)" : "Official report (Senate)")), filingNotes(filing));
   if (!trades) {
     card.append(el("p", {}, filing.needsManualReview
       ? "The trades in this report could not be read automatically. Open the official report to see them."
@@ -267,7 +291,8 @@ async function memberPage() {
       el("small", {}, `Filed ${showDate(f.filingDate)}`
         + (f.transactions ? `, ${plural(f.transactions.length, "trade")}`
           : f.format === "scanned" ? ", scanned" : "")
-        + (f.supersededBy ? ". Replaced by a later amendment" : ""))))));
+        + (f.supersededBy ? ". Replaced by a later amendment" : "")),
+      ...Object.entries(f.notes || {}).map(([kind, n]) => el("small", { class: "flag" }, NOTES[kind][2](n)))))));
 }
 
 const MAX_COMPANIES = 100;
@@ -279,9 +304,10 @@ async function companiesPage() {
   const draw = () => {
     const text = plain(form.elements.q.value);
     const words = text.split(/\s+/);
-    const isTicker = (c) => c.ticker !== null && c.ticker.toLowerCase() === text;
-    const found = companies.filter((c) => words.every((w) => plain(`${c.name} ${c.ticker || ""}`).includes(w)));
-    found.sort((a, b) => isTicker(b) - isTicker(a)); // an exact ticker comes first
+    // An exact ticker or other name ("Google") comes first.
+    const isTicker = (c) => [c.ticker, ...c.otherTickers, ...c.otherNames].some((n) => n && plain(n) === text);
+    const found = companies.filter((c) => words.every((w) => plain([c.name, c.ticker, ...c.otherTickers, ...c.otherNames].join(" ")).includes(w)));
+    found.sort((a, b) => isTicker(b) - isTicker(a));
     document.getElementById("count").textContent = !text
       ? `Traded by the most members. Search to see all ${companies.length.toLocaleString("en-US")}.`
       : found.length > MAX_COMPANIES ? `${found.length.toLocaleString("en-US")} matches, showing the first ${MAX_COMPANIES}`
@@ -295,6 +321,61 @@ async function companiesPage() {
   draw();
 }
 
+// One row per member: what they bought and sold of this company.
+function peopleList(rows) {
+  const people = new Map();
+  for (const { trade: t, filing, member } of rows) {
+    const side = { purchase: "bought", sale: "sold", partial_sale: "sold" }[t.type];
+    if (!side || t.status === "deleted") continue;
+    if (!people.has(member.id)) {
+      const none = () => ({ count: 0, min: 0, max: 0, last: "" });
+      people.set(member.id, { member, bought: none(), sold: none() });
+    }
+    const total = people.get(member.id)[side];
+    total.count += 1;
+    total.min += t.amountMin;
+    total.max = t.amountMax === null || total.max === null ? null : total.max + t.amountMax;
+    if (t.transactionDate > total.last && !oddDate(t.transactionDate, filing)) total.last = t.transactionDate;
+  }
+  const all = [...people.values()];
+  const option = (value, label) => el("option", { value }, label);
+  const show = el("select", {}, option("", "Buyers and sellers"), option("bought", "Buyers"),
+    option("sold", "Sellers"), option("onlyBought", "Only bought"), option("onlySold", "Only sold"), option("both", "Did both"));
+  const order = el("select", {}, option("last", "Most recent trade"), option("min", "Largest total"),
+    option("count", "Most trades"), option("name", "Name"));
+  const count = el("p", { class: "muted", "aria-live": "polite" });
+  const results = el("div");
+  const tests = { "": () => true, bought: (p) => p.bought.count, sold: (p) => p.sold.count,
+    onlyBought: (p) => !p.sold.count, onlySold: (p) => !p.bought.count, both: (p) => p.bought.count && p.sold.count };
+  let shown = 20;
+  const side = (s) => s.count ? [`${plural(s.count, "trade")}, ${amount({ amountMin: s.min, amountMax: s.max })}`,
+    s.last ? el("small", {}, `Latest ${showDate(s.last)}`) : ""] : ["None"];
+  const draw = () => {
+    // Order by the side being looked at, or by both together.
+    const sides = { bought: ["bought"], onlyBought: ["bought"], sold: ["sold"], onlySold: ["sold"] }[show.value] || ["bought", "sold"];
+    const found = all.filter(tests[show.value]);
+    const sum = (p, key) => sides.reduce((total, s) => total + p[s][key], 0);
+    const last = (p) => sides.map((s) => p[s].last).sort().pop();
+    found.sort((a, b) => (order.value === "last" ? last(b).localeCompare(last(a))
+      : order.value === "name" ? 0 : sum(b, order.value) - sum(a, order.value)) || a.member.name.localeCompare(b.member.name));
+    count.textContent = plural(found.length, "member");
+    const heads = ["Member", "Bought", "Sold"];
+    results.replaceChildren(found.length ? el("table", {},
+      el("thead", {}, el("tr", {}, ...heads.map((h) => el("th", { scope: "col" }, h)))),
+      el("tbody", {}, ...found.slice(0, shown).map((p) => el("tr", {},
+        ...[[el("a", { href: memberUrl(p.member) }, p.member.name), el("small", {}, seat(p.member))], side(p.bought), side(p.sold)]
+          .map((content, i) => el("td", { "data-label": heads[i] }, el("div", {}, ...content))))))) : "");
+    if (found.length > shown) {
+      results.append(el("button", { type: "button", class: "more", onclick: () => { shown = Infinity; draw(); } },
+        `Show ${found.length - shown} more`));
+    }
+  };
+  for (const input of [show, order]) input.addEventListener("input", draw);
+  draw();
+  return [el("p", { class: "muted" }, "Totals add up the ranges in the reports. They include stock options and trades by spouses and children, and are not what anyone owns now."),
+    el("div", { class: "filters" }, el("label", {}, "Show", show), el("label", {}, "Order", order)), count, results];
+}
+
 // Must pick the same file as shard_name() in pipeline/companies.py.
 function shardName(id) {
   const first = id.replace(/^n-/, "").charAt(0).toLowerCase();
@@ -303,20 +384,27 @@ function shardName(id) {
 }
 
 async function companyPage() {
-  const id = new URLSearchParams(location.search).get("id") || "";
-  const shard = await load(`companies/${shardName(id)}.json`);
+  let id = new URLSearchParams(location.search).get("id") || "";
+  let shard = await load(`companies/${shardName(id)}.json`);
+  if (Object.hasOwn(shard.moved, id)) { // e.g. GOOG is on the GOOGL page
+    id = shard.moved[id];
+    shard = await load(`companies/${shardName(id)}.json`);
+  }
   if (!Object.hasOwn(shard.companies, id)) throw new Error("unknown company");
-  const { name, ticker, transactions, lobbying } = shard.companies[id];
+  const { name, ticker, otherTickers, otherNames, transactions, lobbying } = shard.companies[id];
   const rows = transactions.map((trade) => ({ trade,
     filing: shard.filings[trade.filingId], member: shard.members[trade.memberId] }));
   const people = new Set(transactions.map((t) => t.memberId)).size;
   document.title = `${ticker || name} | KnowInfluence`;
   app.replaceChildren(
-    el("h1", {}, ticker ? `${name} (${ticker})` : name),
+    el("h1", {}, ticker ? `${name} (${[ticker, ...otherTickers].join(", ")})` : name),
+    otherNames.length ? el("p", { class: "muted" }, `Also covers: ${otherNames.join(", ")}`) : "",
     el("p", { class: "intro" }, `${plural(people, "member")} reported ${plural(rows.length, "trade")} in filings since 2025.`),
     el("p", { class: "muted" }, "Trades in scanned reports are not included."
       + (ticker ? " Bonds and funds may be listed separately by name." : "")),
     lobbying ? el("p", {}, el("a", { href: "#lobbying" }, "See its lobbying reports")) : "",
+    el("h2", {}, "Who is buying and selling"),
+    ...peopleList(rows),
     el("h2", {}, "Trades"),
     ...tradeList(rows, true));
   if (lobbying) await showLobbying(id);

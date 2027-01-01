@@ -6,11 +6,12 @@ repository.
 """
 import json
 import shutil
-from collections import Counter, defaultdict
+from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import committees, companies, config, lobbying, roster
+from . import committees, companies, config, lobbying, notes, roster
+from .company_names import CompanyNames
 from .sources.lda import START, LobbyingStore
 from .store import Store
 
@@ -27,23 +28,14 @@ def _write(path: Path, payload: dict) -> None:
     path.write_text(text + "\n", encoding="utf-8", newline="\n")
 
 
-def _ticker_names(shards: dict[str, dict]) -> dict[str, Counter]:
-    groups = defaultdict(Counter)
-    for shard in shards.values():
-        for key, company in shard["companies"].items():
-            if company["ticker"]:
-                for trade in company["transactions"]:
-                    groups[key][companies.short_name(trade["assetName"])] += 1
-    return groups
-
-
-def _build_lobbying(data_dir: Path, folder: Path, shards: dict, today: date) -> set[str]:
+def _build_lobbying(data_dir: Path, folder: Path, names: CompanyNames, have: set[str],
+                    today: date) -> set[str]:
     """Write one file per first letter. Return the companies that have reports."""
     store = LobbyingStore(data_dir)
     through = datetime.fromisoformat(store.cursor).date()
     if today - through > MAX_LOBBYING_LAG:
         return set()
-    found = lobbying.build(store.read_all(), _ticker_names(shards), config.LOBBYING_ALIASES_FILE)
+    found = lobbying.build(store.read_all(), names, have)
     letters = defaultdict(dict)
     for company, summary in found.items():
         letters[companies.shard_name(company)][company] = summary
@@ -54,6 +46,19 @@ def _build_lobbying(data_dir: Path, folder: Path, shards: dict, today: date) -> 
     return set(found)
 
 
+def _build_latest(data_dir: Path, output: Path, records: list[dict]) -> None:
+    """latest.json again, with notes. Its filings may hold only their first trades."""
+    latest = json.loads((data_dir / "latest.json").read_text(encoding="utf-8"))
+    noted = {f["id"]: f for record in records for f in record["filings"]}
+    filings = []
+    for filing in latest["filings"]:
+        full = noted[filing["id"]]
+        filings.append({**filing, "transactions": full["transactions"] and
+                        full["transactions"][:config.LATEST_TRANSACTIONS],
+                        **({"notes": full["notes"]} if "notes" in full else {})})
+    _write(output / "data" / "latest.json", {"filings": filings})
+
+
 def _build_members(data_dir: Path, folder: Path, records: list[dict], today: date) -> list[dict]:
     """Add each person's status, and a page for current members without filings.
 
@@ -61,6 +66,8 @@ def _build_members(data_dir: Path, folder: Path, records: list[dict], today: dat
     """
     source = data_dir / "roster.json"
     if not source.exists():
+        for record in records:
+            _write(folder / f"{record['member']['id']}.json", record)
         return records
     people = json.loads(source.read_text(encoding="utf-8"))
     status = roster.statuses(people, today)
@@ -78,7 +85,8 @@ def _build_members(data_dir: Path, folder: Path, records: list[dict], today: dat
     return records
 
 
-def _build_committees(data_dir: Path, output: Path, records: list[dict]) -> None:
+def _build_committees(data_dir: Path, output: Path, records: list[dict],
+                      names: CompanyNames) -> None:
     source = data_dir / "committees.json"
     if not source.exists():
         return
@@ -90,7 +98,7 @@ def _build_committees(data_dir: Path, output: Path, records: list[dict]) -> None
         {"id": c["id"], "name": c["name"], "chamber": c["chamber"], "members": len(c["members"])}
         for c in everything]})
     for committee in everything:
-        _write(folder / f"{committee['id']}.json", {"updated": updated, **committees.with_trades(committee, by_id)})
+        _write(folder / f"{committee['id']}.json", {"updated": updated, **committees.with_trades(committee, by_id, names)})
     for member_id, seats in committees.by_member(everything).items():
         if member_id in by_id:
             _write(output / "data" / "members" / f"{member_id}.json",
@@ -103,12 +111,15 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
         shutil.rmtree(output)
     shutil.copytree(config.ROOT / "site", output)
     shutil.copytree(data_dir / "members", output / "data" / "members")
-    shutil.copy2(data_dir / "latest.json", output / "data")
     records = Store(data_dir).member_records()
+    names = CompanyNames(records, config.COMPANY_NAMES_FILE)
+    records = [notes.annotate(record, names.company) for record in records]
+    _build_latest(data_dir, output, records)
     everyone = _build_members(data_dir, output / "data" / "members", records, today)
-    _build_committees(data_dir, output, everyone)
-    index, shards = companies.build(records)
-    lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", shards, today)
+    _build_committees(data_dir, output, everyone, names)
+    index, shards = companies.build(records, names)
+    lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", names,
+                              {entry["id"] for entry in index}, today)
     _write(output / "data" / "companies" / "index.json", {"companies": index})
     for letter, shard in shards.items():
         for key, company in shard["companies"].items():

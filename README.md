@@ -36,8 +36,8 @@ to `config/member_overrides.json`.
 Lobbying reports come from LDA.gov. They include amendments, and a company's own
 report already includes what it pays outside firms, so do not add them all up;
 `pipeline/lobbying.py` handles both. Reports are matched to companies by full name.
-Other names a company files under go in `config/lobbying_aliases.json`, after checking
-them by hand. LDA.gov allows 15 requests a minute, so the first download takes
+`config/company_names.json` lists other tickers, brands and old names for each
+company (Google is GOOGL). Check additions by hand: search, company pages and lobbying use them. LDA.gov allows 15 requests a minute, so the first download takes
 over five hours; a free key in the `LDA_API_KEY` secret makes it faster. The website
 shows lobbying only once the download has nearly caught up.
 

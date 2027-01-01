@@ -4,7 +4,7 @@ from datetime import date
 
 import pytest
 
-from pipeline import build_site, companies, config
+from pipeline import build_site, companies, company_names, config
 from pipeline.amendments import find_superseded
 from pipeline.members import MemberDirectory, unmatched_profile
 from pipeline.sources import senate
@@ -110,11 +110,11 @@ def test_amendments_replace_the_right_report():
 
 
 def test_company_names_and_keys():
-    assert companies.short_name("Alphabet Inc. - Class C Capital Stock") == "Alphabet Inc."
-    assert companies.short_name("Berkshire Hathaway Inc. New Common Stock") == "Berkshire Hathaway Inc."
-    assert companies.short_name("Common Stock") == "Common Stock"
-    assert companies.company_key({"ticker": "COF$I", "assetName": "x"}) == "COF.I"
-    key = companies.company_key({"ticker": None, "assetName": "3M Note, 5%"})
+    assert company_names.short_name("Alphabet Inc. - Class C Capital Stock") == "Alphabet Inc."
+    assert company_names.short_name("Berkshire Hathaway Inc. New Common Stock") == "Berkshire Hathaway Inc."
+    assert company_names.short_name("Common Stock") == "Common Stock"
+    assert company_names.raw_key({"ticker": "COF$I", "assetName": "x"}) == "COF.I"
+    key = company_names.raw_key({"ticker": None, "assetName": "3M Note, 5%"})
     assert (key, companies.shard_name(key)) == ("n-3m-note-5", "0")
 
 

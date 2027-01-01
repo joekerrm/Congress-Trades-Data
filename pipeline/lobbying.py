@@ -1,59 +1,11 @@
 """Connect lobbying reports to companies that members of Congress traded.
 
 Reports name clients, not tickers. A wrong link would be a false claim about a
-real company, so names must match in full once legal endings such as "Inc." are
-removed ("Apple" never matches "U.S. Apple Association"). Names that differ
-are connected only through config/lobbying_aliases.json, checked by hand.
+real company, so company_names.py only accepts full names.
 """
-import json
-import re
 from collections import Counter, defaultdict
-from pathlib import Path
 
-LEGAL_ENDINGS = {
-    "INC", "INCORPORATED", "CORP", "CORPORATION", "CO", "COMPANY", "COMPANIES", "LLC", "LP", "LLP",
-    "LTD", "LIMITED", "PLC", "NA", "SA", "NV", "AG", "SE", "AND", "THE",
-}
-AND_OTHERS = re.compile(
-    r"[\s,]+(?:AND|&)\s+(?:(?:ITS|ALL|VARIOUS|OTHER|US|U\.S\.)\s+)*(?:SUBSIDIAR|AFFILIATE).*$")
-
-
-def normalize(name: str) -> str:
-    name = re.sub(r"\(.*?\)", " ", name.upper())
-    name = AND_OTHERS.sub("", name).replace("&", " AND ").replace("'", "").replace("’", "")
-    # "L.L.C." -> "LLC", but "AMAZON.COM" -> "AMAZON COM"
-    name = re.sub(r"\b((?:[A-Z]\.){2,})", lambda m: m[1].replace(".", ""), name + " ")
-    words = re.findall(r"[A-Z0-9]+", name)
-    if words and words[0] == "THE":
-        words = words[1:]
-    while len(words) > 1 and words[-1] in LEGAL_ENDINGS:
-        words.pop()
-    return " ".join(words)
-
-
-def company_names(groups: dict[str, Counter], aliases: dict[str, list[str]]) -> dict[str, set[str]]:
-    """Map each normalized name to company IDs (several for share classes).
-
-    groups holds how often each name was used for a ticker. Rare names are
-    ignored, because filers sometimes give the wrong ticker.
-    """
-    result: dict[str, set[str]] = defaultdict(set)
-    main = {}
-    for company, names in groups.items():
-        total = names.total()
-        main[company] = normalize(max(names, key=lambda n: (names[n], n)))
-        for name, count in names.items():
-            if normalize(name) == main[company] or (count > 1 and count / total >= 0.2):
-                result[normalize(name)].add(company)
-    # One name for companies that are otherwise called different things is unsafe.
-    safe = {name: ids for name, ids in result.items() if len({main[i] for i in ids}) == 1}
-    for company, names in aliases.items():
-        if company in groups:
-            for name in names:
-                safe.setdefault(normalize(name), set()).add(company)
-    safe.pop("", None)
-    return safe
-
+from .company_names import CompanyNames
 
 def latest_versions(filings: list[dict]) -> list[dict]:
     """Keep the newest report per registrant, client and quarter: amendments replace."""
@@ -91,12 +43,11 @@ def summarize(filings: list[dict]) -> dict:
     }
 
 
-def build(filings: list[dict], groups: dict[str, Counter], aliases_file: Path) -> dict[str, dict]:
-    """Return lobbying summaries by company ID."""
-    aliases = json.loads(aliases_file.read_text(encoding="utf-8"))
-    names = company_names(groups, aliases)
+def build(filings: list[dict], names: CompanyNames, companies: set[str]) -> dict[str, dict]:
+    """Return lobbying summaries by company ID, for the given companies."""
     matched = defaultdict(list)
     for filing in latest_versions(filings):
-        for company in names.get(normalize(filing["client"]), ()):
+        company = names.find(filing["client"])
+        if company in companies:
             matched[company].append(filing)
     return {company: summarize(items) for company, items in sorted(matched.items())}

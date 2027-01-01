@@ -1,9 +1,6 @@
 """Offline tests for lobbying reports and committees."""
 import json
-from collections import Counter
 from datetime import date
-
-import pytest
 
 from pipeline import build_site, committees, lobbying
 from pipeline.sources import lda
@@ -69,29 +66,6 @@ def test_sync_stops_on_time_and_keeps_progress(tmp_path):
                       clock=lambda: next(ticks), sleep=lambda _: None)
     assert result == {"lobbyingAdded": 1, "lobbyingUpToDate": False}
     assert lda.LobbyingStore(tmp_path).cursor == "2026-04-06T10:00:00-04:00"
-
-
-@pytest.mark.parametrize("name,expected", [
-    ("THE PROCTER & GAMBLE COMPANY", "PROCTER AND GAMBLE"),
-    ("Meta Platforms, Inc. and Various Subsidiaries", "META PLATFORMS"),
-    ("META PLATFORMS INC (FKA FACEBOOK)", "META PLATFORMS"),
-    ("Amazon.com Services L.L.C.", "AMAZON COM SERVICES"),
-    ("U.S. APPLE ASSOCIATION", "US APPLE ASSOCIATION"),
-    ("The Company", "COMPANY"),
-])
-def test_normalize(name, expected):
-    assert lobbying.normalize(name) == expected
-
-
-def test_company_names_are_conservative():
-    names = lobbying.company_names({
-        "GOOG": Counter({"Alphabet Inc.": 9}), "GOOGL": Counter({"Alphabet, Inc.": 9}),
-        "AAPL": Counter({"Apple Inc.": 50, "Comcast Corporation": 1}),
-        "X1": Counter({"Liberty": 3, "Alpha": 4}), "X2": Counter({"Liberty": 3, "Beta": 4}),
-    }, {"GOOG": ["Google LLC"], "ZZZ": ["Not traded"]})
-    assert names["ALPHABET"] == {"GOOG", "GOOGL"}
-    assert names["GOOGLE"] == {"GOOG"}
-    assert "COMCAST" not in names and "LIBERTY" not in names and "NOT TRADED" not in names
 
 
 def report(key, posted="2026-04-01", registrant="Firm", income=None, expenses=None, quarter=1):

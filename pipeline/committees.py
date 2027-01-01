@@ -5,7 +5,7 @@ committee when a past trade was made, and the site says so.
 """
 from collections import defaultdict
 
-from .companies import company_key, short_name
+from .company_names import CompanyNames, short_name
 from .sources.common import SourceError, last_modified
 
 BASE_URL = "https://unitedstates.github.io/congress-legislators"
@@ -59,9 +59,9 @@ def by_member(committees: list[dict]) -> dict[str, list[dict]]:
     return dict(result)
 
 
-def with_trades(committee: dict, records: dict[str, dict]) -> dict:
+def with_trades(committee: dict, records: dict[str, dict], names: CompanyNames) -> dict:
     """Add each member's trade count, and the companies most of them traded."""
-    members, traders, names = [], defaultdict(set), {}
+    members, traders, labels = [], defaultdict(set), {}
     for seat in committee["members"]:
         record = records.get(seat["id"])
         count = 0
@@ -71,11 +71,11 @@ def with_trades(committee: dict, records: dict[str, dict]) -> dict:
             for trade in filing["transactions"] or []:
                 count += 1
                 if trade["ticker"]:
-                    key = company_key(trade)
+                    key = names.company(trade)
                     traders[key].add(seat["id"])
-                    names.setdefault(key, short_name(trade["assetName"]))
+                    labels.setdefault(key, short_name(trade["assetName"]))
         members.append({**seat, "member": record and record["member"], "trades": count})
     top = sorted(traders, key=lambda k: (-len(traders[k]), k))[:TOP_COMPANIES]
     return {**committee, "members": members,
-            "companies": [{"id": k, "name": names[k], "members": len(traders[k])}
+            "companies": [{"id": k, "name": labels[k], "members": len(traders[k])}
                           for k in top if len(traders[k]) > 1]}
