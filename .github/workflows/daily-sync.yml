@@ -17,6 +17,8 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v7
 
@@ -35,6 +37,7 @@ jobs:
         run: python -m pipeline
 
       - name: Commit changed data
+        id: commit
         run: |
           git add data
           if git diff --cached --quiet; then
@@ -46,3 +49,12 @@ jobs:
           git commit -m "data: sync $(date -u +%F)"
           git pull --rebase
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: sync
+    if: needs.sync.outputs.changed == 'true'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

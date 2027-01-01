@@ -27,7 +27,8 @@ function el(tag, attrs = {}, ...children) {
 }
 
 async function load(path) {
-  const response = await fetch(`data/${path}`);
+  // "no-cache" still uses the saved copy, but asks the server if it changed.
+  const response = await fetch(`data/${path}`, { cache: "no-cache" });
   if (!response.ok) throw new Error(`${path}: ${response.status}`);
   return response.json();
 }

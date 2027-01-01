@@ -1,0 +1,68 @@
+# Uploads the website and its data to DreamHost.
+#
+# Needs three repository secrets (Settings > Secrets and variables > Actions):
+#   SFTP_HOST, SFTP_USERNAME, SFTP_PASSWORD
+# Until they are set, this skips the upload without failing.
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+    paths: ["site/**", ".github/workflows/deploy.yml"]
+  workflow_dispatch:
+  workflow_call: # from daily-sync.yml, because its own commits trigger nothing
+
+permissions:
+  contents: read
+
+env:
+  # Folder on DreamHost that holds the site, relative to the SFTP user's home.
+  REMOTE_DIR: trades.knowdebate.com
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: deploy-website
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # not the triggering commit, which predates the daily data
+
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/data
+          cp -r site/. _site/
+          cp -r data/latest.json data/members _site/data/
+
+      - name: Upload to DreamHost
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_USERNAME: ${{ secrets.SFTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+        run: |
+          if [ -z "$SFTP_HOST" ] || [ -z "$SFTP_USERNAME" ] || [ -z "$LFTP_PASSWORD" ]; then
+            echo "::notice::DreamHost secrets are not set yet; upload skipped."
+            exit 0
+          fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          # The folder must already exist: a typo should fail, not create a stray
+          # folder. Nothing on the server is deleted.
+          for attempt in 1 2 3; do
+            if lftp --env-password -u "$SFTP_USERNAME" "sftp://$SFTP_HOST" -e "
+              set sftp:auto-confirm yes;
+              set net:max-retries 3;
+              set net:timeout 30;
+              set cmd:fail-exit yes;
+              cd $REMOTE_DIR;
+              mirror --reverse --parallel=4 _site/ .;
+              bye"; then
+              exit 0
+            fi
+            echo "Upload attempt $attempt failed."
+            sleep 15
+          done
+          echo "::error::Upload to DreamHost failed three times."
+          exit 1
