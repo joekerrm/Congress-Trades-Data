@@ -4,6 +4,7 @@ Needs only the standard library. Everything derived from the stored data
 (company, committee and lobbying pages) is built here and not kept in the
 repository.
 """
+import hashlib
 import json
 import shutil
 from collections import defaultdict
@@ -157,11 +158,26 @@ def _build_groups(output: Path, records: list[dict], trades: dict, index: list[d
     return found
 
 
+def _version_files(output: Path) -> None:
+    """Put a code for the content in the address of each shared file, as in app.js?v=1a2b3c4d.
+
+    The server lets browsers keep these files for 30 days, but pages for only 10
+    minutes. Without this, a new page runs with an old script and breaks.
+    """
+    pages = {page: page.read_text(encoding="utf-8") for page in output.glob("*.html")}
+    for name in ("app.js", "style.css", "icon.svg"):
+        code = hashlib.sha256((output / name).read_bytes()).hexdigest()[:8]
+        pages = {page: text.replace(f'"{name}"', f'"{name}?v={code}"') for page, text in pages.items()}
+    for page, text in pages.items():
+        page.write_text(text, encoding="utf-8", newline="\n")
+
+
 def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date | None = None) -> dict:
     today = today or datetime.now(timezone.utc).date()
     if output.exists():
         shutil.rmtree(output)
     shutil.copytree(config.ROOT / "site", output)
+    _version_files(output)
     shutil.copytree(data_dir / "members", output / "data" / "members")
     records = Store(data_dir).member_records()
     names = CompanyNames(records, config.COMPANY_NAMES_FILE)

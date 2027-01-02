@@ -2,13 +2,13 @@
 // Always asks the network first, so nobody sees old data while connected.
 "use strict";
 
-const CACHE = "knowinfluence-v1";
+const CACHE = "knowinfluence-v2";
 const SHELL = ["/", "/index.html", "/members.html", "/member.html", "/companies.html", "/company.html",
   "/committees.html", "/committee.html", "/about.html", "/privacy.html", "/style.css", "/app.js", "/icon.svg"];
 const MAX_DATA_FILES = 40;
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
+  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL.map((page) => new Request(page, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener("activate", (event) => {

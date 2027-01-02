@@ -636,10 +636,11 @@ async function companiesPage() {
     const { order, show } = form.elements;
     const [score, orderText] = COMPANY_ORDERS[order.value];
     const limits = range.limits();
+    const searching = Boolean(form.elements.q.value.trim()); // then nothing is hidden for having no such money
     const byMoney = !["members", "trades"].includes(order.value);
     const companies = all.filter((c) => !show.value || c[show.value])
       .map((c) => ({ ...c, ...activity(activities.companies[c.id] || [], limits) }))
-      .filter((c) => c.trades && (!byMoney || score(c) > 0));
+      .filter((c) => c.trades && (!byMoney || searching || score(c) > 0));
     companies.sort((a, b) => score(b) - score(a) || b.members - a.members || b.trades - a.trades || a.name.localeCompare(b.name));
     listNote.replaceChildren(
       range.active() ? el("p", { class: "muted" }, "Dates are when the trade was made. Members have up to 45 days to report, so recent weeks are incomplete.") : "",
