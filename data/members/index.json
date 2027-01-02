@@ -1791,8 +1791,8 @@
    "chamber": "house",
    "state": "LA",
    "district": 6,
-   "filingCount": 24,
-   "latestFilingDate": "2026-10-22"
+   "filingCount": 25,
+   "latestFilingDate": "2026-12-31"
   },
   {
    "id": "F000246",
@@ -4134,7 +4134,7 @@
    "chamber": "house",
    "state": "GA",
    "district": 6,
-   "filingCount": 2,
+   "filingCount": 3,
    "latestFilingDate": "2026-12-22"
   },
   {

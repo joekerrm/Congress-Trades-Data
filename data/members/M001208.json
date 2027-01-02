@@ -11,6 +11,27 @@
  },
  "filings": [
   {
+   "id": "house-9116458",
+   "source": "house",
+   "docId": "9116458",
+   "filingType": "ptr",
+   "reportYear": 2026,
+   "filingDate": "2026-12-22",
+   "format": "scanned",
+   "parseStatus": "manual_review",
+   "needsManualReview": true,
+   "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116458.pdf",
+   "title": null,
+   "supersededBy": null,
+   "filedAs": {
+    "prefix": "Hon.",
+    "first": "Lucia Kay Ms",
+    "last": "McBath",
+    "stateDistrict": "GA06"
+   },
+   "transactions": null
+  },
+  {
    "id": "house-20035402",
    "source": "house",
    "docId": "20035402",
