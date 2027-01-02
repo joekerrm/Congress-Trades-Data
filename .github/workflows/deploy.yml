@@ -63,16 +63,3 @@ jobs:
           done
           echo "::error::Upload to DreamHost failed three times."
           exit 1
-
-      # Only works if this login can also see that site's folder.
-      - name: Redirect the misspelled address
-        continue-on-error: true
-        env:
-          SFTP_HOST: ${{ secrets.SFTP_HOST }}
-          SFTP_USERNAME: ${{ secrets.SFTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
-        run: |
-          [ -n "$LFTP_PASSWORD" ] || exit 0
-          lftp --env-password -u "$SFTP_USERNAME" "sftp://$SFTP_HOST" -e "
-            set sftp:auto-confirm yes; set net:max-retries 2; set net:timeout 20; set cmd:fail-exit yes;
-            cd noinfluence.knowdebate.com; put misspelling/.htaccess; bye"
