@@ -112,3 +112,8 @@ td small.tag { color: var(--ink); border-left: 3px solid var(--gold); padding-le
   td::before { content: attr(data-label); color: var(--muted); font-size: .8125rem; }
   td > * { grid-column: 2; }
 }
+.notable { scroll-margin-top: 1rem; border-top: 3px solid var(--gold); }
+.notable p { margin-top: .5rem; }
+.notable ul { padding-left: 1.25rem; }
+.notable li { margin-top: .25rem; overflow-wrap: anywhere; }
+.notable:target { outline: 2px solid var(--gold); outline-offset: 2px; }

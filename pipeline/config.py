@@ -9,6 +9,7 @@ STOCK_LISTS_FILE = ROOT / "config" / "stock_lists.json"
 INDUSTRIES_FILE = ROOT / "config" / "industries.json"
 CONTRACT_RECIPIENTS_FILE = ROOT / "config" / "contract_recipients.json"
 COMPANY_NAMES_FILE = ROOT / "config" / "company_names.json"
+NOTABLE_FILE = ROOT / "config" / "notable.json"
 
 SCHEMA_VERSION = 1
 LATEST_LIMIT = 100

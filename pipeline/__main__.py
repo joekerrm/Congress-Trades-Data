@@ -8,9 +8,11 @@ from pathlib import Path
 
 from . import committees, config, roster, sync, wealth_sync
 from .client import make_session
+from .committee_history import CommitteeHistory
+from .company_names import CompanyNames
 from .extract import extract_pending
 from .members import MemberDirectory
-from .sources import bills, fec, house, lda, senate, usaspending
+from .sources import awards, bills, fec, house, lda, senate, usaspending
 from .store import Store
 from .wealth import WealthStore
 
@@ -82,7 +84,12 @@ def main() -> None:
         logging.exception("The member list could not be saved")
         failed.append("member list")
     try:
-        store.save_committees(committees.download(session, config.TIMEOUT_SECONDS))
+        content = committees.download(session, config.TIMEOUT_SECONDS)
+        store.save_committees(content)
+        history = CommitteeHistory(args.data_dir / "committee_history.json")
+        if history.update({(m["id"], c["id"]) for c in content["committees"] for m in c["members"]},
+                          content["updated"] or today.isoformat()):
+            history.save()
     except Exception:  # the last saved copy stays in use
         logging.exception("Committees could not be read")
         failed.append("committees")
@@ -93,6 +100,15 @@ def main() -> None:
     except Exception:  # the last saved copy stays in use
         logging.exception("Federal contracts could not be read")
         failed.append("contracts")
+    try:
+        file, totals = args.data_dir / "awards.json", args.data_dir / "contracts.json"
+        if awards.is_due(file, today):
+            recipients = json.loads(totals.read_text(encoding="utf-8"))["recipients"] if totals.exists() else []
+            names = CompanyNames(store.member_records(), config.COMPANY_NAMES_FILE)
+            awards.save(file, awards.download(session, awards.load(file), names, recipients, today, config.TIMEOUT_SECONDS))
+    except Exception:  # the last saved copy stays in use
+        logging.exception("Large federal contracts could not be read")
+        failed.append("large contracts")
     try:
         file = args.data_dir / "bills.json"
         if bills.is_due(file, today):

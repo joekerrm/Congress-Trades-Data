@@ -11,11 +11,12 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import activity, committees, companies, config, groups, industries, lobbying, notes, outlay, roster, wealth
+from . import activity, committees, companies, config, groups, industries, lobbying, notable, notes, outlay, roster, wealth
+from .committee_history import CommitteeHistory
 from .company_names import CompanyNames
 from .stock_lists import StockLists
 from .sources import bills as bill_source
-from .sources import usaspending
+from .sources import awards, usaspending
 from .sources.lda import START, LobbyingStore
 from .store import Store
 
@@ -25,6 +26,7 @@ OUTPUT = config.ROOT / "_site"
 MAX_LOBBYING_LAG = timedelta(days=21)
 # Long enough for reports that a chamber lists late.
 ALERT_WINDOW = timedelta(days=45)
+APP_ALERTS = 100  # notable trades and follow-ups, newest first
 
 
 def _write(path: Path, payload: dict) -> None:
@@ -174,6 +176,18 @@ def _build_groups(output: Path, records: list[dict], trades: dict, index: list[d
     return found
 
 
+def _build_notable(data_dir: Path, output: Path, records: list[dict], names: CompanyNames, stocks: StockLists,
+                   lists: industries.Industries, worth: dict, grouped: dict, bills: dict, committee_names: dict, today: date) -> int:
+    """The approved notable trades, and what the Android app says about them."""
+    review = notable.review_file(config.NOTABLE_FILE)
+    found = notable.find(records, names, stocks, lists, CommitteeHistory(data_dir / "committee_history.json"), worth, grouped,
+                         awards.load(data_dir / "awards.json")["awards"], bills, committee_names)
+    shown = notable.published(found, review["trades"], today)
+    _write(output / "data" / "notable.json", {"trades": shown})
+    _write(output / "data" / "notable_alerts.json", {"alerts": notable.alerts(shown)[:APP_ALERTS]})
+    return len(shown)
+
+
 def _version_files(output: Path) -> None:
     """Put a code for the content in the address of each shared file, as in app.js?v=1a2b3c4d.
 
@@ -223,6 +237,8 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     grouped = _build_groups(output, everyone, trades, index, stocks)
     committee_names = _build_committees(data_dir, output, everyone, names, trades,
                                         {c["id"]: c["name"] for c in index}, lists)
+    notable_count = _build_notable(data_dir, output, records, names, stocks, lists, worth, grouped,
+                                   {m: b["list"] for m, b in bills.items()}, committee_names, today)
     saved = data_dir / "contracts.json"
     contracts = usaspending.by_company(json.loads(saved.read_text(encoding="utf-8"))) if saved.exists() else {}
     for entry in index:
@@ -243,7 +259,7 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
                                      if c in committee_names]
         _write(output / "data" / "companies" / f"{letter}.json", shard)
     return {"companies": len(index), "companiesWithLobbying": len(lobbied),
-            "companiesWithContracts": len(contracts), "groups": sum(len(g["groups"]) for g in grouped.values())}
+            "companiesWithContracts": len(contracts), "notable": notable_count, "groups": sum(len(g["groups"]) for g in grouped.values())}
 
 
 if __name__ == "__main__":

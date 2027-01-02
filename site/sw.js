@@ -2,8 +2,8 @@
 // Always asks the network first, so nobody sees old data while connected.
 "use strict";
 
-const CACHE = "knowinfluence-v2";
-const SHELL = ["/", "/index.html", "/members.html", "/member.html", "/companies.html", "/company.html",
+const CACHE = "knowinfluence-v3";
+const SHELL = ["/", "/index.html", "/notable.html", "/members.html", "/member.html", "/companies.html", "/company.html",
   "/committees.html", "/committee.html", "/about.html", "/privacy.html", "/style.css", "/app.js", "/icon.svg"];
 const MAX_DATA_FILES = 40;
 

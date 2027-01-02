@@ -855,6 +855,99 @@ async function showLobbying(id) {
 
 const CHAMBERS = [["house", "House"], ["senate", "Senate"], ["joint", "Joint"]];
 
+// Rounded for reading: $1.25 million.
+const shortMoney = (n) => n >= 1e9 ? `$${+(n / 1e9).toPrecision(3)} billion` : n >= 1e6 ? `$${+(n / 1e6).toPrecision(3)} million`
+  : money(+n.toPrecision(3));
+function span({ low, high }) {
+  const from = shortMoney(low - low % 10); // ranges start at $1,001, $15,001 and so on
+  return high === null ? `more than ${from}` : `${from} to ${shortMoney(high)}`;
+}
+const percent = (share) => share >= 0.1 ? `${Math.round(share * 100)}%` : share >= 0.001 ? `${(share * 100).toFixed(1)}%` : "less than 0.1%";
+const outside = (url, text) => el("a", { href: url, target: "_blank", rel: "noopener" }, text);
+const BILL_PAGES = { HR: ["H.R.", "house-bill"], S: ["S.", "senate-bill"], HJRES: ["H.J.Res.", "house-joint-resolution"], SJRES: ["S.J.Res.", "senate-joint-resolution"] };
+
+function notableReasons(t) {
+  const { assets, notes, before } = t;
+  const items = [];
+  if (assets) {
+    items.push([`Worth about ${percent(t.share)} of their reported assets, about ${shortMoney(round(assets.estimate))} at the end of ${assets.year} (`,
+      outside(assets.url, "report"), ")", assets.unknown ? `. ${plural(assets.unknown, "more asset")} had no stated value, so the real share is smaller` : "",
+      assets.later ? ". That report came out after this trade was filed" : ""]);
+  } else items.push(["We could not read an annual report for this member, so we can’t compare this with their assets"]);
+  if (t.amount >= 5 * t.usual) items.push([`About ${Math.round(t.amount / t.usual).toLocaleString("en-US")} times this member’s usual stock trade`]);
+  if (t.handledBy.length) items.push([`Industry handled by a committee they sat on: ${t.handledBy.join(", ")}`]);
+  if (t.group) items.push([`${t.group} members traded it the same way within two weeks`]);
+  if (t.late) items.push([`Filed ${t.late} days after the trade. The limit is 45`]);
+  if (t.uncommon) items.push(["Not in the big stock indexes"]);
+  items.push([before.bought || before.sold ? `Earlier trades in this company since January 2025: ${before.bought} bought, ${before.sold} sold`
+    : "No earlier trades in this company in our records, which start in January 2025"]);
+  if (t.said.length) items.push([`The report says: ${t.said.slice(0, 2).map((text) => `“${text}”`).join(" and ")}${t.said.length > 2 ? ", and more like this" : ""}`]);
+  for (const tie of notes.ties || []) items.push([el("strong", {}, "Known tie: "), `${tie.text} (`, outside(tie.url, tie.source), ")"]);
+  return items;
+}
+
+function notableContext(t) {
+  const { lobbying } = t.notes;
+  const items = [[t.committees.length ? `Committees at the time: ${t.committees.join(", ")}` : "No committee seats recorded at the time"]];
+  if (t.bills && t.bills.count) items.push([`Sponsored ${plural(t.bills.count, "bill")} on “${t.bills.topic}” within six months of the trade`]);
+  for (const r of t.notes.related || []) items.push([`${r.text} (`, outside(r.url, r.source), ")"]);
+  if (lobbying) {
+    items.push(["The newest lobbying reports we checked for the company (",
+      ...lobbying.reports.flatMap((r, i) => [i ? ", " : "", outside(r.url, `quarter ${r.quarter} of ${r.year}`)]), ") ",
+      lobbying.named ? `name ${plural(lobbying.named, "bill")} from this Congress` : `name no bills by number. Their subjects: ${lobbying.issues.join(", ")}`,
+      lobbying.bills.length ? el("ul", {}, ...lobbying.bills.map((b) => {
+        const [label, path] = BILL_PAGES[b.type];
+        return el("li", {}, outside(`https://www.congress.gov/bill/${b.congress}th-congress/${path}/${b.number}`, `${label} ${b.number}`), ` ${b.title}`,
+          b.law ? " (became law)" : "", b.own ? ". Sponsored by this member" : "");
+      }), lobbying.named > lobbying.bills.length ? el("li", {}, `and ${lobbying.named - lobbying.bills.length} more`) : "") : ""]);
+  }
+  return items;
+}
+
+function notableNext(t) {
+  const items = t.next.map((s) => {
+    const when = el("strong", {}, showDate(s.date));
+    if (s.kind === "contract") return [when, `: ${shortMoney(s.amount)} federal contract to the company (`, outside(s.url, s.agency), `). It has won ${plural(s.total, "contract")} of $50 million or more since January 2025`];
+    const verb = (s.sign > 0 ? "Bought" : "Sold") + (s.option ? " options" : s.exercised ? " by exercising options" : s.sign === t.sign ? " more" : s.sign > 0 ? " back" : "");
+    return [when, s.to === s.date ? "" : ` to ${showDate(s.to)}`, `: ${verb}, ${span(s)} (`, outside(s.url, `filed ${showDate(s.filed)}`), ")"];
+  });
+  if (!items.length) items.push([t.watching ? "No later trade in this company reported so far, and no large federal contract to it. Still watching"
+    : "No trade in this company reported in the next 180 days, and no large federal contract to it"]);
+  return items;
+}
+
+function notableCard(t) {
+  const list = (items) => el("ul", {}, ...items.map((parts) => el("li", {}, ...parts.filter((p) => p !== ""))));
+  const by = t.owners.map((o) => ({ self: "the member", spouse: "their spouse", joint: "a joint account", dependent_child: "a dependent child" }[o] || "an unnamed owner"));
+  const [type, style] = t.sign > 0 ? ["bought", "buy"] : ["sold", "sell"];
+  return el("article", { class: "filing notable", id: t.id },
+    el("h2", {}, el("a", { href: memberUrl(t.member) }, t.member.name), " ", el("span", { class: style }, type), " ", el("a", { href: companyUrl(t.company) }, t.name), ` (${t.ticker})`),
+    el("p", { class: "meta" }, seat(t.member)),
+    el("p", {}, el("strong", {}, span(t)), `, ${plural(t.trades, "trade")}, by ${by.join(" and ")}. Traded ${showDate(t.from)}${t.to === t.from ? "" : ` to ${showDate(t.to)}`}. `,
+      outside(t.url, "Official filing"), `, ${showDate(t.filed)}.`),
+    el("p", {}, el("strong", {}, "The company: "), t.notes.about),
+    el("h3", {}, "Why it stands out"), list(notableReasons(t)),
+    el("h3", {}, "What happened next"), list(notableNext(t)),
+    el("h3", {}, "Committees and bills"), list(notableContext(t)));
+}
+
+async function notablePage() {
+  const { trades } = await load("notable.json");
+  const form = document.getElementById("filters");
+  const tests = { "": () => true, committee: (t) => t.handledBy.length, tie: (t) => t.notes.ties, bought: (t) => t.sign > 0, sold: (t) => t.sign < 0 };
+  const cards = new Map(trades.map((t) => [t, notableCard(t)]));
+  const draw = () => {
+    const words = plain(form.q.value), order = form.order.value;
+    const shown = trades.filter((t) => tests[form.show.value](t) && plain(`${t.member.name} ${t.name} ${t.ticker}`).includes(words));
+    if (order !== "filed") shown.sort((a, b) => (b[order] || 0) - (a[order] || 0));
+    document.getElementById("count").textContent = plural(shown.length, "trade");
+    app.replaceChildren(...shown.map((t) => cards.get(t)));
+  };
+  form.addEventListener("input", draw);
+  form.addEventListener("submit", (event) => event.preventDefault());
+  draw();
+}
+
 async function committeesPage() {
   const { committees, updated } = await load("committees/index.json");
   const short = (c) => c.name.replace(/^(House|Senate) (Committee on )?(the )?/, "");
@@ -1013,7 +1106,7 @@ document.querySelector(`nav a[href="${{ recent: "index", member: "members", comp
   committee: "committees" }[page] || page}.html"]`)
   ?.setAttribute("aria-current", "page");
 const start = { recent: recentPage, members: membersPage, member: memberPage,
-  companies: companiesPage, company: companyPage,
+  companies: companiesPage, company: companyPage, notable: notablePage,
   committees: committeesPage, committee: committeePage }[page];
 // The section a link points to does not exist until the page's data has loaded.
 start?.().then(() => {

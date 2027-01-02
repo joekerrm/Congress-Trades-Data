@@ -16,6 +16,9 @@ class Industries:
         self.labels, self.committees = lists["industries"], lists["committees"]
         self._of = {ticker: industry for industry, tickers in lists["companies"].items() for ticker in tickers}
 
+    def industry(self, company: str) -> str | None:
+        return self._of.get(company)
+
     def label(self, company: str) -> str | None:
         return self.labels.get(self._of.get(company))
 

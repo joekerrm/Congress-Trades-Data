@@ -1,0 +1,952 @@
+{
+ "reviewed": "2027-01-02",
+ "trades": {
+  "A000383-WMB-sell-2026-06-24": {
+   "about": "Runs natural gas pipelines and related plants across the United States.",
+   "ties": [
+    {
+     "text": "Armstrong was the company’s chairman and former chief executive when he was appointed to the Senate in March 2026.",
+     "source": "NBC News",
+     "url": "https://www.nbcnews.com/politics/congress/oklahoma-energy-executive-alan-armstrong-fill-senate-markwayne-mullin-rcna264913"
+    }
+   ],
+   "related": [
+    {
+     "text": "On the day of this sale, Armstrong introduced S. 4944, a bill that starts with faster federal review of natural gas pipelines. The company’s lobbying report covers energy permitting.",
+     "source": "Bill text",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119s4944is/html/BILLS-119s4944is.htm"
+    },
+    {
+     "text": "News reports said the company would benefit from such a law. Armstrong’s office said there was no conflict of interest and that he followed Senate ethics rules.",
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/06112026/sen-alan-armstrong-bipartisan-permitting-bill-pipelines/"
+    }
+   ],
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/2613caa9-7587-4ee9-9c30-a44ba9f02465/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/e10e4dca-533f-4f04-8cdf-9d60fa8699f8/print/"
+     }
+    ],
+    "named": 0,
+    "issues": [
+     "Energy/Nuclear",
+     "Environment/Superfund",
+     "Taxation/Internal Revenue Code",
+     "Transportation",
+     "Fuel/Gas/Oil"
+    ],
+    "bills": []
+   }
+  },
+  "B001277-STLN-sell-2026-09-18": {
+   "about": "Runs cancer clinics. Called The Oncology Institute until August 2026.",
+   "ties": [
+    {
+     "text": "The filing says the shares belonged to investment companies, including Peter L. Malkin Family LLCs. Peter Malkin is the father of Blumenthal’s spouse.",
+     "source": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Peter_L._Malkin"
+    }
+   ]
+  },
+  "D000032-RLI-sell-2025-01-16": {
+   "about": "Specialty insurance company."
+  },
+  "F000110-NVDA-buy-2025-06-25": {
+   "about": "Designs chips used for artificial intelligence, gaming and data centers.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/"
+     }
+    ],
+    "named": 8,
+    "issues": [
+     "Trade (domestic/foreign)",
+     "Computer Industry",
+     "Defense",
+     "Energy/Nuclear",
+     "Labor Issues/Antitrust/Workplace"
+    ],
+    "bills": [
+     {
+      "type": "S",
+      "number": 1705,
+      "congress": 119,
+      "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 2683,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 3447,
+      "congress": 119,
+      "title": "Chip Security Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 3519,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "F000110-NVDA-sell-2026-11-09": {
+   "about": "Designs chips used for artificial intelligence, gaming and data centers.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/"
+     }
+    ],
+    "named": 8,
+    "issues": [
+     "Trade (domestic/foreign)",
+     "Computer Industry",
+     "Defense",
+     "Energy/Nuclear",
+     "Labor Issues/Antitrust/Workplace"
+    ],
+    "bills": [
+     {
+      "type": "S",
+      "number": 1705,
+      "congress": 119,
+      "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 2683,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 3447,
+      "congress": 119,
+      "title": "Chip Security Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 3519,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "F000472-BWIN-sell-2025-02-06": {
+   "about": "Insurance broker and agency group based in Tampa. Called BRP Group until 2024.",
+   "ties": [
+    {
+     "text": "Franklin ran the insurance agency Lanier Upshaw, which this company bought in January 2020, and then worked for the buyer as a managing partner.",
+     "source": "Official biography",
+     "url": "https://franklin.house.gov/about"
+    }
+   ]
+  },
+  "F000472-BWIN-sell-2025-04-10": {
+   "about": "Insurance broker and agency group based in Tampa. Called BRP Group until 2024.",
+   "ties": [
+    {
+     "text": "Franklin ran the insurance agency Lanier Upshaw, which this company bought in January 2020, and then worked for the buyer as a managing partner.",
+     "source": "Official biography",
+     "url": "https://franklin.house.gov/about"
+    }
+   ]
+  },
+  "G000590-NGL-sell-2025-01-28": {
+   "about": "Handles water from oil wells, and moves and stores crude oil and other fuels."
+  },
+  "L000590-FLL-sell-2025-06-13": {
+   "about": "Owns and runs casinos.",
+   "ties": [
+    {
+     "text": "The company’s chief executive is reported to be Lee’s former husband.",
+     "source": "Casino.org",
+     "url": "https://www.casino.org/news/las-vegas-congresswoman-lee-or-ex-husband-dumped-casino-stock-before-big-sell-off/"
+    }
+   ]
+  },
+  "L000590-FLL-sell-2025-07-23": {
+   "about": "Owns and runs casinos.",
+   "ties": [
+    {
+     "text": "The company’s chief executive is reported to be Lee’s former husband.",
+     "source": "Casino.org",
+     "url": "https://www.casino.org/news/las-vegas-congresswoman-lee-or-ex-husband-dumped-casino-stock-before-big-sell-off/"
+    }
+   ]
+  },
+  "L000601-KR-sell-2025-05-09": {
+   "about": "Supermarket chain based in Cincinnati.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/2bf3bfa8-1ffa-4d9a-8ec2-accbdde3809a/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/4191c18f-d024-4a45-b1ab-4d78ae32f2fb/print/"
+     }
+    ],
+    "named": 30,
+    "issues": [
+     "Consumer Issues/Safety/Products",
+     "Health Issues",
+     "Agriculture",
+     "Labor Issues/Antitrust/Workplace",
+     "Taxation/Internal Revenue Code"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 7148,
+      "congress": 119,
+      "title": "Consolidated Appropriations Act, 2026",
+      "law": true
+     },
+     {
+      "type": "HR",
+      "number": 10167,
+      "congress": 119,
+      "title": "Common Cents Act",
+      "law": true
+     },
+     {
+      "type": "S",
+      "number": 1404,
+      "congress": 119,
+      "title": "Combating Organized Retail Crime Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 2426,
+      "congress": 119,
+      "title": "Equitable Community Access to Pharmacist Services Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "M001227-VZ-sell-2026-04-07": {
+   "about": "Mobile phone and internet provider.",
+   "ties": [
+    {
+     "text": "McClellan worked for Verizon as a lawyer before coming to Congress.",
+     "source": "University of Virginia School of Law",
+     "url": "https://law.virginia.edu/node/2084756"
+    }
+   ],
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/e53ba9d1-33c2-46f4-a0dd-bc8af036ae57/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/5892e365-0bf8-43f8-ab50-e215ddbdadc7/print/"
+     }
+    ],
+    "named": 73,
+    "issues": [
+     "Telecommunications",
+     "Taxation/Internal Revenue Code",
+     "Communications/Broadcasting/Radio/TV",
+     "Budget/Appropriations",
+     "Defense"
+    ],
+    "bills": [
+     {
+      "type": "S",
+      "number": 98,
+      "congress": 119,
+      "title": "Rural Broadband Protection Act of 2025",
+      "law": true
+     },
+     {
+      "type": "HR",
+      "number": 7022,
+      "congress": 119,
+      "title": "Mystic Alerts Act",
+      "law": true
+     },
+     {
+      "type": "HR",
+      "number": 46,
+      "congress": 119,
+      "title": "Rural Broadband Window of Opportunity Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 278,
+      "congress": 119,
+      "title": "BROADBAND Leadership Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "M001243-GS-sell-2025-02-28": {
+   "about": "Investment bank.",
+   "ties": [
+    {
+     "text": "McCormick’s spouse was a partner at Goldman Sachs until 2023.",
+     "source": "The Hill via AOL",
+     "url": "https://www.aol.com/dina-powell-mccormick-leaving-goldman-164253798.html"
+    }
+   ],
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/2be24fae-1242-4eef-aa56-6470bf70b318/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/21f66046-5d72-49f0-bc0b-dbca5edefb36/print/"
+     }
+    ],
+    "named": 0,
+    "issues": [
+     "Financial Institutions/Investments/Securities",
+     "Taxation/Internal Revenue Code",
+     "Banking",
+     "Economics/Economic Development",
+     "Trade (domestic/foreign)"
+    ],
+    "bills": []
+   }
+  },
+  "M001243-GS-sell-2026-01-23": {
+   "about": "Investment bank.",
+   "ties": [
+    {
+     "text": "McCormick’s spouse was a partner at Goldman Sachs until 2023.",
+     "source": "The Hill via AOL",
+     "url": "https://www.aol.com/dina-powell-mccormick-leaving-goldman-164253798.html"
+    }
+   ],
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/2be24fae-1242-4eef-aa56-6470bf70b318/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/21f66046-5d72-49f0-bc0b-dbca5edefb36/print/"
+     }
+    ],
+    "named": 0,
+    "issues": [
+     "Financial Institutions/Investments/Securities",
+     "Taxation/Internal Revenue Code",
+     "Banking",
+     "Economics/Economic Development",
+     "Trade (domestic/foreign)"
+    ],
+    "bills": []
+   }
+  },
+  "M001243-RUM-sell-2025-01-16": {
+   "about": "Video platform and cloud services company."
+  },
+  "P000197-AAPL-sell-2025-12-24": {
+   "about": "Makes the iPhone, computers and related services.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/7dc30c1c-4c0d-4ea1-85ad-4f246e3d2e0e/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/e9fec06f-33ff-4583-8687-23cd9c67a774/print/"
+     }
+    ],
+    "named": 17,
+    "issues": [
+     "Labor Issues/Antitrust/Workplace",
+     "Trade (domestic/foreign)",
+     "Copyright/Patent/Trademark",
+     "Computer Industry",
+     "Taxation/Internal Revenue Code"
+    ],
+    "bills": [
+     {
+      "type": "S",
+      "number": 708,
+      "congress": 119,
+      "title": "RESTORE Patent Rights Act of 2025",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 1553,
+      "congress": 119,
+      "title": "PREVAIL Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 1574,
+      "congress": 119,
+      "title": "RESTORE Patent Rights Act of 2025",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 1586,
+      "congress": 119,
+      "title": "App Store Accountability Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "P000197-AMZN-sell-2025-12-24": {
+   "about": "Online store and cloud computing company.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/f57759bc-7305-428e-83b4-7c4ce6195bbf/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/10119e1b-77e7-4537-ab88-f4ecb8439048/print/"
+     }
+    ],
+    "named": 49,
+    "issues": [
+     "Computer Industry",
+     "Consumer Issues/Safety/Products",
+     "Labor Issues/Antitrust/Workplace",
+     "Taxation/Internal Revenue Code",
+     "Trade (domestic/foreign)"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 1,
+      "congress": 119,
+      "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+      "law": true
+     },
+     {
+      "type": "HR",
+      "number": 8800,
+      "congress": 119,
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 4123,
+      "congress": 119,
+      "title": "FIT Procurement Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 4776,
+      "congress": 119,
+      "title": "SPEED Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "P000197-AVGO-buy-2025-06-20": {
+   "about": "Designs chips and business software.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/807765b1-87d1-44e6-a58b-86938dd1116b/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/362cc44f-d745-44f8-84a2-59dcfdc7eda2/print/"
+     }
+    ],
+    "named": 9,
+    "issues": [
+     "Telecommunications",
+     "Taxation/Internal Revenue Code",
+     "Budget/Appropriations",
+     "Government Issues",
+     "Computer Industry"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 802,
+      "congress": 119,
+      "title": "STAR Act of 2025",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 1705,
+      "congress": 119,
+      "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 2683,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 3204,
+      "congress": 119,
+      "title": "BASIC ACT",
+      "law": false
+     }
+    ]
+   }
+  },
+  "P000197-BE-buy-2026-07-24": {
+   "about": "Makes fuel cells that generate electricity on site, including for data centers.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/6e1bedd5-0ed1-42b5-83b2-899887e93ff1/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/fddc98e2-75ec-49f2-8284-7cb66596eb28/print/"
+     }
+    ],
+    "named": 10,
+    "issues": [
+     "Taxation/Internal Revenue Code",
+     "Energy/Nuclear",
+     "Defense",
+     "Budget/Appropriations",
+     "Real Estate/Land Use/Conservation"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 7148,
+      "congress": 119,
+      "title": "Consolidated Appropriations Act, 2026",
+      "law": true
+     },
+     {
+      "type": "S",
+      "number": 2296,
+      "congress": 119,
+      "title": "National Defense Authorization Act for Fiscal Year 2026",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 2572,
+      "congress": 119,
+      "title": "Department of Defense Appropriations Act, 2026",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 3838,
+      "congress": 119,
+      "title": "Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026",
+      "law": false
+     }
+    ]
+   }
+  },
+  "P000197-DIS-sell-2025-12-30": {
+   "about": "Entertainment company with films, television, streaming and theme parks.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/1c7cf009-b24f-497f-8c78-cc7076594bef/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/93db6729-498f-4992-98dc-09d88773d6cf/print/"
+     }
+    ],
+    "named": 21,
+    "issues": [
+     "Communications/Broadcasting/Radio/TV",
+     "Taxation/Internal Revenue Code",
+     "Travel/Tourism",
+     "Arts/Entertainment",
+     "Copyright/Patent/Trademark"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 791,
+      "congress": 119,
+      "title": "Foreign Anti-Digital Piracy Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 836,
+      "congress": 119,
+      "title": "Children and Teens’ Online Privacy Protection Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 1418,
+      "congress": 119,
+      "title": "Improving Law Enforcement Officer Safety and Wellness Through Data Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 1586,
+      "congress": 119,
+      "title": "App Store Accountability Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "P000197-NVDA-sell-2025-12-24": {
+   "about": "Designs chips used for artificial intelligence, gaming and data centers.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/017c32c9-d63b-43f1-bf16-8e1e70da4b7d/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/4caec807-4163-44a7-9fbb-2001daedab24/print/"
+     }
+    ],
+    "named": 8,
+    "issues": [
+     "Trade (domestic/foreign)",
+     "Computer Industry",
+     "Defense",
+     "Energy/Nuclear",
+     "Labor Issues/Antitrust/Workplace"
+    ],
+    "bills": [
+     {
+      "type": "S",
+      "number": 1705,
+      "congress": 119,
+      "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes.",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 2683,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 3447,
+      "congress": 119,
+      "title": "Chip Security Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 3519,
+      "congress": 119,
+      "title": "Remote Access Security Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "S000168-CB-buy-2026-07-01": {
+   "about": "Insurance company.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/ff3670c0-6826-42f1-9e7c-414412930b10/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/77206d49-4a5a-49b8-818b-93ece35ab387/print/"
+     }
+    ],
+    "named": 17,
+    "issues": [
+     "Taxation/Internal Revenue Code",
+     "Insurance",
+     "Trade (domestic/foreign)",
+     "Torts",
+     "Computer Industry"
+    ],
+    "bills": [
+     {
+      "type": "S",
+      "number": 570,
+      "congress": 119,
+      "title": "Water Infrastructure Subcontractor and Taxpayer Protection Act of 2025",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 706,
+      "congress": 119,
+      "title": "American Victims of Terrorism Compensation Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 1109,
+      "congress": 119,
+      "title": "Litigation Transparency Act of 2025",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 1285,
+      "congress": 119,
+      "title": "Water Infrastructure Subcontractor and Taxpayer Protection Act of 2025",
+      "law": false
+     }
+    ]
+   }
+  },
+  "S000250-AAPL-sell-2026-09-22": {
+   "about": "Makes the iPhone, computers and related services.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/7dc30c1c-4c0d-4ea1-85ad-4f246e3d2e0e/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/e9fec06f-33ff-4583-8687-23cd9c67a774/print/"
+     }
+    ],
+    "named": 17,
+    "issues": [
+     "Labor Issues/Antitrust/Workplace",
+     "Trade (domestic/foreign)",
+     "Copyright/Patent/Trademark",
+     "Computer Industry",
+     "Taxation/Internal Revenue Code"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 7270,
+      "congress": 119,
+      "title": "Stop Identity Fraud and Identity Theft Act of 2026",
+      "law": false,
+      "own": true
+     },
+     {
+      "type": "S",
+      "number": 708,
+      "congress": 119,
+      "title": "RESTORE Patent Rights Act of 2025",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 1553,
+      "congress": 119,
+      "title": "PREVAIL Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 1574,
+      "congress": 119,
+      "title": "RESTORE Patent Rights Act of 2025",
+      "law": false
+     }
+    ]
+   }
+  },
+  "S001203-GIS-sell-2025-02-11": {
+   "about": "Food company.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/0cdc7d70-233c-442c-a35f-9c1469bf9135/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/9f422602-942c-4265-9037-fb2db9b0fb1b/print/"
+     }
+    ],
+    "named": 12,
+    "issues": [
+     "Taxation/Internal Revenue Code",
+     "Agriculture",
+     "Animals",
+     "Environment/Superfund",
+     "Food Industry (safety, labeling, etc.)"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 1,
+      "congress": 119,
+      "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+      "law": true
+     },
+     {
+      "type": "HR",
+      "number": 597,
+      "congress": 119,
+      "title": "PURR Act of 2025",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 7567,
+      "congress": 119,
+      "title": "Farm, Food, and National Security Act of 2026",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 6832,
+      "congress": 119,
+      "title": "PACK Act",
+      "law": false
+     }
+    ]
+   }
+  },
+  "S001203-HBAN-sell-2025-11-21": {
+   "about": "Regional bank based in Ohio.",
+   "lobbying": {
+    "reports": [
+     {
+      "year": 2026,
+      "quarter": 3,
+      "url": "https://lda.gov/filings/public/filing/dda56eaf-def2-4d45-987b-b1997d5e0f63/print/"
+     },
+     {
+      "year": 2026,
+      "quarter": 2,
+      "url": "https://lda.gov/filings/public/filing/c0338d28-9176-4ab5-b647-a5ab817b0c6d/print/"
+     }
+    ],
+    "named": 12,
+    "issues": [
+     "Banking",
+     "Financial Institutions/Investments/Securities",
+     "Taxation/Internal Revenue Code"
+    ],
+    "bills": [
+     {
+      "type": "HR",
+      "number": 6644,
+      "congress": 119,
+      "title": "21st Century ROAD to Housing Act",
+      "law": true
+     },
+     {
+      "type": "S",
+      "number": 381,
+      "congress": 119,
+      "title": "10 Percent Credit Card Interest Rate Cap Act",
+      "law": false
+     },
+     {
+      "type": "S",
+      "number": 2464,
+      "congress": 119,
+      "title": "Community Investment and Prosperity Act",
+      "law": false
+     },
+     {
+      "type": "HR",
+      "number": 3234,
+      "congress": 119,
+      "title": "Keeping Deposits Local Act",
+      "law": false
+     }
+    ]
+   }
+  }
+ },
+ "leftOut": {}
+}
