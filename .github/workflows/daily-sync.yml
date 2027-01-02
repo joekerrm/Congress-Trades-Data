@@ -43,7 +43,6 @@ jobs:
       - name: Sync
         env:
           LDA_API_KEY: ${{ secrets.LDA_API_KEY }} # optional: a free key makes this 8x faster
-          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }} # free; without it, bills are not updated
           LOBBYING_MINUTES: ${{ inputs.lobbying_minutes || '20' }}
         run: python -m pipeline --lobbying-minutes "$LOBBYING_MINUTES"
 

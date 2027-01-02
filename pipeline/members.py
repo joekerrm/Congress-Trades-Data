@@ -89,6 +89,10 @@ class MemberDirectory:
     def term_end(self, bioguide: str) -> str:
         return self._by_id[bioguide]["terms"][-1]["end"]
 
+    def fec_ids(self, bioguide: str) -> list[str]:
+        """Candidate IDs at the Federal Election Commission."""
+        return self._by_id[bioguide]["id"].get("fec", [])
+
     def profile(self, bioguide: str) -> dict:
         person = self._by_id[bioguide]
         name, term = person["name"], person["terms"][-1]

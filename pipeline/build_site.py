@@ -13,7 +13,8 @@ from pathlib import Path
 from . import activity, committees, companies, config, groups, industries, lobbying, notes, outlay, roster, wealth
 from .company_names import CompanyNames
 from .stock_lists import StockLists
-from .sources import congress, usaspending
+from .sources import bills as bill_source
+from .sources import usaspending
 from .sources.lda import START, LobbyingStore
 from .store import Store
 
@@ -86,7 +87,7 @@ def _build_alerts(output: Path, records: list[dict], names: CompanyNames) -> Non
 
 
 def _build_members(data_dir: Path, folder: Path, records: list[dict], worth: dict,
-                   bills: dict, today: date) -> list[dict]:
+                   bills: dict, campaigns: dict, today: date) -> list[dict]:
     """Add each person's status, and a page for current members without filings.
 
     Returns the records with both. Repository files keep only what was filed.
@@ -101,7 +102,7 @@ def _build_members(data_dir: Path, folder: Path, records: list[dict], worth: dic
     have = {record["member"]["id"] for record in records}
     records = records + [
         {"member": {k: v for k, v in m.items() if k != "termEnd"}, "filings": [], "years": [],
-         "wealth": worth.get(m["id"], []), "bills": bills.get(m["id"])}
+         "wealth": worth.get(m["id"], []), "bills": bills.get(m["id"]), "campaigns": campaigns.get(m["id"])}
         for m in people["members"] if m["id"] not in have]
     records = [{**r, "member": {**r["member"], **status.get(r["member"]["id"], {"status": None, "leftOn": None})}}
                for r in records]
@@ -168,13 +169,17 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     saved = data_dir / "bills.json"
     content = json.loads(saved.read_text(encoding="utf-8")) if saved.exists() else {"updated": None, "bills": []}
     bills = {member: {"updated": content["updated"], "list": found}
-             for member, found in congress.by_member(content).items()}
+             for member, found in bill_source.by_member(content).items()}
+    saved = data_dir / "campaigns.json"
+    content = json.loads(saved.read_text(encoding="utf-8")) if saved.exists() else {"updated": None, "members": {}}
+    campaigns = {member: {"updated": content["updated"], "periods": rows} for member, rows in content["members"].items()}
     records = [{**notes.annotate(record, names.company), "years": outlay.by_year(record["filings"]),
-                "wealth": worth.get(record["member"]["id"], []), "bills": bills.get(record["member"]["id"])}
+                "wealth": worth.get(record["member"]["id"], []), "bills": bills.get(record["member"]["id"]),
+                "campaigns": campaigns.get(record["member"]["id"])}
                for record in records]
     _build_latest(data_dir, output, records)
     _build_alerts(output, records, names)
-    everyone = _build_members(data_dir, output / "data" / "members", records, worth, bills, today)
+    everyone = _build_members(data_dir, output / "data" / "members", records, worth, bills, campaigns, today)
     stocks = StockLists(config.STOCK_LISTS_FILE)
     index, shards = companies.build(records, names, stocks)
     trades = activity.by_company(records, names)

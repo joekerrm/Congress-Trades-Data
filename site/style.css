@@ -83,6 +83,9 @@ button { cursor: pointer; }
 .groups { list-style: none; padding: 0; }
 .groups li { border-bottom: 1px solid var(--rule); padding-block: .75rem; }
 .groups small { display: block; color: var(--muted); font: .875rem var(--display); }
+.groups .also { color: var(--ink); font: .875rem var(--display); margin-top: .25rem; }
+.groups .also ul { margin: .25rem 0; padding-left: 1.25rem; }
+.groups .also li { border: 0; padding-block: .125rem; }
 .members small.flag { color: var(--flag); font-weight: 600; }
 
 /* On phones each trade becomes a small labelled block. */
