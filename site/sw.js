@@ -4,7 +4,7 @@
 
 const CACHE = "knowinfluence-v1";
 const SHELL = ["/", "/index.html", "/members.html", "/member.html", "/companies.html", "/company.html",
-  "/committees.html", "/committee.html", "/about.html", "/style.css", "/app.js", "/icon.svg"];
+  "/committees.html", "/committee.html", "/about.html", "/privacy.html", "/style.css", "/app.js", "/icon.svg"];
 const MAX_DATA_FILES = 40;
 
 self.addEventListener("install", (event) => {
