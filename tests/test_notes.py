@@ -7,6 +7,7 @@ import pytest
 
 from pipeline import build_site, companies, config, notes
 from pipeline.company_names import CompanyNames, normalize
+from pipeline.stock_lists import StockLists
 
 
 @pytest.mark.parametrize("name,expected", [
@@ -46,7 +47,7 @@ def test_names_lead_to_the_right_company():
                 "Starbucks": None}  # not traded here
     assert {name: names.find(name) for name in expected} == expected
 
-    index, shards = companies.build(records, names)
+    index, shards = companies.build(records, names, StockLists(config.STOCK_LISTS_FILE))
     assert {c["id"]: c["trades"] for c in index} == {"GOOGL": 2, "AAPL": 22, "META": 1, "n-apple-5-note": 1}
     assert shards["g"]["companies"]["GOOGL"]["otherTickers"] == ["GOOG"]
     assert shards["g"]["moved"] == {"GOOG": "GOOGL"}

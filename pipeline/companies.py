@@ -6,6 +6,7 @@ letter, so a company page downloads only a small part of the data.
 from collections import Counter, defaultdict
 
 from .company_names import CompanyNames, raw_key, short_name, ticker_key
+from .stock_lists import StockLists
 
 TRADE_FIELDS = ("id", "owner", "assetName", "ticker", "assetType", "type", "transactionDate",
                 "amountMin", "amountMax", "status", "description", "comments", "notes")
@@ -14,7 +15,7 @@ def shard_name(key: str) -> str:
     return first if first.isalpha() else "0"
 
 
-def build(records: list[dict], names: CompanyNames) -> tuple[list[dict], dict[str, dict]]:
+def build(records: list[dict], names: CompanyNames, stocks: StockLists) -> tuple[list[dict], dict[str, dict]]:
     """Return (index entries, contents of each letter file)."""
     groups, moved = defaultdict(list), {}
     for record in records:
@@ -39,6 +40,8 @@ def build(records: list[dict], names: CompanyNames) -> tuple[list[dict], dict[st
             "id": key, "name": name, "ticker": ticker, "otherTickers": others,
             "otherNames": names.other_names(key), "trades": len(items),
             "members": len({member["id"] for _, _, member in items}),
+            "uncommon": stocks.uncommon(set(tickers) | {ticker} - {None}, " ".join(used),
+                                        {trade["assetType"] for trade, _, _ in items}),
         })
         shard = shards[shard_name(key)]
         trades = []

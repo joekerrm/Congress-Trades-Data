@@ -10,8 +10,9 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import committees, companies, config, lobbying, notes, outlay, roster, wealth
+from . import activity, committees, companies, config, lobbying, notes, outlay, roster, wealth
 from .company_names import CompanyNames
+from .stock_lists import StockLists
 from .sources.lda import START, LobbyingStore
 from .store import Store
 
@@ -147,10 +148,13 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     _build_alerts(output, records, names)
     everyone = _build_members(data_dir, output / "data" / "members", records, worth, today)
     _build_committees(data_dir, output, everyone, names)
-    index, shards = companies.build(records, names)
+    stocks = StockLists(config.STOCK_LISTS_FILE)
+    index, shards = companies.build(records, names, stocks)
+    _write(output / "data" / "companies" / "trades.json", activity.by_company(records, names))
+    _write(output / "data" / "recent.json", activity.recent(records, today))
     lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", names,
                               {entry["id"] for entry in index}, today)
-    _write(output / "data" / "companies" / "index.json", {"companies": index})
+    _write(output / "data" / "companies" / "index.json", {"listsUpdated": stocks.updated, "companies": index})
     for letter, shard in shards.items():
         for key, company in shard["companies"].items():
             company["lobbying"] = key in lobbied

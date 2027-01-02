@@ -35,7 +35,10 @@
     <noscript><p class="notice">This page needs JavaScript to load the filings.</p></noscript>
     <form class="filters" id="filters">
       <label>Company, brand or ticker <input placeholder="Google or GOOGL" type="search" name="q" autocomplete="off"></label>
+      <label>Show <select name="show"><option value="ticker">Stocks and funds</option><option value="uncommon">Uncommon stocks</option><option value="">Everything, with bonds</option></select></label>
+      <label>Order <select name="order"><option value="members">Most members</option><option value="trades">Most trades</option><option value="bought">Most bought ($)</option><option value="sold">Most sold ($)</option><option value="netBought">Biggest net buying ($)</option><option value="netSold">Biggest net selling ($)</option></select></label>
     </form>
+    <div id="list-note"></div>
     <p class="muted" id="count" aria-live="polite"></p>
     <div id="app"><p class="muted">Loading…</p></div>
   </main>

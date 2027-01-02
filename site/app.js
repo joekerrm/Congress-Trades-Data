@@ -135,7 +135,7 @@ function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
   ];
   const first = showMember
     ? cell("Member", el("a", { href: memberUrl(member) }, member.name), el("small", {}, seat(member)),
-      el("small", {}, t.assetName), ...notes)
+      el("small", {}, t.assetName, ...(showMember === "both" && t.ticker ? [" (", el("a", { href: companyUrl(t.ticker) }, t.ticker), ")"] : [])), ...notes)
     : cell("Asset", t.assetName, ...(t.ticker ? [" (", el("a", { href: companyUrl(t.ticker) }, t.ticker), ")"] : []), ...notes);
   return el("tr", {}, first,
     cell("Type", el("span", { class: style }, label)),
@@ -154,26 +154,61 @@ function tradeTable(rows, showMember, showFiled) {
     el("tbody", {}, ...rows.map((row) => tradeRow(row, showMember, showFiled))));
 }
 
+// "Traded" choices. inRange(day) says whether a day such as "2026-12-01" is in the chosen range.
+const RANGES = [["7", "Last 7 days"], ["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]];
+const isoDay = (date) => new Date(date - date.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+function dateRange(onChange, longest = Infinity) {
+  const select = el("select", {}, el("option", { value: "" }, longest < Infinity ? `All ${longest} days` : "Any date"),
+    ...RANGES.filter(([days]) => Number(days) < longest).map(([value, label]) => el("option", { value }, label)),
+    el("option", { value: "custom" }, "Choose dates"));
+  const from = el("input", { type: "date" });
+  const to = el("input", { type: "date" });
+  const custom = [el("label", {}, "From", from), el("label", {}, "To", to)];
+  const showCustom = () => custom.forEach((label) => { label.hidden = select.value !== "custom"; });
+  showCustom();
+  select.addEventListener("input", () => { showCustom(); onChange(); });
+  for (const input of [from, to]) input.addEventListener("input", onChange);
+  return {
+    fields: [el("label", {}, "Traded", select), ...custom],
+    active: () => select.value === "custom" ? Boolean(from.value || to.value) : Boolean(select.value),
+    limits() {
+      if (select.value === "custom") return [from.value || "0000", to.value || "9999"];
+      if (!select.value) return ["0000", "9999"];
+      const start = new Date();
+      start.setDate(start.getDate() - Number(select.value));
+      return [isoDay(start), "9999"];
+    },
+  };
+}
+const within = (day, [first, last]) => day >= first && day <= last;
+
 // A searchable, sortable list of trades. rows: [{ trade, filing, member }], newest filed first.
-function tradeList(rows, showMember) {
+// showMember: false on member pages, true on company pages, "both" where members and assets are mixed.
+function tradeList(rows, showMember, longest) {
   const query = el("input", { type: "search", autocomplete: "off" });
   const type = el("select", {}, el("option", { value: "" }, "All"),
     ...Object.entries(TYPES).map(([value, [label]]) => el("option", { value }, label)));
   const note = el("select", {}, el("option", { value: "" }, "All trades"),
     ...Object.entries(NOTES).filter(([kind]) => rows.some(({ trade }) => trade.notes?.[kind]))
       .map(([value, [, label]]) => el("option", { value }, label)));
-  const order = el("select", {}, el("option", { value: "filed" }, "Newest filed"),
-    el("option", { value: "traded" }, "Newest traded"), el("option", { value: "amount" }, "Largest amount"));
+  const order = el("select", {}, el("option", { value: "traded" }, "Newest traded"),
+    el("option", { value: "filed" }, "Newest filed"), el("option", { value: "amount" }, "Largest amount"));
   const count = el("p", { class: "muted", "aria-live": "polite" });
   const results = el("div");
   let shown = PAGE_SIZE;
+  const range = dateRange(() => { shown = PAGE_SIZE; draw(); }, longest);
   const draw = () => {
     const words = plain(query.value).split(/\s+/);
+    const limits = range.limits();
     const found = rows.filter(({ trade: t, member }) => {
-      const text = plain(showMember ? `${member.name} ${member.state} ${STATES[member.state]} ${member.party}` : `${t.assetName} ${t.ticker || ""}`);
-      return (!type.value || t.type === type.value) && (!note.value || t.notes?.[note.value]) && words.every((w) => text.includes(w));
+      const who = `${member.name} ${member.state} ${STATES[member.state]} ${member.party}`;
+      const what = `${t.assetName} ${t.ticker || ""}`;
+      const text = plain(showMember === "both" ? `${who} ${what}` : showMember ? who : what);
+      return within(t.transactionDate, limits) && (!type.value || t.type === type.value) && (!note.value || t.notes?.[note.value]) && words.every((w) => text.includes(w));
     });
-    if (order.value === "traded") found.sort((a, b) => b.trade.transactionDate.localeCompare(a.trade.transactionDate));
+    // Dates that cannot be right go last, so that a typo is not the newest trade.
+    const day = ({ trade, filing }) => oddDate(trade.transactionDate, filing) ? "" : trade.transactionDate;
+    if (order.value === "traded") found.sort((a, b) => day(b).localeCompare(day(a)));
     if (order.value === "amount") found.sort((a, b) => b.trade.amountMin - a.trade.amountMin);
     count.textContent = plural(found.length, "trade");
     results.replaceChildren(found.length ? tradeTable(found.slice(0, shown), showMember, true) : "");
@@ -187,7 +222,8 @@ function tradeList(rows, showMember) {
   }
   draw();
   return [el("div", { class: "filters" },
-    el("label", {}, showMember ? "Member, state or party" : "Company or ticker", query),
+    el("label", {}, showMember === "both" ? "Member, company or ticker" : showMember ? "Member, state or party" : "Company or ticker", query),
+    ...range.fields,
     el("label", {}, "Type", type), note.length > 1 ? el("label", {}, "Notes", note) : null, el("label", {}, "Order", order)), count, results];
 }
 
@@ -221,6 +257,22 @@ function filingCard(filing) {
 }
 
 async function recentPage() {
+  const view = document.getElementById("view");
+  const show = { trades: recentTrades, reports: recentReports };
+  view.addEventListener("input", () => show[view.value]().catch((error) => {
+    console.error(error);
+    app.replaceChildren(el("p", { class: "notice" }, "This list could not be loaded. Please try again."));
+  }));
+  await show[view.value]();
+}
+
+async function recentTrades() {
+  const { members, filings, trades } = await load("recent.json");
+  const rows = trades.map((trade) => ({ trade, filing: filings[trade.filingId], member: members[trade.memberId] }));
+  app.replaceChildren(...(rows.length ? tradeList(rows, "both", 90) : [el("p", {}, "No trades from the last 90 days have been reported yet.")]));
+}
+
+async function recentReports() {
   const { filings } = await load("latest.json");
   const reports = filings.filter((f) => f.filingType === "ptr" && !f.supersededBy);
   app.replaceChildren(...(reports.length ? reports.map(filingCard)
@@ -418,24 +470,70 @@ async function memberPage() {
 
 const MAX_COMPANIES = 100;
 
+// Adds up one company's trades in a date range. rows come from pipeline/activity.py.
+function activity(rows, [first, last]) {
+  const number = (day) => Number(day.replaceAll("-", "").padEnd(8, day.startsWith("9") ? "9" : "0"));
+  const [start, end] = [number(first), number(last)];
+  const people = new Set();
+  const total = { trades: 0, members: 0, bought: 0, sold: 0 };
+  for (const [day, member, sign, low, high] of rows) {
+    if (day < start || day > end) continue;
+    total.trades += 1;
+    people.add(member);
+    const middle = high === null ? low : (low + high) / 2;
+    if (sign > 0) total.bought += middle;
+    if (sign < 0) total.sold += middle;
+  }
+  total.members = people.size;
+  return total;
+}
+
+const COMPANY_ORDERS = {
+  members: [(c) => c.members, "Traded by the most members"],
+  trades: [(c) => c.trades, "Most trades"],
+  bought: [(c) => c.bought, "Most money put in"],
+  sold: [(c) => c.sold, "Most money taken out"],
+  netBought: [(c) => c.bought - c.sold, "More bought than sold"],
+  netSold: [(c) => c.sold - c.bought, "More sold than bought"],
+};
+
 async function companiesPage() {
-  const { companies } = await load("companies/index.json");
-  companies.sort((a, b) => b.members - a.members || b.trades - a.trades || a.name.localeCompare(b.name));
+  const [{ companies: all, listsUpdated }, activities] = await Promise.all([load("companies/index.json"), load("companies/trades.json")]);
   const form = document.getElementById("filters");
+  const range = dateRange(() => draw());
+  form.append(...range.fields);
+  const listNote = document.getElementById("list-note");
   const draw = () => {
+    const { order, show } = form.elements;
+    const [score, orderText] = COMPANY_ORDERS[order.value];
+    const limits = range.limits();
+    const byMoney = !["members", "trades"].includes(order.value);
+    const companies = all.filter((c) => !show.value || c[show.value])
+      .map((c) => ({ ...c, ...activity(activities.companies[c.id] || [], limits) }))
+      .filter((c) => c.trades && (!byMoney || score(c) > 0));
+    companies.sort((a, b) => score(b) - score(a) || b.members - a.members || b.trades - a.trades || a.name.localeCompare(b.name));
+    listNote.replaceChildren(
+      range.active() ? el("p", { class: "muted" }, "Dates are when the trade was made. Members have up to 45 days to report, so recent weeks are incomplete.") : "",
+      show.value === "uncommon" ? el("p", { class: "muted" }, `Leaves out funds, most foreign companies, and stocks in the S&P 500, S&P MidCap 400, Nasdaq-100 or Dow. Lists from ${showDate(listsUpdated)}. Some are still large companies. `,
+        el("a", { href: "about.html#uncommon" }, "How this is chosen")) : "");
     const text = plain(form.elements.q.value);
     const words = text.split(/\s+/);
     // An exact ticker or other name ("Google") comes first.
     const isTicker = (c) => [c.ticker, ...c.otherTickers, ...c.otherNames].some((n) => n && plain(n) === text);
-    const found = companies.filter((c) => words.every((w) => plain([c.name, c.ticker, ...c.otherTickers, ...c.otherNames].join(" ")).includes(w)));
+    const matches = (c) => words.every((w) => plain([c.name, c.ticker, ...c.otherTickers, ...c.otherNames].join(" ")).includes(w));
+    const found = companies.filter(matches);
     found.sort((a, b) => isTicker(b) - isTicker(a));
     document.getElementById("count").textContent = !text
-      ? `Traded by the most members. Search to see all ${companies.length.toLocaleString("en-US")}.`
+      ? `${orderText}. ${companies.length > MAX_COMPANIES ? `Showing the first ${MAX_COMPANIES} of ${companies.length.toLocaleString("en-US")}.` : `${companies.length} found.`}`
       : found.length > MAX_COMPANIES ? `${found.length.toLocaleString("en-US")} matches, showing the first ${MAX_COMPANIES}`
         : plural(found.length, "match").replace("matchs", "matches");
+    if (text && show.value && all.filter(matches).length > found.length) {
+      document.getElementById("count").textContent += ". To search bonds and everything else too, set Show to Everything";
+    }
     app.replaceChildren(el("ul", { class: "members" }, ...found.slice(0, MAX_COMPANIES).map((c) => el("li", {},
       el("a", { href: `company.html?id=${encodeURIComponent(c.id)}` }, c.name, c.ticker ? ` (${c.ticker})` : ""),
-      el("small", {}, `${plural(c.trades, "trade")} by ${plural(c.members, "member")}`)))));
+      el("small", {}, `${plural(c.trades, "trade")} by ${plural(c.members, "member")}`),
+      c.bought || c.sold ? el("small", {}, `Bought: ${c.bought ? `about ${money(round(c.bought))}` : "none"}. Sold: ${c.sold ? `about ${money(round(c.sold))}` : "none"}.`) : null))));
   };
   form.addEventListener("input", draw);
   form.addEventListener("submit", (event) => event.preventDefault());
@@ -443,9 +541,10 @@ async function companiesPage() {
 }
 
 // One row per member: what they bought and sold of this company.
-function peopleList(rows) {
+function peopleTotals(rows, limits) {
   const people = new Map();
   for (const { trade: t, filing, member } of rows) {
+    if (!within(t.transactionDate, limits)) continue;
     const side = { purchase: "bought", sale: "sold", partial_sale: "sold" }[t.type];
     if (!side || t.status === "deleted") continue;
     if (!people.has(member.id)) {
@@ -458,7 +557,10 @@ function peopleList(rows) {
     total.max = t.amountMax === null || total.max === null ? null : total.max + t.amountMax;
     if (t.transactionDate > total.last && !oddDate(t.transactionDate, filing)) total.last = t.transactionDate;
   }
-  const all = [...people.values()];
+  return [...people.values()];
+}
+
+function peopleList(rows) {
   const option = (value, label) => el("option", { value }, label);
   const show = el("select", {}, option("", "Buyers and sellers"), option("bought", "Buyers"),
     option("sold", "Sellers"), option("onlyBought", "Only bought"), option("onlySold", "Only sold"), option("both", "Did both"));
@@ -471,7 +573,9 @@ function peopleList(rows) {
   let shown = 20;
   const side = (s) => s.count ? [`${plural(s.count, "trade")}, ${amount({ amountMin: s.min, amountMax: s.max })}`,
     s.last ? el("small", {}, `Latest ${showDate(s.last)}`) : ""] : ["None"];
+  const range = dateRange(() => draw());
   const draw = () => {
+    const all = peopleTotals(rows, range.limits());
     // Order by the side being looked at, or by both together.
     const sides = { bought: ["bought"], onlyBought: ["bought"], sold: ["sold"], onlySold: ["sold"] }[show.value] || ["bought", "sold"];
     const found = all.filter(tests[show.value]);
@@ -494,7 +598,7 @@ function peopleList(rows) {
   for (const input of [show, order]) input.addEventListener("input", draw);
   draw();
   return [el("p", { class: "muted" }, "Totals add up the ranges in the reports. They include stock options and trades by spouses and children, and are not what anyone owns now."),
-    el("div", { class: "filters" }, el("label", {}, "Show", show), el("label", {}, "Order", order)), count, results];
+    el("div", { class: "filters" }, el("label", {}, "Show", show), ...range.fields, el("label", {}, "Order", order)), count, results];
 }
 
 // Must pick the same file as shard_name() in pipeline/companies.py.

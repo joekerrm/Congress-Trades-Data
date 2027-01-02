@@ -22,18 +22,22 @@ def _identity(trade: dict) -> tuple:
     return trade["owner"], trade["assetName"], trade["transactionDate"]
 
 
-def by_year(filings: list[dict]) -> list[dict]:
-    """Return one entry per year with trades, newest first."""
+def current_trades(filings: list[dict]) -> list[tuple[dict, dict]]:
+    """(filing, trade) pairs, without trades that a later entry replaced or deleted."""
     live = [(f, t) for f in filings if not f.get("supersededBy") for t in f["transactions"] or []]
     # A House entry that amends or deletes an earlier one replaces it.
     corrected = {_identity(t) for _, t in live if t["status"] in ("amended", "deleted")}
+    return [(f, t) for f, t in live if t["status"] != "deleted"
+            and (t["status"] == "amended" or _identity(t) not in corrected)]
+
+
+def by_year(filings: list[dict]) -> list[dict]:
+    """Return one entry per year with trades, newest first."""
     years = defaultdict(lambda: {side: {"trades": 0, "min": 0, "max": 0, "estimate": 0}
                                  for side in ("bought", "sold")})
-    for filing, trade in live:
+    for filing, trade in current_trades(filings):
         side, day = SIDES.get(trade["type"]), trade["transactionDate"]
-        if not side or not counts(trade) or trade["status"] == "deleted":
-            continue
-        if trade["status"] != "amended" and _identity(trade) in corrected:
+        if not side or not counts(trade):
             continue
         if day > filing["filingDate"] or int(day[:4]) < FIRST_YEAR:
             continue
