@@ -116,4 +116,4 @@ td small.tag { color: var(--ink); border-left: 3px solid var(--gold); padding-le
 .notable p { margin-top: .5rem; }
 .notable ul { padding-left: 1.25rem; }
 .notable li { margin-top: .25rem; overflow-wrap: anywhere; }
-.notable:target { outline: 2px solid var(--gold); outline-offset: 2px; }
+.notable.opened { outline: 2px solid var(--gold); outline-offset: 2px; }

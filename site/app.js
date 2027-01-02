@@ -945,6 +945,10 @@ async function notablePage() {
   };
   form.addEventListener("input", draw);
   form.addEventListener("submit", (event) => event.preventDefault());
+  // Outline the trade that an alert or a link opened.
+  const mark = () => cards.forEach((card) => card.classList.toggle("opened", `#${card.id}` === decodeURIComponent(location.hash)));
+  addEventListener("hashchange", mark);
+  mark();
   draw();
 }
 
