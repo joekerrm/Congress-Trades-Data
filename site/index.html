@@ -30,14 +30,22 @@
   </header>
   <main id="main">
     <h1>What members of Congress report trading</h1>
-    <p class="intro">Trades by members of the House and Senate, by the day they were made. Reports can arrive weeks later, so the newest days are incomplete. You can also look up a <a href="members.html">member</a> or a <a href="companies.html">company</a>.</p>
+    <p class="intro">Trades by members of the House and Senate, by the day they were made. Reports can arrive weeks later, so the newest days are incomplete. <a href="about.html#how">How this works</a></p>
+    <ul class="sources" aria-label="What is on this site">
+      <li><a href="#trades">Trade reports</a><small data-source="house" data-label="Newest House report:"></small><small data-source="senate" data-label="Newest Senate report:"></small></li>
+      <li><a href="committees.html">Committees</a><small>Trades in industries they handle</small><small data-source="committees" data-label="List updated"></small></li>
+      <li><a href="members.html">Campaign money</a><small>On each member’s page</small><small data-source="campaigns" data-label="Checked"></small></li>
+      <li><a href="members.html">Bills sponsored</a><small>On each member’s page</small><small data-source="bills" data-label="Checked"></small></li>
+      <li><a href="companies.html">Lobbying</a><small>On company pages</small><small data-source="lobbying" data-label="Reports through"></small></li>
+      <li><a href="companies.html?order=contracts">Federal contracts</a><small>Companies with the most</small><small data-source="contracts" data-label="Checked"></small></li>
+    </ul>
     <p class="muted">Links to Senate reports first open a page asking you to accept the Senate’s terms. Accept them, then open the link again.</p>
     <noscript><p class="notice">This page needs JavaScript to load the filings.</p></noscript>
-    <div class="filters"><label>View <select id="view" autocomplete="off"><option value="trades">Trades, last 90 days</option><option value="groups">Groups of trades</option><option value="reports">Newest reports filed</option></select></label></div>
+    <div class="filters" id="trades"><label>View <select id="view" autocomplete="off"><option value="trades">Trades, last 90 days</option><option value="groups">Groups of trades</option><option value="reports">Newest reports filed</option></select></label></div>
     <div id="app" aria-live="polite"><p class="muted">Loading…</p></div>
   </main>
   <footer class="colophon">
-    <p>Independent and non-commercial. Not affiliated with Congress or any government body. Extracted automatically and may contain errors, so check the official filing. Not investment advice. <a href="about.html#limits">Legal limits on using this data</a> · <a href="privacy.html">Privacy policy</a></p>
+    <p>Independent and non-commercial. Not affiliated with Congress or any government body. Extracted automatically and may contain errors, so check the official filing. Not investment advice. <a href="about.html#how">How this works</a> · <a href="about.html#limits">Legal limits on using this data</a> · <a href="privacy.html">Privacy policy</a></p>
   </footer>
 </body>
 </html>

@@ -52,6 +52,19 @@ def _build_lobbying(data_dir: Path, folder: Path, names: CompanyNames, have: set
     return set(found)
 
 
+def _sources(data_dir: Path, records: list[dict], lobbying_shown: bool) -> dict:
+    """How current each source is: the newest report filed, or when we last read a list."""
+    dates = {}
+    for source in ("house", "senate"):
+        dates[source] = max((f["filingDate"] for r in records for f in r["filings"]
+                             if f["source"] == source and f.get("filingType") == "ptr"), default=None)
+    for name in ("committees", "contracts", "bills", "campaigns"):
+        saved = data_dir / f"{name}.json"
+        dates[name] = json.loads(saved.read_text(encoding="utf-8")).get("updated") if saved.exists() else None
+    dates["lobbying"] = LobbyingStore(data_dir).cursor[:10] if lobbying_shown else None
+    return dates
+
+
 def _build_latest(data_dir: Path, output: Path, records: list[dict]) -> None:
     """latest.json again, with notes. Its filings may hold only their first trades."""
     latest = json.loads((data_dir / "latest.json").read_text(encoding="utf-8"))
@@ -196,6 +209,10 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
                 "wealth": worth.get(record["member"]["id"], []), "bills": bills.get(record["member"]["id"]),
                 "campaigns": campaigns.get(record["member"]["id"])}
                for record in records]
+    lists = industries.Industries(config.INDUSTRIES_FILE)
+    saved = data_dir / "committees.json"
+    seats = committees.by_member(json.loads(saved.read_text(encoding="utf-8"))["committees"]) if saved.exists() else {}
+    records = [industries.tag_trades(r, seats.get(r["member"]["id"], []), lists, names.company) for r in records]
     _build_latest(data_dir, output, records)
     _build_alerts(output, records, names)
     everyone = _build_members(data_dir, output / "data" / "members", records, worth, bills, campaigns, today)
@@ -204,7 +221,6 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     trades = activity.by_company(records, names)
     _write(output / "data" / "companies" / "trades.json", trades)
     grouped = _build_groups(output, everyone, trades, index, stocks)
-    lists = industries.Industries(config.INDUSTRIES_FILE)
     committee_names = _build_committees(data_dir, output, everyone, names, trades,
                                         {c["id"]: c["name"] for c in index}, lists)
     saved = data_dir / "contracts.json"
@@ -215,6 +231,7 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     _write(output / "data" / "recent.json", activity.recent(records, today))
     lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", names,
                               {entry["id"] for entry in index}, today)
+    _write(output / "data" / "sources.json", _sources(data_dir, records, bool(lobbied)))
     _write(output / "data" / "companies" / "index.json", {"listsUpdated": stocks.updated, "companies": index})
     for letter, shard in shards.items():
         for key, company in shard["companies"].items():

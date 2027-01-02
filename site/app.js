@@ -99,6 +99,8 @@ function officialLink(filing, text) {
     target: "_blank", rel: "noopener" }, text);
 }
 
+const daysBetween = (first, last) => Math.round((new Date(last) - new Date(first)) / 864e5);
+
 // A trade cannot happen after it was filed, and the law requiring these reports dates from 2012.
 const oddDate = (iso, filing) => iso > filing.filingDate || iso < "2012-01-01";
 
@@ -116,6 +118,10 @@ const NOTES = {
 };
 const noteLines = (t) => Object.entries(t.notes || {}).map(([kind, value]) =>
   el("small", { class: kind === "noPurchase" ? null : "flag" }, NOTES[kind][0](value)));
+// The member's current committees that handle the company's industry, from pipeline/industries.py.
+const committeeTag = (t) => t.handledBy ? el("small", { class: "tag" }, "Industry handled by their committee: ",
+  ...t.handledBy.flatMap((c, i) => [i ? ", " : "", el("a", { href: `${committeeUrl(c)}#overlap` }, c.name.replace(/^(House|Senate) Committee on (the )?/, ""))])) : null;
+
 function filingNotes(filing) {
   return filing.notes ? el("p", { class: "notice" }, "Worth checking: "
     + Object.entries(filing.notes).map(([kind, n]) => NOTES[kind][2](n)).join("; ") + ". ",
@@ -125,7 +131,7 @@ function filingNotes(filing) {
 // Columns: the member is shown on company pages, the filing date wherever reports are mixed.
 function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
   const [label, style] = TYPES[t.type];
-  const days = Math.round((new Date(filing.filingDate) - new Date(t.transactionDate)) / 864e5);
+  const days = daysBetween(t.transactionDate, filing.filingDate);
   const cell = (name, ...content) => el("td", { "data-label": name },
     el("div", {}, ...content.filter((c) => c !== null)));
   const notes = [
@@ -134,6 +140,7 @@ function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
     t.description ? el("small", {}, t.description) : null,
     t.comments ? el("small", {}, t.comments) : null,
     ...noteLines(t),
+    committeeTag(t),
   ];
   const first = showMember
     ? cell("Member", el("a", { href: memberUrl(member) }, member.name), el("small", {}, seat(member)),
@@ -146,7 +153,7 @@ function tradeRow({ trade: t, filing, member }, showMember, showFiled) {
     cell("Traded", el("span", { class: "nowrap" }, showDate(t.transactionDate)),
       oddDate(t.transactionDate, filing) ? el("small", { class: "flag" }, "Date as filed, looks wrong")
         : el("small", {}, `${plural(days, "day")} before filing`)),
-    showFiled ? cell("Filed", officialLink(filing, showDate(filing.filingDate))) : null);
+    showFiled ? cell("Filed", el("span", { class: "nowrap" }, showDate(filing.filingDate)), el("small", {}, officialLink(filing, "Official filing"))) : null);
 }
 
 function tradeTable(rows, showMember, showFiled) {
@@ -184,6 +191,13 @@ function dateRange(onChange, longest = Infinity) {
 }
 const within = (day, [first, last]) => day >= first && day <= last;
 
+// Days from trade to filing, for sorting. Past the limit only the "late" note counts: it knows about
+// corrections, whose filing date is later than that of the first report.
+function filingDelay({ trade: t, filing }) {
+  if (t.notes?.late) return t.notes.late;
+  return oddDate(t.transactionDate, filing) ? -1 : Math.min(daysBetween(t.transactionDate, filing.filingDate), 45);
+}
+
 // A searchable, sortable list of trades. rows: [{ trade, filing, member }], newest filed first.
 // showMember: false on member pages, true on company pages, "both" where members and assets are mixed.
 function tradeList(rows, showMember, longest) {
@@ -192,9 +206,11 @@ function tradeList(rows, showMember, longest) {
     ...Object.entries(TYPES).map(([value, [label]]) => el("option", { value }, label)));
   const note = el("select", {}, el("option", { value: "" }, "All trades"),
     ...Object.entries(NOTES).filter(([kind]) => rows.some(({ trade }) => trade.notes?.[kind]))
-      .map(([value, [, label]]) => el("option", { value }, label)));
+      .map(([value, [, label]]) => el("option", { value }, label)),
+    rows.some(({ trade }) => trade.handledBy) ? el("option", { value: "handledBy" }, "Committee’s industry") : "");
   const order = el("select", {}, el("option", { value: "traded" }, "Newest traded"),
-    el("option", { value: "filed" }, "Newest filed"), el("option", { value: "amount" }, "Largest amount"));
+    el("option", { value: "filed" }, "Newest filed"), el("option", { value: "amount" }, "Largest amount"),
+    el("option", { value: "delay" }, "Longest filing delay"));
   const count = el("p", { class: "muted", "aria-live": "polite" });
   const results = el("div");
   let shown = PAGE_SIZE;
@@ -206,12 +222,13 @@ function tradeList(rows, showMember, longest) {
       const who = `${member.name} ${member.state} ${STATES[member.state]} ${member.party}`;
       const what = `${t.assetName} ${t.ticker || ""}`;
       const text = plain(showMember === "both" ? `${who} ${what}` : showMember ? who : what);
-      return within(t.transactionDate, limits) && (!type.value || t.type === type.value) && (!note.value || t.notes?.[note.value]) && words.every((w) => text.includes(w));
+      return within(t.transactionDate, limits) && (!type.value || t.type === type.value) && (!note.value || (note.value === "handledBy" ? t.handledBy : t.notes?.[note.value])) && words.every((w) => text.includes(w));
     });
     // Dates that cannot be right go last, so that a typo is not the newest trade.
     const day = ({ trade, filing }) => oddDate(trade.transactionDate, filing) ? "" : trade.transactionDate;
     if (order.value === "traded") found.sort((a, b) => day(b).localeCompare(day(a)));
     if (order.value === "amount") found.sort((a, b) => b.trade.amountMin - a.trade.amountMin);
+    if (order.value === "delay") found.sort((a, b) => filingDelay(b) - filingDelay(a));
     count.textContent = plural(found.length, "trade");
     results.replaceChildren(found.length ? tradeTable(found.slice(0, shown), showMember, true) : "");
     if (found.length > shown) {
@@ -226,7 +243,9 @@ function tradeList(rows, showMember, longest) {
   return [el("div", { class: "filters" },
     el("label", {}, showMember === "both" ? "Member, company or ticker" : showMember ? "Member, state or party" : "Company or ticker", query),
     ...range.fields,
-    el("label", {}, "Type", type), note.length > 1 ? el("label", {}, "Notes", note) : null, el("label", {}, "Order", order)), count, results];
+    el("label", {}, "Type", type), note.length > 1 ? el("label", {}, "Notes", note) : null, el("label", {}, "Order", order)),
+    rows.some(({ trade }) => trade.handledBy) ? el("p", { class: "muted small" }, "Committee labels use current assignments and are not evidence of wrongdoing. ",
+      el("a", { href: "about.html#overlap" }, "How they are chosen")) : null, count, results].filter(Boolean);
 }
 
 function filingCard(filing) {
@@ -260,12 +279,22 @@ function filingCard(filing) {
 
 async function recentPage() {
   const view = document.getElementById("view");
+  showSources().catch(console.error); // the page works without the dates
   const show = { trades: recentTrades, groups: recentGroups, reports: recentReports };
   view.addEventListener("input", () => show[view.value]().catch((error) => {
     console.error(error);
     app.replaceChildren(el("p", { class: "notice" }, "This list could not be loaded. Please try again."));
   }));
   await show[view.value]();
+}
+
+// Fills in how current each source is, on the cards at the top of the home page.
+async function showSources() {
+  const dates = await load("sources.json");
+  for (const node of document.querySelectorAll("[data-source]")) {
+    const date = dates[node.dataset.source];
+    if (date) node.textContent = `${node.dataset.label} ${showDate(date)}`;
+  }
 }
 
 async function recentTrades() {
@@ -632,6 +661,8 @@ async function companiesPage() {
   const form = document.getElementById("filters");
   const range = dateRange(() => draw());
   form.append(...range.fields);
+  const asked = new URLSearchParams(location.search).get("order");
+  if (Object.hasOwn(COMPANY_ORDERS, asked)) form.elements.order.value = asked;
   const listNote = document.getElementById("list-note");
   const draw = () => {
     const { order, show } = form.elements;

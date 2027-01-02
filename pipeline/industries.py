@@ -49,6 +49,21 @@ def committee_rows(activity: dict, member_ids: list[str], companies: list[str]) 
             for day, member, *rest in rows if member in seats]
 
 
+def tag_trades(record: dict, seats: list[dict], industries: Industries, company) -> dict:
+    """Mark the member's trades in industries that one of their current committees handles.
+
+    company(trade) tells which stock a trade is in.
+    """
+    own = {seat["id"]: seat["name"] for seat in seats}
+
+    def tagged(trade):
+        found = [{"id": c, "name": own[c]} for c in industries.handled_by(company(trade)) if c in own]
+        return {**trade, "handledBy": found} if found else trade
+
+    return {**record, "filings": [
+        {**f, "transactions": f["transactions"] and [tagged(t) for t in f["transactions"]]} for f in record["filings"]]}
+
+
 def overlap(industries: Industries, committee_id: str, member_ids: list[str], trades: dict[str, Counter],
             names: dict[str, str]) -> dict | None:
     """Trades by these members in the committee's industries, or None if it has none on our list."""

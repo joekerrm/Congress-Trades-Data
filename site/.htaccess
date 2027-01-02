@@ -4,3 +4,11 @@
     AddOutputFilterByType DEFLATE application/json application/javascript text/javascript text/css image/svg+xml
   </IfModule>
 </IfModule>
+
+# One address for the site: www and any other name lead to the main one.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} !^knowinfluence\.knowdebate\.com$ [NC]
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteRule ^(.*)$ https://knowinfluence.knowdebate.com/$1 [R=301,L]
+</IfModule>

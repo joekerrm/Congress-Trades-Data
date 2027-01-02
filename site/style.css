@@ -92,6 +92,12 @@ button { cursor: pointer; }
 .groups .also { color: var(--ink); font: .875rem var(--display); margin-top: .25rem; }
 .groups .also ul { margin: .25rem 0; padding-left: 1.25rem; }
 .groups .also li { border: 0; padding-block: .125rem; }
+.sources { list-style: none; padding: 0; margin-block: 0 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .625rem; }
+.sources li { background: var(--card); border: 1px solid var(--rule); border-top: 3px solid var(--gold); border-radius: 4px; padding: .5rem .75rem .625rem; }
+.sources a { font: 600 1rem/1.4 var(--display); }
+.sources small { display: block; color: var(--muted); font: .8125rem/1.35 var(--display); }
+.small { font: .875rem var(--display); }
+td small.tag { color: var(--ink); border-left: 3px solid var(--gold); padding-left: .4rem; margin-top: .25rem; }
 .members small.flag { color: var(--flag); font-weight: 600; }
 
 /* On phones each trade becomes a small labelled block. */

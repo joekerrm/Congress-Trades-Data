@@ -121,6 +121,8 @@ def test_site_shows_committees_and_hides_unfinished_lobbying(tmp_path):
     assert read("lobbying/a.json")["accessed"] == lda.LobbyingStore(data).retrieved
     assert read("lobbying/a.json")["companies"]["AAPL"]["quarters"][0]["amount"] == 5000
     assert read("members/A000001.json")["committees"][0]["subcommittees"] == [{"name": "Forestry", "title": None}]
+    assert read("sources.json") == {"schemaVersion": 1, "house": None, "senate": None, "committees": None, "contracts": None,
+                                    "bills": None, "campaigns": None, "lobbying": "2026-04-02"}
     committee = read("committees/HSAG.json")
     assert sorted(committee["trades"]) == [[20260102, 0, -1, 1001, 15000, -1], [20260102, 1, -1, 1001, 15000, -1]]
     assert committee["companies"] == [{"id": "AAPL", "name": "Apple Inc.", "members": 2}]

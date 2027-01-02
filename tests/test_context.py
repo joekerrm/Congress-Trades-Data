@@ -46,6 +46,18 @@ def test_committee_rows_cover_all_trades_and_mark_its_industries():
         [20260103, 1, 1, 1001, 15000, -1], [20260102, 0, -1, 1001, 15000, 0]]
 
 
+def test_only_trades_in_the_members_own_committees_industries_are_tagged():
+    lists = industries.Industries(config.INDUSTRIES_FILE)
+    record = {"filings": [{"transactions": [{"ticker": "LMT"}, {"ticker": "AAPL"}]}, {"transactions": None}]}
+
+    def tags(seats):
+        found = industries.tag_trades(record, seats, lists, lambda t: t["ticker"])
+        return [t.get("handledBy") for t in found["filings"][0]["transactions"]]
+    armed = {"id": "HSAS", "name": "House Committee on Armed Services"}
+    assert tags([armed, {"id": "HSAG", "name": "Agriculture"}]) == [[armed], None]
+    assert tags([]) == [None, None]
+
+
 def test_lists_are_consistent():
     data = json.loads(config.INDUSTRIES_FILE.read_text("utf-8"))
     assert {i for handled in data["committees"].values() for i in handled} <= set(data["industries"])

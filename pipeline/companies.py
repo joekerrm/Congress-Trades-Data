@@ -9,7 +9,7 @@ from .company_names import CompanyNames, raw_key, short_name, ticker_key
 from .stock_lists import StockLists
 
 TRADE_FIELDS = ("id", "owner", "assetName", "ticker", "assetType", "type", "transactionDate",
-                "amountMin", "amountMax", "status", "description", "comments", "notes")
+                "amountMin", "amountMax", "status", "description", "comments", "notes", "handledBy")
 def shard_name(key: str) -> str:
     first = key.removeprefix("n-")[0].lower()
     return first if first.isalpha() else "0"
