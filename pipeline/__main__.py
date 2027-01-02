@@ -2,6 +2,7 @@
 import argparse
 import json
 import logging
+import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -10,9 +11,15 @@ from . import committees, config, roster, sync, wealth_sync
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
-from .sources import house, lda, senate, usaspending
+from .sources import congress, house, lda, senate, usaspending
 from .store import Store
 from .wealth import WealthStore
+
+
+def directory_members(data_dir: Path) -> list[dict]:
+    """Everyone serving now, and everyone with filings here who was matched to a member."""
+    people = json.loads((data_dir / "roster.json").read_text(encoding="utf-8"))
+    return [m for m in people["members"] if m["bioguideId"]] + [{"bioguideId": i} for i in people["former"]]
 
 
 def main() -> None:
@@ -93,6 +100,15 @@ def main() -> None:
     except Exception:  # the last saved copy stays in use
         logging.exception("Federal contracts could not be read")
         failed.append("contracts")
+    key = os.environ.get("CONGRESS_API_KEY")
+    try:
+        file = args.data_dir / "bills.json"
+        if key and congress.is_due(file, today):
+            people = sorted({m["bioguideId"] for m in directory_members(args.data_dir)})
+            congress.save(file, congress.download(session, people, key, today, config.TIMEOUT_SECONDS))
+    except Exception:  # the last saved copy stays in use
+        logging.exception("Bills could not be read")
+        failed.append("bills")
     if args.lobbying_minutes:
         try:
             counts |= lda.sync(session, lda.LobbyingStore(args.data_dir), args.lobbying_minutes,

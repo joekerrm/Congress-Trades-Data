@@ -481,13 +481,51 @@ function round(n) {
   return Math.round(n / step) * step;
 }
 
+// How Congress.gov names each kind in its addresses, and the usual short form.
+const BILLS = {
+  HR: ["house-bill", "H.R."], S: ["senate-bill", "S."], HRES: ["house-resolution", "H.Res."], SRES: ["senate-resolution", "S.Res."],
+  HJRES: ["house-joint-resolution", "H.J.Res."], SJRES: ["senate-joint-resolution", "S.J.Res."],
+  HCONRES: ["house-concurrent-resolution", "H.Con.Res."], SCONRES: ["senate-concurrent-resolution", "S.Con.Res."],
+};
+const ordinal = (n) => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+const isLaw = (bill) => /^Became (Public|Private) Law/.test(bill.action || "");
+
+function billsSection({ updated, list }) {
+  const query = el("input", { type: "search", autocomplete: "off" });
+  const topics = [...new Set(list.map((b) => b.topic).filter(Boolean))].sort();
+  const topic = el("select", {}, el("option", { value: "" }, "All"), ...topics.map((t) => el("option", { value: t }, t)));
+  const count = el("p", { class: "muted", "aria-live": "polite" });
+  const results = el("div");
+  let shown = PREVIEW_ROWS;
+  const draw = () => {
+    const words = plain(query.value).split(/\s+/);
+    const found = list.filter((b) => (!topic.value || b.topic === topic.value)
+      && words.every((w) => plain(`${b.title} ${BILLS[b.type][1]} ${b.number}`).includes(w)));
+    const laws = found.filter(isLaw).length;
+    count.textContent = `${found.length.toLocaleString("en-US")} sponsored since January 2025. ${laws ? `${laws} became law.` : "None became law under its own number."}`;
+    results.replaceChildren(el("ul", { class: "groups" }, ...found.slice(0, shown).map((b) => el("li", {},
+      el("a", { href: `https://www.congress.gov/bill/${ordinal(b.congress)}-congress/${BILLS[b.type][0]}/${b.number}`, target: "_blank", rel: "noopener" }, b.title),
+      el("small", {}, `${BILLS[b.type][1]} ${b.number}. Introduced ${showDate(b.introduced)}. ${b.topic ? `Topic: ${b.topic}` : "No topic assigned yet"}`),
+      b.action ? el("small", {}, `Latest step${b.actionDate ? `, ${showDate(b.actionDate)}` : ""}: ${b.action}`) : null))));
+    if (found.length > shown) {
+      results.append(el("button", { type: "button", class: "more", onclick: () => { shown += PAGE_SIZE; draw(); } },
+        `Show more (${(found.length - shown).toLocaleString("en-US")} left)`));
+    }
+  };
+  for (const input of [query, topic]) input.addEventListener("input", () => { shown = PREVIEW_ROWS; draw(); });
+  draw();
+  return [el("h2", { id: "bills" }, "Bills and resolutions sponsored"),
+    el("p", { class: "muted" }, `From Congress.gov, last checked ${showDate(updated)}. `, el("a", { href: "about.html#bills" }, "What this includes")),
+    el("div", { class: "filters" }, el("label", {}, "Title or number", query), topics.length > 1 ? el("label", {}, "Topic", topic) : null), count, results];
+}
+
 // "$59 billion", for amounts of at least a million.
 const bigMoney = (n) => n >= 9.995e8 ? `$${round(n) / 1e9} billion` : `$${round(n) / 1e6} million`;
 
 async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
-  const { member, filings, years, wealth, committees, committeesUpdated } = await load(`members/${id}.json`);
+  const { member, filings, years, wealth, committees, committeesUpdated, bills } = await load(`members/${id}.json`);
   document.title = `${member.name} | KnowInfluence`;
   const trades = filings.filter((f) => !f.supersededBy)
     .flatMap((filing) => (filing.transactions || []).map((trade) => ({ trade, filing, member })));
@@ -500,15 +538,17 @@ async function memberPage() {
       "We can’t confirm whether this person is still in office, because the public list of members has not caught up with a recent change.") : "",
     member.bioguideId ? "" : el("p", { class: "notice" },
       "This filer could not be matched to a member of Congress and may not be one."),
+    bills ? el("p", {}, "On this page: ", el("a", { href: "#trades" }, "Trades"), " · ", el("a", { href: "#bills" }, "Bills sponsored")) : "",
     unread ? el("p", { class: "notice" },
       `The list below is incomplete. ${plural(unread, "trade report")} could not be read automatically, usually because of scanning. Open ${unread === 1 ? "it" : "them"} under All filings.`) : "",
     ...(committees ? [el("h2", {}, "Current committees"), committeeList(committees),
       el("p", { class: "muted" }, `Current assignments, which may have been different when a trade was made.${updatedText(committeesUpdated)}`)] : []),
     ...(wealth.length ? wealthSection(wealth) : []),
     ...(years.length ? yearTotals(years) : []),
-    el("h2", {}, "Trades"),
+    el("h2", { id: "trades" }, "Trades"),
     ...(trades.length ? tradeList(trades, false)
       : [el("p", {}, "No trades have been read from this member’s filings since 2025.")]),
+    ...(bills ? billsSection(bills) : []),
     el("h2", {}, "All filings"),
     filings.length ? "" : el("p", {}, "No filings found since January 2025."),
     el("ul", { class: "members" }, ...filings.map((f) => el("li", {},
