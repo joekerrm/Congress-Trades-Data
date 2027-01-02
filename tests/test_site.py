@@ -33,7 +33,7 @@ def test_a_changed_script_gets_a_new_address(tmp_path):
     # Browsers keep app.js for 30 days, so an old one would otherwise run on a new page.
     def address(script):
         (tmp_path / "index.html").write_text('<script src="app.js" defer></script>', "utf-8")
-        for name, text in {"app.js": script, "style.css": "", "icon.svg": ""}.items():
+        for name, text in {"app.js": script, "style.css": "", "icon.svg": "", "apple-touch-icon.png": ""}.items():
             (tmp_path / name).write_text(text, "utf-8")
         _version_files(tmp_path)
         return re.search(r'src="(app\.js\?v=\w{8})"', (tmp_path / "index.html").read_text("utf-8"))[1]

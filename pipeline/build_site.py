@@ -165,7 +165,7 @@ def _version_files(output: Path) -> None:
     minutes. Without this, a new page runs with an old script and breaks.
     """
     pages = {page: page.read_text(encoding="utf-8") for page in output.glob("*.html")}
-    for name in ("app.js", "style.css", "icon.svg"):
+    for name in ("app.js", "style.css", "icon.svg", "apple-touch-icon.png"):
         code = hashlib.sha256((output / name).read_bytes()).hexdigest()[:8]
         pages = {page: text.replace(f'"{name}"', f'"{name}?v={code}"') for page, text in pages.items()}
     for page, text in pages.items():

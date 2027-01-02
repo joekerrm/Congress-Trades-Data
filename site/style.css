@@ -1,7 +1,8 @@
-/* Colours and type follow knowdebate.com. Red and blue are left out on purpose:
-   they read as parties. */
+/* Charcoal and gold, from the logo. Red and blue are left out on purpose: they
+   read as parties. Green and ochre only mark bought and sold, or assets and debts. */
 :root {
-  --paper: #f2f4f1; --card: #fff; --ink: #17201c; --muted: #55605a; --rule: #d5dad4;
+  --paper: #f5f4f0; --card: #fff; --ink: #1e2022; --muted: #5c5c58; --rule: #dbd9d2;
+  --brand: #1e2022; --gold: #fbbf24;
   --buy: #0e5b4c; --sell: #8f5400; --flag: #5a4c7c;
   --display: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
   --text: "Newsreader", Georgia, "Times New Roman", serif;
@@ -9,7 +10,8 @@
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #131816; --card: #1c2320; --ink: #e8ece8; --muted: #a3ada7; --rule: #2e3833;
+    --paper: #151718; --card: #212426; --ink: #ecebe7; --muted: #a9a9a4; --rule: #36393b;
+    --brand: #1e2022;
     --buy: #5cc2ab; --sell: #e0a64a; --flag: #b3a4da;
   }
 }
@@ -23,12 +25,14 @@ a:hover { text-decoration-thickness: 2px; }
 .skip:focus { left: 1rem; top: 1rem; background: var(--card); padding: .5rem .75rem; }
 
 .masthead, main, .colophon { max-width: 66rem; margin-inline: auto; padding-inline: 1rem; }
-.masthead { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; align-items: baseline; padding-block: 1.25rem; font-family: var(--display); }
-.wordmark { font-weight: 800; font-size: 1.25rem; text-decoration: none; }
-.wordmark span + span { margin-left: .45em; padding-left: .45em; border-left: 2px solid; }
+.masthead { background: var(--brand); color: #fff; box-shadow: 0 0 0 100vmax var(--brand); clip-path: inset(0 -100vmax); display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; align-items: center; padding-block: 1rem; font-family: var(--display); }
+.masthead :focus-visible { outline-color: var(--gold); }
+.wordmark img { width: 2.25rem; height: 2.25rem; margin-right: .6rem; }
+.wordmark { display: flex; align-items: center; font-weight: 800; font-size: 1.25rem; text-decoration: none; }
+.wordmark span + span { margin-left: .45em; padding-left: .45em; border-left: 2px solid var(--gold); }
 .in-app .masthead { display: none; }
 nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; font-size: .9375rem; }
-nav a[aria-current] { font-weight: 600; text-decoration-thickness: 2px; }
+nav a[aria-current] { font-weight: 600; text-decoration-thickness: 2px; text-decoration-color: var(--gold); }
 .colophon .more { margin: 0 0 1rem; }
 .colophon { margin-top: 4rem; padding-block: 1.5rem 3rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 1rem; }
 
