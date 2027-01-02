@@ -27,6 +27,8 @@ const STATES = {
   MP: "Northern Mariana Islands",
 };
 const app = document.getElementById("app");
+// The Android app has its own menu, so the one on the page is hidden there.
+if (navigator.userAgent.includes("KnowInfluenceApp")) document.documentElement.classList.add("in-app");
 
 function el(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
@@ -507,6 +509,7 @@ async function companyPage() {
   let shard = await load(`companies/${shardName(id)}.json`);
   if (Object.hasOwn(shard.moved, id)) { // e.g. GOOG is on the GOOGL page
     id = shard.moved[id];
+    history.replaceState(null, "", companyUrl(id)); // so links and the app use one address
     shard = await load(`companies/${shardName(id)}.json`);
   }
   if (!Object.hasOwn(shard.companies, id)) throw new Error("unknown company");

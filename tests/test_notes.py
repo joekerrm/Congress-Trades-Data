@@ -5,7 +5,7 @@ from datetime import date
 
 import pytest
 
-from pipeline import companies, config, notes
+from pipeline import build_site, companies, config, notes
 from pipeline.company_names import CompanyNames, normalize
 
 
@@ -51,6 +51,21 @@ def test_names_lead_to_the_right_company():
     assert shards["g"]["companies"]["GOOGL"]["otherTickers"] == ["GOOG"]
     assert shards["g"]["moved"] == {"GOOG": "GOOGL"}
     assert shards["a"]["moved"] == {"n-apple-inc": "AAPL"}
+
+
+def test_alert_list_for_the_app(tmp_path):
+    def report(key, filed, *trades, kind="ptr"):
+        return filing(key, *trades, filed=filed, filingType=kind)
+
+    records = [{"member": {"id": "A000001", "name": "Ann Able"}, "filings": [
+        report("new", "2026-06-30", trade("1", "Alphabet", "GOOG"), trade("2", "Alphabet", "GOOG"), trade("3", "Alphabet", "GOOGL")),
+        {**report("scan", "2026-06-01"), "transactions": None},
+        report("old", "2026-05-01", trade("4")), report("yearly", "2026-06-30", kind="annual")]}]
+    build_site._build_alerts(tmp_path, records, CompanyNames(records, config.COMPANY_NAMES_FILE))
+    listed = json.loads((tmp_path / "data" / "alerts.json").read_text("utf-8"))["filings"]
+    assert listed == [
+        {"id": "new", "filed": "2026-06-30", "member": "A000001", "name": "Ann Able", "trades": 3, "companies": ["GOOGL"]},
+        {"id": "scan", "filed": "2026-06-01", "member": "A000001", "name": "Ann Able", "trades": None, "companies": []}]
 
 
 def test_company_database_has_no_contradictions():

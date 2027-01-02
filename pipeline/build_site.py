@@ -19,6 +19,8 @@ OUTPUT = config.ROOT / "_site"
 # Quarterly totals are misleading while the first download is still under way,
 # so lobbying appears only once it has nearly caught up.
 MAX_LOBBYING_LAG = timedelta(days=21)
+# Long enough for reports that a chamber lists late.
+ALERT_WINDOW = timedelta(days=45)
 
 
 def _write(path: Path, payload: dict) -> None:
@@ -57,6 +59,28 @@ def _build_latest(data_dir: Path, output: Path, records: list[dict]) -> None:
                         full["transactions"][:config.LATEST_TRANSACTIONS],
                         **({"notes": full["notes"]} if "notes" in full else {})})
     _write(output / "data" / "latest.json", {"filings": filings})
+
+
+def _build_alerts(output: Path, records: list[dict], names: CompanyNames) -> None:
+    """A small list of recent trade reports, which the Android app checks for alerts.
+
+    The app depends on this format: add fields if needed, but keep these.
+    """
+    recent = []
+    for record in records:
+        for filing in record["filings"]:
+            if filing.get("filingType") == "ptr" and not filing.get("supersededBy"):
+                trades = filing["transactions"]
+                recent.append({
+                    "id": filing["id"], "filed": filing["filingDate"],
+                    "member": record["member"]["id"], "name": record["member"]["name"],
+                    "trades": None if trades is None else len(trades),
+                    "companies": sorted({names.company(t) for t in trades or []})})
+    recent.sort(key=lambda f: (f["filed"], f["id"]), reverse=True)
+    if recent:
+        since = (date.fromisoformat(recent[0]["filed"]) - ALERT_WINDOW).isoformat()
+        recent = [f for f in recent if f["filed"] >= since]
+    _write(output / "data" / "alerts.json", {"filings": recent})
 
 
 def _build_members(data_dir: Path, folder: Path, records: list[dict], worth: dict,
@@ -120,6 +144,7 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
                 "wealth": worth.get(record["member"]["id"], [])}
                for record in records]
     _build_latest(data_dir, output, records)
+    _build_alerts(output, records, names)
     everyone = _build_members(data_dir, output / "data" / "members", records, worth, today)
     _build_committees(data_dir, output, everyone, names)
     index, shards = companies.build(records, names)
