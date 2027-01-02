@@ -53,8 +53,8 @@ summary { cursor: pointer; font: 600 1rem var(--display); }
 .intro { font-size: 1.25rem; max-width: 40rem; margin-block: 1rem 2rem; }
 .muted { color: var(--muted); }
 .notice { border-left: 4px solid var(--flag); background: var(--card); padding: .75rem 1rem; margin-block: 1rem; max-width: 48rem; }
-body[data-page="about"] main > p, body[data-page="about"] main > ul { max-width: 44rem; margin-top: .75rem; }
-body[data-page="about"] li { margin-top: .4rem; }
+:is([data-page="about"], [data-page="privacy"]) main > :is(p, ul) { max-width: 44rem; margin-top: .75rem; }
+:is([data-page="about"], [data-page="privacy"]) li { margin-top: .4rem; }
 
 .filing { background: var(--card); border: 1px solid var(--rule); border-radius: 6px; padding: 1rem 1.25rem; margin-top: 1rem; }
 .filing h2 { margin: 0; font-size: 1.25rem; }
