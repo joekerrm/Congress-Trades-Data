@@ -1,0 +1,4 @@
+# For noinfluence.knowdebate.com, a likely misspelling: sends visitors to the real site.
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://knowinfluence.knowdebate.com/$1 [R=301,L]
