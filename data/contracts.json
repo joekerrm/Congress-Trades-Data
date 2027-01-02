@@ -1,0 +1,1303 @@
+{
+ "schemaVersion": 1,
+ "updated": "2027-01-01",
+ "floor": 25000000,
+ "recipients": [
+  {
+   "id": "666a7862-5108-d6ef-c070-fb6e1fcc526a-P",
+   "company": "A",
+   "name": "AGILENT TECHNOLOGIES, INC.",
+   "amount": 55030268
+  },
+  {
+   "id": "4b893934-0e74-c4ac-f525-6a2beb1f7b32-P",
+   "company": "ABT",
+   "name": "ABBOTT LABORATORIES INC.",
+   "amount": 120264729
+  },
+  {
+   "id": "5613b50e-28cb-41f8-331e-2fc18e08b0ae-P",
+   "company": "ACM",
+   "name": "AECOM TECHNICAL SERVICES, INC.",
+   "amount": 497114394
+  },
+  {
+   "id": "8234c14a-78cb-8b12-f0e0-33cb6382be27-P",
+   "company": "ACM",
+   "name": "AECOM",
+   "amount": 112816206
+  },
+  {
+   "id": "94222a5e-1a48-3f29-8427-27c102b3a616-P",
+   "company": "ACN",
+   "name": "ACCENTURE PLC",
+   "amount": 3973729521
+  },
+  {
+   "id": "ef6337ce-be34-980c-d110-5c0e70f2a666-P",
+   "company": "ADM",
+   "name": "ARCHER-DANIELS-MIDLAND COMPANY",
+   "amount": 36652119
+  },
+  {
+   "id": "a93bf5e5-354e-3353-ae27-e297c262c664-P",
+   "company": "ALSN",
+   "name": "ALLISON TRANSMISSION HOLDINGS, INC.",
+   "amount": 74927403
+  },
+  {
+   "id": "375e3661-118a-ab24-46cd-fa1dfa6f5856-P",
+   "company": "AME",
+   "name": "AMETEK INC",
+   "amount": 44418888
+  },
+  {
+   "id": "1258b6c0-b50f-a1ef-92f4-6aa78933d808-P",
+   "company": "AMGN",
+   "name": "AMGEN USA INC",
+   "amount": 125985021
+  },
+  {
+   "id": "645df5f2-66e3-8d2b-a612-3bff6ed3da30-P",
+   "company": "AMZN",
+   "name": "AMAZON WEB SERVICES, INC.",
+   "amount": 807576194
+  },
+  {
+   "id": "fd132ca2-1539-c208-cb18-0d8f8cfe0618-P",
+   "company": "AMZN",
+   "name": "AMAZON WEB SERVICES, INC",
+   "amount": 28016714
+  },
+  {
+   "id": "5c560163-cea6-8604-26cb-84e63fd6cdef-P",
+   "company": "APD",
+   "name": "AIR PRODUCTS AND CHEMICALS, INC",
+   "amount": 64703469
+  },
+  {
+   "id": "5c230f88-bf30-19f8-5853-79c1472f53a9-P",
+   "company": "AVAV",
+   "name": "AEROVIRONMENT, INC",
+   "amount": 857355577
+  },
+  {
+   "id": "68d1dc5b-a501-bf35-2cdc-e5847e145ada-P",
+   "company": "AVGO",
+   "name": "BROADCOM INC.",
+   "amount": 60652098
+  },
+  {
+   "id": "d3f3ff30-9314-617f-0efc-50e6ec8d1aa4-P",
+   "company": "AWK",
+   "name": "AMERICAN WATER WORKS CO, INC",
+   "amount": 159718199
+  },
+  {
+   "id": "25ad37ff-89d4-1dd3-1291-f2d104af07aa-P",
+   "company": "AXON",
+   "name": "AXON ENTERPRISE, INC.",
+   "amount": 164868801
+  },
+  {
+   "id": "baaf0375-35f9-4578-ed5b-aaac24572d24-P",
+   "company": "AYI",
+   "name": "ACUITY INC",
+   "amount": 53317738
+  },
+  {
+   "id": "419ccd27-d6f4-d363-aeaf-b9e2c3ae6f5d-P",
+   "company": "BA",
+   "name": "THE BOEING COMPANY",
+   "amount": 24724560841
+  },
+  {
+   "id": "52cf2be8-e3c8-df10-444c-4b5064fa9e30-P",
+   "company": "BAESY",
+   "name": "BAE SYSTEMS PLC",
+   "amount": 6393726943
+  },
+  {
+   "id": "68900236-d307-686f-3e8b-81eba88d07be-P",
+   "company": "BAESY",
+   "name": "BAE SYSTEMS PLC",
+   "amount": 424893270
+  },
+  {
+   "id": "f414ac71-05ca-f93c-6efa-a79cbe0dcfcd-P",
+   "company": "BAESY",
+   "name": "BAE SYSTEMS SPACE & MISSION SYSTEMS INC.",
+   "amount": 40245398
+  },
+  {
+   "id": "ed02855e-60d7-2540-e3d7-18fba1dd1316-P",
+   "company": "BAH",
+   "name": "BOOZ ALLEN HAMILTON HOLDING CORPORATION",
+   "amount": 7279333621
+  },
+  {
+   "id": "7ffb5454-2878-79bf-e6ce-ed744cbd0f74-P",
+   "company": "BDX",
+   "name": "BECTON, DICKINSON AND CO",
+   "amount": 87306056
+  },
+  {
+   "id": "878a7116-f857-5b0d-0896-b493430c9710-P",
+   "company": "BHE",
+   "name": "BENCHMARK ELECTRONICS, INC.",
+   "amount": 35306982
+  },
+  {
+   "id": "cd0f60ee-dbea-73b6-fb91-369921391557-P",
+   "company": "BK",
+   "name": "BANK OF NEW YORK MELLON (THE)",
+   "amount": 34387040
+  },
+  {
+   "id": "9ab779a8-b0e5-7890-408a-2a77185ccfe4-P",
+   "company": "BP",
+   "name": "BP P.L.C.",
+   "amount": 1704797775
+  },
+  {
+   "id": "46e3660a-8440-e814-ec44-942a16dba54f-P",
+   "company": "BRK.B",
+   "name": "BERKSHIRE HATHAWAY INC.",
+   "amount": 41439567
+  },
+  {
+   "id": "bed8b6d9-3be2-efa0-2fa1-c2678095ea21-P",
+   "company": "BWXT",
+   "name": "BWX TECHNOLOGIES, INC.",
+   "amount": 123431534
+  },
+  {
+   "id": "1b7f3eb3-de98-faf4-9509-c4a9568ad372-P",
+   "company": "C",
+   "name": "CITIBANK, NATIONAL ASSOCIATION",
+   "amount": 158839786
+  },
+  {
+   "id": "5eb76328-ceeb-571b-5efe-569794c9c9b8-P",
+   "company": "CACI",
+   "name": "CACI INTERNATIONAL INC",
+   "amount": 4695252338
+  },
+  {
+   "id": "d644a583-1353-38d0-fa97-5723559c318b-P",
+   "company": "CACI",
+   "name": "CACI NSS, LLC",
+   "amount": 234370982
+  },
+  {
+   "id": "f10ee812-1419-69f4-1cc5-85651ce21e16-P",
+   "company": "CAH",
+   "name": "CARDINAL HEALTH 200, LLC",
+   "amount": 264940855
+  },
+  {
+   "id": "49a774ac-4ef2-5d5d-d8ce-799987dc3918-P",
+   "company": "CAH",
+   "name": "CARDINAL HEALTH, INC.",
+   "amount": 166363535
+  },
+  {
+   "id": "d10885a3-28bf-d8ec-2bbc-acb2b82128a3-P",
+   "company": "CAT",
+   "name": "CATERPILLAR INC",
+   "amount": 181209454
+  },
+  {
+   "id": "7e86b7d3-1a74-95d4-dd2e-e89f86cc9d2b-P",
+   "company": "CBRE",
+   "name": "CBRE GROUP, INC",
+   "amount": 57673738
+  },
+  {
+   "id": "5f4e5d33-10ef-b0cc-1f33-8835b33808f1-P",
+   "company": "CDW",
+   "name": "CDW GOVERNMENT LLC",
+   "amount": 322916087
+  },
+  {
+   "id": "5648a09f-c8b7-40e5-0768-a87d491a0e21-P",
+   "company": "CI",
+   "name": "EVERNORTH FEDERAL SERVICES INC",
+   "amount": 600374504
+  },
+  {
+   "id": "8540e543-0675-a7b2-d785-f3236e5bfeb8-P",
+   "company": "CMI",
+   "name": "CUMMINS INC",
+   "amount": 73467816
+  },
+  {
+   "id": "bd24e068-bcad-bd3f-24c2-233dee816bd1-P",
+   "company": "CMI",
+   "name": "CUMMINS INC.",
+   "amount": 63532877
+  },
+  {
+   "id": "8a50aecb-f607-f982-012b-7f867222f388-P",
+   "company": "CNC",
+   "name": "CENTENE CORPORATION",
+   "amount": 220388486
+  },
+  {
+   "id": "fad08e8f-6231-b3cf-c839-5056085757e3-P",
+   "company": "CNH",
+   "name": "CNH INDUSTRIAL N.V.",
+   "amount": 62867563
+  },
+  {
+   "id": "19ef65cc-c370-4ad3-36d9-a45092af549e-P",
+   "company": "COP",
+   "name": "MARATHON OIL CORPORATION",
+   "amount": 691962030
+  },
+  {
+   "id": "eac5e093-1d6a-1506-fa0a-6f84fe8756a0-P",
+   "company": "COR",
+   "name": "CENCORA, INC.",
+   "amount": 6431579838
+  },
+  {
+   "id": "452a8ad4-7fba-a17b-0a32-0790c85c9346-P",
+   "company": "COR",
+   "name": "CENCORA GLOBAL CONSULTING SERVICES US CORP",
+   "amount": 77630790
+  },
+  {
+   "id": "cd6f6e71-fe9a-7a33-fdfe-e538953af4c6-P",
+   "company": "CR",
+   "name": "CRANE CO.",
+   "amount": 45355167
+  },
+  {
+   "id": "173d7466-33ba-eafc-3d84-bdfe76d76a8d-P",
+   "company": "CRL",
+   "name": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+   "amount": 66947039
+  },
+  {
+   "id": "f0ed80ed-4f45-9b19-8489-b5ab86edb2db-P",
+   "company": "CVX",
+   "name": "CHEVRON U.S.A. INC",
+   "amount": 401120915
+  },
+  {
+   "id": "230c87e8-6976-27a3-8512-8ad9564e4547-P",
+   "company": "CW",
+   "name": "CURTISS-WRIGHT FLOW CONTROL SERVICE, LLC",
+   "amount": 59551446
+  },
+  {
+   "id": "0671fe09-7f06-3be0-4a48-2abe2e7a3bcd-P",
+   "company": "D",
+   "name": "DOMINION ENERGY, INC.",
+   "amount": 160657768
+  },
+  {
+   "id": "a9415e64-b17c-f292-0379-5ac52f31d54a-P",
+   "company": "DGX",
+   "name": "QUEST DIAGNOSTICS INCORPORATED",
+   "amount": 75027318
+  },
+  {
+   "id": "6ac6196f-8ebc-2955-69c1-6332392527f6-P",
+   "company": "DHR",
+   "name": "DANAHER CORP",
+   "amount": 134662895
+  },
+  {
+   "id": "a3ea4052-5f14-a314-1749-4f4dcbdef518-P",
+   "company": "DUK",
+   "name": "DUKE ENERGY CORPORATION",
+   "amount": 32079607
+  },
+  {
+   "id": "628386eb-da3b-65b0-3556-7895b03351da-P",
+   "company": "EBS",
+   "name": "EMERGENT BIOSOLUTIONS INC.",
+   "amount": 216463607
+  },
+  {
+   "id": "3e5b67dd-1b68-f6e0-8f1f-bf7e38667e8e-P",
+   "company": "ED",
+   "name": "CONSOLIDATED EDISON, INC",
+   "amount": 57950147
+  },
+  {
+   "id": "bf49f582-79fa-4760-a1cd-930e9bd9fc96-P",
+   "company": "EFX",
+   "name": "EQUIFAX WORKFORCE SOLUTIONS LLC",
+   "amount": 89303990
+  },
+  {
+   "id": "ef22366e-6511-8dad-ccf0-0d4c27cb0f93-P",
+   "company": "ELV",
+   "name": "ELEVANCE HEALTH, INC.",
+   "amount": 378418166
+  },
+  {
+   "id": "aaaab15b-f098-291a-1432-ec331504c9f8-P",
+   "company": "EME",
+   "name": "EMCOR GROUP, INC",
+   "amount": 105878685
+  },
+  {
+   "id": "db290681-0660-bd1e-b9be-197886f8062f-P",
+   "company": "ESE",
+   "name": "ESCO TECHNOLOGIES INC.",
+   "amount": 64056109
+  },
+  {
+   "id": "c6115f32-81fc-d3de-8ac1-482701ec2018-P",
+   "company": "ESLT",
+   "name": "ELBIT SYSTEMS LTD",
+   "amount": 415079185
+  },
+  {
+   "id": "6b8b09a4-5f3a-e25e-ba3c-35d432d9c5cf-P",
+   "company": "ESLT",
+   "name": "ELBIT SYSTEMS OF AMERICA - NIGHT VISION LLC",
+   "amount": 237631283
+  },
+  {
+   "id": "abad8377-c3ca-1cb4-75d8-8b7ad9822532-P",
+   "company": "ETN",
+   "name": "EATON CORPORATION PUBLIC LIMITED COMPANY",
+   "amount": 111513279
+  },
+  {
+   "id": "de388c19-a8c4-1547-ce0f-e99b8ac74b44-P",
+   "company": "EW",
+   "name": "EDWARDS LIFESCIENCES LLC",
+   "amount": 29072202
+  },
+  {
+   "id": "1aaf04d1-c14b-54ee-4f16-a62964267244-P",
+   "company": "F",
+   "name": "FORD MOTOR COMPANY",
+   "amount": 697932495
+  },
+  {
+   "id": "7e398cce-fc7f-0e3a-bcb8-abf5c067ccdb-P",
+   "company": "FDX",
+   "name": "FEDEX CORP",
+   "amount": 1010579670
+  },
+  {
+   "id": "a0364e04-034b-81f7-4b30-58bd1a7e73f4-P",
+   "company": "FDX",
+   "name": "FEDERAL EXPRESS CORPORATION",
+   "amount": 27940599
+  },
+  {
+   "id": "63a831b8-3df9-9c1c-1724-8e026260a1de-P",
+   "company": "FLR",
+   "name": "FLUOR CORPORATION",
+   "amount": 7247232720
+  },
+  {
+   "id": "ace30add-1f43-e198-9521-3d69c988d551-P",
+   "company": "FTV",
+   "name": "FORTIVE CORP",
+   "amount": 135685447
+  },
+  {
+   "id": "f58f9621-d1de-5f11-1041-3c65987927ff-P",
+   "company": "GD",
+   "name": "GENERAL DYNAMICS CORP",
+   "amount": 24337406976
+  },
+  {
+   "id": "d5ab5f51-db3a-a26f-96a1-1b24c3e2802c-P",
+   "company": "GD",
+   "name": "ELECTRIC BOAT CORPORATION",
+   "amount": 7211160936
+  },
+  {
+   "id": "ff1f1b87-d0d5-c80f-de7b-c0c888f5fce0-P",
+   "company": "GD",
+   "name": "GENERAL DYNAMICS CORP",
+   "amount": 5785591946
+  },
+  {
+   "id": "99938bc0-e262-06ff-9f94-386fd3da88dc-P",
+   "company": "GD",
+   "name": "GENERAL DYNAMICS LAND SYSTEMS INC.",
+   "amount": 1733668100
+  },
+  {
+   "id": "b45c5a3a-7f6c-1c0d-a252-8685c94ba2f4-P",
+   "company": "GD",
+   "name": "GENERAL DYNAMICS ORDNANCE AND TACTICAL SYSTEMS, INC.",
+   "amount": 70796162
+  },
+  {
+   "id": "945ab3f7-3d6e-8f91-f207-81975eae1d78-P",
+   "company": "GD",
+   "name": "GENERAL DYNAMICS MISSION SYSTEMS, INC.",
+   "amount": 67484103
+  },
+  {
+   "id": "61dfb4da-ba2f-398f-13e9-5792607bf051-P",
+   "company": "GE",
+   "name": "GENERAL ELECTRIC COMPANY",
+   "amount": 1889610976
+  },
+  {
+   "id": "d87ca7dd-bf34-aaeb-2c63-6d33720013d8-P",
+   "company": "GE",
+   "name": "GENERAL ELECTRIC COMPANY",
+   "amount": 934845482
+  },
+  {
+   "id": "18c49e09-f55d-52e2-9344-6a5510f9dd44-P",
+   "company": "GE",
+   "name": "GE AVIATION SYSTEMS LLC",
+   "amount": 56852350
+  },
+  {
+   "id": "3d92b994-c90b-5bd0-77ec-fee358ddd1de-P",
+   "company": "GEHC",
+   "name": "GE HEALTHCARE TECHNOLOGIES INC",
+   "amount": 221238393
+  },
+  {
+   "id": "bae24b71-99db-6eeb-0af3-c1a51b4c017f-P",
+   "company": "GFS",
+   "name": "GLOBALFOUNDRIES U.S. INC.",
+   "amount": 62611117
+  },
+  {
+   "id": "3b609daa-0353-ef8e-43f1-877a8118c8e5-P",
+   "company": "GM",
+   "name": "GENERAL MOTORS COMPANY",
+   "amount": 920280170
+  },
+  {
+   "id": "fa80ed82-5b68-ffce-2167-5a87592ebb7f-P",
+   "company": "GOOGL",
+   "name": "GOOGLE PUBLIC SECTOR LLC",
+   "amount": 43701414
+  },
+  {
+   "id": "2393b921-6609-da7c-aa3e-fb65d102bb53-P",
+   "company": "GS",
+   "name": "THE GOLDMAN SACHS GROUP INC",
+   "amount": 37146063
+  },
+  {
+   "id": "0f969aa5-0e1b-b48e-2827-aaec1153c295-P",
+   "company": "GSK",
+   "name": "GLAXOSMITHKLINE, LLC",
+   "amount": 959634134
+  },
+  {
+   "id": "6c2fa0da-3e72-3092-b5df-21bb1d4de383-P",
+   "company": "GVA",
+   "name": "GRANITE CONSTRUCTION COMPANY GUAM",
+   "amount": 643838665
+  },
+  {
+   "id": "674a28d7-d424-2be1-d700-e77000fab60d-P",
+   "company": "GVA",
+   "name": "GRANITE CONSTRUCTION COMPANY",
+   "amount": 46295112
+  },
+  {
+   "id": "02d96557-827b-7983-b39e-007f84487932-P",
+   "company": "GWW",
+   "name": "W.W. GRAINGER, INC.",
+   "amount": 393261441
+  },
+  {
+   "id": "78d63e27-e437-0827-82df-f9da1a8c8e9c-P",
+   "company": "HEI",
+   "name": "HEICO CORP",
+   "amount": 105767323
+  },
+  {
+   "id": "4faceaf7-6b86-e81b-0a28-3412e49aec04-P",
+   "company": "HII",
+   "name": "HUNTINGTON INGALLS INDUSTRIES, INC",
+   "amount": 10086990813
+  },
+  {
+   "id": "298dc4b2-256e-9750-e58f-f5186f39fc31-P",
+   "company": "HOLX",
+   "name": "HOLOGIC SALES AND SERVICE, LLC",
+   "amount": 31571043
+  },
+  {
+   "id": "a281345d-2343-2f48-369a-746f3ec8888f-P",
+   "company": "HON",
+   "name": "HONEYWELL INTERNATIONAL INC.",
+   "amount": 4519150590
+  },
+  {
+   "id": "9e9725ba-e023-684e-6d7f-f9de4201578f-P",
+   "company": "HON",
+   "name": "HONEYWELL FEDERAL MANUFACTURING & TECHNOLOGIES, LLC",
+   "amount": 143132979
+  },
+  {
+   "id": "7633e6a7-b265-9555-210b-c3443cb6d529-P",
+   "company": "HON",
+   "name": "HONEYWELL INTERNATIONAL INC",
+   "amount": 56176744
+  },
+  {
+   "id": "5854bb09-e3fb-546c-f374-0845f138f8e8-P",
+   "company": "HPQ",
+   "name": "HPI FEDERAL LLC",
+   "amount": 255243598
+  },
+  {
+   "id": "7743786a-287f-b18c-2bc2-3bdc23e728a4-P",
+   "company": "HQY",
+   "name": "HEALTHEQUITY, INC.",
+   "amount": 26236088
+  },
+  {
+   "id": "04a427fb-9227-d356-1dfd-a049c90b7805-P",
+   "company": "HRL",
+   "name": "HORMEL FOODS CORP",
+   "amount": 65932986
+  },
+  {
+   "id": "1068e466-707d-6b6f-367f-0255fab79b8c-P",
+   "company": "HUM",
+   "name": "HUMANA GOVERNMENT BUSINESS INC",
+   "amount": 5604550613
+  },
+  {
+   "id": "cae13eb7-b259-520c-9ae0-a46eb3ea2acd-P",
+   "company": "IBM",
+   "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+   "amount": 1224024901
+  },
+  {
+   "id": "79743cd6-35d6-7eea-4c3e-dd1fa00bd82a-P",
+   "company": "ICFI",
+   "name": "ICF INTERNATIONAL, INC.",
+   "amount": 443331178
+  },
+  {
+   "id": "799ba1f2-401a-d0fd-9e19-368fd58b25df-P",
+   "company": "ILMN",
+   "name": "ILLUMINA, INC.",
+   "amount": 28214979
+  },
+  {
+   "id": "a2a4078d-9373-dba2-62ac-35d1a3b8807e-P",
+   "company": "IPG",
+   "name": "THE INTERPUBLIC GROUP OF COMPANIES INC",
+   "amount": 54110179
+  },
+  {
+   "id": "437aec07-ae12-56d6-f021-744eb2ed390a-P",
+   "company": "IRM",
+   "name": "IRON MOUNTAIN INCORPORATED",
+   "amount": 121140539
+  },
+  {
+   "id": "ebe6041c-c99b-fb52-193d-1d9ad18e645e-P",
+   "company": "IT",
+   "name": "GARTNER, INC.",
+   "amount": 53537378
+  },
+  {
+   "id": "112fa385-814c-dc1b-4a5c-a9c719ffd70d-P",
+   "company": "J",
+   "name": "JACOBS SOLUTIONS, INC",
+   "amount": 573932132
+  },
+  {
+   "id": "0d1a2358-e8ec-6142-7139-ea3ae4401a11-P",
+   "company": "JCI",
+   "name": "JOHNSON CONTROLS BUILDING AUTOMATION SYSTEMS, LLC",
+   "amount": 256792886
+  },
+  {
+   "id": "2c216316-8781-fd43-663f-07b45b0e5416-P",
+   "company": "JCI",
+   "name": "JOHNSON CONTROLS NAVY SYSTEMS, LLC",
+   "amount": 130650989
+  },
+  {
+   "id": "4dc4052a-6222-f11c-8c5c-d0a281f9f00a-P",
+   "company": "JCI",
+   "name": "JOHNSON CONTROLS INTERNATIONAL PUBLIC LIMITED COMPANY",
+   "amount": 100537064
+  },
+  {
+   "id": "6eda3ee1-f612-3b12-8ada-a920384dd80b-P",
+   "company": "JCI",
+   "name": "JOHNSON CONTROLS GOVERNMENT SYSTEMS, LLC",
+   "amount": 65983998
+  },
+  {
+   "id": "5068bf75-a8a3-af40-b3a0-ba93566e89e1-P",
+   "company": "JCI",
+   "name": "JOHNSON CONTROLS SECURITY SOLUTIONS LLC",
+   "amount": 61109115
+  },
+  {
+   "id": "ecc87e38-8e85-f135-37c2-b249ce14c768-P",
+   "company": "JLL",
+   "name": "JONES LANG LASALLE AMERICAS, INC.",
+   "amount": 62107027
+  },
+  {
+   "id": "850471fa-6f97-0dee-1a31-a8ba1ca925d9-P",
+   "company": "JLL",
+   "name": "JONES LANG LASALLE AMERICAS, INC.",
+   "amount": 57545037
+  },
+  {
+   "id": "239d440b-af5f-08df-1229-8ac0e10e67a7-P",
+   "company": "JLL",
+   "name": "JONES LANG LASALLE AMERICAS INC.",
+   "amount": 42912804
+  },
+  {
+   "id": "38f1fd75-9473-ae69-2a67-97cd32e89c67-P",
+   "company": "KBR",
+   "name": "KBR, INC.",
+   "amount": 1435176193
+  },
+  {
+   "id": "9b6d48a1-6be4-6b2a-fe0e-8b71c5963f4d-P",
+   "company": "KBR",
+   "name": "KBR WYLE SERVICES, LLC",
+   "amount": 1174843574
+  },
+  {
+   "id": "2dc7960d-44d4-abd2-2f00-56223804ce98-P",
+   "company": "KEYS",
+   "name": "KEYSIGHT TECHNOLOGIES, INC.",
+   "amount": 49674279
+  },
+  {
+   "id": "b984bf5f-3367-4df4-9fa6-a5f39f080c58-P",
+   "company": "KKR",
+   "name": "KKR & CO INC",
+   "amount": 269603580
+  },
+  {
+   "id": "3b1c9c58-1f9e-8125-7105-02f4ff2c5b8b-P",
+   "company": "LDOS",
+   "name": "LEIDOS HOLDINGS, INC.",
+   "amount": 7394272506
+  },
+  {
+   "id": "e77c753b-6638-3d5b-442e-c1225ca669d6-P",
+   "company": "LDOS",
+   "name": "LEIDOS, INC.",
+   "amount": 3022575470
+  },
+  {
+   "id": "83f39725-68ce-aaf2-164d-475e790e2b8e-P",
+   "company": "LDOS",
+   "name": "DYNETICS, INC.",
+   "amount": 861303291
+  },
+  {
+   "id": "0bf701d6-8935-ff83-f538-61a988d9e121-P",
+   "company": "LDOS",
+   "name": "LEIDOS, INC.",
+   "amount": 289730901
+  },
+  {
+   "id": "ecd408f1-c41f-2c93-2bdb-cd5a6fc0ffdf-P",
+   "company": "LDOS",
+   "name": "LEIDOS, INC.",
+   "amount": 114297480
+  },
+  {
+   "id": "b37ddcf2-0924-f6e0-0fee-c40823f5789b-P",
+   "company": "LDOS",
+   "name": "LEIDOS, INC.",
+   "amount": 50807939
+  },
+  {
+   "id": "12b896e2-1ad1-3536-da90-51b17b1b316b-P",
+   "company": "LHX",
+   "name": "L3HARRIS TECHNOLOGIES, INC",
+   "amount": 7891428282
+  },
+  {
+   "id": "a27d0b46-05ef-1c8c-c7b6-5cf7a5f57e7e-P",
+   "company": "LHX",
+   "name": "L3HARRIS TECHNOLOGIES, INC.",
+   "amount": 105397465
+  },
+  {
+   "id": "43e64fda-dda9-b9c9-d190-9f4a13183e8b-P",
+   "company": "LHX",
+   "name": "L3HARRIS TECHNOLOGIES, INC.",
+   "amount": 44395703
+  },
+  {
+   "id": "b09dcd04-a8c9-ee78-bf74-30e428504408-P",
+   "company": "LHX",
+   "name": "L3 TECHNOLOGIES, INC.",
+   "amount": 32989472
+  },
+  {
+   "id": "c61f4fb9-20f5-73f5-f3fd-f82a39a2f478-P",
+   "company": "LHX",
+   "name": "L3HARRIS TECHNOLOGIES, INC.",
+   "amount": 30755000
+  },
+  {
+   "id": "b97d19b0-833c-8d8f-3a2c-157d04ea55ef-P",
+   "company": "LMT",
+   "name": "LOCKHEED MARTIN CORP",
+   "amount": 57256662344
+  },
+  {
+   "id": "d7df489c-5a15-3e1b-e7fa-0e93eb94a166-P",
+   "company": "LMT",
+   "name": "LOCKHEED MARTIN CORPORATION",
+   "amount": 637184736
+  },
+  {
+   "id": "49ba01f3-56b6-92fd-1814-1a521f21fe7e-P",
+   "company": "LMT",
+   "name": "LOCKHEED MARTIN CORPORATION",
+   "amount": 361713978
+  },
+  {
+   "id": "687c4cc7-53f1-d028-875d-2fc73de19122-P",
+   "company": "LMT",
+   "name": "LOCKHEED MARTIN CORPORATION",
+   "amount": 227619266
+  },
+  {
+   "id": "ea75ddee-2d00-ac7f-5e72-6f42d7c88c8c-P",
+   "company": "LMT",
+   "name": "LOCKHEED MARTIN CORPORATION",
+   "amount": 155952560
+  },
+  {
+   "id": "622f0580-7b5e-83b3-fedc-ebc6a2dee446-P",
+   "company": "LMT",
+   "name": "LOCKHEED MARTIN CORPORATION",
+   "amount": 87064381
+  },
+  {
+   "id": "16e9a09a-b454-f692-84be-91495a342f9b-P",
+   "company": "LNTH",
+   "name": "LANTHEUS HOLDINGS, INC.",
+   "amount": 42199747
+  },
+  {
+   "id": "dcc7220d-7604-b0b5-8961-5a07865199ea-P",
+   "company": "LUMN",
+   "name": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
+   "amount": 383595520
+  },
+  {
+   "id": "84758b34-2983-68e4-b5b7-0f754e6e46c5-P",
+   "company": "LUMN",
+   "name": "LUMEN TECHNOLOGIES GOVERNMENT SOLUTIONS, INC.",
+   "amount": 72691907
+  },
+  {
+   "id": "477521c0-c031-fbab-e99d-1fa4773c1c2b-P",
+   "company": "MANH",
+   "name": "MANHATTAN ASSOCIATES, INC.",
+   "amount": 32649798
+  },
+  {
+   "id": "b54de748-ee64-a1e6-546e-e7007b054797-P",
+   "company": "MCK",
+   "name": "MCKESSON CORPORATION",
+   "amount": 11259398101
+  },
+  {
+   "id": "e69126ba-ae4e-13a4-4552-7eae9f4ad09d-P",
+   "company": "MDLN",
+   "name": "MEDLINE INDUSTRIES, LP",
+   "amount": 1010960374
+  },
+  {
+   "id": "004d21ec-c542-7401-b9c8-5d2a6e82f754-P",
+   "company": "MDT",
+   "name": "MEDTRONIC PUBLIC LIMITED COMPANY",
+   "amount": 44523938
+  },
+  {
+   "id": "29ab01ce-ef72-15ef-b2db-c229f0c84471-P",
+   "company": "MMM",
+   "name": "3M COMPANY",
+   "amount": 55090271
+  },
+  {
+   "id": "e8fee1c2-10f7-212f-bbd1-d02457fe2e71-P",
+   "company": "MMS",
+   "name": "MAXIMUS INC",
+   "amount": 677990510
+  },
+  {
+   "id": "f87b435f-0b05-95c9-7c0e-e60df7cdff50-P",
+   "company": "MMS",
+   "name": "MAXIMUS FEDERAL SERVICES, INC.",
+   "amount": 334351237
+  },
+  {
+   "id": "006841da-7298-d92c-02f0-ad58caa4eefa-P",
+   "company": "MMS",
+   "name": "MAXIMUS EDUCATION LLC",
+   "amount": 252691285
+  },
+  {
+   "id": "ada090b1-23c9-76f8-3dfc-602a0a7e3d1c-P",
+   "company": "MOG.A",
+   "name": "MOOG INC",
+   "amount": 109067630
+  },
+  {
+   "id": "974b5f2f-ae90-acce-fb49-946899f3ed4f-P",
+   "company": "MRK",
+   "name": "MERCK & CO., INC.",
+   "amount": 2291010984
+  },
+  {
+   "id": "fe333294-eb06-7b72-08c8-3f5cb89d1639-P",
+   "company": "MRNA",
+   "name": "MODERNA US INC.",
+   "amount": 97048288
+  },
+  {
+   "id": "7ad9500f-a8da-3ca4-cd7b-ff56410b4d2c-P",
+   "company": "MSFT",
+   "name": "MICROSOFT CORP",
+   "amount": 484966109
+  },
+  {
+   "id": "dd77b7c3-663e-cb91-229f-5766a50e9b7f-P",
+   "company": "MSFT",
+   "name": "MICROSOFT CORPORATION",
+   "amount": 144233582
+  },
+  {
+   "id": "0ec2982e-1af5-7c07-1267-43ca6833f333-P",
+   "company": "MSI",
+   "name": "MOTOROLA SOLUTIONS, INC.",
+   "amount": 325123705
+  },
+  {
+   "id": "fbe19298-837a-c0c2-9e1d-ff4c0a5ad25a-P",
+   "company": "NOC",
+   "name": "NORTHROP GRUMMAN CORPORATION",
+   "amount": 14732237932
+  },
+  {
+   "id": "a398e5f8-3381-5983-2fb6-c60a3f701eb4-P",
+   "company": "NOC",
+   "name": "NORTHROP GRUMMAN SYSTEMS CORPORATION",
+   "amount": 187994032
+  },
+  {
+   "id": "f3ca4582-dffd-22ec-4665-1957c4f5da25-P",
+   "company": "OLN",
+   "name": "OLIN CORP",
+   "amount": 606783798
+  },
+  {
+   "id": "07c65b4e-2e7d-ded6-6b7a-fa3d3231270f-P",
+   "company": "OLN",
+   "name": "OLIN WINCHESTER, LLC",
+   "amount": 69891747
+  },
+  {
+   "id": "d9066049-facb-afdf-cd8c-a44ddd876a82-P",
+   "company": "OMC",
+   "name": "OMNICOM GROUP INC.",
+   "amount": 36170976
+  },
+  {
+   "id": "ca5c1138-3efd-5bb1-ec2b-c76aa907568b-P",
+   "company": "OMC",
+   "name": "OMNICOM GROUP INC",
+   "amount": 34188532
+  },
+  {
+   "id": "c406663e-71aa-fbe3-4678-97f901f9fee6-P",
+   "company": "ORCL",
+   "name": "ORACLE CORP",
+   "amount": 2153719783
+  },
+  {
+   "id": "e5db3598-eded-6a45-df0b-825f3f32a442-P",
+   "company": "OSK",
+   "name": "OSHKOSH CORP",
+   "amount": 918758348
+  },
+  {
+   "id": "515252d5-06e8-c533-c04f-cbeabd17d69f-P",
+   "company": "PFE",
+   "name": "PFIZER INC",
+   "amount": 1029423939
+  },
+  {
+   "id": "e8cad7f9-5a4c-7e9c-be5f-16faf291b9c9-P",
+   "company": "PFGC",
+   "name": "PERFORMANCE FOOD GROUP CO",
+   "amount": 72161901
+  },
+  {
+   "id": "ee25c496-46c2-214b-c391-262a4ae47c34-P",
+   "company": "PH",
+   "name": "PARKER-HANNIFIN CORPORATION",
+   "amount": 332425421
+  },
+  {
+   "id": "61a6e510-34be-9882-7bad-edacd4086fb9-P",
+   "company": "PH",
+   "name": "PARKER-HANNIFIN CORPORATION",
+   "amount": 63686983
+  },
+  {
+   "id": "4a23398c-a456-27e8-9a74-7e843324e644-P",
+   "company": "PII",
+   "name": "POLARIS, INC",
+   "amount": 36043019
+  },
+  {
+   "id": "1ea8a9a4-3726-3491-9040-66950bb67606-P",
+   "company": "PLTR",
+   "name": "PALANTIR TECHNOLOGIES INC.",
+   "amount": 2467156324
+  },
+  {
+   "id": "ab1c54b4-0b1e-3092-0ec1-2c8d3aa2f25b-P",
+   "company": "PPG",
+   "name": "PPG INDUSTRIES, INC",
+   "amount": 35644271
+  },
+  {
+   "id": "650f94c9-3d2e-ce76-81ed-9267ca8739fd-P",
+   "company": "PSX",
+   "name": "PHILLIPS 66 COMPANY",
+   "amount": 563049994
+  },
+  {
+   "id": "47fa2b8a-476c-8d9d-0b75-34f9eb7f7c69-P",
+   "company": "PTC",
+   "name": "PTC INC.",
+   "amount": 28912813
+  },
+  {
+   "id": "59be00a7-ef9d-12ea-656b-329554eaa678-P",
+   "company": "PWR",
+   "name": "QUANTA SERVICES, INC.",
+   "amount": 67907646
+  },
+  {
+   "id": "825531bd-23d6-bf9d-ffa5-bbb00adc1bda-P",
+   "company": "RBC",
+   "name": "RBC BEARINGS INCORPORATED",
+   "amount": 63200186
+  },
+  {
+   "id": "a93bbddb-f028-4591-f6f4-06210cfeb656-P",
+   "company": "REGN",
+   "name": "REGENERON PHARMACEUTICALS INC",
+   "amount": 279399580
+  },
+  {
+   "id": "e8f057cd-f4b6-f0f3-59d9-7cfec6f25763-P",
+   "company": "RELX",
+   "name": "RELX GROUP PLC",
+   "amount": 418705065
+  },
+  {
+   "id": "fa958080-4eb7-ceff-b446-a0559c493d83-P",
+   "company": "RHHBY",
+   "name": "ROCHE HOLDING AG",
+   "amount": 124301870
+  },
+  {
+   "id": "a8f952b3-b807-6f00-88e7-1ff7526ae682-P",
+   "company": "RIO",
+   "name": "RIO TINTO SERVICES INC",
+   "amount": 77221693
+  },
+  {
+   "id": "1c2eabdf-cafe-b7e7-8f8d-562699fe8e91-P",
+   "company": "ROP",
+   "name": "ROPER TECHNOLOGIES, INC",
+   "amount": 27861146
+  },
+  {
+   "id": "13cd579b-463d-68dd-9d0b-1d301d85c14f-P",
+   "company": "RRX",
+   "name": "REGAL REXNORD CORPORATION",
+   "amount": 231271513
+  },
+  {
+   "id": "c367a654-b882-64d9-2f0f-9cf1897bea09-P",
+   "company": "RS",
+   "name": "RELIANCE, INC.",
+   "amount": 2022536158
+  },
+  {
+   "id": "71e96ef1-2fd7-5c73-ae2b-7639e4f16a02-P",
+   "company": "RSG",
+   "name": "REPUBLIC SERVICES INC",
+   "amount": 57031213
+  },
+  {
+   "id": "bb947c1e-56f7-2f71-34d9-b0240c8b117c-P",
+   "company": "RTX",
+   "name": "RTX CORPORATION",
+   "amount": 39269738878
+  },
+  {
+   "id": "1cdf0295-4cd9-c113-0801-f6001592f6ac-P",
+   "company": "RYCEY",
+   "name": "ROLLS-ROYCE HOLDINGS PLC",
+   "amount": 1239721301
+  },
+  {
+   "id": "a141e401-60d5-af51-236b-67b571244936-P",
+   "company": "SAABY",
+   "name": "SAAB DEFENSE AND SECURITY USA LLC",
+   "amount": 238931489
+  },
+  {
+   "id": "b940ea02-c2ad-e245-1cfd-4efc19654f62-P",
+   "company": "SAABY",
+   "name": "SAAB AKTIEBOLAG",
+   "amount": 98740177
+  },
+  {
+   "id": "b6b8da86-b942-5daa-1e60-6d25a8b78e5d-P",
+   "company": "SAABY",
+   "name": "SAAB DYNAMICS AKTIEBOLAG",
+   "amount": 62970817
+  },
+  {
+   "id": "6a69c5be-f47f-5597-edcc-76eb873b8800-P",
+   "company": "SAABY",
+   "name": "SAAB, INC.",
+   "amount": 48657286
+  },
+  {
+   "id": "20af0683-f17d-1f8f-38ee-2f11bd124559-P",
+   "company": "SAIC",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "amount": 4685250096
+  },
+  {
+   "id": "dfd33a5b-c61f-b4b7-1492-b74daca9a499-P",
+   "company": "SAIC",
+   "name": "SCIENCE APPLICATIONS INTERNATIONAL CORPORATION",
+   "amount": 158997165
+  },
+  {
+   "id": "1213c92e-9691-1555-9558-3ca8c322e0a7-P",
+   "company": "SIEGY",
+   "name": "SIEMENS INDUSTRY INC",
+   "amount": 60791941
+  },
+  {
+   "id": "aad1aca9-48b5-51d1-e7ed-9de16c7b0803-P",
+   "company": "SIEGY",
+   "name": "SIEMENS AKTIENGESELLSCHAFT",
+   "amount": 32237751
+  },
+  {
+   "id": "0f946af0-e495-6d49-7e14-f5deb1b59bf4-P",
+   "company": "SNY",
+   "name": "SANOFI S A",
+   "amount": 362910724
+  },
+  {
+   "id": "2a2b719b-b7df-0571-34f2-a8d3b0482630-P",
+   "company": "SO",
+   "name": "SOUTHERN CO SERVICES INC",
+   "amount": 116835144
+  },
+  {
+   "id": "8a3a5525-3218-a488-db0e-4823241ceb90-P",
+   "company": "SPCX",
+   "name": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+   "amount": 5676283704
+  },
+  {
+   "id": "5c4fcf97-522a-9076-d126-21abf59b7535-P",
+   "company": "STE",
+   "name": "STERIS PUBLIC LIMITED COMPANY",
+   "amount": 26456232
+  },
+  {
+   "id": "5405e1f6-f33f-783b-f5ad-7f3daeea2b5d-P",
+   "company": "STLA",
+   "name": "STELLANTIS N.V.",
+   "amount": 268586223
+  },
+  {
+   "id": "b2223755-8f10-b93a-1fee-6f69d2897f95-P",
+   "company": "STLA",
+   "name": "STELLANTIS N.V.",
+   "amount": 144058789
+  },
+  {
+   "id": "26aa8e97-43ed-6854-a2a4-69cd900d6869-P",
+   "company": "SYK",
+   "name": "STRYKER CORPORATION",
+   "amount": 110626534
+  },
+  {
+   "id": "5e095ef9-a461-36e2-8a63-2c89a2f13900-P",
+   "company": "SYY",
+   "name": "SYSCO CORP",
+   "amount": 127873833
+  },
+  {
+   "id": "96c6970b-0b1e-8793-0890-41257b58125b-P",
+   "company": "T",
+   "name": "AT&T INC",
+   "amount": 1394951404
+  },
+  {
+   "id": "fdb87cd7-ca80-32f0-cfb7-8742b2f0a1e2-P",
+   "company": "TDG",
+   "name": "TRANSDIGM GROUP INC",
+   "amount": 213007011
+  },
+  {
+   "id": "54643160-3268-3715-21ff-14a8a6892c3e-P",
+   "company": "TDG",
+   "name": "TRANSDIGM GROUP INCORPORATED",
+   "amount": 162143721
+  },
+  {
+   "id": "d4ba642e-6c1b-5a28-a7e5-f4de090247b3-P",
+   "company": "TDY",
+   "name": "TELEDYNE TECHNOLOGIES INCORPORATED",
+   "amount": 306002469
+  },
+  {
+   "id": "9591870e-25fb-08ca-a7fa-2b614e25d829-P",
+   "company": "TEM",
+   "name": "TEMPUS AI, INC",
+   "amount": 30627707
+  },
+  {
+   "id": "a63656d7-7cc5-96d8-6bda-f41e6025b3b2-P",
+   "company": "TER",
+   "name": "TERADYNE INC",
+   "amount": 26713600
+  },
+  {
+   "id": "02019b20-0629-5f7d-654b-d661b95a29a3-P",
+   "company": "TEVA",
+   "name": "TEVA PHARMACEUTICALS USA, INC.",
+   "amount": 37100851
+  },
+  {
+   "id": "44bae57b-ea50-d3d6-4ca2-669f45dc5eb2-P",
+   "company": "THLEF",
+   "name": "THALES SA",
+   "amount": 172235548
+  },
+  {
+   "id": "90d6c2bb-15e2-44c1-8048-be8c76efff04-P",
+   "company": "TMO",
+   "name": "THERMO FISHER SCIENTIFIC INC.",
+   "amount": 96887672
+  },
+  {
+   "id": "9ca06d06-287d-7bc5-0748-b773d09f12eb-P",
+   "company": "TMUS",
+   "name": "T-MOBILE USA, INC.",
+   "amount": 36350856
+  },
+  {
+   "id": "64948544-8201-301b-a8e8-97bcff59b253-P",
+   "company": "TMUS",
+   "name": "T-MOBILE SECURE FEDERAL OPERATIONS LLC",
+   "amount": 30423306
+  },
+  {
+   "id": "388ab88d-74c2-54ac-19e4-cb2df60ad520-P",
+   "company": "TSN",
+   "name": "TYSON FOODS INC.",
+   "amount": 218790562
+  },
+  {
+   "id": "73cec416-f6a6-d5c6-541d-7958059bf6b4-P",
+   "company": "TXT",
+   "name": "TEXTRON INC",
+   "amount": 1903257789
+  },
+  {
+   "id": "4cda9ea4-034c-8fc4-fdd1-da02479ace65-P",
+   "company": "TXT",
+   "name": "TEXTRON SYSTEMS CORP",
+   "amount": 42824021
+  },
+  {
+   "id": "0d852f1a-d677-43b4-e0ee-411c1a5435e9-P",
+   "company": "UNH",
+   "name": "UNITEDHEALTH GROUP INCORPORATED",
+   "amount": 20738780206
+  },
+  {
+   "id": "41694631-0b0f-72ed-221b-29193c88f0d2-P",
+   "company": "UNH",
+   "name": "OPTUM PUBLIC SECTOR SOLUTIONS, INC.",
+   "amount": 7402754237
+  },
+  {
+   "id": "a8e90c7c-8175-41a5-b841-5b038f67a07d-P",
+   "company": "UPS",
+   "name": "UNITED PARCEL SERVICE CO.",
+   "amount": 228923995
+  },
+  {
+   "id": "6e1fc6cc-3a0e-6862-0a97-da5b26945278-P",
+   "company": "USFD",
+   "name": "US FOODS HOLDING CORP",
+   "amount": 608777096
+  },
+  {
+   "id": "1ad3783b-6219-ee2a-8de8-f116c8b3c799-P",
+   "company": "VLO",
+   "name": "VALERO ENERGY CORPORATION",
+   "amount": 551429849
+  },
+  {
+   "id": "3e01e0d6-80fd-1df8-fd7c-08efc2828a82-P",
+   "company": "VSAT",
+   "name": "VIASAT INC",
+   "amount": 380412327
+  },
+  {
+   "id": "d72dd77c-3256-b596-907a-06ce910060d3-P",
+   "company": "VSEC",
+   "name": "VSE CORPORATION",
+   "amount": 181657730
+  },
+  {
+   "id": "9cf75cb8-bdc0-c47e-5204-95cfffc05adb-P",
+   "company": "VZ",
+   "name": "VERIZON MARYLAND LLC",
+   "amount": 538520464
+  },
+  {
+   "id": "5a801659-0616-a8eb-d920-afbe916c9049-P",
+   "company": "VZ",
+   "name": "VERIZON COMMUNICATIONS INC",
+   "amount": 25164488
+  }
+ ]
+}

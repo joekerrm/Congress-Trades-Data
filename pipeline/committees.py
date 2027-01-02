@@ -43,10 +43,11 @@ def download(session, timeout: int) -> dict:
     return {"updated": updated, "committees": sorted(committees, key=lambda c: c["id"])}
 
 
-def by_member(committees: list[dict]) -> dict[str, list[dict]]:
+def by_member(committees: list[dict], overlaps: dict[str, dict] | None = None) -> dict[str, list[dict]]:
     """Each member's committees, with their subcommittees, for the member pages."""
     result = defaultdict(list)
     for committee in committees:
+        handled = (overlaps or {}).get(committee["id"])
         for seat in committee["members"]:
             result[seat["id"]].append({
                 "id": committee["id"], "name": committee["name"], "title": seat["title"],
@@ -55,6 +56,8 @@ def by_member(committees: list[dict]) -> dict[str, list[dict]]:
                     for sub in committee["subcommittees"]
                     for own in sub["members"] if own["id"] == seat["id"]
                 ],
+                **({"industries": handled["industries"], "industryTrades": handled["people"].get(seat["id"], 0)}
+                   if handled else {}),
             })
     return dict(result)
 

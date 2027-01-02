@@ -80,6 +80,9 @@ button { cursor: pointer; }
 .members { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 0 2rem; }
 .members li { border-bottom: 1px solid var(--rule); padding-block: .625rem; }
 .members small { display: block; color: var(--muted); font: .875rem var(--display); }
+.groups { list-style: none; padding: 0; }
+.groups li { border-bottom: 1px solid var(--rule); padding-block: .75rem; }
+.groups small { display: block; color: var(--muted); font: .875rem var(--display); }
 .members small.flag { color: var(--flag); font-weight: 600; }
 
 /* On phones each trade becomes a small labelled block. */

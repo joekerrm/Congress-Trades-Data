@@ -23,6 +23,9 @@ class StockLists:
         self._index = {ticker for name in INDEXES for ticker in lists[name]}
         self._funds, self._foreign = set(lists["funds"]), {*lists["foreign"], *lists["foreignByHand"]}
 
+    def is_fund(self, ticker: str, name: str) -> bool:
+        return ticker in self._funds or bool(MUTUAL_FUND.fullmatch(ticker) or FUND_NAME.search(name))
+
     def uncommon(self, tickers: set[str], name: str, asset_types: set[str]) -> bool:
         """True for a stock on none of the lists. Bonds, funds and private companies are not stocks."""
         if not tickers or not asset_types & STOCK_TYPES or tickers & (self._index | self._funds | self._foreign):

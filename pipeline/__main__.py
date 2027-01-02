@@ -1,5 +1,6 @@
 """Command line entry point: python -m pipeline [--dry-run]"""
 import argparse
+import json
 import logging
 import sys
 from datetime import datetime, timezone
@@ -9,7 +10,7 @@ from . import committees, config, roster, sync, wealth_sync
 from .client import make_session
 from .extract import extract_pending
 from .members import MemberDirectory
-from .sources import house, lda, senate
+from .sources import house, lda, senate, usaspending
 from .store import Store
 from .wealth import WealthStore
 
@@ -85,6 +86,13 @@ def main() -> None:
     except Exception:  # the last saved copy stays in use
         logging.exception("Committees could not be read")
         failed.append("committees")
+    try:
+        if usaspending.is_due(args.data_dir / "contracts.json", today):
+            checked = json.loads(config.CONTRACT_RECIPIENTS_FILE.read_text(encoding="utf-8"))["recipients"]
+            store.save_contracts(usaspending.download(session, checked, today, config.TIMEOUT_SECONDS))
+    except Exception:  # the last saved copy stays in use
+        logging.exception("Federal contracts could not be read")
+        failed.append("contracts")
     if args.lobbying_minutes:
         try:
             counts |= lda.sync(session, lda.LobbyingStore(args.data_dir), args.lobbying_minutes,

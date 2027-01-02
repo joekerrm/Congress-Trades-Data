@@ -10,9 +10,10 @@ from collections import defaultdict
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from . import activity, committees, companies, config, lobbying, notes, outlay, roster, wealth
+from . import activity, committees, companies, config, groups, industries, lobbying, notes, outlay, roster, wealth
 from .company_names import CompanyNames
 from .stock_lists import StockLists
+from .sources import usaspending
 from .sources.lda import START, LobbyingStore
 from .store import Store
 
@@ -113,23 +114,46 @@ def _build_members(data_dir: Path, folder: Path, records: list[dict], worth: dic
 
 
 def _build_committees(data_dir: Path, output: Path, records: list[dict],
-                      names: CompanyNames) -> None:
+                      names: CompanyNames, trades: dict, labels: dict[str, str],
+                      lists: industries.Industries) -> dict[str, str]:
+    """Write the committee pages and return the committees' names by ID."""
     source = data_dir / "committees.json"
     if not source.exists():
-        return
+        return {}
     saved = json.loads(source.read_text(encoding="utf-8"))
     everything, updated = saved["committees"], saved.get("updated")
     by_id = {record["member"]["id"]: record for record in records}
+    counts = industries.trades_by_member(trades)
+    overlaps = {c["id"]: found for c in everything if (found := industries.overlap(
+        lists, c["id"], [m["id"] for m in c["members"]], counts, labels))}
     folder = output / "data" / "committees"
     _write(folder / "index.json", {"updated": updated, "committees": [
-        {"id": c["id"], "name": c["name"], "chamber": c["chamber"], "members": len(c["members"])}
+        {"id": c["id"], "name": c["name"], "chamber": c["chamber"], "members": len(c["members"]),
+         **({"industries": overlaps[c["id"]]["industries"], "industryTrades": overlaps[c["id"]]["trades"]}
+            if c["id"] in overlaps else {})}
         for c in everything]})
     for committee in everything:
-        _write(folder / f"{committee['id']}.json", {"updated": updated, **committees.with_trades(committee, by_id, names)})
-    for member_id, seats in committees.by_member(everything).items():
+        _write(folder / f"{committee['id']}.json", {
+            "updated": updated, **committees.with_trades(committee, by_id, names), "overlap": overlaps.get(committee["id"])})
+    for member_id, seats in committees.by_member(everything, overlaps).items():
         if member_id in by_id:
             _write(output / "data" / "members" / f"{member_id}.json",
                    {**by_id[member_id], "committees": seats, "committeesUpdated": updated})
+    return {c["id"]: c["name"] for c in everything}
+
+
+def _build_groups(output: Path, records: list[dict], trades: dict, index: list[dict],
+                  stocks: StockLists) -> dict[str, dict]:
+    """Write every group of trades to one file, and return them by company."""
+    labels = {c["id"]: c["name"] for c in index if c["ticker"] and not stocks.is_fund(c["ticker"], c["name"])}
+    found = groups.by_company(trades, set(labels))
+    everything = [{"company": company, "name": labels[company], "traders": entry["traders"], **group}
+                  for company, entry in found.items() for group in entry["groups"]]
+    everything.sort(key=lambda g: (g["to"], len(g["members"]), g["company"]), reverse=True)
+    used = {m["id"] for g in everything for m in g["members"]}
+    _write(output / "data" / "groups.json", {
+        "members": {r["member"]["id"]: r["member"] for r in records if r["member"]["id"] in used}, "groups": everything})
+    return found
 
 
 def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date | None = None) -> dict:
@@ -147,10 +171,19 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     _build_latest(data_dir, output, records)
     _build_alerts(output, records, names)
     everyone = _build_members(data_dir, output / "data" / "members", records, worth, today)
-    _build_committees(data_dir, output, everyone, names)
     stocks = StockLists(config.STOCK_LISTS_FILE)
     index, shards = companies.build(records, names, stocks)
-    _write(output / "data" / "companies" / "trades.json", activity.by_company(records, names))
+    trades = activity.by_company(records, names)
+    _write(output / "data" / "companies" / "trades.json", trades)
+    grouped = _build_groups(output, everyone, trades, index, stocks)
+    lists = industries.Industries(config.INDUSTRIES_FILE)
+    committee_names = _build_committees(data_dir, output, everyone, names, trades,
+                                        {c["id"]: c["name"] for c in index}, lists)
+    saved = data_dir / "contracts.json"
+    contracts = usaspending.by_company(json.loads(saved.read_text(encoding="utf-8"))) if saved.exists() else {}
+    for entry in index:
+        if entry["id"] in contracts:
+            entry["contracts"] = contracts[entry["id"]]["amount"]
     _write(output / "data" / "recent.json", activity.recent(records, today))
     lobbied = _build_lobbying(data_dir, output / "data" / "lobbying", names,
                               {entry["id"] for entry in index}, today)
@@ -158,8 +191,14 @@ def build(data_dir: Path = config.DATA_DIR, output: Path = OUTPUT, today: date |
     for letter, shard in shards.items():
         for key, company in shard["companies"].items():
             company["lobbying"] = key in lobbied
+            company["contracts"] = contracts.get(key)
+            company["grouped"] = grouped.get(key)
+            company["industry"] = lists.label(key)
+            company["committees"] = [{"id": c, "name": committee_names[c]} for c in lists.handled_by(key)
+                                     if c in committee_names]
         _write(output / "data" / "companies" / f"{letter}.json", shard)
-    return {"companies": len(index), "companiesWithLobbying": len(lobbied)}
+    return {"companies": len(index), "companiesWithLobbying": len(lobbied),
+            "companiesWithContracts": len(contracts), "groups": sum(len(g["groups"]) for g in grouped.values())}
 
 
 if __name__ == "__main__":

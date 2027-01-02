@@ -1,0 +1,47 @@
+{
+  "updated": "2027-01-01",
+  "industries": {
+    "defense": "Aerospace and defense",
+    "finance": "Banking and finance",
+    "insurance": "Insurance",
+    "health": "Health care and drugs",
+    "oil": "Oil, gas and coal",
+    "utilities": "Utilities",
+    "mining": "Mining",
+    "food": "Farming and food production",
+    "transport": "Airlines, rail, trucking and shipping",
+    "media": "Telecom, broadcasting and internet platforms",
+    "cars": "Cars and car parts",
+    "education": "Education companies"
+  },
+  "committees": {
+    "HSAG": ["food"],
+    "SSAF": ["food"],
+    "HSAS": ["defense"],
+    "SSAS": ["defense"],
+    "HSBA": ["finance", "insurance"],
+    "SSBK": ["finance"],
+    "HSIF": ["health", "oil", "utilities", "media", "cars"],
+    "SSCM": ["transport", "media", "cars"],
+    "SSEG": ["oil", "utilities", "mining"],
+    "HSII": ["oil", "mining"],
+    "HSPW": ["transport"],
+    "SSEV": ["utilities"],
+    "SSHR": ["health", "education"],
+    "HSED": ["education"]
+  },
+  "companies": {
+    "defense": ["AIR", "ATI", "AVAV", "AXON", "BA", "BAESY", "BWXT", "CDRE", "CW", "DCO", "EADSY", "ESLT", "FINMF", "GD", "GE", "HEI", "HII", "HONA", "HWM", "HXL", "KRMN", "KTOS", "LHX", "LMT", "LOAR", "MHVIY", "MHVYF", "MOG.A", "NOC", "NPK", "PSN", "RNMBF", "RTX", "RYCEY", "SAABY", "SAFRY", "SARO", "SPCX", "SPR", "TDG", "THLEF", "TXT", "VSEC", "VVX"],
+    "finance": ["AAMI", "ABCB", "ACT", "AFRM", "AGNC", "ALLY", "AMG", "AMP", "APAM", "APO", "ARES", "ASB", "AUB", "AX", "AXP", "BAC", "BANC", "BANF", "BANR", "BBT", "BCS", "BEN", "BFH", "BGC", "BK", "BKU", "BLK", "BNY", "BOH", "BUSE", "BX", "BXMT", "C", "CACC", "CASH", "CATY", "CBOE", "CBSH", "CBU", "CFFN", "CFG", "CFR", "CG", "CHCO", "CHYM", "CME", "CNS", "COF", "COIN", "COLB", "CPAY", "CPF", "CRBG", "CUBI", "CVBF", "DAVE", "DB", "DCOM", "DFIN", "DFS", "EBC", "ECPG", "EEFT", "EFC", "EGBN", "ENVA", "EQH", "ESNT", "EVR", "EVTC", "EWBC", "EZPW", "FBK", "FBNC", "FBP", "FCF", "FCFS", "FCNCA", "FDS", "FFBC", "FFIN", "FHB", "FHI", "FHN", "FIBK", "FIS", "FISV", "FITB", "FLG", "FMAO", "FNB", "FOUR", "FULT", "GBCI", "GPN", "GS", "HAFC", "HASI", "HBAN", "HDB", "HFWA", "HLI", "HLNE", "HOMB", "HOOD", "HOPE", "HSBC", "HTH", "HWC", "IBKR", "IBOC", "ICE", "INDB", "ING", "IVZ", "JKHY", "JPM", "KEY", "KKR", "LAZ", "LKFN", "LPLA", "MA", "MBIN", "MC", "MCO", "MKTX", "MORN", "MS", "MSCI", "MTB", "MUFG", "NATL", "NAVI", "NBHC", "NBTB", "NDAQ", "NIC", "NLY", "NMIH", "NTRS", "NU", "NWBI", "NWG", "OFG", "ONB", "OZK", "PAYO", "PB", "PFBC", "PFS", "PIPR", "PJT", "PNC", "PNFP", "PRG", "PRK", "PYPL", "RELY", "RF", "RITM", "RJF", "RKT", "RNST", "SAN", "SBCF", "SBSI", "SCHW", "SEIC", "SEZL", "SF", "SFBS", "SFNC", "SLM", "SNEX", "SPGI", "SSB", "STBA", "STEP", "STT", "STWD", "SYF", "TBBK", "TFC", "TFIN", "TMP", "TOST", "TRMK", "TROW", "TRST", "TW", "TXCP", "UBS", "UBSI", "UCB", "UMBF", "USB", "V", "VCTR", "VIRT", "VLY", "VRTS", "WABC", "WAFD", "WAL", "WD", "WEX", "WFC", "WRLD", "WSBC", "WSFS", "WT", "WTFC", "WU", "XYZ", "ZION"],
+    "insurance": ["ACGL", "AFG", "AFL", "AGO", "AIG", "AIZ", "AJG", "ALL", "AMSF", "AON", "BHF", "BRO", "BWIN", "CB", "CINF", "CNO", "EG", "EIG", "ERIE", "FAF", "FG", "FNF", "GL", "GNW", "GSHD", "HCI", "HIG", "HMN", "JXN", "KMPR", "KNSL", "L", "LNC", "MCY", "MET", "MKL", "MRSH", "MTG", "ORI", "PFG", "PGR", "PLMR", "PRI", "PRU", "RDN", "RGA", "RLI", "RNR", "RYAN", "SAFT", "SIGI", "SKWD", "SPNT", "STC", "THG", "TRUP", "TRV", "UFCS", "UNM", "WRB", "WTW"],
+    "health": ["A", "ABBV", "ABT", "ACAD", "ACHC", "ADMA", "ADUS", "AGIO", "AHCO", "ALC", "ALGN", "ALHC", "ALKS", "ALNY", "AMGN", "AMN", "AMPH", "AMRX", "ANIP", "AORT", "ARGX", "ARWR", "ASTH", "ATRC", "AVTR", "AZN", "AZTA", "BAX", "BBIO", "BDX", "BIIB", "BIO", "BMRN", "BMY", "BNTX", "BRKR", "BSX", "BTSG", "CAH", "CERT", "CHE", "CI", "CNC", "CNMD", "COLL", "CON", "COO", "COR", "CORT", "CRL", "CRNX", "CRVL", "CVS", "CYTK", "DGX", "DHR", "DOCS", "DVA", "DXCM", "EHC", "ELAN", "ELV", "ENOV", "ENSG", "EW", "EXAS", "EXEL", "FTRE", "GEHC", "GILD", "GKOS", "GMED", "GNPX", "GSK", "HAE", "HALO", "HCA", "HIMS", "HLN", "HOLX", "HQY", "HRMY", "HSIC", "HSTM", "HUM", "HUMA", "IART", "ICUI", "IDXX", "ILMN", "INCY", "INSM", "INSP", "INVA", "IQV", "ISRG", "ITCI", "ITGR", "JAZZ", "JNJ", "KRYS", "KVUE", "LFST", "LGND", "LH", "LIVN", "LLY", "LMAT", "LNTH", "LQDA", "MCK", "MD", "MDT", "MEDP", "MMSI", "MOH", "MRK", "MRNA", "MTD", "NBIX", "NEO", "NEOG", "NHC", "NTRA", "NVO", "NVS", "NVST", "OGN", "OMCL", "OPCH", "PAHC", "PBH", "PCVX", "PEN", "PFE", "PGNY", "PODD", "PRGO", "PRVA", "PTCT", "PTGX", "QDEL", "RARE", "RCUS", "RDNT", "REGN", "RGEN", "RHHBY", "RMD", "ROIV", "RVTY", "SDGR", "SHC", "SNY", "SOLV", "SRPT", "STAA", "STE", "STLN", "SUPN", "SYK", "TECH", "TFX", "TGTX", "THC", "TMDX", "TMO", "TNDM", "UFPT", "UHS", "UNH", "USPH", "UTHR", "VCEL", "VCYT", "VEEV", "VIR", "VRTX", "VTRS", "WAT", "WAY", "WBA", "WST", "XNCR", "XRAY", "ZBH", "ZTS"],
+    "oil": ["AESI", "AM", "APA", "AR", "ARLP", "AROC", "BKR", "BP", "BRY", "BTU", "CHRD", "CHX", "CNQ", "CNR", "CNX", "COP", "CRC", "CRGY", "CRK", "CTRA", "CVE", "CVI", "CVX", "DINO", "DTM", "DVN", "EC", "ENB", "EOG", "EQNR", "EQT", "ET", "EXE", "FANG", "FTI", "GPOR", "HAL", "HES", "HLX", "HP", "IMO", "INSW", "INVX", "KGS", "KMI", "KNTK", "LBRT", "LEU", "LNG", "LPG", "MGY", "MPC", "MTDR", "MUR", "NE", "NGL", "NOG", "NOV", "OII", "OKE", "OVV", "OXY", "PARR", "PBA", "PBF", "PR", "PSX", "PTEN", "RES", "REX", "RIG", "RRC", "SEI", "SHEL", "SLB", "SM", "TALO", "TDW", "TPL", "TRGP", "TTE", "VLO", "VNOM", "VTOL", "WFRD", "WHD", "WKC", "WMB", "XOM"],
+    "utilities": ["AEE", "AEP", "AES", "ATO", "AVA", "AWK", "AWR", "BEP", "BKH", "CEG", "CMS", "CNP", "CPK", "CWEN", "CWT", "D", "DTE", "DUK", "ED", "EIX", "ES", "ETR", "EVRG", "EXC", "FE", "HE", "HTO", "HZN", "IDA", "LNT", "MDU", "MGEE", "MSEX", "NEE", "NFG", "NGG", "NI", "NJR", "NRG", "NWE", "NWN", "OGE", "OGS", "ORA", "OTTR", "PCG", "PEG", "PNW", "POR", "PPL", "SO", "SR", "SRE", "SWX", "TLN", "TXNM", "UGI", "UTL", "VST", "WEC", "WTRG", "XEL"],
+    "mining": ["BHP", "CCJ", "CDE", "FCX", "FNV", "FQVLF", "GFI", "GLNCY", "GOLD", "HL", "IAG", "MP", "MTRN", "NEM", "RGLD", "RIO", "VALE", "WPM"],
+    "food": ["ADM", "AGCO", "BG", "CAG", "CALM", "CF", "CNH", "CPB", "CTVA", "DAR", "DE", "DMC", "FLO", "FMC", "FRPT", "GIS", "HRL", "HSY", "INGR", "JBSS", "JJSF", "K", "KHC", "LNN", "LW", "MDLZ", "MKC", "MOS", "MZTI", "NSRGY", "NTR", "POST", "PPC", "SJM", "SMG", "SMPL", "TR", "TSN", "TTC", "UTZ", "VYLR"],
+    "transport": ["AAL", "ALGT", "ALK", "ARCB", "CAR", "CHRW", "CNI", "CP", "CSX", "DAL", "DHLGY", "DSDVY", "EXPD", "FDX", "FDXF", "GXO", "HTLD", "HUBG", "JBHT", "JBLU", "KEX", "KNX", "LSTR", "LUV", "LYFT", "MATX", "MRTN", "NSC", "ODFL", "R", "RXO", "SAIA", "SKYW", "SNDR", "UAL", "UBER", "UNP", "UPS", "WERN", "XPO"],
+    "media": ["CARG", "CCOI", "CHTR", "CMCSA", "DTEGY", "ECHO", "FOX", "FOXA", "GOOG", "GOOGL", "GTM", "IRDM", "LBRDK", "LUMN", "META", "MTCH", "NXST", "PINS", "PPLI", "PSKY", "QNST", "RDDT", "SATS", "SHEN", "SIRI", "SNAP", "T", "TDS", "TLK", "TMUS", "TRIP", "UNIT", "VSNT", "VZ", "WBD", "YELP"],
+    "cars": ["ADNT", "ALV", "APTV", "BWA", "BYDDY", "DAN", "DCH", "DORM", "F", "FOXF", "GM", "GNTX", "HMC", "HOG", "LCII", "LEA", "LI", "MGA", "PATK", "RACE", "SMP", "STLA", "THRM", "TM", "TSLA", "VC", "WGO", "XPEL"],
+    "education": ["CVSA", "DUOL", "GHC", "LAUR", "LOPE", "LRN", "PRDO", "STRA", "UTI"]
+  }
+}

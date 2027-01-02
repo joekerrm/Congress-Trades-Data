@@ -113,6 +113,10 @@ class Store:
         self._write(self.data_dir / "committees.json",
                     {"schemaVersion": config.SCHEMA_VERSION, **committees})
 
+    def save_contracts(self, contracts: dict) -> None:
+        self._write(self.data_dir / "contracts.json",
+                    {"schemaVersion": config.SCHEMA_VERSION, **contracts})
+
     def _mark_superseded(self, record: dict) -> None:
         replaced = find_superseded(record["filings"])
         changed = [{**f, "supersededBy": replaced.get(f["id"])} for f in record["filings"]

@@ -88,6 +88,8 @@ function committeeList(seats) {
   return el("ul", { class: "members" }, ...seats.map((c) => el("li", {},
     el("a", { href: committeeUrl(c) }, c.name),
     c.title ? el("small", {}, c.title) : null,
+    c.industries ? el("small", {}, `Handles: ${c.industries.join("; ")}. `,
+      el("a", { href: `${committeeUrl(c)}#overlap` }, `${plural(c.industryTrades, "trade")} by this member in those industries`)) : null,
     c.subcommittees.length ? el("small", {}, "Subcommittees: "
       + c.subcommittees.map((s) => s.title ? `${s.name} (${s.title})` : s.name).join("; ")) : null)));
 }
@@ -258,7 +260,7 @@ function filingCard(filing) {
 
 async function recentPage() {
   const view = document.getElementById("view");
-  const show = { trades: recentTrades, reports: recentReports };
+  const show = { trades: recentTrades, groups: recentGroups, reports: recentReports };
   view.addEventListener("input", () => show[view.value]().catch((error) => {
     console.error(error);
     app.replaceChildren(el("p", { class: "notice" }, "This list could not be loaded. Please try again."));
@@ -270,6 +272,53 @@ async function recentTrades() {
   const { members, filings, trades } = await load("recent.json");
   const rows = trades.map((trade) => ({ trade, filing: filings[trade.filingId], member: members[trade.memberId] }));
   app.replaceChildren(...(rows.length ? tradeList(rows, "both", 90) : [el("p", {}, "No trades from the last 90 days have been reported yet.")]));
+}
+
+// One group of trades. Company pages leave out the company's name, which is already the page's title.
+function groupItem(group, members, showCompany) {
+  const people = group.members.map(({ id, trades }) => [el("a", { href: memberUrl(members[id]) }, members[id].name),
+    ` (${[[members[id].party?.[0], members[id].state].filter(Boolean).join("-"), trades > 1 && `${trades} trades`].filter(Boolean).join(", ")})`]);
+  const what = `${plural(people.length, "member")} ${group.side}`;
+  return el("li", {},
+    showCompany ? el("strong", {}, `${what} `, el("a", { href: companyUrl(group.company) }, `${group.name} (${group.company})`)) : el("strong", {}, what),
+    el("small", {}, group.from === group.to ? showDate(group.from) : `${showDate(group.from)} to ${showDate(group.to)}`,
+      showCompany ? `. ${plural(group.traders, "member")} traded it since 2025.` : ""),
+    el("div", { class: "people" }, ...people.flatMap((person, i) => [i ? ", " : "", ...person])));
+}
+const groupNote = () => el("p", { class: "muted" },
+  "Three or more members who all bought, or all sold, the same stock within two weeks. Popular stocks are traded so often that some groups happen by chance, and a company buyout can count as a sale for every shareholder. ",
+  el("a", { href: "about.html#groups" }, "How groups are found"));
+
+async function recentGroups() {
+  const { members, groups } = await load("groups.json");
+  const query = el("input", { type: "search", autocomplete: "off" });
+  const side = el("select", {}, el("option", { value: "" }, "All"), el("option", { value: "bought" }, "Bought"), el("option", { value: "sold" }, "Sold"));
+  const order = el("select", {}, el("option", { value: "newest" }, "Newest"), el("option", { value: "members" }, "Most members"),
+    el("option", { value: "share" }, "Least often traded stocks"));
+  const count = el("p", { class: "muted", "aria-live": "polite" });
+  const results = el("div");
+  let shown = PAGE_SIZE;
+  const range = dateRange(() => { shown = PAGE_SIZE; draw(); });
+  const draw = () => {
+    const words = plain(query.value).split(/\s+/);
+    const [first, last] = range.limits();
+    const found = groups.filter((g) => {
+      const text = plain([g.name, g.company, ...g.members.map((m) => members[m.id].name)].join(" "));
+      return g.to >= first && g.from <= last && (!side.value || g.side === side.value) && words.every((w) => text.includes(w));
+    });
+    if (order.value === "members") found.sort((a, b) => b.members.length - a.members.length);
+    if (order.value === "share") found.sort((a, b) => a.traders - b.traders || b.members.length - a.members.length);
+    count.textContent = plural(found.length, "group");
+    results.replaceChildren(el("ul", { class: "groups" }, ...found.slice(0, shown).map((g) => groupItem(g, members, true))));
+    if (found.length > shown) {
+      results.append(el("button", { type: "button", class: "more", onclick: () => { shown += PAGE_SIZE; draw(); } },
+        `Show more (${(found.length - shown).toLocaleString("en-US")} left)`));
+    }
+  };
+  for (const input of [query, side, order]) input.addEventListener("input", () => { shown = PAGE_SIZE; draw(); });
+  draw();
+  app.replaceChildren(groupNote(), el("div", { class: "filters" }, el("label", {}, "Member, company or ticker", query),
+    ...range.fields, el("label", {}, "Type", side), el("label", {}, "Order", order)), count, results);
 }
 
 async function recentReports() {
@@ -432,6 +481,9 @@ function round(n) {
   return Math.round(n / step) * step;
 }
 
+// "$59 billion", for amounts of at least a million.
+const bigMoney = (n) => n >= 9.995e8 ? `$${round(n) / 1e9} billion` : `$${round(n) / 1e6} million`;
+
 async function memberPage() {
   const id = new URLSearchParams(location.search).get("id") || "";
   if (!/^[A-Za-z0-9-]+$/.test(id)) throw new Error("bad member id");
@@ -495,6 +547,7 @@ const COMPANY_ORDERS = {
   sold: [(c) => c.sold, "Most money taken out"],
   netBought: [(c) => c.bought - c.sold, "More bought than sold"],
   netSold: [(c) => c.sold - c.bought, "More sold than bought"],
+  contracts: [(c) => c.contracts || 0, "Most federal contracts in the last 12 months"],
 };
 
 async function companiesPage() {
@@ -533,6 +586,7 @@ async function companiesPage() {
     app.replaceChildren(el("ul", { class: "members" }, ...found.slice(0, MAX_COMPANIES).map((c) => el("li", {},
       el("a", { href: `company.html?id=${encodeURIComponent(c.id)}` }, c.name, c.ticker ? ` (${c.ticker})` : ""),
       el("small", {}, `${plural(c.trades, "trade")} by ${plural(c.members, "member")}`),
+      c.contracts && order.value === "contracts" ? el("small", {}, `Federal contracts: about ${bigMoney(c.contracts)} in 12 months`) : null,
       c.bought || c.sold ? el("small", {}, `Bought: ${c.bought ? `about ${money(round(c.bought))}` : "none"}. Sold: ${c.sold ? `about ${money(round(c.sold))}` : "none"}.`) : null))));
   };
   form.addEventListener("input", draw);
@@ -617,7 +671,7 @@ async function companyPage() {
     shard = await load(`companies/${shardName(id)}.json`);
   }
   if (!Object.hasOwn(shard.companies, id)) throw new Error("unknown company");
-  const { name, ticker, otherTickers, otherNames, transactions, lobbying } = shard.companies[id];
+  const { name, ticker, otherTickers, otherNames, transactions, lobbying, contracts, grouped, industry, committees } = shard.companies[id];
   const rows = transactions.map((trade) => ({ trade,
     filing: shard.filings[trade.filingId], member: shard.members[trade.memberId] }));
   const people = new Set(transactions.map((t) => t.memberId)).size;
@@ -628,12 +682,34 @@ async function companyPage() {
     el("p", { class: "intro" }, `${plural(people, "member")} reported ${plural(rows.length, "trade")} in filings since 2025.`),
     el("p", { class: "muted" }, "Trades in scanned reports are not included."
       + (ticker ? " Bonds and funds may be listed separately by name." : "")),
-    lobbying ? el("p", {}, el("a", { href: "#lobbying" }, "See its lobbying reports")) : "",
+    committees.length ? el("p", {}, `${industry} is handled by: `,
+      ...committees.flatMap((c, i) => [i ? ", " : "", el("a", { href: committeeUrl(c) }, c.name)]), ".") : "",
+    el("p", {}, ...[contracts && ["#contracts", "Federal contracts"], lobbying && ["#lobbying", "Lobbying reports"]].filter(Boolean)
+      .flatMap(([href, text], i) => [i ? " · " : "On this page: ", el("a", { href }, text)])),
     el("h2", {}, "Who is buying and selling"),
     ...peopleList(rows),
+    ...(grouped ? [el("h2", {}, "Groups of trades"), groupNote(),
+      el("p", {}, `${plural(grouped.traders, "member")} traded this stock since 2025.`), groupList(grouped.groups, shard.members)] : []),
     el("h2", {}, "Trades"),
-    ...tradeList(rows, true));
+    ...tradeList(rows, true),
+    ...(contracts ? [contractSection(contracts)] : []));
   if (lobbying) await showLobbying(id);
+}
+
+function groupList(groups, members) {
+  const list = (some) => el("ul", { class: "groups" }, ...some.map((g) => groupItem(g, members, false)));
+  return groups.length <= PREVIEW_ROWS ? list(groups) : el("div", {}, list(groups.slice(0, PREVIEW_ROWS)),
+    el("details", {}, el("summary", {}, `${groups.length - PREVIEW_ROWS} older`), list(groups.slice(PREVIEW_ROWS))));
+}
+
+function contractSection({ amount: total, updated, recipients }) {
+  return el("section", { id: "contracts" }, el("h2", {}, "Federal contracts"),
+    el("p", {}, `The government committed about ${bigMoney(total)} to this company in contracts over the 12 months before ${showDate(updated)}. This is shown for context and does not mean it is connected to any trade. `,
+      el("a", { href: "about.html#contracts" }, "How this is counted")),
+    el("ul", { class: "members" }, ...recipients.map((r) => el("li", {},
+      el("a", { href: `https://www.usaspending.gov/recipient/${encodeURIComponent(r.id)}/latest`, target: "_blank", rel: "noopener" }, r.name),
+      el("small", {}, `About ${bigMoney(r.amount)}`)))),
+    el("p", { class: "muted" }, "Source: USAspending.gov."));
 }
 
 async function showLobbying(id) {
@@ -677,8 +753,22 @@ async function committeesPage() {
     el("h2", {}, label),
     el("ul", { class: "members" }, ...committees.filter((c) => c.chamber === key)
       .sort((a, b) => short(a).localeCompare(short(b))).map((c) => el("li", {},
-        el("a", { href: committeeUrl(c) }, short(c)), el("small", {}, plural(c.members, "member"))))),
+        el("a", { href: committeeUrl(c) }, short(c)), el("small", {}, plural(c.members, "member")),
+        c.industries && c.industries.length ? el("small", {}, `${plural(c.industryTrades, "trade")} in industries it handles`) : null))),
   ]));
+}
+
+function overlapSection({ industries, trades, people, companies, companyCount }, known, person) {
+  const who = Object.entries(people);
+  return [el("h2", { id: "overlap" }, "Trades in industries it handles"),
+    el("p", {}, `${industries.join("; ")}. Current members made ${plural(trades, "trade")} in ${plural(companyCount, "company").replace("companys", "companies")} we list under ${industries.length > 1 ? "these industries" : "this industry"}.`),
+    el("p", { class: "muted" }, "This is not evidence of wrongdoing. Members may trade these stocks, some trades are made by advisers or spouses, and some were made before the member joined. ",
+      el("a", { href: "about.html#overlap" }, "How this is chosen")),
+    ...(who.length ? [el("h3", {}, "By member"),
+      el("ul", { class: "members" }, ...who.map(([id, n]) => el("li", {}, person(known.get(id)), el("small", {}, plural(n, "trade"))))),
+      el("h3", {}, companyCount > companies.length ? `By company, top ${companies.length}` : "By company"),
+      el("ul", { class: "members" }, ...companies.map((x) => el("li", {}, el("a", { href: companyUrl(x.id) }, `${x.name} (${x.id})`),
+        el("small", {}, `${plural(x.trades, "trade")} by ${plural(x.members, "member")}`))))] : [])];
 }
 
 async function committeePage() {
@@ -697,6 +787,7 @@ async function committeePage() {
     el("ul", { class: "members" }, ...c.members.map((m) => el("li", {}, person(m),
       el("small", {}, [m.title, m.member && seat(m.member), m.member && statusText(m.member)].filter(Boolean).join(". ")),
       el("small", {}, m.trades ? `${plural(m.trades, "trade")} reported since 2025` : "No trades read since 2025")))),
+    ...(c.overlap ? overlapSection(c.overlap, known, person) : []),
     ...(c.companies.length ? [el("h2", {}, "Stocks traded by the most members"),
       el("p", { class: "muted" }, "Trades reported since 2025 by the members listed above. Some were made before they joined it."),
       el("ul", { class: "members" }, ...c.companies.map((x) => el("li", {},
@@ -726,7 +817,10 @@ document.querySelector(`nav a[href="${{ recent: "index", member: "members", comp
 const start = { recent: recentPage, members: membersPage, member: memberPage,
   companies: companiesPage, company: companyPage,
   committees: committeesPage, committee: committeePage }[page];
-start?.().catch((error) => {
+// The section a link points to does not exist until the page's data has loaded.
+start?.().then(() => {
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}).catch((error) => {
   console.error(error);
   app.replaceChildren(el("p", { class: "notice" }, error.offline ? "Could not connect. Check your internet connection, then reload the page." : {
     member: "This member’s filings could not be loaded. Check the link, or search on the Members page.",
