@@ -63,21 +63,19 @@ def by_member(committees: list[dict], overlaps: dict[str, dict] | None = None) -
 
 
 def with_trades(committee: dict, records: dict[str, dict], names: CompanyNames) -> dict:
-    """Add each member's trade count, and the companies most of them traded."""
+    """Add each member's details, and the companies most of them traded."""
     members, traders, labels = [], defaultdict(set), {}
     for seat in committee["members"]:
         record = records.get(seat["id"])
-        count = 0
         for filing in record["filings"] if record else []:
             if filing.get("supersededBy"):
                 continue
             for trade in filing["transactions"] or []:
-                count += 1
                 if trade["ticker"]:
                     key = names.company(trade)
                     traders[key].add(seat["id"])
                     labels.setdefault(key, short_name(trade["assetName"]))
-        members.append({**seat, "member": record and record["member"], "trades": count})
+        members.append({**seat, "member": record and record["member"]})
     top = sorted(traders, key=lambda k: (-len(traders[k]), k))[:TOP_COMPANIES]
     return {**committee, "members": members,
             "companies": [{"id": k, "name": labels[k], "members": len(traders[k])}

@@ -616,6 +616,7 @@ function activity(rows, [first, last]) {
   return total;
 }
 
+const PREVIEW_MEMBERS = 10;
 const COMPANY_ORDERS = {
   members: [(c) => c.members, "Traded by the most members"],
   trades: [(c) => c.trades, "Most trades"],
@@ -835,18 +836,108 @@ async function committeesPage() {
   ]));
 }
 
-function overlapSection({ industries, trades, people, companies, companyCount }, known, person) {
-  const who = Object.entries(people);
-  return [el("h2", { id: "overlap" }, "Trades in industries it handles"),
-    el("p", {}, `${industries.join("; ")}. Current members made ${plural(trades, "trade")} in ${plural(companyCount, "company").replace("companys", "companies")} we list under ${industries.length > 1 ? "these industries" : "this industry"}.`),
+const TOTAL_ORDERS = {
+  trades: ["Most trades", (t) => t.trades],
+  total: ["Largest dollar total", (t) => t.bought + t.sold],
+  bought: ["Most bought", (t) => t.bought],
+  sold: ["Most sold", (t) => t.sold],
+};
+const TRADE_ORDERS = {
+  newest: ["Newest traded", (row) => row[0]],
+  amount: ["Largest amount", (row) => row[3]],
+};
+
+// Trades on a committee page, which the reader can sort, limit to dates and list in several ways.
+// rows: [day, member, sign, lowest, highest, company]. views: { label, orders, items(rows, limits), draw(item) }.
+function sortedTrades(rows, views) {
+  const options = (entries) => entries.map(([value, label]) => el("option", { value }, label));
+  const show = el("select", {}, ...options(views.map((v, i) => [i, v.label])));
+  const order = el("select");
+  const count = el("p", { class: "muted", "aria-live": "polite" });
+  const results = el("div");
+  let shown = PREVIEW_MEMBERS;
+  const range = dateRange(() => { shown = PREVIEW_MEMBERS; draw(); });
+  const fillOrders = () => order.replaceChildren(...options(Object.entries(views[show.value].orders).map(([key, [label]]) => [key, label])));
+  const draw = () => {
+    const view = views[show.value];
+    const score = view.orders[order.value][1];
+    const items = view.items(rows, range.limits());
+    items.sort((a, b) => score(b) - score(a)); // ties keep the order they came in
+    count.textContent = view.count(items);
+    results.replaceChildren(el("ul", { class: "members" }, ...items.slice(0, shown).map(view.draw)));
+    if (items.length > shown) {
+      const next = view.step || Infinity;
+      results.append(el("button", { type: "button", class: "more", onclick: () => { shown += next; draw(); } },
+        next < Infinity ? `Show more (${(items.length - shown).toLocaleString("en-US")} left)` : `Show all ${items.length}`));
+    } else if (shown > PREVIEW_MEMBERS && items.length > PREVIEW_MEMBERS) {
+      results.append(el("button", { type: "button", class: "more", onclick: () => { shown = PREVIEW_MEMBERS; draw(); count.scrollIntoView({ block: "center" }); } }, "Show fewer"));
+    }
+  };
+  show.addEventListener("input", () => { shown = PREVIEW_MEMBERS; fillOrders(); draw(); });
+  order.addEventListener("input", () => { shown = PREVIEW_MEMBERS; draw(); });
+  fillOrders();
+  draw();
+  return [el("div", { class: "filters" }, views.length > 1 ? el("label", {}, "Show", show) : null,
+    el("label", {}, "Order", order), ...range.fields), count, results];
+}
+
+// Adds up rows for each member (column 1) or company (column 5).
+function totalsBy(rows, column, limits) {
+  const groups = new Map();
+  for (const row of rows) groups.set(row[column], [...(groups.get(row[column]) || []), row]);
+  return new Map([...groups].map(([key, own]) => [key, activity(own, limits)]));
+}
+
+const moneyText = (t) => t.bought || t.sold
+  ? `Bought: ${t.bought ? `about ${money(round(t.bought))}` : "none"}. Sold: ${t.sold ? `about ${money(round(t.sold))}` : "none"}.` : "";
+
+// A section that can be folded away by its heading.
+const foldable = (id, heading, ...content) => el("details", { class: "section", id, open: "" },
+  el("summary", {}, el("h2", {}, heading)), ...content);
+
+function committeeMembers(c, person) {
+  const none = { trades: 0, bought: 0, sold: 0 };
+  return foldable("members", `Members (${c.members.length})`,
+    el("p", { class: "muted" }, updatedText(c.updated).trim()),
+    ...sortedTrades(c.trades, [{
+      label: "Members",
+      orders: { ...TOTAL_ORDERS, rank: ["Committee rank", () => 0] },
+      items: (rows, limits) => {
+        const totals = totalsBy(rows, 1, limits);
+        return c.members.map((m, i) => ({ ...none, ...totals.get(i), seat: m }));
+      },
+      count: (items) => `${items.filter((t) => t.trades).length} of ${plural(items.length, "member")} reported trades. Dollar totals are estimates and leave out options.`,
+      draw: (t) => el("li", {}, person(t.seat),
+        el("small", {}, [t.seat.title, t.seat.member && seat(t.seat.member), t.seat.member && statusText(t.seat.member)].filter(Boolean).join(". ")),
+        el("small", {}, t.trades ? plural(t.trades, "trade") : "No trades found"),
+        moneyText(t) ? el("small", {}, moneyText(t)) : null),
+    }]));
+}
+
+function overlapSection(c, person) {
+  const { industries, companies } = c.overlap;
+  const rows = c.trades.filter((row) => row[5] >= 0);
+  const stock = (i) => el("a", { href: companyUrl(companies[i].id) }, `${companies[i].name} (${companies[i].id})`);
+  const totals = (column) => (some, limits) => [...totalsBy(some, column, limits)]
+    .sort((a, b) => a[0] - b[0]).map(([key, t]) => ({ ...t, key })).filter((t) => t.trades);
+  const companyCount = (n) => plural(n, "company").replace("companys", "companies");
+  return foldable("overlap", "Trades in industries it handles",
+    el("p", {}, `${industries.join("; ")}. Current members made ${plural(rows.length, "trade")} in ${companyCount(companies.length)} we list under ${industries.length > 1 ? "these industries" : "this industry"}.`),
     el("p", { class: "muted" }, "This is not evidence of wrongdoing. Members may trade these stocks, some trades are made by advisers or spouses, and some were made before the member joined. ",
       el("a", { href: "about.html#overlap" }, "How this is chosen")),
-    ...(who.length ? [el("h3", {}, "By member"),
-      el("ul", { class: "members" }, ...who.map(([id, n]) => el("li", {}, person(known.get(id)), el("small", {}, plural(n, "trade"))))),
-      el("h3", {}, companyCount > companies.length ? `By company, top ${companies.length}` : "By company"),
-      el("ul", { class: "members" }, ...companies.map((x) => el("li", {}, el("a", { href: companyUrl(x.id) }, `${x.name} (${x.id})`),
-        el("small", {}, `${plural(x.trades, "trade")} by ${plural(x.members, "member")}`))))] : [])];
+    ...(rows.length ? sortedTrades(rows, [
+      { label: "By member", orders: TOTAL_ORDERS, items: totals(1), count: (items) => `${plural(items.length, "member")}. Dollar totals are estimates and leave out options.`,
+        draw: (t) => el("li", {}, person(c.members[t.key]), el("small", {}, plural(t.trades, "trade")), moneyText(t) ? el("small", {}, moneyText(t)) : null) },
+      { label: "By company", orders: { ...TOTAL_ORDERS, members: ["Most members", (t) => t.members] }, items: totals(5), count: (items) => `${companyCount(items.length)}. Dollar totals are estimates and leave out options.`,
+        draw: (t) => el("li", {}, stock(t.key), el("small", {}, `${plural(t.trades, "trade")} by ${plural(t.members, "member")}`), moneyText(t) ? el("small", {}, moneyText(t)) : null) },
+      { label: "Each trade", orders: TRADE_ORDERS, step: PAGE_SIZE, count: (items) => plural(items.length, "trade"),
+        items: (some, limits) => some.filter((row) => within(dayText(row[0]), limits)),
+        draw: ([day, member, sign, amountMin, amountMax, company]) => el("li", {}, stock(company),
+          el("small", {}, { 1: "Bought", "-1": "Sold", 0: "Option or other trade" }[sign], `, ${amount({ amountMin, amountMax })}`),
+          el("small", {}, person(c.members[member]), `, ${showDate(dayText(day))}`)) },
+    ]) : []));
 }
+const dayText = (day) => String(day).replace(/(....)(..)(..)/, "$1-$2-$3");
 
 async function committeePage() {
   const id = new URLSearchParams(location.search).get("id") || "";
@@ -859,18 +950,17 @@ async function committeePage() {
     el("h1", {}, c.name),
     c.jurisdiction ? el("p", { class: "intro" }, c.jurisdiction) : "",
     c.url?.startsWith("https://") ? el("p", {}, el("a", { href: c.url, target: "_blank", rel: "noopener" }, "Committee website")) : "",
-    el("h2", {}, "Members"),
-    el("p", { class: "muted" }, updatedText(c.updated).trim()),
-    el("ul", { class: "members" }, ...c.members.map((m) => el("li", {}, person(m),
-      el("small", {}, [m.title, m.member && seat(m.member), m.member && statusText(m.member)].filter(Boolean).join(". ")),
-      el("small", {}, m.trades ? `${plural(m.trades, "trade")} reported since 2025` : "No trades read since 2025")))),
-    ...(c.overlap ? overlapSection(c.overlap, known, person) : []),
-    ...(c.companies.length ? [el("h2", {}, "Stocks traded by the most members"),
+    el("p", {}, ...[["#members", "Members"], c.overlap && ["#overlap", "Trades in industries it handles"],
+      c.companies.length && ["#stocks", "Most-traded stocks"], c.subcommittees.length && ["#subcommittees", "Subcommittees"]].filter(Boolean)
+      .flatMap(([href, text], i) => [i ? " · " : "On this page: ", el("a", { href }, text)])),
+    committeeMembers(c, person),
+    c.overlap ? overlapSection(c, person) : "",
+    ...(c.companies.length ? [el("h2", { id: "stocks" }, "Stocks traded by the most members"),
       el("p", { class: "muted" }, "Trades reported since 2025 by the members listed above. Some were made before they joined it."),
       el("ul", { class: "members" }, ...c.companies.map((x) => el("li", {},
         el("a", { href: `company.html?id=${encodeURIComponent(x.id)}` }, `${x.name} (${x.id})`),
         el("small", {}, `${x.members} of ${plural(c.members.length, "member")}`))))] : []),
-    ...(c.subcommittees.length ? [el("h2", {}, "Subcommittees"), ...c.subcommittees.map((s) => el("details", {},
+    ...(c.subcommittees.length ? [el("h2", { id: "subcommittees" }, "Subcommittees"), ...c.subcommittees.map((s) => el("details", {},
       el("summary", {}, `${s.name} (${s.members.length})`),
       el("p", {}, ...s.members.flatMap((m, i) => [i ? ", " : "", person(known.get(m.id) || m), m.title ? ` (${m.title})` : ""]))))] : []));
 }

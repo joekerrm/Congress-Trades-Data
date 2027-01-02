@@ -39,6 +39,13 @@ def test_overlap_counts_only_the_committees_industries():
     assert industries.overlap(lists, "HSAP", ["A"], trades, {}) is None
 
 
+def test_committee_rows_cover_all_trades_and_mark_its_industries():
+    activity = {"members": ["X", "A", "B"], "companies": {
+        "AAPL": [row(20260103, 1)], "LMT": [row(20260101, 0), row(20260102, 2, -1)]}}
+    assert industries.committee_rows(activity, ["B", "A", "NEW"], ["LMT"]) == [
+        [20260103, 1, 1, 1001, 15000, -1], [20260102, 0, -1, 1001, 15000, 0]]
+
+
 def test_lists_are_consistent():
     data = json.loads(config.INDUSTRIES_FILE.read_text("utf-8"))
     assert {i for handled in data["committees"].values() for i in handled} <= set(data["industries"])

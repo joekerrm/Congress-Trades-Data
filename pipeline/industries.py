@@ -9,8 +9,6 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-TOP_COMPANIES = 25
-
 
 class Industries:
     def __init__(self, file: Path):
@@ -39,6 +37,18 @@ def trades_by_member(activity: dict) -> dict[str, Counter]:
     return dict(result)
 
 
+def committee_rows(activity: dict, member_ids: list[str], companies: list[str]) -> list[list]:
+    """The members' trades as activity.by_company gives them, but numbered by member_ids.
+
+    Each row ends with the company's place in companies, or -1 for any other.
+    """
+    seats = {activity["members"].index(m): i for i, m in enumerate(member_ids) if m in activity["members"]}
+    places = {company: i for i, company in enumerate(companies)}
+    return [[day, seats[member], *rest, places.get(company, -1)]
+            for company, rows in activity["companies"].items()
+            for day, member, *rest in rows if member in seats]
+
+
 def overlap(industries: Industries, committee_id: str, member_ids: list[str], trades: dict[str, Counter],
             names: dict[str, str]) -> dict | None:
     """Trades by these members in the committee's industries, or None if it has none on our list."""
@@ -53,6 +63,6 @@ def overlap(industries: Industries, committee_id: str, member_ids: list[str], tr
                 traders[company].add(member)
     top = sorted(companies, key=lambda c: (-len(traders[c]), -companies[c], c))
     return {"industries": industries.of_committee(committee_id), "trades": people.total(),
-            "people": dict(people.most_common()), "companyCount": len(top),
+            "people": dict(people.most_common()), 
             "companies": [{"id": c, "name": names[c], "trades": companies[c], "members": len(traders[c])}
-                          for c in top[:TOP_COMPANIES]]}
+                          for c in top]}

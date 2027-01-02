@@ -135,8 +135,11 @@ def _build_committees(data_dir: Path, output: Path, records: list[dict],
             if c["id"] in overlaps else {})}
         for c in everything]})
     for committee in everything:
+        handled = overlaps.get(committee["id"])
         _write(folder / f"{committee['id']}.json", {
-            "updated": updated, **committees.with_trades(committee, by_id, names), "overlap": overlaps.get(committee["id"])})
+            "updated": updated, **committees.with_trades(committee, by_id, names), "overlap": handled,
+            "trades": industries.committee_rows(trades, [m["id"] for m in committee["members"]],
+                                                [c["id"] for c in handled["companies"]] if handled else [])})
     for member_id, seats in committees.by_member(everything, overlaps).items():
         if member_id in by_id:
             _write(output / "data" / "members" / f"{member_id}.json",

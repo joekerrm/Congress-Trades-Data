@@ -122,6 +122,6 @@ def test_site_shows_committees_and_hides_unfinished_lobbying(tmp_path):
     assert read("lobbying/a.json")["companies"]["AAPL"]["quarters"][0]["amount"] == 5000
     assert read("members/A000001.json")["committees"][0]["subcommittees"] == [{"name": "Forestry", "title": None}]
     committee = read("committees/HSAG.json")
-    assert [m["trades"] for m in committee["members"]] == [1, 1]
+    assert sorted(committee["trades"]) == [[20260102, 0, -1, 1001, 15000, -1], [20260102, 1, -1, 1001, 15000, -1]]
     assert committee["companies"] == [{"id": "AAPL", "name": "Apple Inc.", "members": 2}]
     assert committees.by_member([COMMITTEE])["B000002"][0]["subcommittees"] == []
